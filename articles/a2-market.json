@@ -1,0 +1,1457 @@
+{
+ "id": "a2-2026-11-30-market",
+ "level": "A2",
+ "category": "Daily Life",
+ "title": "A Busy Morning at the Market",
+ "voice": "female (prototype render)",
+ "audio": "audio.mp3",
+ "duration_s": 78.5,
+ "sentences": [
+  {
+   "text": "A Busy Morning at the Market",
+   "s": 0,
+   "e": 1400,
+   "words": [
+    {
+     "w": "A",
+     "s": 0,
+     "e": 180
+    },
+    {
+     "w": "Busy",
+     "s": 180,
+     "e": 460
+    },
+    {
+     "w": "Morning",
+     "s": 460,
+     "e": 780
+    },
+    {
+     "w": "at",
+     "s": 780,
+     "e": 1020
+    },
+    {
+     "w": "the",
+     "s": 1020,
+     "e": 1140
+    },
+    {
+     "w": "Market",
+     "s": 1140,
+     "e": 1400
+    }
+   ]
+  },
+  {
+   "text": "Every Friday morning, Salma goes to the market near her home in Cairo.",
+   "s": 2000,
+   "e": 5440,
+   "words": [
+    {
+     "w": "Every",
+     "s": 2000,
+     "e": 2320
+    },
+    {
+     "w": "Friday",
+     "s": 2320,
+     "e": 2620
+    },
+    {
+     "w": "morning,",
+     "s": 2620,
+     "e": 3040
+    },
+    {
+     "w": "Salma",
+     "s": 3240,
+     "e": 3480
+    },
+    {
+     "w": "goes",
+     "s": 3480,
+     "e": 3680
+    },
+    {
+     "w": "to",
+     "s": 3680,
+     "e": 3900
+    },
+    {
+     "w": "the",
+     "s": 3900,
+     "e": 3980
+    },
+    {
+     "w": "market",
+     "s": 3980,
+     "e": 4260
+    },
+    {
+     "w": "near",
+     "s": 4260,
+     "e": 4500
+    },
+    {
+     "w": "her",
+     "s": 4500,
+     "e": 4700
+    },
+    {
+     "w": "home",
+     "s": 4700,
+     "e": 4920
+    },
+    {
+     "w": "in",
+     "s": 4920,
+     "e": 5120
+    },
+    {
+     "w": "Cairo.",
+     "s": 5120,
+     "e": 5440
+    }
+   ]
+  },
+  {
+   "text": "The market opens early, at six o'clock, and it is always busy.",
+   "s": 5940,
+   "e": 9460,
+   "words": [
+    {
+     "w": "The",
+     "s": 5940,
+     "e": 6100
+    },
+    {
+     "w": "market",
+     "s": 6100,
+     "e": 6360
+    },
+    {
+     "w": "opens",
+     "s": 6360,
+     "e": 6660
+    },
+    {
+     "w": "early,",
+     "s": 6660,
+     "e": 7060
+    },
+    {
+     "w": "at",
+     "s": 7060,
+     "e": 7400
+    },
+    {
+     "w": "six",
+     "s": 7400,
+     "e": 7880
+    },
+    {
+     "w": "o'clock,",
+     "s": 7400,
+     "e": 7880
+    },
+    {
+     "w": "and",
+     "s": 8360,
+     "e": 8540
+    },
+    {
+     "w": "it",
+     "s": 8540,
+     "e": 8660
+    },
+    {
+     "w": "is",
+     "s": 8660,
+     "e": 8800
+    },
+    {
+     "w": "always",
+     "s": 8800,
+     "e": 9180
+    },
+    {
+     "w": "busy.",
+     "s": 9180,
+     "e": 9460
+    }
+   ]
+  },
+  {
+   "text": "First, Salma buys vegetables.",
+   "s": 10180,
+   "e": 11760,
+   "words": [
+    {
+     "w": "First,",
+     "s": 10180,
+     "e": 10500
+    },
+    {
+     "w": "Salma",
+     "s": 10860,
+     "e": 11100
+    },
+    {
+     "w": "buys",
+     "s": 11100,
+     "e": 11340
+    },
+    {
+     "w": "vegetables.",
+     "s": 11340,
+     "e": 11760
+    }
+   ]
+  },
+  {
+   "text": "She chooses red tomatoes, green cucumbers, and a big bag of potatoes.",
+   "s": 12360,
+   "e": 16020,
+   "words": [
+    {
+     "w": "She",
+     "s": 12360,
+     "e": 12560
+    },
+    {
+     "w": "chooses",
+     "s": 12560,
+     "e": 12920
+    },
+    {
+     "w": "red",
+     "s": 12920,
+     "e": 13220
+    },
+    {
+     "w": "tomatoes,",
+     "s": 13220,
+     "e": 13560
+    },
+    {
+     "w": "green",
+     "s": 13980,
+     "e": 14140
+    },
+    {
+     "w": "cucumbers,",
+     "s": 14140,
+     "e": 14500
+    },
+    {
+     "w": "and",
+     "s": 14820,
+     "e": 14980
+    },
+    {
+     "w": "a",
+     "s": 14980,
+     "e": 15080
+    },
+    {
+     "w": "big",
+     "s": 15080,
+     "e": 15280
+    },
+    {
+     "w": "bag",
+     "s": 15280,
+     "e": 15540
+    },
+    {
+     "w": "of",
+     "s": 15540,
+     "e": 15700
+    },
+    {
+     "w": "potatoes.",
+     "s": 15700,
+     "e": 16020
+    }
+   ]
+  },
+  {
+   "text": "The seller, Mr.",
+   "s": 16760,
+   "e": 17740,
+   "words": [
+    {
+     "w": "The",
+     "s": 16760,
+     "e": 16940
+    },
+    {
+     "w": "seller,",
+     "s": 16940,
+     "e": 17260
+    },
+    {
+     "w": "Mr.",
+     "s": 17500,
+     "e": 17740
+    }
+   ]
+  },
+  {
+   "text": "Adel, knows her well.",
+   "s": 17880,
+   "e": 18840,
+   "words": [
+    {
+     "w": "Adel,",
+     "s": 17880,
+     "e": 18080
+    },
+    {
+     "w": "knows",
+     "s": 18360,
+     "e": 18440
+    },
+    {
+     "w": "her",
+     "s": 18440,
+     "e": 18660
+    },
+    {
+     "w": "well.",
+     "s": 18660,
+     "e": 18840
+    }
+   ]
+  },
+  {
+   "text": "\"Good morning, Salma!",
+   "s": 19600,
+   "e": 20420,
+   "words": [
+    {
+     "w": "\"Good",
+     "s": 19600,
+     "e": 19720
+    },
+    {
+     "w": "morning,",
+     "s": 19720,
+     "e": 20000
+    },
+    {
+     "w": "Salma!",
+     "s": 20160,
+     "e": 20420
+    }
+   ]
+  },
+  {
+   "text": "he says.",
+   "s": 20660,
+   "e": 20980,
+   "words": [
+    {
+     "w": "he",
+     "s": 20660,
+     "e": 20760
+    },
+    {
+     "w": "says.",
+     "s": 20760,
+     "e": 20980
+    }
+   ]
+  },
+  {
+   "text": "\"The tomatoes are fresh today.",
+   "s": 21600,
+   "e": 22740,
+   "words": [
+    {
+     "w": "\"The",
+     "s": 21600,
+     "e": 21680
+    },
+    {
+     "w": "tomatoes",
+     "s": 21680,
+     "e": 21960
+    },
+    {
+     "w": "are",
+     "s": 21960,
+     "e": 22220
+    },
+    {
+     "w": "fresh",
+     "s": 22220,
+     "e": 22460
+    },
+    {
+     "w": "today.",
+     "s": 22460,
+     "e": 22740
+    }
+   ]
+  },
+  {
+   "text": "Salma smiles and pays him.",
+   "s": 23580,
+   "e": 24880,
+   "words": [
+    {
+     "w": "Salma",
+     "s": 23580,
+     "e": 23860
+    },
+    {
+     "w": "smiles",
+     "s": 23860,
+     "e": 24260
+    },
+    {
+     "w": "and",
+     "s": 24260,
+     "e": 24480
+    },
+    {
+     "w": "pays",
+     "s": 24480,
+     "e": 24660
+    },
+    {
+     "w": "him.",
+     "s": 24660,
+     "e": 24880
+    }
+   ]
+  },
+  {
+   "text": "Next, she goes to the bread shop.",
+   "s": 25520,
+   "e": 27000,
+   "words": [
+    {
+     "w": "Next,",
+     "s": 25520,
+     "e": 25900
+    },
+    {
+     "w": "she",
+     "s": 26060,
+     "e": 26160
+    },
+    {
+     "w": "goes",
+     "s": 26160,
+     "e": 26320
+    },
+    {
+     "w": "to",
+     "s": 26320,
+     "e": 26520
+    },
+    {
+     "w": "the",
+     "s": 26520,
+     "e": 26620
+    },
+    {
+     "w": "bread",
+     "s": 26620,
+     "e": 26780
+    },
+    {
+     "w": "shop.",
+     "s": 26780,
+     "e": 27000
+    }
+   ]
+  },
+  {
+   "text": "The smell of hot bread fills the street.",
+   "s": 27000,
+   "e": 29400,
+   "words": [
+    {
+     "w": "The",
+     "s": 27000,
+     "e": 27680
+    },
+    {
+     "w": "smell",
+     "s": 27680,
+     "e": 27920
+    },
+    {
+     "w": "of",
+     "s": 27920,
+     "e": 28200
+    },
+    {
+     "w": "hot",
+     "s": 28200,
+     "e": 28340
+    },
+    {
+     "w": "bread",
+     "s": 28340,
+     "e": 28580
+    },
+    {
+     "w": "fills",
+     "s": 28580,
+     "e": 28960
+    },
+    {
+     "w": "the",
+     "s": 28960,
+     "e": 29180
+    },
+    {
+     "w": "street.",
+     "s": 29180,
+     "e": 29400
+    }
+   ]
+  },
+  {
+   "text": "She buys ten pieces of baladi bread for her family.",
+   "s": 30060,
+   "e": 32560,
+   "words": [
+    {
+     "w": "She",
+     "s": 30060,
+     "e": 30160
+    },
+    {
+     "w": "buys",
+     "s": 30160,
+     "e": 30340
+    },
+    {
+     "w": "ten",
+     "s": 30340,
+     "e": 30500
+    },
+    {
+     "w": "pieces",
+     "s": 30660,
+     "e": 31040
+    },
+    {
+     "w": "of",
+     "s": 31040,
+     "e": 31300
+    },
+    {
+     "w": "baladi",
+     "s": 31300,
+     "e": 31470
+    },
+    {
+     "w": "bread",
+     "s": 31640,
+     "e": 31880
+    },
+    {
+     "w": "for",
+     "s": 31880,
+     "e": 32100
+    },
+    {
+     "w": "her",
+     "s": 32100,
+     "e": 32200
+    },
+    {
+     "w": "family.",
+     "s": 32200,
+     "e": 32560
+    }
+   ]
+  },
+  {
+   "text": "The bread is warm, and she puts it carefully in her bag.",
+   "s": 33200,
+   "e": 35740,
+   "words": [
+    {
+     "w": "The",
+     "s": 33200,
+     "e": 33320
+    },
+    {
+     "w": "bread",
+     "s": 33320,
+     "e": 33540
+    },
+    {
+     "w": "is",
+     "s": 33540,
+     "e": 33700
+    },
+    {
+     "w": "warm,",
+     "s": 33700,
+     "e": 33980
+    },
+    {
+     "w": "and",
+     "s": 34320,
+     "e": 34380
+    },
+    {
+     "w": "she",
+     "s": 34380,
+     "e": 34500
+    },
+    {
+     "w": "puts",
+     "s": 34500,
+     "e": 34660
+    },
+    {
+     "w": "it",
+     "s": 34660,
+     "e": 34860
+    },
+    {
+     "w": "carefully",
+     "s": 34860,
+     "e": 35220
+    },
+    {
+     "w": "in",
+     "s": 35220,
+     "e": 35440
+    },
+    {
+     "w": "her",
+     "s": 35440,
+     "e": 35540
+    },
+    {
+     "w": "bag.",
+     "s": 35540,
+     "e": 35740
+    }
+   ]
+  },
+  {
+   "text": "Then Salma visits the fruit shop.",
+   "s": 36660,
+   "e": 38120,
+   "words": [
+    {
+     "w": "Then",
+     "s": 36660,
+     "e": 36820
+    },
+    {
+     "w": "Salma",
+     "s": 36980,
+     "e": 37220
+    },
+    {
+     "w": "visits",
+     "s": 37220,
+     "e": 37460
+    },
+    {
+     "w": "the",
+     "s": 37460,
+     "e": 37720
+    },
+    {
+     "w": "fruit",
+     "s": 37720,
+     "e": 37880
+    },
+    {
+     "w": "shop.",
+     "s": 37880,
+     "e": 38120
+    }
+   ]
+  },
+  {
+   "text": "She buys oranges for juice and bananas for her little brother, Karim.",
+   "s": 38720,
+   "e": 42390,
+   "words": [
+    {
+     "w": "She",
+     "s": 38720,
+     "e": 38840
+    },
+    {
+     "w": "buys",
+     "s": 38840,
+     "e": 39080
+    },
+    {
+     "w": "oranges",
+     "s": 39080,
+     "e": 39500
+    },
+    {
+     "w": "for",
+     "s": 39500,
+     "e": 39780
+    },
+    {
+     "w": "juice",
+     "s": 39780,
+     "e": 40020
+    },
+    {
+     "w": "and",
+     "s": 40020,
+     "e": 40380
+    },
+    {
+     "w": "bananas",
+     "s": 40380,
+     "e": 40740
+    },
+    {
+     "w": "for",
+     "s": 40740,
+     "e": 40980
+    },
+    {
+     "w": "her",
+     "s": 40980,
+     "e": 41100
+    },
+    {
+     "w": "little",
+     "s": 41100,
+     "e": 41280
+    },
+    {
+     "w": "brother,",
+     "s": 41280,
+     "e": 41620
+    },
+    {
+     "w": "Karim.",
+     "s": 41620,
+     "e": 42390
+    }
+   ]
+  },
+  {
+   "text": "Karim loves bananas, but he does not like oranges.",
+   "s": 41620,
+   "e": 45540,
+   "words": [
+    {
+     "w": "Karim",
+     "s": 41620,
+     "e": 42390
+    },
+    {
+     "w": "loves",
+     "s": 43160,
+     "e": 43440
+    },
+    {
+     "w": "bananas,",
+     "s": 43440,
+     "e": 43860
+    },
+    {
+     "w": "but",
+     "s": 44260,
+     "e": 44400
+    },
+    {
+     "w": "he",
+     "s": 44400,
+     "e": 44520
+    },
+    {
+     "w": "does",
+     "s": 44520,
+     "e": 44640
+    },
+    {
+     "w": "not",
+     "s": 44640,
+     "e": 44880
+    },
+    {
+     "w": "like",
+     "s": 44880,
+     "e": 45140
+    },
+    {
+     "w": "oranges.",
+     "s": 45140,
+     "e": 45540
+    }
+   ]
+  },
+  {
+   "text": "\"Too sour!",
+   "s": 46260,
+   "e": 46880,
+   "words": [
+    {
+     "w": "\"Too",
+     "s": 46260,
+     "e": 46440
+    },
+    {
+     "w": "sour!",
+     "s": 46440,
+     "e": 46880
+    }
+   ]
+  },
+  {
+   "text": "he always says.",
+   "s": 47040,
+   "e": 47680,
+   "words": [
+    {
+     "w": "he",
+     "s": 47040,
+     "e": 47140
+    },
+    {
+     "w": "always",
+     "s": 47140,
+     "e": 47400
+    },
+    {
+     "w": "says.",
+     "s": 47400,
+     "e": 47680
+    }
+   ]
+  },
+  {
+   "text": "At the end of the street, Salma stops at a small flower shop.",
+   "s": 48420,
+   "e": 51460,
+   "words": [
+    {
+     "w": "At",
+     "s": 48420,
+     "e": 48660
+    },
+    {
+     "w": "the",
+     "s": 48660,
+     "e": 48780
+    },
+    {
+     "w": "end",
+     "s": 48780,
+     "e": 48980
+    },
+    {
+     "w": "of",
+     "s": 48980,
+     "e": 49080
+    },
+    {
+     "w": "the",
+     "s": 49080,
+     "e": 49200
+    },
+    {
+     "w": "street,",
+     "s": 49200,
+     "e": 49460
+    },
+    {
+     "w": "Salma",
+     "s": 49780,
+     "e": 49960
+    },
+    {
+     "w": "stops",
+     "s": 49960,
+     "e": 50200
+    },
+    {
+     "w": "at",
+     "s": 50200,
+     "e": 50480
+    },
+    {
+     "w": "a",
+     "s": 50480,
+     "e": 50560
+    },
+    {
+     "w": "small",
+     "s": 50560,
+     "e": 50800
+    },
+    {
+     "w": "flower",
+     "s": 50800,
+     "e": 51140
+    },
+    {
+     "w": "shop.",
+     "s": 51140,
+     "e": 51460
+    }
+   ]
+  },
+  {
+   "text": "She does not buy flowers every week, but today is her mother's birthday.",
+   "s": 52000,
+   "e": 55600,
+   "words": [
+    {
+     "w": "She",
+     "s": 52000,
+     "e": 52180
+    },
+    {
+     "w": "does",
+     "s": 52180,
+     "e": 52300
+    },
+    {
+     "w": "not",
+     "s": 52300,
+     "e": 52520
+    },
+    {
+     "w": "buy",
+     "s": 52520,
+     "e": 52720
+    },
+    {
+     "w": "flowers",
+     "s": 52720,
+     "e": 53100
+    },
+    {
+     "w": "every",
+     "s": 53100,
+     "e": 53440
+    },
+    {
+     "w": "week,",
+     "s": 53440,
+     "e": 53740
+    },
+    {
+     "w": "but",
+     "s": 54060,
+     "e": 54220
+    },
+    {
+     "w": "today",
+     "s": 54220,
+     "e": 54520
+    },
+    {
+     "w": "is",
+     "s": 54520,
+     "e": 54800
+    },
+    {
+     "w": "her",
+     "s": 54800,
+     "e": 54900
+    },
+    {
+     "w": "mother's",
+     "s": 54900,
+     "e": 55260
+    },
+    {
+     "w": "birthday.",
+     "s": 55260,
+     "e": 55600
+    }
+   ]
+  },
+  {
+   "text": "She chooses white and yellow flowers.",
+   "s": 55600,
+   "e": 57920,
+   "words": [
+    {
+     "w": "She",
+     "s": 55600,
+     "e": 56340
+    },
+    {
+     "w": "chooses",
+     "s": 56340,
+     "e": 56740
+    },
+    {
+     "w": "white",
+     "s": 56740,
+     "e": 57060
+    },
+    {
+     "w": "and",
+     "s": 57060,
+     "e": 57300
+    },
+    {
+     "w": "yellow",
+     "s": 57300,
+     "e": 57480
+    },
+    {
+     "w": "flowers.",
+     "s": 57480,
+     "e": 57920
+    }
+   ]
+  },
+  {
+   "text": "They are beautiful, and they do not cost much money.",
+   "s": 58460,
+   "e": 60980,
+   "words": [
+    {
+     "w": "They",
+     "s": 58460,
+     "e": 58700
+    },
+    {
+     "w": "are",
+     "s": 58700,
+     "e": 58820
+    },
+    {
+     "w": "beautiful,",
+     "s": 58820,
+     "e": 59260
+    },
+    {
+     "w": "and",
+     "s": 59500,
+     "e": 59700
+    },
+    {
+     "w": "they",
+     "s": 59700,
+     "e": 59800
+    },
+    {
+     "w": "do",
+     "s": 59800,
+     "e": 59900
+    },
+    {
+     "w": "not",
+     "s": 59900,
+     "e": 60080
+    },
+    {
+     "w": "cost",
+     "s": 60080,
+     "e": 60400
+    },
+    {
+     "w": "much",
+     "s": 60400,
+     "e": 60660
+    },
+    {
+     "w": "money.",
+     "s": 60660,
+     "e": 60980
+    }
+   ]
+  },
+  {
+   "text": "At half past eight, Salma walks home.",
+   "s": 61580,
+   "e": 63680,
+   "words": [
+    {
+     "w": "At",
+     "s": 61580,
+     "e": 61800
+    },
+    {
+     "w": "half",
+     "s": 61800,
+     "e": 62000
+    },
+    {
+     "w": "past",
+     "s": 62000,
+     "e": 62240
+    },
+    {
+     "w": "eight,",
+     "s": 62240,
+     "e": 62580
+    },
+    {
+     "w": "Salma",
+     "s": 62880,
+     "e": 63120
+    },
+    {
+     "w": "walks",
+     "s": 63120,
+     "e": 63360
+    },
+    {
+     "w": "home.",
+     "s": 63360,
+     "e": 63680
+    }
+   ]
+  },
+  {
+   "text": "Her bag is heavy, but she is happy.",
+   "s": 64180,
+   "e": 66000,
+   "words": [
+    {
+     "w": "Her",
+     "s": 64180,
+     "e": 64300
+    },
+    {
+     "w": "bag",
+     "s": 64300,
+     "e": 64500
+    },
+    {
+     "w": "is",
+     "s": 64500,
+     "e": 64760
+    },
+    {
+     "w": "heavy,",
+     "s": 64760,
+     "e": 65020
+    },
+    {
+     "w": "but",
+     "s": 65280,
+     "e": 65420
+    },
+    {
+     "w": "she",
+     "s": 65420,
+     "e": 65600
+    },
+    {
+     "w": "is",
+     "s": 65600,
+     "e": 65700
+    },
+    {
+     "w": "happy.",
+     "s": 65700,
+     "e": 66000
+    }
+   ]
+  },
+  {
+   "text": "At home, her mother opens the door and sees the flowers.",
+   "s": 66640,
+   "e": 69420,
+   "words": [
+    {
+     "w": "At",
+     "s": 66640,
+     "e": 66840
+    },
+    {
+     "w": "home,",
+     "s": 66840,
+     "e": 67140
+    },
+    {
+     "w": "her",
+     "s": 67300,
+     "e": 67380
+    },
+    {
+     "w": "mother",
+     "s": 67380,
+     "e": 67620
+    },
+    {
+     "w": "opens",
+     "s": 67620,
+     "e": 67940
+    },
+    {
+     "w": "the",
+     "s": 67940,
+     "e": 68180
+    },
+    {
+     "w": "door",
+     "s": 68180,
+     "e": 68360
+    },
+    {
+     "w": "and",
+     "s": 68360,
+     "e": 68640
+    },
+    {
+     "w": "sees",
+     "s": 68640,
+     "e": 68860
+    },
+    {
+     "w": "the",
+     "s": 68860,
+     "e": 69100
+    },
+    {
+     "w": "flowers.",
+     "s": 69100,
+     "e": 69420
+    }
+   ]
+  },
+  {
+   "text": "\"For me?",
+   "s": 70060,
+   "e": 70540,
+   "words": [
+    {
+     "w": "\"For",
+     "s": 70060,
+     "e": 70320
+    },
+    {
+     "w": "me?",
+     "s": 70320,
+     "e": 70540
+    }
+   ]
+  },
+  {
+   "text": "she asks.",
+   "s": 70780,
+   "e": 71240,
+   "words": [
+    {
+     "w": "she",
+     "s": 70780,
+     "e": 70900
+    },
+    {
+     "w": "asks.",
+     "s": 70900,
+     "e": 71240
+    }
+   ]
+  },
+  {
+   "text": "\"Happy birthday, Mama,\" Salma says.",
+   "s": 71880,
+   "e": 73660,
+   "words": [
+    {
+     "w": "\"Happy",
+     "s": 71880,
+     "e": 72140
+    },
+    {
+     "w": "birthday,",
+     "s": 72140,
+     "e": 72440
+    },
+    {
+     "w": "Mama,\"",
+     "s": 72440,
+     "e": 72820
+    },
+    {
+     "w": "Salma",
+     "s": 73120,
+     "e": 73400
+    },
+    {
+     "w": "says.",
+     "s": 73400,
+     "e": 73660
+    }
+   ]
+  },
+  {
+   "text": "Her mother hugs her, and the whole family sits down for breakfast together.",
+   "s": 74280,
+   "e": 77940,
+   "words": [
+    {
+     "w": "Her",
+     "s": 74280,
+     "e": 74420
+    },
+    {
+     "w": "mother",
+     "s": 74420,
+     "e": 74720
+    },
+    {
+     "w": "hugs",
+     "s": 74720,
+     "e": 75040
+    },
+    {
+     "w": "her,",
+     "s": 75040,
+     "e": 75240
+    },
+    {
+     "w": "and",
+     "s": 75440,
+     "e": 75660
+    },
+    {
+     "w": "the",
+     "s": 75660,
+     "e": 75780
+    },
+    {
+     "w": "whole",
+     "s": 75780,
+     "e": 75960
+    },
+    {
+     "w": "family",
+     "s": 75960,
+     "e": 76380
+    },
+    {
+     "w": "sits",
+     "s": 76380,
+     "e": 76640
+    },
+    {
+     "w": "down",
+     "s": 76640,
+     "e": 76960
+    },
+    {
+     "w": "for",
+     "s": 76960,
+     "e": 77180
+    },
+    {
+     "w": "breakfast",
+     "s": 77180,
+     "e": 77480
+    },
+    {
+     "w": "together.",
+     "s": 77480,
+     "e": 77940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "market",
+   "en": "a place where people buy and sell food and things",
+   "ar": "السوق",
+   "ex": "Salma goes to the market near her home."
+  },
+  {
+   "w": "seller",
+   "en": "a person who sells things",
+   "ar": "البائع",
+   "ex": "The seller knows her well."
+  },
+  {
+   "w": "fresh",
+   "en": "new and good to eat",
+   "ar": "طازج / فريش",
+   "ex": "The tomatoes are fresh today."
+  },
+  {
+   "w": "smell",
+   "en": "what you feel with your nose",
+   "ar": "ريحة / شم",
+   "ex": "The smell of hot bread fills the street."
+  },
+  {
+   "w": "carefully",
+   "en": "slowly and with care, so nothing bad happens",
+   "ar": "بحرص / بالراحة",
+   "ex": "She puts it carefully in her bag."
+  },
+  {
+   "w": "sour",
+   "en": "with a sharp taste, like a lemon",
+   "ar": "حامض / لاذع",
+   "ex": "Too sour! he always says."
+  },
+  {
+   "w": "heavy",
+   "en": "not light; hard to carry",
+   "ar": "تقيل",
+   "ex": "Her bag is heavy, but she is happy."
+  },
+  {
+   "w": "hug",
+   "en": "to put your arms around someone you love",
+   "ar": "يحضن",
+   "ex": "Her mother hugs her."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "When does Salma go to the market?",
+   "options": [
+    "Every Monday morning",
+    "Every Friday morning",
+    "Every Sunday evening"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does Salma buy flowers today?",
+   "options": [
+    "They are cheap",
+    "The shop is new",
+    "It is her mother's birthday"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does Karim NOT like?",
+   "options": [
+    "Bananas",
+    "Oranges",
+    "Bread"
+   ],
+   "answer": 1
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 97.4,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 770,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_gap_ok": true,
+  "duration_s": 78.5,
+  "word_count": 228
+ }
+}
