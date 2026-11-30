@@ -1,0 +1,1025 @@
+{
+ "id": "a1-my-morning",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "My Morning",
+ "voice": "female (US)",
+ "audio": "audio/a1-my-morning.mp3",
+ "duration_s": 97.4,
+ "sentences": [
+  {
+   "text": "My Morning",
+   "s": 0,
+   "e": 1620,
+   "words": [
+    {
+     "w": "My",
+     "s": 0,
+     "e": 680
+    },
+    {
+     "w": "Morning",
+     "s": 680,
+     "e": 1620
+    }
+   ]
+  },
+  {
+   "text": "My name is Salma.",
+   "s": 2220,
+   "e": 5380,
+   "words": [
+    {
+     "w": "My",
+     "s": 2220,
+     "e": 3300
+    },
+    {
+     "w": "name",
+     "s": 3300,
+     "e": 3840
+    },
+    {
+     "w": "is",
+     "s": 3840,
+     "e": 4620
+    },
+    {
+     "w": "Salma.",
+     "s": 4620,
+     "e": 5380
+    }
+   ]
+  },
+  {
+   "text": "I wake up at six o'clock every morning.",
+   "s": 6740,
+   "e": 11260,
+   "words": [
+    {
+     "w": "I",
+     "s": 6740,
+     "e": 6960
+    },
+    {
+     "w": "wake",
+     "s": 6960,
+     "e": 7320
+    },
+    {
+     "w": "up",
+     "s": 7320,
+     "e": 7800
+    },
+    {
+     "w": "at",
+     "s": 7800,
+     "e": 8340
+    },
+    {
+     "w": "six",
+     "s": 8340,
+     "e": 8760
+    },
+    {
+     "w": "o'clock",
+     "s": 8760,
+     "e": 9580
+    },
+    {
+     "w": "every",
+     "s": 9580,
+     "e": 10540
+    },
+    {
+     "w": "morning.",
+     "s": 10540,
+     "e": 11260
+    }
+   ]
+  },
+  {
+   "text": "The sun is up, and the birds are singing.",
+   "s": 12260,
+   "e": 16700,
+   "words": [
+    {
+     "w": "The",
+     "s": 12260,
+     "e": 12800
+    },
+    {
+     "w": "sun",
+     "s": 12800,
+     "e": 13340
+    },
+    {
+     "w": "is",
+     "s": 13340,
+     "e": 13700
+    },
+    {
+     "w": "up,",
+     "s": 13700,
+     "e": 14020
+    },
+    {
+     "w": "and",
+     "s": 14580,
+     "e": 14980
+    },
+    {
+     "w": "the",
+     "s": 14980,
+     "e": 15180
+    },
+    {
+     "w": "birds",
+     "s": 15180,
+     "e": 15620
+    },
+    {
+     "w": "are",
+     "s": 15620,
+     "e": 16200
+    },
+    {
+     "w": "singing.",
+     "s": 16200,
+     "e": 16700
+    }
+   ]
+  },
+  {
+   "text": "First, I wash my face and brush my teeth.",
+   "s": 18000,
+   "e": 23000,
+   "words": [
+    {
+     "w": "First,",
+     "s": 18000,
+     "e": 18460
+    },
+    {
+     "w": "I",
+     "s": 18460,
+     "e": 19520
+    },
+    {
+     "w": "wash",
+     "s": 19520,
+     "e": 20160
+    },
+    {
+     "w": "my",
+     "s": 20160,
+     "e": 20440
+    },
+    {
+     "w": "face",
+     "s": 20440,
+     "e": 21000
+    },
+    {
+     "w": "and",
+     "s": 21000,
+     "e": 21820
+    },
+    {
+     "w": "brush",
+     "s": 21820,
+     "e": 22360
+    },
+    {
+     "w": "my",
+     "s": 22360,
+     "e": 22680
+    },
+    {
+     "w": "teeth.",
+     "s": 22680,
+     "e": 23000
+    }
+   ]
+  },
+  {
+   "text": "Then I make a cup of tea.",
+   "s": 24260,
+   "e": 27520,
+   "words": [
+    {
+     "w": "Then",
+     "s": 24260,
+     "e": 24960
+    },
+    {
+     "w": "I",
+     "s": 24960,
+     "e": 25740
+    },
+    {
+     "w": "make",
+     "s": 25740,
+     "e": 26060
+    },
+    {
+     "w": "a",
+     "s": 26060,
+     "e": 26480
+    },
+    {
+     "w": "cup",
+     "s": 26480,
+     "e": 26720
+    },
+    {
+     "w": "of",
+     "s": 26720,
+     "e": 27160
+    },
+    {
+     "w": "tea.",
+     "s": 27160,
+     "e": 27520
+    }
+   ]
+  },
+  {
+   "text": "In Egypt, many people drink tea in the morning.",
+   "s": 28180,
+   "e": 32380,
+   "words": [
+    {
+     "w": "In",
+     "s": 28180,
+     "e": 28620
+    },
+    {
+     "w": "Egypt,",
+     "s": 28620,
+     "e": 29240
+    },
+    {
+     "w": "many",
+     "s": 29800,
+     "e": 30040
+    },
+    {
+     "w": "people",
+     "s": 30040,
+     "e": 30560
+    },
+    {
+     "w": "drink",
+     "s": 30560,
+     "e": 30980
+    },
+    {
+     "w": "tea",
+     "s": 30980,
+     "e": 31440
+    },
+    {
+     "w": "in",
+     "s": 31440,
+     "e": 31940
+    },
+    {
+     "w": "the",
+     "s": 31940,
+     "e": 32040
+    },
+    {
+     "w": "morning.",
+     "s": 32040,
+     "e": 32380
+    }
+   ]
+  },
+  {
+   "text": "I eat bread and white cheese with my tea.",
+   "s": 33540,
+   "e": 37480,
+   "words": [
+    {
+     "w": "I",
+     "s": 33540,
+     "e": 33760
+    },
+    {
+     "w": "eat",
+     "s": 33760,
+     "e": 34200
+    },
+    {
+     "w": "bread",
+     "s": 34200,
+     "e": 34640
+    },
+    {
+     "w": "and",
+     "s": 34640,
+     "e": 35500
+    },
+    {
+     "w": "white",
+     "s": 35500,
+     "e": 35800
+    },
+    {
+     "w": "cheese",
+     "s": 35800,
+     "e": 36260
+    },
+    {
+     "w": "with",
+     "s": 36260,
+     "e": 36940
+    },
+    {
+     "w": "my",
+     "s": 36940,
+     "e": 37180
+    },
+    {
+     "w": "tea.",
+     "s": 37180,
+     "e": 37480
+    }
+   ]
+  },
+  {
+   "text": "My brother drinks coffee, but I like tea.",
+   "s": 38740,
+   "e": 42820,
+   "words": [
+    {
+     "w": "My",
+     "s": 38740,
+     "e": 38940
+    },
+    {
+     "w": "brother",
+     "s": 38940,
+     "e": 39380
+    },
+    {
+     "w": "drinks",
+     "s": 39380,
+     "e": 40140
+    },
+    {
+     "w": "coffee,",
+     "s": 40140,
+     "e": 40660
+    },
+    {
+     "w": "but",
+     "s": 41100,
+     "e": 41540
+    },
+    {
+     "w": "I",
+     "s": 41540,
+     "e": 42000
+    },
+    {
+     "w": "like",
+     "s": 42000,
+     "e": 42460
+    },
+    {
+     "w": "tea.",
+     "s": 42460,
+     "e": 42820
+    }
+   ]
+  },
+  {
+   "text": "At seven o'clock, I leave my home.",
+   "s": 43980,
+   "e": 46940,
+   "words": [
+    {
+     "w": "At",
+     "s": 43980,
+     "e": 44260
+    },
+    {
+     "w": "seven",
+     "s": 44260,
+     "e": 44720
+    },
+    {
+     "w": "o'clock,",
+     "s": 44720,
+     "e": 45100
+    },
+    {
+     "w": "I",
+     "s": 45640,
+     "e": 45980
+    },
+    {
+     "w": "leave",
+     "s": 45980,
+     "e": 46260
+    },
+    {
+     "w": "my",
+     "s": 46260,
+     "e": 46640
+    },
+    {
+     "w": "home.",
+     "s": 46640,
+     "e": 46940
+    }
+   ]
+  },
+  {
+   "text": "I walk to the bus stop with my friend Mona.",
+   "s": 48220,
+   "e": 52960,
+   "words": [
+    {
+     "w": "I",
+     "s": 48220,
+     "e": 48860
+    },
+    {
+     "w": "walk",
+     "s": 48860,
+     "e": 49320
+    },
+    {
+     "w": "to",
+     "s": 49320,
+     "e": 49880
+    },
+    {
+     "w": "the",
+     "s": 49880,
+     "e": 50080
+    },
+    {
+     "w": "bus",
+     "s": 50080,
+     "e": 50380
+    },
+    {
+     "w": "stop",
+     "s": 50380,
+     "e": 50820
+    },
+    {
+     "w": "with",
+     "s": 50820,
+     "e": 51480
+    },
+    {
+     "w": "my",
+     "s": 51480,
+     "e": 51740
+    },
+    {
+     "w": "friend",
+     "s": 51740,
+     "e": 52140
+    },
+    {
+     "w": "Mona.",
+     "s": 52140,
+     "e": 52960
+    }
+   ]
+  },
+  {
+   "text": "The bus is slow in the morning.",
+   "s": 54680,
+   "e": 57080,
+   "words": [
+    {
+     "w": "The",
+     "s": 54680,
+     "e": 54780
+    },
+    {
+     "w": "bus",
+     "s": 54780,
+     "e": 55080
+    },
+    {
+     "w": "is",
+     "s": 55080,
+     "e": 55560
+    },
+    {
+     "w": "slow",
+     "s": 55560,
+     "e": 56040
+    },
+    {
+     "w": "in",
+     "s": 56040,
+     "e": 56580
+    },
+    {
+     "w": "the",
+     "s": 56580,
+     "e": 56700
+    },
+    {
+     "w": "morning.",
+     "s": 56700,
+     "e": 57080
+    }
+   ]
+  },
+  {
+   "text": "Many people go to work and school at this time.",
+   "s": 58480,
+   "e": 63380,
+   "words": [
+    {
+     "w": "Many",
+     "s": 58480,
+     "e": 58780
+    },
+    {
+     "w": "people",
+     "s": 58780,
+     "e": 59440
+    },
+    {
+     "w": "go",
+     "s": 59440,
+     "e": 59960
+    },
+    {
+     "w": "to",
+     "s": 59960,
+     "e": 60200
+    },
+    {
+     "w": "work",
+     "s": 60200,
+     "e": 60600
+    },
+    {
+     "w": "and",
+     "s": 60600,
+     "e": 61420
+    },
+    {
+     "w": "school",
+     "s": 61420,
+     "e": 62000
+    },
+    {
+     "w": "at",
+     "s": 62000,
+     "e": 62660
+    },
+    {
+     "w": "this",
+     "s": 62660,
+     "e": 62980
+    },
+    {
+     "w": "time.",
+     "s": 62980,
+     "e": 63380
+    }
+   ]
+  },
+  {
+   "text": "I work in a small shop near the river.",
+   "s": 65140,
+   "e": 69060,
+   "words": [
+    {
+     "w": "I",
+     "s": 65140,
+     "e": 65420
+    },
+    {
+     "w": "work",
+     "s": 65420,
+     "e": 65740
+    },
+    {
+     "w": "in",
+     "s": 65740,
+     "e": 66320
+    },
+    {
+     "w": "a",
+     "s": 66320,
+     "e": 66620
+    },
+    {
+     "w": "small",
+     "s": 66620,
+     "e": 67040
+    },
+    {
+     "w": "shop",
+     "s": 67040,
+     "e": 67780
+    },
+    {
+     "w": "near",
+     "s": 67780,
+     "e": 68460
+    },
+    {
+     "w": "the",
+     "s": 68460,
+     "e": 68720
+    },
+    {
+     "w": "river.",
+     "s": 68720,
+     "e": 69060
+    }
+   ]
+  },
+  {
+   "text": "I open the shop at eight o'clock.",
+   "s": 69680,
+   "e": 73260,
+   "words": [
+    {
+     "w": "I",
+     "s": 69680,
+     "e": 70500
+    },
+    {
+     "w": "open",
+     "s": 70500,
+     "e": 70920
+    },
+    {
+     "w": "the",
+     "s": 70920,
+     "e": 71140
+    },
+    {
+     "w": "shop",
+     "s": 71140,
+     "e": 71480
+    },
+    {
+     "w": "at",
+     "s": 71480,
+     "e": 72120
+    },
+    {
+     "w": "eight",
+     "s": 72120,
+     "e": 72580
+    },
+    {
+     "w": "o'clock.",
+     "s": 72580,
+     "e": 73260
+    }
+   ]
+  },
+  {
+   "text": "I like my morning.",
+   "s": 74440,
+   "e": 76620,
+   "words": [
+    {
+     "w": "I",
+     "s": 74440,
+     "e": 75080
+    },
+    {
+     "w": "like",
+     "s": 75080,
+     "e": 75640
+    },
+    {
+     "w": "my",
+     "s": 75640,
+     "e": 76120
+    },
+    {
+     "w": "morning.",
+     "s": 76120,
+     "e": 76620
+    }
+   ]
+  },
+  {
+   "text": "It is quiet, and I have time for my tea.",
+   "s": 77380,
+   "e": 81700,
+   "words": [
+    {
+     "w": "It",
+     "s": 77380,
+     "e": 77800
+    },
+    {
+     "w": "is",
+     "s": 77800,
+     "e": 78040
+    },
+    {
+     "w": "quiet,",
+     "s": 78040,
+     "e": 78500
+    },
+    {
+     "w": "and",
+     "s": 79060,
+     "e": 79540
+    },
+    {
+     "w": "I",
+     "s": 79540,
+     "e": 79980
+    },
+    {
+     "w": "have",
+     "s": 79980,
+     "e": 80200
+    },
+    {
+     "w": "time",
+     "s": 80200,
+     "e": 80680
+    },
+    {
+     "w": "for",
+     "s": 80680,
+     "e": 81080
+    },
+    {
+     "w": "my",
+     "s": 81080,
+     "e": 81300
+    },
+    {
+     "w": "tea.",
+     "s": 81300,
+     "e": 81700
+    }
+   ]
+  },
+  {
+   "text": "On Friday, I do not work.",
+   "s": 83220,
+   "e": 85520,
+   "words": [
+    {
+     "w": "On",
+     "s": 83220,
+     "e": 83360
+    },
+    {
+     "w": "Friday,",
+     "s": 83360,
+     "e": 83900
+    },
+    {
+     "w": "I",
+     "s": 84380,
+     "e": 84780
+    },
+    {
+     "w": "do",
+     "s": 84780,
+     "e": 84980
+    },
+    {
+     "w": "not",
+     "s": 84980,
+     "e": 85180
+    },
+    {
+     "w": "work.",
+     "s": 85180,
+     "e": 85520
+    }
+   ]
+  },
+  {
+   "text": "I wake up late and eat breakfast with my family.",
+   "s": 86180,
+   "e": 90680,
+   "words": [
+    {
+     "w": "I",
+     "s": 86180,
+     "e": 86780
+    },
+    {
+     "w": "wake",
+     "s": 86780,
+     "e": 87040
+    },
+    {
+     "w": "up",
+     "s": 87040,
+     "e": 87380
+    },
+    {
+     "w": "late",
+     "s": 87380,
+     "e": 87660
+    },
+    {
+     "w": "and",
+     "s": 87660,
+     "e": 88480
+    },
+    {
+     "w": "eat",
+     "s": 88480,
+     "e": 88840
+    },
+    {
+     "w": "breakfast",
+     "s": 88840,
+     "e": 89320
+    },
+    {
+     "w": "with",
+     "s": 89320,
+     "e": 89920
+    },
+    {
+     "w": "my",
+     "s": 89920,
+     "e": 90200
+    },
+    {
+     "w": "family.",
+     "s": 90200,
+     "e": 90680
+    }
+   ]
+  },
+  {
+   "text": "Friday morning is my favorite time of the week.",
+   "s": 90680,
+   "e": 96260,
+   "words": [
+    {
+     "w": "Friday",
+     "s": 90680,
+     "e": 92300
+    },
+    {
+     "w": "morning",
+     "s": 92300,
+     "e": 92880
+    },
+    {
+     "w": "is",
+     "s": 92880,
+     "e": 93600
+    },
+    {
+     "w": "my",
+     "s": 93600,
+     "e": 94100
+    },
+    {
+     "w": "favorite",
+     "s": 94100,
+     "e": 94860
+    },
+    {
+     "w": "time",
+     "s": 94860,
+     "e": 95320
+    },
+    {
+     "w": "of",
+     "s": 95320,
+     "e": 95780
+    },
+    {
+     "w": "the",
+     "s": 95780,
+     "e": 95900
+    },
+    {
+     "w": "week.",
+     "s": 95900,
+     "e": 96260
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "wake up",
+   "en": "to stop sleeping in the morning",
+   "ar": "يصحى من النوم",
+   "ex": "I wake up at six every day."
+  },
+  {
+   "w": "brush",
+   "en": "to clean with a brush",
+   "ar": "يفرّش / ينضّف بالفرشاة",
+   "ex": "She brushes her teeth after breakfast."
+  },
+  {
+   "w": "tea",
+   "en": "a hot drink made from leaves",
+   "ar": "شاي",
+   "ex": "He drinks tea with milk."
+  },
+  {
+   "w": "bread",
+   "en": "food made from flour and water",
+   "ar": "عيش",
+   "ex": "We buy fresh bread every morning."
+  },
+  {
+   "w": "cheese",
+   "en": "food made from milk",
+   "ar": "جبنة",
+   "ex": "I like white cheese with tomatoes."
+  },
+  {
+   "w": "leave",
+   "en": "to go away from a place",
+   "ar": "يمشي / يغادر",
+   "ex": "They leave home at seven."
+  },
+  {
+   "w": "bus stop",
+   "en": "the place where you wait for a bus",
+   "ar": "موقف الأتوبيس",
+   "ex": "The bus stop is near my house."
+  },
+  {
+   "w": "shop",
+   "en": "a small store that sells things",
+   "ar": "محل",
+   "ex": "The shop opens at eight o'clock."
+  },
+  {
+   "w": "quiet",
+   "en": "with little or no noise",
+   "ar": "هادي / مفيهوش دوشة",
+   "ex": "The street is quiet at night."
+  },
+  {
+   "w": "late",
+   "en": "after the usual time",
+   "ar": "متأخر",
+   "ex": "On Friday, I wake up late."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does Salma drink in the morning?",
+   "options": [
+    "a) Coffee",
+    "b) Tea",
+    "c) Milk"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When does Salma open the shop?",
+   "options": [
+    "a) At seven o'clock",
+    "b) At nine o'clock",
+    "c) At eight o'clock"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does Salma do on Friday?",
+   "options": [
+    "a) She wakes up late and eats breakfast with her family",
+    "b) She goes to the shop early",
+    "c) She walks to the bus stop"
+   ],
+   "answer": 0
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 560,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 97.4,
+  "word_count": 154
+ }
+}

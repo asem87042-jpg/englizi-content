@@ -1,7 +1,7 @@
 {
- "version": 3,
+ "version": 4,
  "minAppVersion": 1,
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-01",
  "articles": [
   {
    "id": "a2-2026-11-30-market",
@@ -28,6 +28,32 @@
    "file": "articles/b2-unrot-your-brain.json",
    "audio": "audio/b2-unrot-your-brain.mp3",
    "audioSha256": "4e19819495651394b140083359e3f6d0944cb95bba6ec132098535291b8fa5f2"
+  },
+  {
+   "id": "a1-my-morning",
+   "ver": 1,
+   "level": "A1",
+   "category": "Daily Life",
+   "title": "My Morning",
+   "date": "2026-12-01",
+   "words": 154,
+   "durationS": 97.4,
+   "file": "articles/a1-my-morning.json",
+   "audio": "audio/a1-my-morning.mp3",
+   "audioSha256": "9204e0658e794ab37fdbac4d6ebc083aaade2e60dbfdd24ed86c262d8bbeef27"
+  },
+  {
+   "id": "b1-why-do-we-dream",
+   "ver": 1,
+   "level": "B1",
+   "category": "Science",
+   "title": "Why Do We Dream?",
+   "date": "2026-12-01",
+   "words": 475,
+   "durationS": 197.9,
+   "file": "articles/b1-why-do-we-dream.json",
+   "audio": "audio/b1-why-do-we-dream.mp3",
+   "audioSha256": "84d2e9e4c1e8311ab1e9ebe29411aaab73412f26b84a8061f5341e0bee7a6b09"
   }
  ],
  "retracted": []
