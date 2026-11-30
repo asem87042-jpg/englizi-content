@@ -1,1 +1,21 @@
-{"articles":[{"audio":"audio/a2-market.mp3","audioSha256":"","category":"Daily Life","date":"2026-11-30","durationS":78.5,"file":"articles/a2-market.json","id":"a2-2026-11-30-market","level":"A2","title":"A Busy Morning at the Market","words":228}],"minAppVersion":1,"retracted":[],"updatedAt":"2026-11-30","version":1}
+{
+ "version": 2,
+ "minAppVersion": 1,
+ "updatedAt": "2026-11-30",
+ "articles": [
+  {
+   "id": "a2-2026-11-30-market",
+   "ver": 2,
+   "level": "A2",
+   "category": "Daily Life",
+   "title": "A Busy Morning at the Market",
+   "date": "2026-11-30",
+   "words": 228,
+   "durationS": 78.5,
+   "file": "articles/a2-market.json",
+   "audio": "audio/a2-market.mp3",
+   "audioSha256": "b4b327b4a4dbd030ad8ad49d02305c6d8dc30d98944c436ed6551823c8b91b07"
+  }
+ ],
+ "retracted": []
+}

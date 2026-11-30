@@ -4,7 +4,7 @@
  "category": "Daily Life",
  "title": "A Busy Morning at the Market",
  "voice": "female (prototype render)",
- "audio": "audio.mp3",
+ "audio": "audio/a2-market.mp3",
  "duration_s": 78.5,
  "sentences": [
   {
@@ -153,8 +153,8 @@
     },
     {
      "w": "o'clock,",
-     "s": 7400,
-     "e": 7880
+     "s": 7880,
+     "e": 8360
     },
     {
      "w": "and",
@@ -536,7 +536,7 @@
     {
      "w": "ten",
      "s": 30340,
-     "e": 30500
+     "e": 30660
     },
     {
      "w": "pieces",
@@ -551,7 +551,7 @@
     {
      "w": "baladi",
      "s": 31300,
-     "e": 31470
+     "e": 31640
     },
     {
      "w": "bread",
@@ -748,13 +748,13 @@
   },
   {
    "text": "Karim loves bananas, but he does not like oranges.",
-   "s": 41620,
+   "s": 42390,
    "e": 45540,
    "words": [
     {
      "w": "Karim",
-     "s": 41620,
-     "e": 42390
+     "s": 42390,
+     "e": 43160
     },
     {
      "w": "loves",
@@ -1447,10 +1447,13 @@
  "validation": {
   "match_rate_pct": 97.4,
   "monotonic": true,
-  "max_intra_sentence_gap_ms": 770,
+  "max_intra_sentence_gap_ms": 420,
+  "max_overlap_ms": 0,
   "gate_match_ok": true,
   "gate_mono_ok": true,
+  "gate_overlap_ok": true,
   "gate_gap_ok": true,
+  "gate_duration_ok": true,
   "duration_s": 78.5,
   "word_count": 228
  }
