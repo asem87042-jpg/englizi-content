@@ -82,7 +82,7 @@
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-01",
-  "version": 7,
+  "version": 8,
   "series": [
     {
       "id": "series-phrasal-verbs",
@@ -135,7 +135,8 @@
           "ver": 1,
           "words": 1529
         }
-      ]
+      ],
+      "cover": "covers/book-therapy-nation.jpg"
     }
   ]
 }
