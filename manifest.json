@@ -77,12 +77,64 @@
       "title": "Why Do Strangers Talk About the Weather?",
       "ver": 1,
       "words": 439
+    },
+    {
+      "id": "a2-a-rainy-day-in-cairo",
+      "ver": 1,
+      "title": "A Rainy Day in Cairo",
+      "level": "A2",
+      "category": "Daily Life",
+      "voice": "female (US)",
+      "date": "2026-12-03",
+      "words": 311,
+      "durSec": 118.6,
+      "audio": "audio/a2-a-rainy-day-in-cairo.mp3",
+      "audioSha256": "5d6f7228cae44300f666e0f7b97db66d10226e743598d697f320075911a3496b"
+    },
+    {
+      "id": "b2-coffee-the-drink-that-changed-the-world",
+      "ver": 1,
+      "title": "Coffee: The Drink That Changed the World",
+      "level": "B2",
+      "category": "History",
+      "voice": "male (US)",
+      "date": "2026-12-03",
+      "words": 496,
+      "durSec": 197.8,
+      "audio": "audio/b2-coffee-the-drink-that-changed-the-world.mp3",
+      "audioSha256": "d1a598f6c911b2689ab24b005ce2e0893f1db4740c7f435e68985e729b999574"
+    },
+    {
+      "id": "a1-at-the-cafe",
+      "ver": 1,
+      "title": "At the Café",
+      "level": "A1",
+      "category": "Daily Life",
+      "voice": "male (US)",
+      "date": "2026-12-04",
+      "words": 163,
+      "durSec": 80.4,
+      "audio": "audio/a1-at-the-cafe.mp3",
+      "audioSha256": "65067c1ba32a0026f699b68a5adee7c545cffebafa1350282979678f27d6cf41"
+    },
+    {
+      "id": "b2-is-your-phone-listening-to-you",
+      "ver": 1,
+      "title": "Is Your Phone Listening to You?",
+      "level": "B2",
+      "category": "Technology",
+      "voice": "female (US)",
+      "date": "2026-12-04",
+      "words": 502,
+      "durSec": 195.9,
+      "audio": "audio/b2-is-your-phone-listening-to-you.mp3",
+      "audioSha256": "d2fcec8b8f422d6db8774f18eb86f5eecd6952f1b74d6b22bac9bc9aa921f78e"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-01",
-  "version": 8,
+  "version": 9,
   "series": [
     {
       "id": "series-phrasal-verbs",
