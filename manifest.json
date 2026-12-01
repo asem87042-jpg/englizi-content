@@ -11,7 +11,8 @@
       "level": "A2",
       "title": "A Busy Morning at the Market",
       "ver": 2,
-      "words": 228
+      "words": 228,
+      "image": "images/a2-2026-11-30-market.jpg"
     },
     {
       "audio": "audio/b2-unrot-your-brain.mp3",
@@ -24,7 +25,8 @@
       "level": "B2",
       "title": "Unrot Your Brain",
       "ver": 1,
-      "words": 718
+      "words": 718,
+      "image": "images/b2-unrot-your-brain.jpg"
     },
     {
       "audio": "audio/a1-my-morning.mp3",
@@ -37,7 +39,8 @@
       "level": "A1",
       "title": "My Morning",
       "ver": 1,
-      "words": 154
+      "words": 154,
+      "image": "images/a1-my-morning.jpg"
     },
     {
       "audio": "audio/b1-why-do-we-dream.mp3",
@@ -50,7 +53,8 @@
       "level": "B1",
       "title": "Why Do We Dream?",
       "ver": 1,
-      "words": 475
+      "words": 475,
+      "image": "images/b1-why-do-we-dream.jpg"
     },
     {
       "audio": "audio/a2-wake-up-omar.mp3",
@@ -63,7 +67,8 @@
       "level": "A2",
       "title": "Wake Up, Omar!",
       "ver": 1,
-      "words": 274
+      "words": 274,
+      "image": "images/a2-wake-up-omar.jpg"
     },
     {
       "audio": "audio/b1-weather-talk.mp3",
@@ -76,7 +81,8 @@
       "level": "B1",
       "title": "Why Do Strangers Talk About the Weather?",
       "ver": 1,
-      "words": 439
+      "words": 439,
+      "image": "images/b1-weather-talk.jpg"
     },
     {
       "id": "a2-a-rainy-day-in-cairo",
@@ -89,7 +95,8 @@
       "audio": "audio/a2-a-rainy-day-in-cairo.mp3",
       "audioSha256": "5d6f7228cae44300f666e0f7b97db66d10226e743598d697f320075911a3496b",
       "durationS": 118.6,
-      "file": "articles/a2-a-rainy-day-in-cairo.json"
+      "file": "articles/a2-a-rainy-day-in-cairo.json",
+      "image": "images/a2-a-rainy-day-in-cairo.jpg"
     },
     {
       "id": "b2-coffee-the-drink-that-changed-the-world",
@@ -102,7 +109,8 @@
       "audio": "audio/b2-coffee-the-drink-that-changed-the-world.mp3",
       "audioSha256": "d1a598f6c911b2689ab24b005ce2e0893f1db4740c7f435e68985e729b999574",
       "durationS": 197.8,
-      "file": "articles/b2-coffee-the-drink-that-changed-the-world.json"
+      "file": "articles/b2-coffee-the-drink-that-changed-the-world.json",
+      "image": "images/b2-coffee-the-drink-that-changed-the-world.jpg"
     },
     {
       "id": "a1-at-the-cafe",
@@ -115,7 +123,8 @@
       "audio": "audio/a1-at-the-cafe.mp3",
       "audioSha256": "65067c1ba32a0026f699b68a5adee7c545cffebafa1350282979678f27d6cf41",
       "durationS": 80.4,
-      "file": "articles/a1-at-the-cafe.json"
+      "file": "articles/a1-at-the-cafe.json",
+      "image": "images/a1-at-the-cafe.jpg"
     },
     {
       "id": "b2-is-your-phone-listening-to-you",
@@ -128,13 +137,14 @@
       "audio": "audio/b2-is-your-phone-listening-to-you.mp3",
       "audioSha256": "d2fcec8b8f422d6db8774f18eb86f5eecd6952f1b74d6b22bac9bc9aa921f78e",
       "durationS": 195.9,
-      "file": "articles/b2-is-your-phone-listening-to-you.json"
+      "file": "articles/b2-is-your-phone-listening-to-you.json",
+      "image": "images/b2-is-your-phone-listening-to-you.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-01",
-  "version": 10,
+  "version": 11,
   "series": [
     {
       "id": "series-phrasal-verbs",
