@@ -158,7 +158,7 @@
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-01",
- "version": 13,
+ "version": 14,
  "series": [
   {
    "id": "series-phrasal-verbs",
@@ -176,7 +176,7 @@
  "books": [
   {
    "id": "book-therapy-nation",
-   "ver": 2,
+   "ver": 3,
    "title": "Therapy Nation",
    "author": "Jonathan Alpert (adapted)",
    "narrator": "male (US)",
@@ -237,6 +237,33 @@
      "words": 1810,
      "ver": 1,
      "date": "2026-12-01"
+    },
+    {
+     "id": "b2-therapy-nation-05",
+     "level": "B2",
+     "title": "Chapter Three — When Politics Became Our Identity",
+     "category": "Therapy Nation",
+     "file": "articles/b2-therapy-nation-05.json",
+     "audio": "audio/b2-therapy-nation-05.mp3",
+     "audioSha256": "44b26437bfaf20be8ba0989695b9122ecbc44e8f388d15d76260e52c533fd283",
+     "durationS": 383.5,
+     "words": 1019,
+     "ver": 1,
+     "date": "2026-12-02",
+     "image": "images/b2-therapy-nation-05.jpg"
+    },
+    {
+     "id": "b2-therapy-nation-06",
+     "level": "B2",
+     "title": "Chapter Three, Continued — When Opponents Were Still Neighbors",
+     "category": "Therapy Nation",
+     "file": "articles/b2-therapy-nation-06.json",
+     "audio": "audio/b2-therapy-nation-06.mp3",
+     "audioSha256": "eeb7230268a7f0d6f37e7d6fe4ca363a15f7ae03e7b4c2d8e249eae368b0a829",
+     "durationS": 387.5,
+     "words": 1041,
+     "ver": 1,
+     "date": "2026-12-02"
     }
    ],
    "cover": "covers/book-therapy-nation.jpg"
