@@ -139,12 +139,26 @@
    "durationS": 195.9,
    "file": "articles/b2-is-your-phone-listening-to-you.json",
    "image": "images/b2-is-your-phone-listening-to-you.jpg"
+  },
+  {
+   "id": "b2-mesopotamia-the-land-that-invented-your-day",
+   "ver": 1,
+   "title": "Mesopotamia: The Land That Invented Your Day",
+   "level": "B2",
+   "category": "History",
+   "date": "2026-12-05",
+   "words": 1035,
+   "audio": "audio/b2-mesopotamia-the-land-that-invented-your-day.mp3",
+   "audioSha256": "59be42afb2f7443d59f962496560fdfaea7c6e7b912756eef5ee20bc409b800a",
+   "durationS": 458.1,
+   "file": "articles/b2-mesopotamia-the-land-that-invented-your-day.json",
+   "image": "images/b2-mesopotamia-the-land-that-invented-your-day.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-01",
- "version": 12,
+ "version": 13,
  "series": [
   {
    "id": "series-phrasal-verbs",
