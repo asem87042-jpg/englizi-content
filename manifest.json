@@ -153,12 +153,26 @@
    "durationS": 458.1,
    "file": "articles/b2-mesopotamia-the-land-that-invented-your-day.json",
    "image": "images/b2-mesopotamia-the-land-that-invented-your-day.jpg"
+  },
+  {
+   "id": "b2-six-hobbies-that-keep-your-mind-sharp",
+   "ver": 1,
+   "level": "B2",
+   "title": "Six Hobbies That Keep Your Mind Sharp",
+   "category": "Health",
+   "date": "2026-12-06",
+   "file": "articles/b2-six-hobbies-that-keep-your-mind-sharp.json",
+   "audio": "audio/b2-six-hobbies-that-keep-your-mind-sharp.mp3",
+   "durationS": 411.9,
+   "words": 1027,
+   "image": "images/b2-six-hobbies-that-keep-your-mind-sharp.jpg",
+   "audioSha256": "dfc3139a3932d1175fe5675bc8316281d82b771e475f134a34f5e05132bf17ad"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-01",
- "version": 15,
+ "version": 16,
  "series": [
   {
    "id": "series-phrasal-verbs",
