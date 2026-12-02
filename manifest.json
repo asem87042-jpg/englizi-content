@@ -158,7 +158,7 @@
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-01",
- "version": 14,
+ "version": 15,
  "series": [
   {
    "id": "series-phrasal-verbs",
@@ -176,7 +176,7 @@
  "books": [
   {
    "id": "book-therapy-nation",
-   "ver": 3,
+   "ver": 4,
    "title": "Therapy Nation",
    "author": "Jonathan Alpert (adapted)",
    "narrator": "male (US)",
@@ -262,6 +262,46 @@
      "audioSha256": "eeb7230268a7f0d6f37e7d6fe4ca363a15f7ae03e7b4c2d8e249eae368b0a829",
      "durationS": 387.5,
      "words": 1041,
+     "ver": 1,
+     "date": "2026-12-02"
+    },
+    {
+     "id": "b2-therapy-nation-07",
+     "level": "B2",
+     "title": "Chapter Three, Continued — The Boundary Police",
+     "category": "Therapy Nation",
+     "file": "articles/b2-therapy-nation-07.json",
+     "audio": "audio/b2-therapy-nation-07.mp3",
+     "audioSha256": "6aa622f52520e11003a34857f894f8eb0f7830c9db190cf58e359ddba5f79e21",
+     "durationS": 405.8,
+     "words": 1095,
+     "ver": 1,
+     "date": "2026-12-02"
+    },
+    {
+     "id": "b2-therapy-nation-08",
+     "level": "B2",
+     "title": "Chapter Four — COVID and the Isolation Trap",
+     "category": "Therapy Nation",
+     "file": "articles/b2-therapy-nation-08.json",
+     "audio": "audio/b2-therapy-nation-08.mp3",
+     "audioSha256": "53569d647f2f4d55fb1b482969aa77a6061349841415057564befd15d9457bff",
+     "durationS": 420.3,
+     "words": 1086,
+     "ver": 1,
+     "date": "2026-12-02",
+     "image": "images/b2-therapy-nation-08.jpg"
+    },
+    {
+     "id": "b2-therapy-nation-09",
+     "level": "B2",
+     "title": "Chapter Four, Continued — Cage Rage",
+     "category": "Therapy Nation",
+     "file": "articles/b2-therapy-nation-09.json",
+     "audio": "audio/b2-therapy-nation-09.mp3",
+     "audioSha256": "029eb263aa352a7caf9ab7b1c233301ec83325fa1d44619bd9a650ed79ed11c2",
+     "durationS": 362.8,
+     "words": 973,
      "ver": 1,
      "date": "2026-12-02"
     }
