@@ -307,12 +307,26 @@
    "audio": "audio/c1-the-cost-of-being-reachable.mp3",
    "audioSha256": "a7c8794cb19fd3006180e762c1e57b65abbec4d202523209905b2ce03eae958a",
    "image": "images/c1-the-cost-of-being-reachable.jpg"
+  },
+  {
+   "id": "c1-benchmarks-are-a-business",
+   "ver": 1,
+   "level": "C1",
+   "title": "Benchmarks Are a Business",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 806,
+   "durationS": 282.16,
+   "file": "articles/c1-benchmarks-are-a-business.json",
+   "audio": "audio/c1-benchmarks-are-a-business.mp3",
+   "audioSha256": "818104eb1a7a5f5aef9bba838b3a95b19fdd8de0d0ab9b8f228ffa3eb6b72aa8",
+   "image": "images/c1-benchmarks-are-a-business.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 23,
+ "version": 24,
  "series": [
   {
    "id": "series-phrasal-verbs",
