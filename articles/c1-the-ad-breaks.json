@@ -1,0 +1,2143 @@
+{
+ "id": "c1-the-ad-breaks",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Ad Breaks",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-ad-breaks.mp3",
+ "duration_s": 135.44,
+ "sentences": [
+  {
+   "text": "The Ad Breaks",
+   "s": 0,
+   "e": 980,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Ad",
+     "s": 380,
+     "e": 620
+    },
+    {
+     "w": "Breaks",
+     "s": 620,
+     "e": 980
+    }
+   ]
+  },
+  {
+   "text": "A year ago, advertising inside a chatbot did not exist.",
+   "s": 2100,
+   "e": 5460,
+   "words": [
+    {
+     "w": "A",
+     "s": 2100,
+     "e": 2120
+    },
+    {
+     "w": "year",
+     "s": 2120,
+     "e": 2300
+    },
+    {
+     "w": "ago,",
+     "s": 2300,
+     "e": 2660
+    },
+    {
+     "w": "advertising",
+     "s": 3040,
+     "e": 3380
+    },
+    {
+     "w": "inside",
+     "s": 3380,
+     "e": 3980
+    },
+    {
+     "w": "a",
+     "s": 3980,
+     "e": 4180
+    },
+    {
+     "w": "chatbot",
+     "s": 4180,
+     "e": 4620
+    },
+    {
+     "w": "did",
+     "s": 4620,
+     "e": 4860
+    },
+    {
+     "w": "not",
+     "s": 4860,
+     "e": 5100
+    },
+    {
+     "w": "exist.",
+     "s": 5100,
+     "e": 5460
+    }
+   ]
+  },
+  {
+   "text": "This week it has an organisation chart.",
+   "s": 6200,
+   "e": 8220,
+   "words": [
+    {
+     "w": "This",
+     "s": 6200,
+     "e": 6360
+    },
+    {
+     "w": "week",
+     "s": 6360,
+     "e": 6620
+    },
+    {
+     "w": "it",
+     "s": 6860,
+     "e": 6960
+    },
+    {
+     "w": "has",
+     "s": 6960,
+     "e": 7160
+    },
+    {
+     "w": "an",
+     "s": 7160,
+     "e": 7300
+    },
+    {
+     "w": "organisation",
+     "s": 7300,
+     "e": 7540
+    },
+    {
+     "w": "chart.",
+     "s": 7780,
+     "e": 8220
+    }
+   ]
+  },
+  {
+   "text": "OpenAI has been hiring for a business that barely has customers yet, and the shape of that hiring tells you what the company thinks it is building.",
+   "s": 9300,
+   "e": 16320,
+   "words": [
+    {
+     "w": "OpenAI",
+     "s": 9300,
+     "e": 9520
+    },
+    {
+     "w": "has",
+     "s": 9520,
+     "e": 9860
+    },
+    {
+     "w": "been",
+     "s": 9860,
+     "e": 10000
+    },
+    {
+     "w": "hiring",
+     "s": 10000,
+     "e": 10320
+    },
+    {
+     "w": "for",
+     "s": 10320,
+     "e": 10580
+    },
+    {
+     "w": "a",
+     "s": 10580,
+     "e": 10700
+    },
+    {
+     "w": "business",
+     "s": 10700,
+     "e": 10940
+    },
+    {
+     "w": "that",
+     "s": 10940,
+     "e": 11200
+    },
+    {
+     "w": "barely",
+     "s": 11200,
+     "e": 11520
+    },
+    {
+     "w": "has",
+     "s": 11520,
+     "e": 11800
+    },
+    {
+     "w": "customers",
+     "s": 11800,
+     "e": 12220
+    },
+    {
+     "w": "yet,",
+     "s": 12220,
+     "e": 12540
+    },
+    {
+     "w": "and",
+     "s": 13000,
+     "e": 13140
+    },
+    {
+     "w": "the",
+     "s": 13140,
+     "e": 13280
+    },
+    {
+     "w": "shape",
+     "s": 13280,
+     "e": 13500
+    },
+    {
+     "w": "of",
+     "s": 13500,
+     "e": 13680
+    },
+    {
+     "w": "that",
+     "s": 13680,
+     "e": 13840
+    },
+    {
+     "w": "hiring",
+     "s": 13840,
+     "e": 14200
+    },
+    {
+     "w": "tells",
+     "s": 14200,
+     "e": 14480
+    },
+    {
+     "w": "you",
+     "s": 14480,
+     "e": 14720
+    },
+    {
+     "w": "what",
+     "s": 14720,
+     "e": 14900
+    },
+    {
+     "w": "the",
+     "s": 14900,
+     "e": 15060
+    },
+    {
+     "w": "company",
+     "s": 15060,
+     "e": 15340
+    },
+    {
+     "w": "thinks",
+     "s": 15340,
+     "e": 15700
+    },
+    {
+     "w": "it",
+     "s": 15700,
+     "e": 15920
+    },
+    {
+     "w": "is",
+     "s": 15920,
+     "e": 16040
+    },
+    {
+     "w": "building.",
+     "s": 16040,
+     "e": 16320
+    }
+   ]
+  },
+  {
+   "text": "By October, around one hundred and forty people were working on advertising, according to data compiled by Crustdata and reported by the industry newsletter Tipsheet.",
+   "s": 17180,
+   "e": 25600,
+   "words": [
+    {
+     "w": "By",
+     "s": 17180,
+     "e": 17340
+    },
+    {
+     "w": "October,",
+     "s": 17340,
+     "e": 17700
+    },
+    {
+     "w": "around",
+     "s": 18040,
+     "e": 18180
+    },
+    {
+     "w": "one",
+     "s": 18180,
+     "e": 18376
+    },
+    {
+     "w": "hundred",
+     "s": 18376,
+     "e": 18572
+    },
+    {
+     "w": "and",
+     "s": 18572,
+     "e": 18768
+    },
+    {
+     "w": "forty",
+     "s": 18768,
+     "e": 18964
+    },
+    {
+     "w": "people",
+     "s": 19160,
+     "e": 19640
+    },
+    {
+     "w": "were",
+     "s": 19640,
+     "e": 19880
+    },
+    {
+     "w": "working",
+     "s": 19880,
+     "e": 20160
+    },
+    {
+     "w": "on",
+     "s": 20160,
+     "e": 20340
+    },
+    {
+     "w": "advertising,",
+     "s": 20340,
+     "e": 20900
+    },
+    {
+     "w": "according",
+     "s": 21480,
+     "e": 21560
+    },
+    {
+     "w": "to",
+     "s": 21560,
+     "e": 21760
+    },
+    {
+     "w": "data",
+     "s": 21760,
+     "e": 21940
+    },
+    {
+     "w": "compiled",
+     "s": 21940,
+     "e": 22360
+    },
+    {
+     "w": "by",
+     "s": 22360,
+     "e": 22660
+    },
+    {
+     "w": "Crustdata",
+     "s": 22660,
+     "e": 23120
+    },
+    {
+     "w": "and",
+     "s": 23540,
+     "e": 23700
+    },
+    {
+     "w": "reported",
+     "s": 23700,
+     "e": 23980
+    },
+    {
+     "w": "by",
+     "s": 23980,
+     "e": 24200
+    },
+    {
+     "w": "the",
+     "s": 24200,
+     "e": 24320
+    },
+    {
+     "w": "industry",
+     "s": 24320,
+     "e": 24640
+    },
+    {
+     "w": "newsletter",
+     "s": 24640,
+     "e": 25100
+    },
+    {
+     "w": "Tipsheet.",
+     "s": 25100,
+     "e": 25600
+    }
+   ]
+  },
+  {
+   "text": "Nearly half of them joined in the third quarter.",
+   "s": 26280,
+   "e": 28100,
+   "words": [
+    {
+     "w": "Nearly",
+     "s": 26280,
+     "e": 26440
+    },
+    {
+     "w": "half",
+     "s": 26440,
+     "e": 26740
+    },
+    {
+     "w": "of",
+     "s": 26740,
+     "e": 26900
+    },
+    {
+     "w": "them",
+     "s": 26900,
+     "e": 27040
+    },
+    {
+     "w": "joined",
+     "s": 27040,
+     "e": 27280
+    },
+    {
+     "w": "in",
+     "s": 27280,
+     "e": 27500
+    },
+    {
+     "w": "the",
+     "s": 27500,
+     "e": 27620
+    },
+    {
+     "w": "third",
+     "s": 27620,
+     "e": 27820
+    },
+    {
+     "w": "quarter.",
+     "s": 27820,
+     "e": 28100
+    }
+   ]
+  },
+  {
+   "text": "The biggest single source of talent was Meta, which is not surprising, because the job is the same job and the vocabulary transfers.",
+   "s": 28700,
+   "e": 36060,
+   "words": [
+    {
+     "w": "The",
+     "s": 28700,
+     "e": 29260
+    },
+    {
+     "w": "biggest",
+     "s": 29260,
+     "e": 29520
+    },
+    {
+     "w": "single",
+     "s": 29520,
+     "e": 29900
+    },
+    {
+     "w": "source",
+     "s": 29900,
+     "e": 30120
+    },
+    {
+     "w": "of",
+     "s": 30120,
+     "e": 30300
+    },
+    {
+     "w": "talent",
+     "s": 30300,
+     "e": 30640
+    },
+    {
+     "w": "was",
+     "s": 30640,
+     "e": 30900
+    },
+    {
+     "w": "Meta,",
+     "s": 30900,
+     "e": 31160
+    },
+    {
+     "w": "which",
+     "s": 31640,
+     "e": 31720
+    },
+    {
+     "w": "is",
+     "s": 31720,
+     "e": 31840
+    },
+    {
+     "w": "not",
+     "s": 31840,
+     "e": 32000
+    },
+    {
+     "w": "surprising,",
+     "s": 32000,
+     "e": 32460
+    },
+    {
+     "w": "because",
+     "s": 32460,
+     "e": 33060
+    },
+    {
+     "w": "the",
+     "s": 33060,
+     "e": 33240
+    },
+    {
+     "w": "job",
+     "s": 33240,
+     "e": 33460
+    },
+    {
+     "w": "is",
+     "s": 33460,
+     "e": 33780
+    },
+    {
+     "w": "the",
+     "s": 33780,
+     "e": 34000
+    },
+    {
+     "w": "same",
+     "s": 34000,
+     "e": 34200
+    },
+    {
+     "w": "job",
+     "s": 34200,
+     "e": 34500
+    },
+    {
+     "w": "and",
+     "s": 34500,
+     "e": 34900
+    },
+    {
+     "w": "the",
+     "s": 34900,
+     "e": 35000
+    },
+    {
+     "w": "vocabulary",
+     "s": 35000,
+     "e": 35460
+    },
+    {
+     "w": "transfers.",
+     "s": 35460,
+     "e": 36060
+    }
+   ]
+  },
+  {
+   "text": "This week Nitin Nair, who spent almost seven years at Meta, was named head of agency partnerships for ChatGPT Ads in India.",
+   "s": 37240,
+   "e": 44320,
+   "words": [
+    {
+     "w": "This",
+     "s": 37240,
+     "e": 37280
+    },
+    {
+     "w": "week",
+     "s": 37280,
+     "e": 37520
+    },
+    {
+     "w": "Nitin",
+     "s": 37760,
+     "e": 37980
+    },
+    {
+     "w": "Nair,",
+     "s": 37980,
+     "e": 38260
+    },
+    {
+     "w": "who",
+     "s": 38560,
+     "e": 38680
+    },
+    {
+     "w": "spent",
+     "s": 38680,
+     "e": 38880
+    },
+    {
+     "w": "almost",
+     "s": 38880,
+     "e": 39120
+    },
+    {
+     "w": "seven",
+     "s": 39120,
+     "e": 39460
+    },
+    {
+     "w": "years",
+     "s": 39460,
+     "e": 39740
+    },
+    {
+     "w": "at",
+     "s": 39740,
+     "e": 39940
+    },
+    {
+     "w": "Meta,",
+     "s": 39940,
+     "e": 40160
+    },
+    {
+     "w": "was",
+     "s": 40480,
+     "e": 40680
+    },
+    {
+     "w": "named",
+     "s": 40680,
+     "e": 40940
+    },
+    {
+     "w": "head",
+     "s": 40940,
+     "e": 41180
+    },
+    {
+     "w": "of",
+     "s": 41180,
+     "e": 41340
+    },
+    {
+     "w": "agency",
+     "s": 41340,
+     "e": 41780
+    },
+    {
+     "w": "partnerships",
+     "s": 41780,
+     "e": 42300
+    },
+    {
+     "w": "for",
+     "s": 42300,
+     "e": 42720
+    },
+    {
+     "w": "ChatGPT",
+     "s": 42720,
+     "e": 43030
+    },
+    {
+     "w": "Ads",
+     "s": 43340,
+     "e": 43720
+    },
+    {
+     "w": "in",
+     "s": 43720,
+     "e": 43940
+    },
+    {
+     "w": "India.",
+     "s": 43940,
+     "e": 44320
+    }
+   ]
+  },
+  {
+   "text": "Samuel Bevan, previously at Spotify, is global head of scaled ads solutions.",
+   "s": 45400,
+   "e": 49320,
+   "words": [
+    {
+     "w": "Samuel",
+     "s": 45400,
+     "e": 45480
+    },
+    {
+     "w": "Bevan,",
+     "s": 45480,
+     "e": 45710
+    },
+    {
+     "w": "previously",
+     "s": 46020,
+     "e": 46260
+    },
+    {
+     "w": "at",
+     "s": 46260,
+     "e": 46540
+    },
+    {
+     "w": "Spotify,",
+     "s": 46540,
+     "e": 46920
+    },
+    {
+     "w": "is",
+     "s": 47340,
+     "e": 47540
+    },
+    {
+     "w": "global",
+     "s": 47540,
+     "e": 47820
+    },
+    {
+     "w": "head",
+     "s": 47820,
+     "e": 48120
+    },
+    {
+     "w": "of",
+     "s": 48120,
+     "e": 48320
+    },
+    {
+     "w": "scaled",
+     "s": 48320,
+     "e": 48580
+    },
+    {
+     "w": "ads",
+     "s": 48580,
+     "e": 48740
+    },
+    {
+     "w": "solutions.",
+     "s": 48900,
+     "e": 49320
+    }
+   ]
+  },
+  {
+   "text": "One job listing describes the model with unusual honesty: client partners own the commercial relationship, vendor teams optimise delivery, and AI agents take on the repeatable work.",
+   "s": 50320,
+   "e": 60860,
+   "words": [
+    {
+     "w": "One",
+     "s": 50320,
+     "e": 50520
+    },
+    {
+     "w": "job",
+     "s": 50520,
+     "e": 50700
+    },
+    {
+     "w": "listing",
+     "s": 50700,
+     "e": 51020
+    },
+    {
+     "w": "describes",
+     "s": 51020,
+     "e": 51420
+    },
+    {
+     "w": "the",
+     "s": 51420,
+     "e": 51640
+    },
+    {
+     "w": "model",
+     "s": 51640,
+     "e": 51900
+    },
+    {
+     "w": "with",
+     "s": 51900,
+     "e": 52140
+    },
+    {
+     "w": "unusual",
+     "s": 52140,
+     "e": 52700
+    },
+    {
+     "w": "honesty:",
+     "s": 52700,
+     "e": 53220
+    },
+    {
+     "w": "client",
+     "s": 53220,
+     "e": 54100
+    },
+    {
+     "w": "partners",
+     "s": 54100,
+     "e": 54620
+    },
+    {
+     "w": "own",
+     "s": 54620,
+     "e": 54840
+    },
+    {
+     "w": "the",
+     "s": 54840,
+     "e": 55020
+    },
+    {
+     "w": "commercial",
+     "s": 55020,
+     "e": 55360
+    },
+    {
+     "w": "relationship,",
+     "s": 55360,
+     "e": 55980
+    },
+    {
+     "w": "vendor",
+     "s": 56580,
+     "e": 56700
+    },
+    {
+     "w": "teams",
+     "s": 56700,
+     "e": 57040
+    },
+    {
+     "w": "optimise",
+     "s": 57040,
+     "e": 57320
+    },
+    {
+     "w": "delivery,",
+     "s": 57600,
+     "e": 58080
+    },
+    {
+     "w": "and",
+     "s": 58560,
+     "e": 58620
+    },
+    {
+     "w": "AI",
+     "s": 58620,
+     "e": 59020
+    },
+    {
+     "w": "agents",
+     "s": 59020,
+     "e": 59420
+    },
+    {
+     "w": "take",
+     "s": 59420,
+     "e": 59700
+    },
+    {
+     "w": "on",
+     "s": 59700,
+     "e": 59920
+    },
+    {
+     "w": "the",
+     "s": 59920,
+     "e": 60040
+    },
+    {
+     "w": "repeatable",
+     "s": 60040,
+     "e": 60540
+    },
+    {
+     "w": "work.",
+     "s": 60540,
+     "e": 60860
+    }
+   ]
+  },
+  {
+   "text": "Read that sentence again.",
+   "s": 61800,
+   "e": 62860,
+   "words": [
+    {
+     "w": "Read",
+     "s": 61800,
+     "e": 61960
+    },
+    {
+     "w": "that",
+     "s": 61960,
+     "e": 62160
+    },
+    {
+     "w": "sentence",
+     "s": 62160,
+     "e": 62460
+    },
+    {
+     "w": "again.",
+     "s": 62460,
+     "e": 62860
+    }
+   ]
+  },
+  {
+   "text": "The company selling advertising is also automating the labour of selling advertising.",
+   "s": 63760,
+   "e": 67780,
+   "words": [
+    {
+     "w": "The",
+     "s": 63760,
+     "e": 63800
+    },
+    {
+     "w": "company",
+     "s": 63800,
+     "e": 64010
+    },
+    {
+     "w": "selling",
+     "s": 64220,
+     "e": 64500
+    },
+    {
+     "w": "advertising",
+     "s": 64500,
+     "e": 65020
+    },
+    {
+     "w": "is",
+     "s": 65020,
+     "e": 65400
+    },
+    {
+     "w": "also",
+     "s": 65400,
+     "e": 65660
+    },
+    {
+     "w": "automating",
+     "s": 65660,
+     "e": 66240
+    },
+    {
+     "w": "the",
+     "s": 66240,
+     "e": 66440
+    },
+    {
+     "w": "labour",
+     "s": 66440,
+     "e": 66560
+    },
+    {
+     "w": "of",
+     "s": 66680,
+     "e": 66960
+    },
+    {
+     "w": "selling",
+     "s": 66960,
+     "e": 67220
+    },
+    {
+     "w": "advertising.",
+     "s": 67220,
+     "e": 67780
+    }
+   ]
+  },
+  {
+   "text": "That is either efficiency or a warning, depending on which side of the invoice you sit.",
+   "s": 68580,
+   "e": 72860,
+   "words": [
+    {
+     "w": "That",
+     "s": 68580,
+     "e": 68780
+    },
+    {
+     "w": "is",
+     "s": 68780,
+     "e": 68920
+    },
+    {
+     "w": "either",
+     "s": 68920,
+     "e": 69120
+    },
+    {
+     "w": "efficiency",
+     "s": 69120,
+     "e": 69600
+    },
+    {
+     "w": "or",
+     "s": 69600,
+     "e": 70200
+    },
+    {
+     "w": "a",
+     "s": 70200,
+     "e": 70400
+    },
+    {
+     "w": "warning,",
+     "s": 70400,
+     "e": 70720
+    },
+    {
+     "w": "depending",
+     "s": 71100,
+     "e": 71320
+    },
+    {
+     "w": "on",
+     "s": 71320,
+     "e": 71520
+    },
+    {
+     "w": "which",
+     "s": 71520,
+     "e": 71680
+    },
+    {
+     "w": "side",
+     "s": 71680,
+     "e": 71920
+    },
+    {
+     "w": "of",
+     "s": 71920,
+     "e": 72040
+    },
+    {
+     "w": "the",
+     "s": 72040,
+     "e": 72120
+    },
+    {
+     "w": "invoice",
+     "s": 72120,
+     "e": 72440
+    },
+    {
+     "w": "you",
+     "s": 72440,
+     "e": 72680
+    },
+    {
+     "w": "sit.",
+     "s": 72680,
+     "e": 72860
+    }
+   ]
+  },
+  {
+   "text": "The strategic logic is straightforward.",
+   "s": 73980,
+   "e": 75520,
+   "words": [
+    {
+     "w": "The",
+     "s": 73980,
+     "e": 74180
+    },
+    {
+     "w": "strategic",
+     "s": 74180,
+     "e": 74520
+    },
+    {
+     "w": "logic",
+     "s": 74520,
+     "e": 74860
+    },
+    {
+     "w": "is",
+     "s": 74860,
+     "e": 75120
+    },
+    {
+     "w": "straightforward.",
+     "s": 75120,
+     "e": 75520
+    }
+   ]
+  },
+  {
+   "text": "Subscription revenue is predictable, but it is capped by the number of people willing to pay.",
+   "s": 76520,
+   "e": 80640,
+   "words": [
+    {
+     "w": "Subscription",
+     "s": 76520,
+     "e": 76800
+    },
+    {
+     "w": "revenue",
+     "s": 76800,
+     "e": 77060
+    },
+    {
+     "w": "is",
+     "s": 77060,
+     "e": 77360
+    },
+    {
+     "w": "predictable,",
+     "s": 77360,
+     "e": 77780
+    },
+    {
+     "w": "but",
+     "s": 78100,
+     "e": 78380
+    },
+    {
+     "w": "it",
+     "s": 78380,
+     "e": 78520
+    },
+    {
+     "w": "is",
+     "s": 78520,
+     "e": 78660
+    },
+    {
+     "w": "capped",
+     "s": 78660,
+     "e": 78920
+    },
+    {
+     "w": "by",
+     "s": 78920,
+     "e": 79160
+    },
+    {
+     "w": "the",
+     "s": 79160,
+     "e": 79280
+    },
+    {
+     "w": "number",
+     "s": 79280,
+     "e": 79440
+    },
+    {
+     "w": "of",
+     "s": 79440,
+     "e": 79640
+    },
+    {
+     "w": "people",
+     "s": 79640,
+     "e": 79880
+    },
+    {
+     "w": "willing",
+     "s": 79880,
+     "e": 80200
+    },
+    {
+     "w": "to",
+     "s": 80200,
+     "e": 80400
+    },
+    {
+     "w": "pay.",
+     "s": 80400,
+     "e": 80640
+    }
+   ]
+  },
+  {
+   "text": "Advertising scales with attention, and attention is the one resource a popular assistant has in abundance.",
+   "s": 81300,
+   "e": 87000,
+   "words": [
+    {
+     "w": "Advertising",
+     "s": 81300,
+     "e": 81860
+    },
+    {
+     "w": "scales",
+     "s": 81860,
+     "e": 82420
+    },
+    {
+     "w": "with",
+     "s": 82420,
+     "e": 82680
+    },
+    {
+     "w": "attention,",
+     "s": 82680,
+     "e": 83060
+    },
+    {
+     "w": "and",
+     "s": 83460,
+     "e": 83620
+    },
+    {
+     "w": "attention",
+     "s": 83620,
+     "e": 84000
+    },
+    {
+     "w": "is",
+     "s": 84000,
+     "e": 84280
+    },
+    {
+     "w": "the",
+     "s": 84280,
+     "e": 84440
+    },
+    {
+     "w": "one",
+     "s": 84440,
+     "e": 84620
+    },
+    {
+     "w": "resource",
+     "s": 84620,
+     "e": 85080
+    },
+    {
+     "w": "a",
+     "s": 85080,
+     "e": 85380
+    },
+    {
+     "w": "popular",
+     "s": 85380,
+     "e": 85700
+    },
+    {
+     "w": "assistant",
+     "s": 85700,
+     "e": 86080
+    },
+    {
+     "w": "has",
+     "s": 86080,
+     "e": 86460
+    },
+    {
+     "w": "in",
+     "s": 86460,
+     "e": 86660
+    },
+    {
+     "w": "abundance.",
+     "s": 86660,
+     "e": 87000
+    }
+   ]
+  },
+  {
+   "text": "The awkward part is the product.",
+   "s": 88200,
+   "e": 89600,
+   "words": [
+    {
+     "w": "The",
+     "s": 88200,
+     "e": 88220
+    },
+    {
+     "w": "awkward",
+     "s": 88220,
+     "e": 88500
+    },
+    {
+     "w": "part",
+     "s": 88500,
+     "e": 88780
+    },
+    {
+     "w": "is",
+     "s": 88780,
+     "e": 89060
+    },
+    {
+     "w": "the",
+     "s": 89060,
+     "e": 89260
+    },
+    {
+     "w": "product.",
+     "s": 89260,
+     "e": 89600
+    }
+   ]
+  },
+  {
+   "text": "An assistant is trusted because it appears to have no agenda.",
+   "s": 90480,
+   "e": 93200,
+   "words": [
+    {
+     "w": "An",
+     "s": 90480,
+     "e": 90600
+    },
+    {
+     "w": "assistant",
+     "s": 90600,
+     "e": 90900
+    },
+    {
+     "w": "is",
+     "s": 90900,
+     "e": 91180
+    },
+    {
+     "w": "trusted",
+     "s": 91180,
+     "e": 91580
+    },
+    {
+     "w": "because",
+     "s": 91580,
+     "e": 91920
+    },
+    {
+     "w": "it",
+     "s": 91920,
+     "e": 92060
+    },
+    {
+     "w": "appears",
+     "s": 92060,
+     "e": 92380
+    },
+    {
+     "w": "to",
+     "s": 92380,
+     "e": 92600
+    },
+    {
+     "w": "have",
+     "s": 92600,
+     "e": 92700
+    },
+    {
+     "w": "no",
+     "s": 92700,
+     "e": 92900
+    },
+    {
+     "w": "agenda.",
+     "s": 92900,
+     "e": 93200
+    }
+   ]
+  },
+  {
+   "text": "The moment it earns money by recommending something, every recommendation becomes a question.",
+   "s": 93880,
+   "e": 98380,
+   "words": [
+    {
+     "w": "The",
+     "s": 93880,
+     "e": 94080
+    },
+    {
+     "w": "moment",
+     "s": 94080,
+     "e": 94240
+    },
+    {
+     "w": "it",
+     "s": 94240,
+     "e": 94500
+    },
+    {
+     "w": "earns",
+     "s": 94500,
+     "e": 94720
+    },
+    {
+     "w": "money",
+     "s": 94720,
+     "e": 95040
+    },
+    {
+     "w": "by",
+     "s": 95040,
+     "e": 95240
+    },
+    {
+     "w": "recommending",
+     "s": 95240,
+     "e": 95640
+    },
+    {
+     "w": "something,",
+     "s": 95640,
+     "e": 96140
+    },
+    {
+     "w": "every",
+     "s": 96600,
+     "e": 96840
+    },
+    {
+     "w": "recommendation",
+     "s": 96840,
+     "e": 97360
+    },
+    {
+     "w": "becomes",
+     "s": 97360,
+     "e": 97880
+    },
+    {
+     "w": "a",
+     "s": 97880,
+     "e": 98060
+    },
+    {
+     "w": "question.",
+     "s": 98060,
+     "e": 98380
+    }
+   ]
+  },
+  {
+   "text": "AdExchanger notes this week that most companies are not really spending there at all yet, which means the market has priced the ambition before the inventory exists.",
+   "s": 99520,
+   "e": 107560,
+   "words": [
+    {
+     "w": "AdExchanger",
+     "s": 99520,
+     "e": 99980
+    },
+    {
+     "w": "notes",
+     "s": 99980,
+     "e": 100220
+    },
+    {
+     "w": "this",
+     "s": 100220,
+     "e": 100500
+    },
+    {
+     "w": "week",
+     "s": 100500,
+     "e": 100740
+    },
+    {
+     "w": "that",
+     "s": 100740,
+     "e": 100940
+    },
+    {
+     "w": "most",
+     "s": 100940,
+     "e": 101160
+    },
+    {
+     "w": "companies",
+     "s": 101160,
+     "e": 101520
+    },
+    {
+     "w": "are",
+     "s": 101520,
+     "e": 101800
+    },
+    {
+     "w": "not",
+     "s": 101800,
+     "e": 102000
+    },
+    {
+     "w": "really",
+     "s": 102000,
+     "e": 102260
+    },
+    {
+     "w": "spending",
+     "s": 102260,
+     "e": 102600
+    },
+    {
+     "w": "there",
+     "s": 102600,
+     "e": 102940
+    },
+    {
+     "w": "at",
+     "s": 102940,
+     "e": 103060
+    },
+    {
+     "w": "all",
+     "s": 103060,
+     "e": 103240
+    },
+    {
+     "w": "yet,",
+     "s": 103240,
+     "e": 103460
+    },
+    {
+     "w": "which",
+     "s": 103860,
+     "e": 104020
+    },
+    {
+     "w": "means",
+     "s": 104020,
+     "e": 104240
+    },
+    {
+     "w": "the",
+     "s": 104240,
+     "e": 104480
+    },
+    {
+     "w": "market",
+     "s": 104480,
+     "e": 104680
+    },
+    {
+     "w": "has",
+     "s": 104680,
+     "e": 104960
+    },
+    {
+     "w": "priced",
+     "s": 104960,
+     "e": 105280
+    },
+    {
+     "w": "the",
+     "s": 105280,
+     "e": 105520
+    },
+    {
+     "w": "ambition",
+     "s": 105520,
+     "e": 105940
+    },
+    {
+     "w": "before",
+     "s": 105940,
+     "e": 106420
+    },
+    {
+     "w": "the",
+     "s": 106420,
+     "e": 106600
+    },
+    {
+     "w": "inventory",
+     "s": 106600,
+     "e": 107080
+    },
+    {
+     "w": "exists.",
+     "s": 107080,
+     "e": 107560
+    }
+   ]
+  },
+  {
+   "text": "There is also a quieter change, which is that the buyers are being hired before the medium is defined.",
+   "s": 108480,
+   "e": 113540,
+   "words": [
+    {
+     "w": "There",
+     "s": 108480,
+     "e": 108720
+    },
+    {
+     "w": "is",
+     "s": 108720,
+     "e": 108840
+    },
+    {
+     "w": "also",
+     "s": 108840,
+     "e": 109100
+    },
+    {
+     "w": "a",
+     "s": 109100,
+     "e": 109280
+    },
+    {
+     "w": "quieter",
+     "s": 109280,
+     "e": 109580
+    },
+    {
+     "w": "change,",
+     "s": 109580,
+     "e": 109940
+    },
+    {
+     "w": "which",
+     "s": 110240,
+     "e": 110440
+    },
+    {
+     "w": "is",
+     "s": 110440,
+     "e": 110580
+    },
+    {
+     "w": "that",
+     "s": 110580,
+     "e": 110740
+    },
+    {
+     "w": "the",
+     "s": 110740,
+     "e": 110880
+    },
+    {
+     "w": "buyers",
+     "s": 110880,
+     "e": 111200
+    },
+    {
+     "w": "are",
+     "s": 111200,
+     "e": 111460
+    },
+    {
+     "w": "being",
+     "s": 111460,
+     "e": 111640
+    },
+    {
+     "w": "hired",
+     "s": 111640,
+     "e": 112000
+    },
+    {
+     "w": "before",
+     "s": 112000,
+     "e": 112480
+    },
+    {
+     "w": "the",
+     "s": 112480,
+     "e": 112680
+    },
+    {
+     "w": "medium",
+     "s": 112680,
+     "e": 112960
+    },
+    {
+     "w": "is",
+     "s": 112960,
+     "e": 113200
+    },
+    {
+     "w": "defined.",
+     "s": 113200,
+     "e": 113540
+    }
+   ]
+  },
+  {
+   "text": "An organisation chart is a statement of intent: it says that the company expects a market to exist, and that it intends to own the relationships inside it.",
+   "s": 114200,
+   "e": 124060,
+   "words": [
+    {
+     "w": "An",
+     "s": 114200,
+     "e": 114300
+    },
+    {
+     "w": "organisation",
+     "s": 114300,
+     "e": 114580
+    },
+    {
+     "w": "chart",
+     "s": 114860,
+     "e": 115340
+    },
+    {
+     "w": "is",
+     "s": 115340,
+     "e": 115620
+    },
+    {
+     "w": "a",
+     "s": 115620,
+     "e": 115820
+    },
+    {
+     "w": "statement",
+     "s": 115820,
+     "e": 116080
+    },
+    {
+     "w": "of",
+     "s": 116080,
+     "e": 116340
+    },
+    {
+     "w": "intent:",
+     "s": 116340,
+     "e": 116720
+    },
+    {
+     "w": "it",
+     "s": 117320,
+     "e": 117480
+    },
+    {
+     "w": "says",
+     "s": 117480,
+     "e": 117700
+    },
+    {
+     "w": "that",
+     "s": 117700,
+     "e": 117960
+    },
+    {
+     "w": "the",
+     "s": 117960,
+     "e": 118120
+    },
+    {
+     "w": "company",
+     "s": 118120,
+     "e": 118440
+    },
+    {
+     "w": "expects",
+     "s": 118440,
+     "e": 119020
+    },
+    {
+     "w": "a",
+     "s": 119020,
+     "e": 119280
+    },
+    {
+     "w": "market",
+     "s": 119280,
+     "e": 119500
+    },
+    {
+     "w": "to",
+     "s": 119500,
+     "e": 119740
+    },
+    {
+     "w": "exist,",
+     "s": 119740,
+     "e": 120180
+    },
+    {
+     "w": "and",
+     "s": 120180,
+     "e": 120880
+    },
+    {
+     "w": "that",
+     "s": 120880,
+     "e": 121040
+    },
+    {
+     "w": "it",
+     "s": 121040,
+     "e": 121220
+    },
+    {
+     "w": "intends",
+     "s": 121220,
+     "e": 121580
+    },
+    {
+     "w": "to",
+     "s": 121580,
+     "e": 121820
+    },
+    {
+     "w": "own",
+     "s": 121820,
+     "e": 122100
+    },
+    {
+     "w": "the",
+     "s": 122100,
+     "e": 122300
+    },
+    {
+     "w": "relationships",
+     "s": 122300,
+     "e": 122940
+    },
+    {
+     "w": "inside",
+     "s": 122940,
+     "e": 123580
+    },
+    {
+     "w": "it.",
+     "s": 123580,
+     "e": 124060
+    }
+   ]
+  },
+  {
+   "text": "For marketers, the practical question is not whether this medium arrives.",
+   "s": 124740,
+   "e": 128580,
+   "words": [
+    {
+     "w": "For",
+     "s": 124740,
+     "e": 124900
+    },
+    {
+     "w": "marketers,",
+     "s": 124900,
+     "e": 125260
+    },
+    {
+     "w": "the",
+     "s": 125660,
+     "e": 125840
+    },
+    {
+     "w": "practical",
+     "s": 125840,
+     "e": 126200
+    },
+    {
+     "w": "question",
+     "s": 126200,
+     "e": 126540
+    },
+    {
+     "w": "is",
+     "s": 126540,
+     "e": 127000
+    },
+    {
+     "w": "not",
+     "s": 127000,
+     "e": 127200
+    },
+    {
+     "w": "whether",
+     "s": 127200,
+     "e": 127540
+    },
+    {
+     "w": "this",
+     "s": 127540,
+     "e": 127840
+    },
+    {
+     "w": "medium",
+     "s": 127840,
+     "e": 128140
+    },
+    {
+     "w": "arrives.",
+     "s": 128140,
+     "e": 128580
+    }
+   ]
+  },
+  {
+   "text": "It is whether they will be able to tell a paid answer from an honest one, and who will be allowed to check.",
+   "s": 129140,
+   "e": 135020,
+   "words": [
+    {
+     "w": "It",
+     "s": 129140,
+     "e": 129340
+    },
+    {
+     "w": "is",
+     "s": 129340,
+     "e": 129480
+    },
+    {
+     "w": "whether",
+     "s": 129480,
+     "e": 129740
+    },
+    {
+     "w": "they",
+     "s": 129740,
+     "e": 130040
+    },
+    {
+     "w": "will",
+     "s": 130040,
+     "e": 130200
+    },
+    {
+     "w": "be",
+     "s": 130200,
+     "e": 130340
+    },
+    {
+     "w": "able",
+     "s": 130340,
+     "e": 130560
+    },
+    {
+     "w": "to",
+     "s": 130560,
+     "e": 130760
+    },
+    {
+     "w": "tell",
+     "s": 130760,
+     "e": 131020
+    },
+    {
+     "w": "a",
+     "s": 131020,
+     "e": 131320
+    },
+    {
+     "w": "paid",
+     "s": 131320,
+     "e": 131580
+    },
+    {
+     "w": "answer",
+     "s": 131580,
+     "e": 132040
+    },
+    {
+     "w": "from",
+     "s": 132040,
+     "e": 132420
+    },
+    {
+     "w": "an",
+     "s": 132420,
+     "e": 132540
+    },
+    {
+     "w": "honest",
+     "s": 132540,
+     "e": 132840
+    },
+    {
+     "w": "one,",
+     "s": 132840,
+     "e": 133100
+    },
+    {
+     "w": "and",
+     "s": 133100,
+     "e": 133680
+    },
+    {
+     "w": "who",
+     "s": 133680,
+     "e": 133940
+    },
+    {
+     "w": "will",
+     "s": 133940,
+     "e": 134140
+    },
+    {
+     "w": "be",
+     "s": 134140,
+     "e": 134280
+    },
+    {
+     "w": "allowed",
+     "s": 134280,
+     "e": 134540
+    },
+    {
+     "w": "to",
+     "s": 134540,
+     "e": 134760
+    },
+    {
+     "w": "check.",
+     "s": 134760,
+     "e": 135020
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "organisation chart",
+   "en": "a diagram of who does what in a company",
+   "ar": "الهيكل التنظيمي",
+   "ex": "This week advertising has an organisation chart."
+  },
+  {
+   "w": "inventory",
+   "en": "the stock of advertising space available to sell",
+   "ar": "المخزون الإعلاني المتاح",
+   "ex": "The market has priced the ambition before the inventory exists."
+  },
+  {
+   "w": "strategic logic",
+   "en": "the reasoning behind a business decision",
+   "ar": "المنطق الاستراتيجي",
+   "ex": "The strategic logic is straightforward."
+  },
+  {
+   "w": "capped",
+   "en": "limited to a maximum",
+   "ar": "محدود بسقف",
+   "ex": "Subscription revenue is predictable, but it is capped."
+  },
+  {
+   "w": "in abundance",
+   "en": "in large quantities",
+   "ar": "بكثرة",
+   "ex": "Attention is the one resource a popular assistant has in abundance."
+  },
+  {
+   "w": "agenda",
+   "en": "a hidden purpose or plan",
+   "ar": "أجندة، غرض مستتر",
+   "ex": "An assistant is trusted because it appears to have no agenda."
+  },
+  {
+   "w": "statement of intent",
+   "en": "a clear signal of what someone plans to do",
+   "ar": "إعلان نيّة",
+   "ex": "An organisation chart is a statement of intent."
+  },
+  {
+   "w": "invoice",
+   "en": "a bill for something you have bought",
+   "ar": "فاتورة",
+   "ex": "It depends on which side of the invoice you sit."
+  },
+  {
+   "w": "transfers",
+   "en": "moves across from one place to another",
+   "ar": "بينتقل",
+   "ex": "The job is the same job and the vocabulary transfers."
+  },
+  {
+   "w": "optimise",
+   "en": "make as effective as possible",
+   "ar": "يحسّن لأقصى درجة",
+   "ex": "Vendor teams optimise delivery."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did most of OpenAI's advertising hires come from?",
+   "options": [
+    "a) Meta",
+    "b) Spotify",
+    "c) Pinterest"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why is advertising attractive next to subscriptions?",
+   "options": [
+    "a) It is easier to regulate",
+    "b) It scales with attention instead of with the number of paying users",
+    "c) It needs no sales team"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the awkward problem the piece points to?",
+   "options": [
+    "a) Advertisers refuse to buy chatbot ads",
+    "b) The technology does not work yet",
+    "c) An assistant is trusted for having no agenda, and ads give it one"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.92,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 600,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 135.44,
+  "word_count": 372
+ }
+}
