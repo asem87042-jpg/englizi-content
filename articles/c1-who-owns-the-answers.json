@@ -1,0 +1,2632 @@
+{
+ "id": "c1-who-owns-the-answers",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "Who Owns the Answers",
+ "voice": "male (US)",
+ "audio": "audio/c1-who-owns-the-answers.mp3",
+ "duration_s": 169.56,
+ "sentences": [
+  {
+   "text": "Who Owns the Answers",
+   "s": 0,
+   "e": 1520,
+   "words": [
+    {
+     "w": "Who",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Owns",
+     "s": 420,
+     "e": 780
+    },
+    {
+     "w": "the",
+     "s": 780,
+     "e": 1100
+    },
+    {
+     "w": "Answers",
+     "s": 1100,
+     "e": 1520
+    }
+   ]
+  },
+  {
+   "text": "Google spent a year suing a company that scrapes its search results, and then walked away.",
+   "s": 2880,
+   "e": 7700,
+   "words": [
+    {
+     "w": "Google",
+     "s": 2880,
+     "e": 2960
+    },
+    {
+     "w": "spent",
+     "s": 2960,
+     "e": 3300
+    },
+    {
+     "w": "a",
+     "s": 3300,
+     "e": 3520
+    },
+    {
+     "w": "year",
+     "s": 3520,
+     "e": 3800
+    },
+    {
+     "w": "suing",
+     "s": 3800,
+     "e": 4180
+    },
+    {
+     "w": "a",
+     "s": 4180,
+     "e": 4420
+    },
+    {
+     "w": "company",
+     "s": 4420,
+     "e": 4720
+    },
+    {
+     "w": "that",
+     "s": 4720,
+     "e": 5020
+    },
+    {
+     "w": "scrapes",
+     "s": 5020,
+     "e": 5540
+    },
+    {
+     "w": "its",
+     "s": 5540,
+     "e": 5680
+    },
+    {
+     "w": "search",
+     "s": 5680,
+     "e": 5920
+    },
+    {
+     "w": "results,",
+     "s": 5920,
+     "e": 6360
+    },
+    {
+     "w": "and",
+     "s": 6360,
+     "e": 6900
+    },
+    {
+     "w": "then",
+     "s": 6900,
+     "e": 7120
+    },
+    {
+     "w": "walked",
+     "s": 7120,
+     "e": 7360
+    },
+    {
+     "w": "away.",
+     "s": 7360,
+     "e": 7700
+    }
+   ]
+  },
+  {
+   "text": "The company is SerpApi, which sells tidy, structured access to pages that anyone with a browser can read.",
+   "s": 8560,
+   "e": 14940,
+   "words": [
+    {
+     "w": "The",
+     "s": 8560,
+     "e": 8660
+    },
+    {
+     "w": "company",
+     "s": 8660,
+     "e": 8940
+    },
+    {
+     "w": "is",
+     "s": 8940,
+     "e": 9300
+    },
+    {
+     "w": "SerpApi,",
+     "s": 9300,
+     "e": 9890
+    },
+    {
+     "w": "which",
+     "s": 10480,
+     "e": 10580
+    },
+    {
+     "w": "sells",
+     "s": 10580,
+     "e": 10920
+    },
+    {
+     "w": "tidy,",
+     "s": 10920,
+     "e": 11340
+    },
+    {
+     "w": "structured",
+     "s": 11460,
+     "e": 11840
+    },
+    {
+     "w": "access",
+     "s": 11840,
+     "e": 12400
+    },
+    {
+     "w": "to",
+     "s": 12400,
+     "e": 12740
+    },
+    {
+     "w": "pages",
+     "s": 12740,
+     "e": 13000
+    },
+    {
+     "w": "that",
+     "s": 13000,
+     "e": 13320
+    },
+    {
+     "w": "anyone",
+     "s": 13320,
+     "e": 13640
+    },
+    {
+     "w": "with",
+     "s": 13640,
+     "e": 13960
+    },
+    {
+     "w": "a",
+     "s": 13960,
+     "e": 14100
+    },
+    {
+     "w": "browser",
+     "s": 14100,
+     "e": 14400
+    },
+    {
+     "w": "can",
+     "s": 14400,
+     "e": 14680
+    },
+    {
+     "w": "read.",
+     "s": 14680,
+     "e": 14940
+    }
+   ]
+  },
+  {
+   "text": "Google filed its case in December of last year, arguing that SerpApi had got around the technical defences that protect search results.",
+   "s": 15960,
+   "e": 23540,
+   "words": [
+    {
+     "w": "Google",
+     "s": 15960,
+     "e": 16160
+    },
+    {
+     "w": "filed",
+     "s": 16160,
+     "e": 16420
+    },
+    {
+     "w": "its",
+     "s": 16420,
+     "e": 16660
+    },
+    {
+     "w": "case",
+     "s": 16660,
+     "e": 16880
+    },
+    {
+     "w": "in",
+     "s": 16880,
+     "e": 17200
+    },
+    {
+     "w": "December",
+     "s": 17200,
+     "e": 17460
+    },
+    {
+     "w": "of",
+     "s": 17460,
+     "e": 17700
+    },
+    {
+     "w": "last",
+     "s": 17700,
+     "e": 17960
+    },
+    {
+     "w": "year,",
+     "s": 17960,
+     "e": 18300
+    },
+    {
+     "w": "arguing",
+     "s": 18780,
+     "e": 19000
+    },
+    {
+     "w": "that",
+     "s": 19000,
+     "e": 19320
+    },
+    {
+     "w": "SerpApi",
+     "s": 19320,
+     "e": 19710
+    },
+    {
+     "w": "had",
+     "s": 20100,
+     "e": 20480
+    },
+    {
+     "w": "got",
+     "s": 20480,
+     "e": 20700
+    },
+    {
+     "w": "around",
+     "s": 20700,
+     "e": 20980
+    },
+    {
+     "w": "the",
+     "s": 20980,
+     "e": 21260
+    },
+    {
+     "w": "technical",
+     "s": 21260,
+     "e": 21640
+    },
+    {
+     "w": "defences",
+     "s": 21640,
+     "e": 21840
+    },
+    {
+     "w": "that",
+     "s": 22040,
+     "e": 22460
+    },
+    {
+     "w": "protect",
+     "s": 22460,
+     "e": 22780
+    },
+    {
+     "w": "search",
+     "s": 22780,
+     "e": 23120
+    },
+    {
+     "w": "results.",
+     "s": 23120,
+     "e": 23540
+    }
+   ]
+  },
+  {
+   "text": "Two courts dismissed the complaint, twice, and gave Google room to try again.",
+   "s": 24320,
+   "e": 28480,
+   "words": [
+    {
+     "w": "Two",
+     "s": 24320,
+     "e": 24460
+    },
+    {
+     "w": "courts",
+     "s": 24460,
+     "e": 24740
+    },
+    {
+     "w": "dismissed",
+     "s": 24740,
+     "e": 25160
+    },
+    {
+     "w": "the",
+     "s": 25160,
+     "e": 25380
+    },
+    {
+     "w": "complaint,",
+     "s": 25380,
+     "e": 25740
+    },
+    {
+     "w": "twice,",
+     "s": 25960,
+     "e": 26280
+    },
+    {
+     "w": "and",
+     "s": 26800,
+     "e": 26920
+    },
+    {
+     "w": "gave",
+     "s": 26920,
+     "e": 27100
+    },
+    {
+     "w": "Google",
+     "s": 27100,
+     "e": 27400
+    },
+    {
+     "w": "room",
+     "s": 27400,
+     "e": 27640
+    },
+    {
+     "w": "to",
+     "s": 27640,
+     "e": 27900
+    },
+    {
+     "w": "try",
+     "s": 27900,
+     "e": 28140
+    },
+    {
+     "w": "again.",
+     "s": 28140,
+     "e": 28480
+    }
+   ]
+  },
+  {
+   "text": "It tried again in the middle of December, and dropped the remaining claims a week later without explaining why.",
+   "s": 28480,
+   "e": 34720,
+   "words": [
+    {
+     "w": "It",
+     "s": 28480,
+     "e": 29340
+    },
+    {
+     "w": "tried",
+     "s": 29340,
+     "e": 29580
+    },
+    {
+     "w": "again",
+     "s": 29580,
+     "e": 29900
+    },
+    {
+     "w": "in",
+     "s": 29900,
+     "e": 30140
+    },
+    {
+     "w": "the",
+     "s": 30140,
+     "e": 30240
+    },
+    {
+     "w": "middle",
+     "s": 30240,
+     "e": 30380
+    },
+    {
+     "w": "of",
+     "s": 30380,
+     "e": 30620
+    },
+    {
+     "w": "December,",
+     "s": 30620,
+     "e": 30880
+    },
+    {
+     "w": "and",
+     "s": 30880,
+     "e": 31540
+    },
+    {
+     "w": "dropped",
+     "s": 31540,
+     "e": 31800
+    },
+    {
+     "w": "the",
+     "s": 31800,
+     "e": 32020
+    },
+    {
+     "w": "remaining",
+     "s": 32020,
+     "e": 32320
+    },
+    {
+     "w": "claims",
+     "s": 32320,
+     "e": 32780
+    },
+    {
+     "w": "a",
+     "s": 32780,
+     "e": 32940
+    },
+    {
+     "w": "week",
+     "s": 32940,
+     "e": 33100
+    },
+    {
+     "w": "later",
+     "s": 33100,
+     "e": 33460
+    },
+    {
+     "w": "without",
+     "s": 33700,
+     "e": 33920
+    },
+    {
+     "w": "explaining",
+     "s": 33920,
+     "e": 34360
+    },
+    {
+     "w": "why.",
+     "s": 34360,
+     "e": 34720
+    }
+   ]
+  },
+  {
+   "text": "A spokesperson said the company remains committed to protecting its services and partners from unauthorised access, and that its legal options stay open.",
+   "s": 35680,
+   "e": 43860,
+   "words": [
+    {
+     "w": "A",
+     "s": 35680,
+     "e": 35760
+    },
+    {
+     "w": "spokesperson",
+     "s": 35760,
+     "e": 36100
+    },
+    {
+     "w": "said",
+     "s": 36100,
+     "e": 36600
+    },
+    {
+     "w": "the",
+     "s": 36600,
+     "e": 36800
+    },
+    {
+     "w": "company",
+     "s": 36800,
+     "e": 37060
+    },
+    {
+     "w": "remains",
+     "s": 37060,
+     "e": 37580
+    },
+    {
+     "w": "committed",
+     "s": 37580,
+     "e": 37940
+    },
+    {
+     "w": "to",
+     "s": 37940,
+     "e": 38200
+    },
+    {
+     "w": "protecting",
+     "s": 38200,
+     "e": 38580
+    },
+    {
+     "w": "its",
+     "s": 38580,
+     "e": 38840
+    },
+    {
+     "w": "services",
+     "s": 38840,
+     "e": 39180
+    },
+    {
+     "w": "and",
+     "s": 39180,
+     "e": 39600
+    },
+    {
+     "w": "partners",
+     "s": 39600,
+     "e": 40000
+    },
+    {
+     "w": "from",
+     "s": 40000,
+     "e": 40300
+    },
+    {
+     "w": "unauthorised",
+     "s": 40300,
+     "e": 40600
+    },
+    {
+     "w": "access,",
+     "s": 40900,
+     "e": 41480
+    },
+    {
+     "w": "and",
+     "s": 41480,
+     "e": 42080
+    },
+    {
+     "w": "that",
+     "s": 42080,
+     "e": 42260
+    },
+    {
+     "w": "its",
+     "s": 42260,
+     "e": 42480
+    },
+    {
+     "w": "legal",
+     "s": 42480,
+     "e": 42740
+    },
+    {
+     "w": "options",
+     "s": 42740,
+     "e": 43240
+    },
+    {
+     "w": "stay",
+     "s": 43240,
+     "e": 43560
+    },
+    {
+     "w": "open.",
+     "s": 43560,
+     "e": 43860
+    }
+   ]
+  },
+  {
+   "text": "The founder of SerpApi said the suit had been filed to frighten a smaller competitor.",
+   "s": 44940,
+   "e": 49060,
+   "words": [
+    {
+     "w": "The",
+     "s": 44940,
+     "e": 44980
+    },
+    {
+     "w": "founder",
+     "s": 44980,
+     "e": 45220
+    },
+    {
+     "w": "of",
+     "s": 45220,
+     "e": 45480
+    },
+    {
+     "w": "SerpApi",
+     "s": 45480,
+     "e": 45780
+    },
+    {
+     "w": "said",
+     "s": 46080,
+     "e": 46380
+    },
+    {
+     "w": "the",
+     "s": 46380,
+     "e": 46540
+    },
+    {
+     "w": "suit",
+     "s": 46540,
+     "e": 46760
+    },
+    {
+     "w": "had",
+     "s": 46760,
+     "e": 46960
+    },
+    {
+     "w": "been",
+     "s": 46960,
+     "e": 47160
+    },
+    {
+     "w": "filed",
+     "s": 47160,
+     "e": 47440
+    },
+    {
+     "w": "to",
+     "s": 47440,
+     "e": 47720
+    },
+    {
+     "w": "frighten",
+     "s": 47720,
+     "e": 48080
+    },
+    {
+     "w": "a",
+     "s": 48080,
+     "e": 48220
+    },
+    {
+     "w": "smaller",
+     "s": 48220,
+     "e": 48540
+    },
+    {
+     "w": "competitor.",
+     "s": 48540,
+     "e": 49060
+    }
+   ]
+  },
+  {
+   "text": "Read alone, that is a small story about a niche tool.",
+   "s": 50220,
+   "e": 52960,
+   "words": [
+    {
+     "w": "Read",
+     "s": 50220,
+     "e": 50340
+    },
+    {
+     "w": "alone,",
+     "s": 50340,
+     "e": 50660
+    },
+    {
+     "w": "that",
+     "s": 50880,
+     "e": 51060
+    },
+    {
+     "w": "is",
+     "s": 51060,
+     "e": 51200
+    },
+    {
+     "w": "a",
+     "s": 51200,
+     "e": 51340
+    },
+    {
+     "w": "small",
+     "s": 51340,
+     "e": 51600
+    },
+    {
+     "w": "story",
+     "s": 51600,
+     "e": 51900
+    },
+    {
+     "w": "about",
+     "s": 51900,
+     "e": 52200
+    },
+    {
+     "w": "a",
+     "s": 52200,
+     "e": 52380
+    },
+    {
+     "w": "niche",
+     "s": 52380,
+     "e": 52560
+    },
+    {
+     "w": "tool.",
+     "s": 52560,
+     "e": 52960
+    }
+   ]
+  },
+  {
+   "text": "Read next to two other changes from the same fortnight, it looks like a pattern.",
+   "s": 52960,
+   "e": 57620,
+   "words": [
+    {
+     "w": "Read",
+     "s": 52960,
+     "e": 53920
+    },
+    {
+     "w": "next",
+     "s": 53920,
+     "e": 54180
+    },
+    {
+     "w": "to",
+     "s": 54180,
+     "e": 54380
+    },
+    {
+     "w": "two",
+     "s": 54380,
+     "e": 54600
+    },
+    {
+     "w": "other",
+     "s": 54600,
+     "e": 54920
+    },
+    {
+     "w": "changes",
+     "s": 54920,
+     "e": 55220
+    },
+    {
+     "w": "from",
+     "s": 55220,
+     "e": 55520
+    },
+    {
+     "w": "the",
+     "s": 55520,
+     "e": 55640
+    },
+    {
+     "w": "same",
+     "s": 55640,
+     "e": 55840
+    },
+    {
+     "w": "fortnight,",
+     "s": 55840,
+     "e": 56310
+    },
+    {
+     "w": "it",
+     "s": 56780,
+     "e": 56860
+    },
+    {
+     "w": "looks",
+     "s": 56860,
+     "e": 57020
+    },
+    {
+     "w": "like",
+     "s": 57020,
+     "e": 57220
+    },
+    {
+     "w": "a",
+     "s": 57220,
+     "e": 57340
+    },
+    {
+     "w": "pattern.",
+     "s": 57340,
+     "e": 57620
+    }
+   ]
+  },
+  {
+   "text": "The first change is a sign-in wall.",
+   "s": 58540,
+   "e": 60280,
+   "words": [
+    {
+     "w": "The",
+     "s": 58540,
+     "e": 58560
+    },
+    {
+     "w": "first",
+     "s": 58560,
+     "e": 58780
+    },
+    {
+     "w": "change",
+     "s": 58780,
+     "e": 59080
+    },
+    {
+     "w": "is",
+     "s": 59080,
+     "e": 59420
+    },
+    {
+     "w": "a",
+     "s": 59420,
+     "e": 59620
+    },
+    {
+     "w": "sign-in",
+     "s": 59620,
+     "e": 59810
+    },
+    {
+     "w": "wall.",
+     "s": 60000,
+     "e": 60280
+    }
+   ]
+  },
+  {
+   "text": "Since the middle of December, anyone searching Google on a desktop without an account sees about thirty results and then a request to sign in.",
+   "s": 61140,
+   "e": 68660,
+   "words": [
+    {
+     "w": "Since",
+     "s": 61140,
+     "e": 61260
+    },
+    {
+     "w": "the",
+     "s": 61260,
+     "e": 61460
+    },
+    {
+     "w": "middle",
+     "s": 61460,
+     "e": 61580
+    },
+    {
+     "w": "of",
+     "s": 61580,
+     "e": 61820
+    },
+    {
+     "w": "December,",
+     "s": 61820,
+     "e": 62140
+    },
+    {
+     "w": "anyone",
+     "s": 62620,
+     "e": 62860
+    },
+    {
+     "w": "searching",
+     "s": 62860,
+     "e": 63240
+    },
+    {
+     "w": "Google",
+     "s": 63240,
+     "e": 63500
+    },
+    {
+     "w": "on",
+     "s": 63500,
+     "e": 63800
+    },
+    {
+     "w": "a",
+     "s": 63800,
+     "e": 63960
+    },
+    {
+     "w": "desktop",
+     "s": 63960,
+     "e": 64280
+    },
+    {
+     "w": "without",
+     "s": 64280,
+     "e": 64700
+    },
+    {
+     "w": "an",
+     "s": 64700,
+     "e": 64880
+    },
+    {
+     "w": "account",
+     "s": 64880,
+     "e": 65220
+    },
+    {
+     "w": "sees",
+     "s": 65220,
+     "e": 65700
+    },
+    {
+     "w": "about",
+     "s": 65700,
+     "e": 66040
+    },
+    {
+     "w": "thirty",
+     "s": 66040,
+     "e": 66200
+    },
+    {
+     "w": "results",
+     "s": 66360,
+     "e": 66780
+    },
+    {
+     "w": "and",
+     "s": 67120,
+     "e": 67320
+    },
+    {
+     "w": "then",
+     "s": 67320,
+     "e": 67500
+    },
+    {
+     "w": "a",
+     "s": 67500,
+     "e": 67720
+    },
+    {
+     "w": "request",
+     "s": 67720,
+     "e": 68000
+    },
+    {
+     "w": "to",
+     "s": 68000,
+     "e": 68280
+    },
+    {
+     "w": "sign",
+     "s": 68280,
+     "e": 68460
+    },
+    {
+     "w": "in.",
+     "s": 68460,
+     "e": 68660
+    }
+   ]
+  },
+  {
+   "text": "That is three pages.",
+   "s": 69280,
+   "e": 70380,
+   "words": [
+    {
+     "w": "That",
+     "s": 69280,
+     "e": 69560
+    },
+    {
+     "w": "is",
+     "s": 69560,
+     "e": 69760
+    },
+    {
+     "w": "three",
+     "s": 69760,
+     "e": 70060
+    },
+    {
+     "w": "pages.",
+     "s": 70060,
+     "e": 70380
+    }
+   ]
+  },
+  {
+   "text": "Almost nobody reads three pages of results, which is exactly why the change matters: the people who do are the ones building tools that read the web at scale.",
+   "s": 71040,
+   "e": 79700,
+   "words": [
+    {
+     "w": "Almost",
+     "s": 71040,
+     "e": 71240
+    },
+    {
+     "w": "nobody",
+     "s": 71240,
+     "e": 71680
+    },
+    {
+     "w": "reads",
+     "s": 71680,
+     "e": 72060
+    },
+    {
+     "w": "three",
+     "s": 72060,
+     "e": 72420
+    },
+    {
+     "w": "pages",
+     "s": 72420,
+     "e": 72740
+    },
+    {
+     "w": "of",
+     "s": 72740,
+     "e": 72900
+    },
+    {
+     "w": "results,",
+     "s": 72900,
+     "e": 73240
+    },
+    {
+     "w": "which",
+     "s": 73540,
+     "e": 73800
+    },
+    {
+     "w": "is",
+     "s": 73800,
+     "e": 73940
+    },
+    {
+     "w": "exactly",
+     "s": 73940,
+     "e": 74280
+    },
+    {
+     "w": "why",
+     "s": 74280,
+     "e": 74640
+    },
+    {
+     "w": "the",
+     "s": 74640,
+     "e": 74780
+    },
+    {
+     "w": "change",
+     "s": 74780,
+     "e": 75000
+    },
+    {
+     "w": "matters:",
+     "s": 75000,
+     "e": 75340
+    },
+    {
+     "w": "the",
+     "s": 75860,
+     "e": 76140
+    },
+    {
+     "w": "people",
+     "s": 76140,
+     "e": 76360
+    },
+    {
+     "w": "who",
+     "s": 76360,
+     "e": 76540
+    },
+    {
+     "w": "do",
+     "s": 76540,
+     "e": 76800
+    },
+    {
+     "w": "are",
+     "s": 76800,
+     "e": 77260
+    },
+    {
+     "w": "the",
+     "s": 77260,
+     "e": 77380
+    },
+    {
+     "w": "ones",
+     "s": 77380,
+     "e": 77580
+    },
+    {
+     "w": "building",
+     "s": 77580,
+     "e": 77960
+    },
+    {
+     "w": "tools",
+     "s": 77960,
+     "e": 78380
+    },
+    {
+     "w": "that",
+     "s": 78380,
+     "e": 78640
+    },
+    {
+     "w": "read",
+     "s": 78640,
+     "e": 78880
+    },
+    {
+     "w": "the",
+     "s": 78880,
+     "e": 79080
+    },
+    {
+     "w": "web",
+     "s": 79080,
+     "e": 79240
+    },
+    {
+     "w": "at",
+     "s": 79240,
+     "e": 79440
+    },
+    {
+     "w": "scale.",
+     "s": 79440,
+     "e": 79700
+    }
+   ]
+  },
+  {
+   "text": "The second change is a door that is being narrowed.",
+   "s": 80540,
+   "e": 82880,
+   "words": [
+    {
+     "w": "The",
+     "s": 80540,
+     "e": 80780
+    },
+    {
+     "w": "second",
+     "s": 80780,
+     "e": 80980
+    },
+    {
+     "w": "change",
+     "s": 80980,
+     "e": 81300
+    },
+    {
+     "w": "is",
+     "s": 81300,
+     "e": 81540
+    },
+    {
+     "w": "a",
+     "s": 81540,
+     "e": 81720
+    },
+    {
+     "w": "door",
+     "s": 81720,
+     "e": 81920
+    },
+    {
+     "w": "that",
+     "s": 81920,
+     "e": 82140
+    },
+    {
+     "w": "is",
+     "s": 82140,
+     "e": 82280
+    },
+    {
+     "w": "being",
+     "s": 82280,
+     "e": 82480
+    },
+    {
+     "w": "narrowed.",
+     "s": 82480,
+     "e": 82880
+    }
+   ]
+  },
+  {
+   "text": "From the first of February, outside AI agents that want to reach Gmail, Drive, Calendar or Docs must go through Google's own gateway rather than the open programming interfaces that came before.",
+   "s": 83640,
+   "e": 95020,
+   "words": [
+    {
+     "w": "From",
+     "s": 83640,
+     "e": 83860
+    },
+    {
+     "w": "the",
+     "s": 83860,
+     "e": 83980
+    },
+    {
+     "w": "first",
+     "s": 83980,
+     "e": 84150
+    },
+    {
+     "w": "of",
+     "s": 84320,
+     "e": 84360
+    },
+    {
+     "w": "February,",
+     "s": 84360,
+     "e": 84780
+    },
+    {
+     "w": "outside",
+     "s": 85240,
+     "e": 85600
+    },
+    {
+     "w": "AI",
+     "s": 85600,
+     "e": 86020
+    },
+    {
+     "w": "agents",
+     "s": 86020,
+     "e": 86400
+    },
+    {
+     "w": "that",
+     "s": 86400,
+     "e": 86700
+    },
+    {
+     "w": "want",
+     "s": 86700,
+     "e": 86860
+    },
+    {
+     "w": "to",
+     "s": 86860,
+     "e": 87000
+    },
+    {
+     "w": "reach",
+     "s": 87000,
+     "e": 87200
+    },
+    {
+     "w": "Gmail,",
+     "s": 87200,
+     "e": 87600
+    },
+    {
+     "w": "Drive,",
+     "s": 88320,
+     "e": 88400
+    },
+    {
+     "w": "Calendar",
+     "s": 89020,
+     "e": 89100
+    },
+    {
+     "w": "or",
+     "s": 89320,
+     "e": 89460
+    },
+    {
+     "w": "Docs",
+     "s": 89460,
+     "e": 89940
+    },
+    {
+     "w": "must",
+     "s": 89940,
+     "e": 90320
+    },
+    {
+     "w": "go",
+     "s": 90320,
+     "e": 90560
+    },
+    {
+     "w": "through",
+     "s": 90560,
+     "e": 90760
+    },
+    {
+     "w": "Google's",
+     "s": 90760,
+     "e": 91120
+    },
+    {
+     "w": "own",
+     "s": 91120,
+     "e": 91380
+    },
+    {
+     "w": "gateway",
+     "s": 91380,
+     "e": 91800
+    },
+    {
+     "w": "rather",
+     "s": 92160,
+     "e": 92440
+    },
+    {
+     "w": "than",
+     "s": 92440,
+     "e": 92680
+    },
+    {
+     "w": "the",
+     "s": 92680,
+     "e": 92780
+    },
+    {
+     "w": "open",
+     "s": 92780,
+     "e": 93060
+    },
+    {
+     "w": "programming",
+     "s": 93060,
+     "e": 93540
+    },
+    {
+     "w": "interfaces",
+     "s": 93540,
+     "e": 94160
+    },
+    {
+     "w": "that",
+     "s": 94160,
+     "e": 94460
+    },
+    {
+     "w": "came",
+     "s": 94460,
+     "e": 94660
+    },
+    {
+     "w": "before.",
+     "s": 94660,
+     "e": 95020
+    }
+   ]
+  },
+  {
+   "text": "Google says the aim is safety, privacy and performance, and there is a real argument behind that.",
+   "s": 95820,
+   "e": 101180,
+   "words": [
+    {
+     "w": "Google",
+     "s": 95820,
+     "e": 96100
+    },
+    {
+     "w": "says",
+     "s": 96100,
+     "e": 96320
+    },
+    {
+     "w": "the",
+     "s": 96320,
+     "e": 96520
+    },
+    {
+     "w": "aim",
+     "s": 96520,
+     "e": 96740
+    },
+    {
+     "w": "is",
+     "s": 96740,
+     "e": 97000
+    },
+    {
+     "w": "safety,",
+     "s": 97000,
+     "e": 97340
+    },
+    {
+     "w": "privacy",
+     "s": 97760,
+     "e": 97980
+    },
+    {
+     "w": "and",
+     "s": 98300,
+     "e": 98380
+    },
+    {
+     "w": "performance,",
+     "s": 98380,
+     "e": 98780
+    },
+    {
+     "w": "and",
+     "s": 99140,
+     "e": 99440
+    },
+    {
+     "w": "there",
+     "s": 99440,
+     "e": 99620
+    },
+    {
+     "w": "is",
+     "s": 99620,
+     "e": 99800
+    },
+    {
+     "w": "a",
+     "s": 99800,
+     "e": 99940
+    },
+    {
+     "w": "real",
+     "s": 99940,
+     "e": 100140
+    },
+    {
+     "w": "argument",
+     "s": 100140,
+     "e": 100560
+    },
+    {
+     "w": "behind",
+     "s": 100560,
+     "e": 100920
+    },
+    {
+     "w": "that.",
+     "s": 100920,
+     "e": 101180
+    }
+   ]
+  },
+  {
+   "text": "An agent with broad access to a person's mail is a serious risk, and the company that holds the mail has some duty to police the door.",
+   "s": 101740,
+   "e": 108900,
+   "words": [
+    {
+     "w": "An",
+     "s": 101740,
+     "e": 102000
+    },
+    {
+     "w": "agent",
+     "s": 102000,
+     "e": 102240
+    },
+    {
+     "w": "with",
+     "s": 102240,
+     "e": 102460
+    },
+    {
+     "w": "broad",
+     "s": 102460,
+     "e": 102700
+    },
+    {
+     "w": "access",
+     "s": 102700,
+     "e": 103140
+    },
+    {
+     "w": "to",
+     "s": 103140,
+     "e": 103340
+    },
+    {
+     "w": "a",
+     "s": 103340,
+     "e": 103480
+    },
+    {
+     "w": "person's",
+     "s": 103480,
+     "e": 103840
+    },
+    {
+     "w": "mail",
+     "s": 103840,
+     "e": 104080
+    },
+    {
+     "w": "is",
+     "s": 104080,
+     "e": 104380
+    },
+    {
+     "w": "a",
+     "s": 104380,
+     "e": 104600
+    },
+    {
+     "w": "serious",
+     "s": 104600,
+     "e": 104860
+    },
+    {
+     "w": "risk,",
+     "s": 104860,
+     "e": 105280
+    },
+    {
+     "w": "and",
+     "s": 105620,
+     "e": 105840
+    },
+    {
+     "w": "the",
+     "s": 105840,
+     "e": 105920
+    },
+    {
+     "w": "company",
+     "s": 105920,
+     "e": 106160
+    },
+    {
+     "w": "that",
+     "s": 106160,
+     "e": 106420
+    },
+    {
+     "w": "holds",
+     "s": 106420,
+     "e": 106660
+    },
+    {
+     "w": "the",
+     "s": 106660,
+     "e": 106840
+    },
+    {
+     "w": "mail",
+     "s": 106840,
+     "e": 107120
+    },
+    {
+     "w": "has",
+     "s": 107120,
+     "e": 107380
+    },
+    {
+     "w": "some",
+     "s": 107380,
+     "e": 107660
+    },
+    {
+     "w": "duty",
+     "s": 107660,
+     "e": 107940
+    },
+    {
+     "w": "to",
+     "s": 107940,
+     "e": 108200
+    },
+    {
+     "w": "police",
+     "s": 108200,
+     "e": 108460
+    },
+    {
+     "w": "the",
+     "s": 108460,
+     "e": 108680
+    },
+    {
+     "w": "door.",
+     "s": 108680,
+     "e": 108900
+    }
+   ]
+  },
+  {
+   "text": "So the fight is not really about scraping.",
+   "s": 109780,
+   "e": 111740,
+   "words": [
+    {
+     "w": "So",
+     "s": 109780,
+     "e": 109960
+    },
+    {
+     "w": "the",
+     "s": 109960,
+     "e": 110080
+    },
+    {
+     "w": "fight",
+     "s": 110080,
+     "e": 110320
+    },
+    {
+     "w": "is",
+     "s": 110320,
+     "e": 110500
+    },
+    {
+     "w": "not",
+     "s": 110500,
+     "e": 110740
+    },
+    {
+     "w": "really",
+     "s": 110740,
+     "e": 111100
+    },
+    {
+     "w": "about",
+     "s": 111100,
+     "e": 111360
+    },
+    {
+     "w": "scraping.",
+     "s": 111360,
+     "e": 111740
+    }
+   ]
+  },
+  {
+   "text": "It is about who is allowed to answer questions, and on what terms.",
+   "s": 112480,
+   "e": 115980,
+   "words": [
+    {
+     "w": "It",
+     "s": 112480,
+     "e": 112600
+    },
+    {
+     "w": "is",
+     "s": 112600,
+     "e": 112720
+    },
+    {
+     "w": "about",
+     "s": 112720,
+     "e": 112980
+    },
+    {
+     "w": "who",
+     "s": 112980,
+     "e": 113380
+    },
+    {
+     "w": "is",
+     "s": 113380,
+     "e": 113520
+    },
+    {
+     "w": "allowed",
+     "s": 113520,
+     "e": 113760
+    },
+    {
+     "w": "to",
+     "s": 113760,
+     "e": 113960
+    },
+    {
+     "w": "answer",
+     "s": 113960,
+     "e": 114240
+    },
+    {
+     "w": "questions,",
+     "s": 114240,
+     "e": 114760
+    },
+    {
+     "w": "and",
+     "s": 114760,
+     "e": 115280
+    },
+    {
+     "w": "on",
+     "s": 115280,
+     "e": 115420
+    },
+    {
+     "w": "what",
+     "s": 115420,
+     "e": 115620
+    },
+    {
+     "w": "terms.",
+     "s": 115620,
+     "e": 115980
+    }
+   ]
+  },
+  {
+   "text": "For twenty years the bargain was simple.",
+   "s": 116900,
+   "e": 118680,
+   "words": [
+    {
+     "w": "For",
+     "s": 116900,
+     "e": 117020
+    },
+    {
+     "w": "twenty",
+     "s": 117020,
+     "e": 117160
+    },
+    {
+     "w": "years",
+     "s": 117300,
+     "e": 117660
+    },
+    {
+     "w": "the",
+     "s": 117900,
+     "e": 117940
+    },
+    {
+     "w": "bargain",
+     "s": 117940,
+     "e": 118120
+    },
+    {
+     "w": "was",
+     "s": 118120,
+     "e": 118380
+    },
+    {
+     "w": "simple.",
+     "s": 118380,
+     "e": 118680
+    }
+   ]
+  },
+  {
+   "text": "Google crawled the web, indexed it, and sold the attention that came back.",
+   "s": 119500,
+   "e": 123300,
+   "words": [
+    {
+     "w": "Google",
+     "s": 119500,
+     "e": 119640
+    },
+    {
+     "w": "crawled",
+     "s": 119640,
+     "e": 119980
+    },
+    {
+     "w": "the",
+     "s": 119980,
+     "e": 120180
+    },
+    {
+     "w": "web,",
+     "s": 120180,
+     "e": 120360
+    },
+    {
+     "w": "indexed",
+     "s": 120880,
+     "e": 121100
+    },
+    {
+     "w": "it,",
+     "s": 121100,
+     "e": 121400
+    },
+    {
+     "w": "and",
+     "s": 121680,
+     "e": 121860
+    },
+    {
+     "w": "sold",
+     "s": 121860,
+     "e": 122080
+    },
+    {
+     "w": "the",
+     "s": 122080,
+     "e": 122240
+    },
+    {
+     "w": "attention",
+     "s": 122240,
+     "e": 122580
+    },
+    {
+     "w": "that",
+     "s": 122580,
+     "e": 122800
+    },
+    {
+     "w": "came",
+     "s": 122800,
+     "e": 122980
+    },
+    {
+     "w": "back.",
+     "s": 122980,
+     "e": 123300
+    }
+   ]
+  },
+  {
+   "text": "Publishers complained, but they played along, because the traffic was worth it.",
+   "s": 124340,
+   "e": 128420,
+   "words": [
+    {
+     "w": "Publishers",
+     "s": 124340,
+     "e": 124420
+    },
+    {
+     "w": "complained,",
+     "s": 124420,
+     "e": 124940
+    },
+    {
+     "w": "but",
+     "s": 125240,
+     "e": 125460
+    },
+    {
+     "w": "they",
+     "s": 125460,
+     "e": 125640
+    },
+    {
+     "w": "played",
+     "s": 125640,
+     "e": 125860
+    },
+    {
+     "w": "along,",
+     "s": 125860,
+     "e": 126220
+    },
+    {
+     "w": "because",
+     "s": 126560,
+     "e": 126940
+    },
+    {
+     "w": "the",
+     "s": 126940,
+     "e": 127140
+    },
+    {
+     "w": "traffic",
+     "s": 127140,
+     "e": 127520
+    },
+    {
+     "w": "was",
+     "s": 127520,
+     "e": 127800
+    },
+    {
+     "w": "worth",
+     "s": 127800,
+     "e": 128060
+    },
+    {
+     "w": "it.",
+     "s": 128060,
+     "e": 128420
+    }
+   ]
+  },
+  {
+   "text": "Now the answers are being assembled by machines, and the value of a click is falling.",
+   "s": 129420,
+   "e": 134560,
+   "words": [
+    {
+     "w": "Now",
+     "s": 129420,
+     "e": 129780
+    },
+    {
+     "w": "the",
+     "s": 130000,
+     "e": 130060
+    },
+    {
+     "w": "answers",
+     "s": 130060,
+     "e": 130420
+    },
+    {
+     "w": "are",
+     "s": 130420,
+     "e": 130660
+    },
+    {
+     "w": "being",
+     "s": 130660,
+     "e": 130820
+    },
+    {
+     "w": "assembled",
+     "s": 130820,
+     "e": 131260
+    },
+    {
+     "w": "by",
+     "s": 131260,
+     "e": 131560
+    },
+    {
+     "w": "machines,",
+     "s": 131560,
+     "e": 132000
+    },
+    {
+     "w": "and",
+     "s": 132440,
+     "e": 132820
+    },
+    {
+     "w": "the",
+     "s": 132820,
+     "e": 132960
+    },
+    {
+     "w": "value",
+     "s": 132960,
+     "e": 133300
+    },
+    {
+     "w": "of",
+     "s": 133300,
+     "e": 133520
+    },
+    {
+     "w": "a",
+     "s": 133520,
+     "e": 133740
+    },
+    {
+     "w": "click",
+     "s": 133740,
+     "e": 133880
+    },
+    {
+     "w": "is",
+     "s": 133880,
+     "e": 134160
+    },
+    {
+     "w": "falling.",
+     "s": 134160,
+     "e": 134560
+    }
+   ]
+  },
+  {
+   "text": "Every gate Google closes is a claim that the index, the inbox and the calendar are private property, and that access is a product.",
+   "s": 135520,
+   "e": 144340,
+   "words": [
+    {
+     "w": "Every",
+     "s": 135520,
+     "e": 136220
+    },
+    {
+     "w": "gate",
+     "s": 136220,
+     "e": 136540
+    },
+    {
+     "w": "Google",
+     "s": 136540,
+     "e": 136860
+    },
+    {
+     "w": "closes",
+     "s": 136860,
+     "e": 137340
+    },
+    {
+     "w": "is",
+     "s": 137340,
+     "e": 137760
+    },
+    {
+     "w": "a",
+     "s": 137760,
+     "e": 137920
+    },
+    {
+     "w": "claim",
+     "s": 137920,
+     "e": 138180
+    },
+    {
+     "w": "that",
+     "s": 138180,
+     "e": 138420
+    },
+    {
+     "w": "the",
+     "s": 138420,
+     "e": 138560
+    },
+    {
+     "w": "index,",
+     "s": 138560,
+     "e": 139000
+    },
+    {
+     "w": "the",
+     "s": 139460,
+     "e": 139480
+    },
+    {
+     "w": "inbox",
+     "s": 139480,
+     "e": 139900
+    },
+    {
+     "w": "and",
+     "s": 140280,
+     "e": 140480
+    },
+    {
+     "w": "the",
+     "s": 140480,
+     "e": 140580
+    },
+    {
+     "w": "calendar",
+     "s": 140580,
+     "e": 140960
+    },
+    {
+     "w": "are",
+     "s": 140960,
+     "e": 141360
+    },
+    {
+     "w": "private",
+     "s": 141360,
+     "e": 141780
+    },
+    {
+     "w": "property,",
+     "s": 141780,
+     "e": 142300
+    },
+    {
+     "w": "and",
+     "s": 142300,
+     "e": 142940
+    },
+    {
+     "w": "that",
+     "s": 142940,
+     "e": 143080
+    },
+    {
+     "w": "access",
+     "s": 143080,
+     "e": 143500
+    },
+    {
+     "w": "is",
+     "s": 143500,
+     "e": 143860
+    },
+    {
+     "w": "a",
+     "s": 143860,
+     "e": 144000
+    },
+    {
+     "w": "product.",
+     "s": 144000,
+     "e": 144340
+    }
+   ]
+  },
+  {
+   "text": "That may be defensible.",
+   "s": 145440,
+   "e": 146520,
+   "words": [
+    {
+     "w": "That",
+     "s": 145440,
+     "e": 145680
+    },
+    {
+     "w": "may",
+     "s": 145680,
+     "e": 145860
+    },
+    {
+     "w": "be",
+     "s": 145860,
+     "e": 146020
+    },
+    {
+     "w": "defensible.",
+     "s": 146020,
+     "e": 146520
+    }
+   ]
+  },
+  {
+   "text": "It is also the moment when a search engine stops behaving like a public square and starts behaving like a landlord.",
+   "s": 147400,
+   "e": 153440,
+   "words": [
+    {
+     "w": "It",
+     "s": 147400,
+     "e": 147600
+    },
+    {
+     "w": "is",
+     "s": 147600,
+     "e": 147720
+    },
+    {
+     "w": "also",
+     "s": 147720,
+     "e": 148020
+    },
+    {
+     "w": "the",
+     "s": 148020,
+     "e": 148200
+    },
+    {
+     "w": "moment",
+     "s": 148200,
+     "e": 148380
+    },
+    {
+     "w": "when",
+     "s": 148380,
+     "e": 148660
+    },
+    {
+     "w": "a",
+     "s": 148660,
+     "e": 148800
+    },
+    {
+     "w": "search",
+     "s": 148800,
+     "e": 149020
+    },
+    {
+     "w": "engine",
+     "s": 149020,
+     "e": 149400
+    },
+    {
+     "w": "stops",
+     "s": 149400,
+     "e": 149740
+    },
+    {
+     "w": "behaving",
+     "s": 149740,
+     "e": 150160
+    },
+    {
+     "w": "like",
+     "s": 150160,
+     "e": 150440
+    },
+    {
+     "w": "a",
+     "s": 150440,
+     "e": 150580
+    },
+    {
+     "w": "public",
+     "s": 150580,
+     "e": 150800
+    },
+    {
+     "w": "square",
+     "s": 150800,
+     "e": 151240
+    },
+    {
+     "w": "and",
+     "s": 151240,
+     "e": 151880
+    },
+    {
+     "w": "starts",
+     "s": 151880,
+     "e": 152160
+    },
+    {
+     "w": "behaving",
+     "s": 152160,
+     "e": 152560
+    },
+    {
+     "w": "like",
+     "s": 152560,
+     "e": 152920
+    },
+    {
+     "w": "a",
+     "s": 152920,
+     "e": 153060
+    },
+    {
+     "w": "landlord.",
+     "s": 153060,
+     "e": 153440
+    }
+   ]
+  },
+  {
+   "text": "For marketers the practical question is uncomfortable.",
+   "s": 154580,
+   "e": 157540,
+   "words": [
+    {
+     "w": "For",
+     "s": 154580,
+     "e": 154740
+    },
+    {
+     "w": "marketers",
+     "s": 154740,
+     "e": 155120
+    },
+    {
+     "w": "the",
+     "s": 155560,
+     "e": 155720
+    },
+    {
+     "w": "practical",
+     "s": 155720,
+     "e": 156060
+    },
+    {
+     "w": "question",
+     "s": 156060,
+     "e": 156460
+    },
+    {
+     "w": "is",
+     "s": 156460,
+     "e": 156920
+    },
+    {
+     "w": "uncomfortable.",
+     "s": 156920,
+     "e": 157540
+    }
+   ]
+  },
+  {
+   "text": "If the tools that measure visibility lose their access, visibility becomes something you buy from the platform that measures it.",
+   "s": 158320,
+   "e": 165140,
+   "words": [
+    {
+     "w": "If",
+     "s": 158320,
+     "e": 158480
+    },
+    {
+     "w": "the",
+     "s": 158480,
+     "e": 158640
+    },
+    {
+     "w": "tools",
+     "s": 158640,
+     "e": 158960
+    },
+    {
+     "w": "that",
+     "s": 158960,
+     "e": 159160
+    },
+    {
+     "w": "measure",
+     "s": 159160,
+     "e": 159540
+    },
+    {
+     "w": "visibility",
+     "s": 159540,
+     "e": 159980
+    },
+    {
+     "w": "lose",
+     "s": 159980,
+     "e": 160380
+    },
+    {
+     "w": "their",
+     "s": 160380,
+     "e": 160620
+    },
+    {
+     "w": "access,",
+     "s": 160620,
+     "e": 161080
+    },
+    {
+     "w": "visibility",
+     "s": 161720,
+     "e": 162020
+    },
+    {
+     "w": "becomes",
+     "s": 162020,
+     "e": 162480
+    },
+    {
+     "w": "something",
+     "s": 162480,
+     "e": 162860
+    },
+    {
+     "w": "you",
+     "s": 162860,
+     "e": 163060
+    },
+    {
+     "w": "buy",
+     "s": 163060,
+     "e": 163340
+    },
+    {
+     "w": "from",
+     "s": 163340,
+     "e": 163680
+    },
+    {
+     "w": "the",
+     "s": 163680,
+     "e": 163880
+    },
+    {
+     "w": "platform",
+     "s": 163880,
+     "e": 164300
+    },
+    {
+     "w": "that",
+     "s": 164300,
+     "e": 164540
+    },
+    {
+     "w": "measures",
+     "s": 164540,
+     "e": 164840
+    },
+    {
+     "w": "it.",
+     "s": 164840,
+     "e": 165140
+    }
+   ]
+  },
+  {
+   "text": "The lawsuit is over.",
+   "s": 166020,
+   "e": 167120,
+   "words": [
+    {
+     "w": "The",
+     "s": 166020,
+     "e": 166220
+    },
+    {
+     "w": "lawsuit",
+     "s": 166220,
+     "e": 166540
+    },
+    {
+     "w": "is",
+     "s": 166540,
+     "e": 166820
+    },
+    {
+     "w": "over.",
+     "s": 166820,
+     "e": 167120
+    }
+   ]
+  },
+  {
+   "text": "The argument is not.",
+   "s": 167880,
+   "e": 169200,
+   "words": [
+    {
+     "w": "The",
+     "s": 167880,
+     "e": 167920
+    },
+    {
+     "w": "argument",
+     "s": 167920,
+     "e": 168260
+    },
+    {
+     "w": "is",
+     "s": 168260,
+     "e": 168980
+    },
+    {
+     "w": "not.",
+     "s": 168980,
+     "e": 169200
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "scrapes",
+   "en": "copies data from a site automatically",
+   "ar": "بيسحب البيانات أوتوماتيك",
+   "ex": "Google sued a company that scrapes its search results."
+  },
+  {
+   "w": "structured",
+   "en": "organised in a clear, usable shape",
+   "ar": "منظّم في شكل واضح",
+   "ex": "SerpApi sells tidy, structured access."
+  },
+  {
+   "w": "fortnight",
+   "en": "two weeks",
+   "ar": "أسبوعين",
+   "ex": "Two other changes from the same fortnight."
+  },
+  {
+   "w": "sign-in wall",
+   "en": "a block that appears until you log in",
+   "ar": "حاجز تسجيل الدخول",
+   "ex": "The first change is a sign-in wall."
+  },
+  {
+   "w": "gateway",
+   "en": "a controlled entry point",
+   "ar": "بوابة دخول",
+   "ex": "Agents must go through Google's own gateway."
+  },
+  {
+   "w": "bargain",
+   "en": "a deal that both sides accept",
+   "ar": "صفقة أو اتفاق",
+   "ex": "For twenty years the bargain was simple."
+  },
+  {
+   "w": "index",
+   "en": "an organised store of pages a search engine can look through",
+   "ar": "فهرس البحث",
+   "ex": "Google crawled the web and indexed it."
+  },
+  {
+   "w": "defensible",
+   "en": "able to be justified",
+   "ar": "ممكن الدفاع عنه",
+   "ex": "That may be defensible."
+  },
+  {
+   "w": "landlord",
+   "en": "an owner who charges others for access",
+   "ar": "صاحب الملك اللي بيأجّر",
+   "ex": "It starts behaving like a landlord."
+  },
+  {
+   "w": "visibility",
+   "en": "how easily people can find you",
+   "ar": "الظهور والوصول للناس",
+   "ex": "If the tools that measure visibility lose their access."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who sued whom?",
+   "options": [
+    "a) Google sued SerpApi",
+    "b) SerpApi sued Google",
+    "c) A court sued both companies"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens on a desktop search without a Google account?",
+   "options": [
+    "a) Results load more slowly",
+    "b) About thirty results appear, then a sign-in request",
+    "c) No results appear at all"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say the fight is really about?",
+   "options": [
+    "a) The cost of crawling the web",
+    "b) The price of advertising",
+    "c) Who is allowed to answer questions, and on what terms"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.13,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 169.56,
+  "word_count": 460
+ }
+}
