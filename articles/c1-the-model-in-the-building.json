@@ -1,0 +1,2475 @@
+{
+ "id": "c1-the-model-in-the-building",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Model in the Building",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-model-in-the-building.mp3",
+ "duration_s": 168.12,
+ "sentences": [
+  {
+   "text": "The Model in the Building",
+   "s": 0,
+   "e": 1540,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 300
+    },
+    {
+     "w": "Model",
+     "s": 300,
+     "e": 640
+    },
+    {
+     "w": "in",
+     "s": 640,
+     "e": 1040
+    },
+    {
+     "w": "the",
+     "s": 1040,
+     "e": 1180
+    },
+    {
+     "w": "Building",
+     "s": 1180,
+     "e": 1540
+    }
+   ]
+  },
+  {
+   "text": "OpenAI opened a door this week, and then made it very small.",
+   "s": 2900,
+   "e": 6540,
+   "words": [
+    {
+     "w": "OpenAI",
+     "s": 2900,
+     "e": 3220
+    },
+    {
+     "w": "opened",
+     "s": 3220,
+     "e": 3740
+    },
+    {
+     "w": "a",
+     "s": 3740,
+     "e": 3920
+    },
+    {
+     "w": "door",
+     "s": 3920,
+     "e": 4160
+    },
+    {
+     "w": "this",
+     "s": 4160,
+     "e": 4380
+    },
+    {
+     "w": "week,",
+     "s": 4380,
+     "e": 4660
+    },
+    {
+     "w": "and",
+     "s": 4980,
+     "e": 5160
+    },
+    {
+     "w": "then",
+     "s": 5160,
+     "e": 5360
+    },
+    {
+     "w": "made",
+     "s": 5360,
+     "e": 5640
+    },
+    {
+     "w": "it",
+     "s": 5640,
+     "e": 5800
+    },
+    {
+     "w": "very",
+     "s": 5800,
+     "e": 6040
+    },
+    {
+     "w": "small.",
+     "s": 6040,
+     "e": 6540
+    }
+   ]
+  },
+  {
+   "text": "The company announced a program called Voyager.",
+   "s": 7600,
+   "e": 9740,
+   "words": [
+    {
+     "w": "The",
+     "s": 7600,
+     "e": 7760
+    },
+    {
+     "w": "company",
+     "s": 7760,
+     "e": 8000
+    },
+    {
+     "w": "announced",
+     "s": 8000,
+     "e": 8340
+    },
+    {
+     "w": "a",
+     "s": 8340,
+     "e": 8540
+    },
+    {
+     "w": "program",
+     "s": 8540,
+     "e": 8840
+    },
+    {
+     "w": "called",
+     "s": 8840,
+     "e": 9240
+    },
+    {
+     "w": "Voyager.",
+     "s": 9240,
+     "e": 9740
+    }
+   ]
+  },
+  {
+   "text": "It gives a chosen group of companies and researchers access to a new model called GPT-Ada.",
+   "s": 10500,
+   "e": 14880,
+   "words": [
+    {
+     "w": "It",
+     "s": 10500,
+     "e": 10660
+    },
+    {
+     "w": "gives",
+     "s": 10660,
+     "e": 10860
+    },
+    {
+     "w": "a",
+     "s": 10860,
+     "e": 11060
+    },
+    {
+     "w": "chosen",
+     "s": 11060,
+     "e": 11380
+    },
+    {
+     "w": "group",
+     "s": 11380,
+     "e": 11700
+    },
+    {
+     "w": "of",
+     "s": 11700,
+     "e": 11900
+    },
+    {
+     "w": "companies",
+     "s": 11900,
+     "e": 12320
+    },
+    {
+     "w": "and",
+     "s": 12320,
+     "e": 12580
+    },
+    {
+     "w": "researchers",
+     "s": 12580,
+     "e": 13060
+    },
+    {
+     "w": "access",
+     "s": 13060,
+     "e": 13600
+    },
+    {
+     "w": "to",
+     "s": 13600,
+     "e": 13840
+    },
+    {
+     "w": "a",
+     "s": 13840,
+     "e": 13960
+    },
+    {
+     "w": "new",
+     "s": 13960,
+     "e": 14120
+    },
+    {
+     "w": "model",
+     "s": 14120,
+     "e": 14460
+    },
+    {
+     "w": "called",
+     "s": 14460,
+     "e": 14800
+    },
+    {
+     "w": "GPT-Ada.",
+     "s": 14800,
+     "e": 14880
+    }
+   ]
+  },
+  {
+   "text": "Everyone else stays outside.",
+   "s": 16740,
+   "e": 18140,
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 16740,
+     "e": 16980
+    },
+    {
+     "w": "else",
+     "s": 16980,
+     "e": 17260
+    },
+    {
+     "w": "stays",
+     "s": 17260,
+     "e": 17620
+    },
+    {
+     "w": "outside.",
+     "s": 17620,
+     "e": 18140
+    }
+   ]
+  },
+  {
+   "text": "The pattern is worth noticing, because it is spreading.",
+   "s": 19160,
+   "e": 21900,
+   "words": [
+    {
+     "w": "The",
+     "s": 19160,
+     "e": 19460
+    },
+    {
+     "w": "pattern",
+     "s": 19460,
+     "e": 19700
+    },
+    {
+     "w": "is",
+     "s": 19700,
+     "e": 19960
+    },
+    {
+     "w": "worth",
+     "s": 19960,
+     "e": 20200
+    },
+    {
+     "w": "noticing,",
+     "s": 20200,
+     "e": 20820
+    },
+    {
+     "w": "because",
+     "s": 20820,
+     "e": 21220
+    },
+    {
+     "w": "it",
+     "s": 21220,
+     "e": 21460
+    },
+    {
+     "w": "is",
+     "s": 21460,
+     "e": 21580
+    },
+    {
+     "w": "spreading.",
+     "s": 21580,
+     "e": 21900
+    }
+   ]
+  },
+  {
+   "text": "For a decade the direction of travel was the opposite: cheaper models, wider access, more people building.",
+   "s": 22720,
+   "e": 29140,
+   "words": [
+    {
+     "w": "For",
+     "s": 22720,
+     "e": 22900
+    },
+    {
+     "w": "a",
+     "s": 22900,
+     "e": 23020
+    },
+    {
+     "w": "decade",
+     "s": 23020,
+     "e": 23300
+    },
+    {
+     "w": "the",
+     "s": 23460,
+     "e": 23600
+    },
+    {
+     "w": "direction",
+     "s": 23600,
+     "e": 23940
+    },
+    {
+     "w": "of",
+     "s": 23940,
+     "e": 24160
+    },
+    {
+     "w": "travel",
+     "s": 24160,
+     "e": 24420
+    },
+    {
+     "w": "was",
+     "s": 24420,
+     "e": 24740
+    },
+    {
+     "w": "the",
+     "s": 24740,
+     "e": 24900
+    },
+    {
+     "w": "opposite:",
+     "s": 24900,
+     "e": 25340
+    },
+    {
+     "w": "cheaper",
+     "s": 26020,
+     "e": 26180
+    },
+    {
+     "w": "models,",
+     "s": 26180,
+     "e": 26580
+    },
+    {
+     "w": "wider",
+     "s": 27000,
+     "e": 27200
+    },
+    {
+     "w": "access,",
+     "s": 27200,
+     "e": 27760
+    },
+    {
+     "w": "more",
+     "s": 28180,
+     "e": 28380
+    },
+    {
+     "w": "people",
+     "s": 28380,
+     "e": 28700
+    },
+    {
+     "w": "building.",
+     "s": 28700,
+     "e": 29140
+    }
+   ]
+  },
+  {
+   "text": "Now the strongest model may be one you cannot buy at all.",
+   "s": 30000,
+   "e": 33440,
+   "words": [
+    {
+     "w": "Now",
+     "s": 30000,
+     "e": 30380
+    },
+    {
+     "w": "the",
+     "s": 30380,
+     "e": 30580
+    },
+    {
+     "w": "strongest",
+     "s": 30580,
+     "e": 30980
+    },
+    {
+     "w": "model",
+     "s": 30980,
+     "e": 31400
+    },
+    {
+     "w": "may",
+     "s": 31400,
+     "e": 31680
+    },
+    {
+     "w": "be",
+     "s": 31680,
+     "e": 31860
+    },
+    {
+     "w": "one",
+     "s": 31860,
+     "e": 32060
+    },
+    {
+     "w": "you",
+     "s": 32060,
+     "e": 32240
+    },
+    {
+     "w": "cannot",
+     "s": 32240,
+     "e": 32500
+    },
+    {
+     "w": "buy",
+     "s": 32500,
+     "e": 32820
+    },
+    {
+     "w": "at",
+     "s": 32820,
+     "e": 33060
+    },
+    {
+     "w": "all.",
+     "s": 33060,
+     "e": 33440
+    }
+   ]
+  },
+  {
+   "text": "OpenAI says GPT-Ada has already been transformative inside the company.",
+   "s": 34800,
+   "e": 39000,
+   "words": [
+    {
+     "w": "OpenAI",
+     "s": 34800,
+     "e": 34980
+    },
+    {
+     "w": "says",
+     "s": 34980,
+     "e": 35440
+    },
+    {
+     "w": "GPT-Ada",
+     "s": 35440,
+     "e": 35880
+    },
+    {
+     "w": "has",
+     "s": 36320,
+     "e": 36600
+    },
+    {
+     "w": "already",
+     "s": 36600,
+     "e": 36960
+    },
+    {
+     "w": "been",
+     "s": 36960,
+     "e": 37240
+    },
+    {
+     "w": "transformative",
+     "s": 37240,
+     "e": 37820
+    },
+    {
+     "w": "inside",
+     "s": 37820,
+     "e": 38460
+    },
+    {
+     "w": "the",
+     "s": 38460,
+     "e": 38660
+    },
+    {
+     "w": "company.",
+     "s": 38660,
+     "e": 39000
+    }
+   ]
+  },
+  {
+   "text": "Its early results, according to the announcement, touch chip design, robotics, software engineering and animation.",
+   "s": 39880,
+   "e": 46440,
+   "words": [
+    {
+     "w": "Its",
+     "s": 39880,
+     "e": 40060
+    },
+    {
+     "w": "early",
+     "s": 40060,
+     "e": 40360
+    },
+    {
+     "w": "results,",
+     "s": 40360,
+     "e": 40860
+    },
+    {
+     "w": "according",
+     "s": 41020,
+     "e": 41220
+    },
+    {
+     "w": "to",
+     "s": 41220,
+     "e": 41460
+    },
+    {
+     "w": "the",
+     "s": 41460,
+     "e": 41540
+    },
+    {
+     "w": "announcement,",
+     "s": 41540,
+     "e": 41900
+    },
+    {
+     "w": "touch",
+     "s": 42360,
+     "e": 42580
+    },
+    {
+     "w": "chip",
+     "s": 42580,
+     "e": 42920
+    },
+    {
+     "w": "design,",
+     "s": 42920,
+     "e": 43380
+    },
+    {
+     "w": "robotics,",
+     "s": 43720,
+     "e": 44100
+    },
+    {
+     "w": "software",
+     "s": 44680,
+     "e": 44980
+    },
+    {
+     "w": "engineering",
+     "s": 44980,
+     "e": 45400
+    },
+    {
+     "w": "and",
+     "s": 45760,
+     "e": 45920
+    },
+    {
+     "w": "animation.",
+     "s": 45920,
+     "e": 46440
+    }
+   ]
+  },
+  {
+   "text": "Those are the places where a small improvement compounds into a large advantage.",
+   "s": 47780,
+   "e": 51600,
+   "words": [
+    {
+     "w": "Those",
+     "s": 47780,
+     "e": 47960
+    },
+    {
+     "w": "are",
+     "s": 47960,
+     "e": 48080
+    },
+    {
+     "w": "the",
+     "s": 48080,
+     "e": 48160
+    },
+    {
+     "w": "places",
+     "s": 48160,
+     "e": 48360
+    },
+    {
+     "w": "where",
+     "s": 48360,
+     "e": 48660
+    },
+    {
+     "w": "a",
+     "s": 48660,
+     "e": 48820
+    },
+    {
+     "w": "small",
+     "s": 48820,
+     "e": 49120
+    },
+    {
+     "w": "improvement",
+     "s": 49120,
+     "e": 49660
+    },
+    {
+     "w": "compounds",
+     "s": 49660,
+     "e": 50260
+    },
+    {
+     "w": "into",
+     "s": 50260,
+     "e": 50600
+    },
+    {
+     "w": "a",
+     "s": 50600,
+     "e": 50800
+    },
+    {
+     "w": "large",
+     "s": 50800,
+     "e": 51060
+    },
+    {
+     "w": "advantage.",
+     "s": 51060,
+     "e": 51600
+    }
+   ]
+  },
+  {
+   "text": "A company that designs chips faster sells more chips.",
+   "s": 52660,
+   "e": 55700,
+   "words": [
+    {
+     "w": "A",
+     "s": 52660,
+     "e": 52900
+    },
+    {
+     "w": "company",
+     "s": 52900,
+     "e": 53100
+    },
+    {
+     "w": "that",
+     "s": 53100,
+     "e": 53400
+    },
+    {
+     "w": "designs",
+     "s": 53400,
+     "e": 53880
+    },
+    {
+     "w": "chips",
+     "s": 53880,
+     "e": 54180
+    },
+    {
+     "w": "faster",
+     "s": 54180,
+     "e": 54720
+    },
+    {
+     "w": "sells",
+     "s": 54720,
+     "e": 55120
+    },
+    {
+     "w": "more",
+     "s": 55120,
+     "e": 55420
+    },
+    {
+     "w": "chips.",
+     "s": 55420,
+     "e": 55700
+    }
+   ]
+  },
+  {
+   "text": "A company that teaches a robot to handle an unfamiliar object opens a market that was closed.",
+   "s": 56400,
+   "e": 61420,
+   "words": [
+    {
+     "w": "A",
+     "s": 56400,
+     "e": 56880
+    },
+    {
+     "w": "company",
+     "s": 56880,
+     "e": 57040
+    },
+    {
+     "w": "that",
+     "s": 57040,
+     "e": 57340
+    },
+    {
+     "w": "teaches",
+     "s": 57340,
+     "e": 57580
+    },
+    {
+     "w": "a",
+     "s": 57580,
+     "e": 57820
+    },
+    {
+     "w": "robot",
+     "s": 57820,
+     "e": 58140
+    },
+    {
+     "w": "to",
+     "s": 58140,
+     "e": 58360
+    },
+    {
+     "w": "handle",
+     "s": 58360,
+     "e": 58660
+    },
+    {
+     "w": "an",
+     "s": 58660,
+     "e": 58840
+    },
+    {
+     "w": "unfamiliar",
+     "s": 58840,
+     "e": 59340
+    },
+    {
+     "w": "object",
+     "s": 59340,
+     "e": 59880
+    },
+    {
+     "w": "opens",
+     "s": 59880,
+     "e": 60260
+    },
+    {
+     "w": "a",
+     "s": 60260,
+     "e": 60440
+    },
+    {
+     "w": "market",
+     "s": 60440,
+     "e": 60680
+    },
+    {
+     "w": "that",
+     "s": 60680,
+     "e": 60920
+    },
+    {
+     "w": "was",
+     "s": 60920,
+     "e": 61060
+    },
+    {
+     "w": "closed.",
+     "s": 61060,
+     "e": 61420
+    }
+   ]
+  },
+  {
+   "text": "So the buyer of the model is not really buying software.",
+   "s": 62440,
+   "e": 65080,
+   "words": [
+    {
+     "w": "So",
+     "s": 62440,
+     "e": 62640
+    },
+    {
+     "w": "the",
+     "s": 62640,
+     "e": 62740
+    },
+    {
+     "w": "buyer",
+     "s": 62740,
+     "e": 62980
+    },
+    {
+     "w": "of",
+     "s": 62980,
+     "e": 63160
+    },
+    {
+     "w": "the",
+     "s": 63160,
+     "e": 63260
+    },
+    {
+     "w": "model",
+     "s": 63260,
+     "e": 63500
+    },
+    {
+     "w": "is",
+     "s": 63500,
+     "e": 63700
+    },
+    {
+     "w": "not",
+     "s": 63700,
+     "e": 63920
+    },
+    {
+     "w": "really",
+     "s": 63920,
+     "e": 64180
+    },
+    {
+     "w": "buying",
+     "s": 64180,
+     "e": 64520
+    },
+    {
+     "w": "software.",
+     "s": 64520,
+     "e": 65080
+    }
+   ]
+  },
+  {
+   "text": "The buyer is buying a head start.",
+   "s": 65760,
+   "e": 67380,
+   "words": [
+    {
+     "w": "The",
+     "s": 65760,
+     "e": 65940
+    },
+    {
+     "w": "buyer",
+     "s": 65940,
+     "e": 66160
+    },
+    {
+     "w": "is",
+     "s": 66160,
+     "e": 66400
+    },
+    {
+     "w": "buying",
+     "s": 66400,
+     "e": 66700
+    },
+    {
+     "w": "a",
+     "s": 66700,
+     "e": 66920
+    },
+    {
+     "w": "head",
+     "s": 66920,
+     "e": 67100
+    },
+    {
+     "w": "start.",
+     "s": 67100,
+     "e": 67380
+    }
+   ]
+  },
+  {
+   "text": "The second thing to notice is who gets in.",
+   "s": 68600,
+   "e": 70620,
+   "words": [
+    {
+     "w": "The",
+     "s": 68600,
+     "e": 68740
+    },
+    {
+     "w": "second",
+     "s": 68740,
+     "e": 68980
+    },
+    {
+     "w": "thing",
+     "s": 68980,
+     "e": 69200
+    },
+    {
+     "w": "to",
+     "s": 69200,
+     "e": 69340
+    },
+    {
+     "w": "notice",
+     "s": 69340,
+     "e": 69580
+    },
+    {
+     "w": "is",
+     "s": 69580,
+     "e": 69820
+    },
+    {
+     "w": "who",
+     "s": 69820,
+     "e": 70060
+    },
+    {
+     "w": "gets",
+     "s": 70060,
+     "e": 70280
+    },
+    {
+     "w": "in.",
+     "s": 70280,
+     "e": 70620
+    }
+   ]
+  },
+  {
+   "text": "Voyager is not a waitlist.",
+   "s": 71920,
+   "e": 72880,
+   "words": [
+    {
+     "w": "Voyager",
+     "s": 71920,
+     "e": 72060
+    },
+    {
+     "w": "is",
+     "s": 72060,
+     "e": 72420
+    },
+    {
+     "w": "not",
+     "s": 72420,
+     "e": 72660
+    },
+    {
+     "w": "a",
+     "s": 72660,
+     "e": 72800
+    },
+    {
+     "w": "waitlist.",
+     "s": 72800,
+     "e": 72880
+    }
+   ]
+  },
+  {
+   "text": "It is a guest list.",
+   "s": 74080,
+   "e": 75000,
+   "words": [
+    {
+     "w": "It",
+     "s": 74080,
+     "e": 74140
+    },
+    {
+     "w": "is",
+     "s": 74140,
+     "e": 74260
+    },
+    {
+     "w": "a",
+     "s": 74260,
+     "e": 74400
+    },
+    {
+     "w": "guest",
+     "s": 74400,
+     "e": 74640
+    },
+    {
+     "w": "list.",
+     "s": 74640,
+     "e": 75000
+    }
+   ]
+  },
+  {
+   "text": "OpenAI says it will work with partners over time, refine safeguards and study the risks.",
+   "s": 76300,
+   "e": 81280,
+   "words": [
+    {
+     "w": "OpenAI",
+     "s": 76300,
+     "e": 76640
+    },
+    {
+     "w": "says",
+     "s": 76640,
+     "e": 77040
+    },
+    {
+     "w": "it",
+     "s": 77040,
+     "e": 77260
+    },
+    {
+     "w": "will",
+     "s": 77260,
+     "e": 77420
+    },
+    {
+     "w": "work",
+     "s": 77420,
+     "e": 77640
+    },
+    {
+     "w": "with",
+     "s": 77640,
+     "e": 77820
+    },
+    {
+     "w": "partners",
+     "s": 77820,
+     "e": 78160
+    },
+    {
+     "w": "over",
+     "s": 78160,
+     "e": 78440
+    },
+    {
+     "w": "time,",
+     "s": 78440,
+     "e": 78880
+    },
+    {
+     "w": "refine",
+     "s": 79240,
+     "e": 79540
+    },
+    {
+     "w": "safeguards",
+     "s": 79540,
+     "e": 80060
+    },
+    {
+     "w": "and",
+     "s": 80340,
+     "e": 80500
+    },
+    {
+     "w": "study",
+     "s": 80500,
+     "e": 80840
+    },
+    {
+     "w": "the",
+     "s": 80840,
+     "e": 81000
+    },
+    {
+     "w": "risks.",
+     "s": 81000,
+     "e": 81280
+    }
+   ]
+  },
+  {
+   "text": "That is a reasonable thing to say about a powerful tool.",
+   "s": 81280,
+   "e": 85020,
+   "words": [
+    {
+     "w": "That",
+     "s": 81280,
+     "e": 82320
+    },
+    {
+     "w": "is",
+     "s": 82320,
+     "e": 82760
+    },
+    {
+     "w": "a",
+     "s": 82760,
+     "e": 82880
+    },
+    {
+     "w": "reasonable",
+     "s": 82880,
+     "e": 83200
+    },
+    {
+     "w": "thing",
+     "s": 83200,
+     "e": 83480
+    },
+    {
+     "w": "to",
+     "s": 83480,
+     "e": 83680
+    },
+    {
+     "w": "say",
+     "s": 83680,
+     "e": 83940
+    },
+    {
+     "w": "about",
+     "s": 83940,
+     "e": 84180
+    },
+    {
+     "w": "a",
+     "s": 84180,
+     "e": 84340
+    },
+    {
+     "w": "powerful",
+     "s": 84340,
+     "e": 84640
+    },
+    {
+     "w": "tool.",
+     "s": 84640,
+     "e": 85020
+    }
+   ]
+  },
+  {
+   "text": "It is also a reasonable way to decide which competitors learn to use it first.",
+   "s": 86100,
+   "e": 89700,
+   "words": [
+    {
+     "w": "It",
+     "s": 86100,
+     "e": 86120
+    },
+    {
+     "w": "is",
+     "s": 86120,
+     "e": 86220
+    },
+    {
+     "w": "also",
+     "s": 86220,
+     "e": 86480
+    },
+    {
+     "w": "a",
+     "s": 86480,
+     "e": 86640
+    },
+    {
+     "w": "reasonable",
+     "s": 86640,
+     "e": 86900
+    },
+    {
+     "w": "way",
+     "s": 86900,
+     "e": 87220
+    },
+    {
+     "w": "to",
+     "s": 87220,
+     "e": 87400
+    },
+    {
+     "w": "decide",
+     "s": 87400,
+     "e": 87740
+    },
+    {
+     "w": "which",
+     "s": 87740,
+     "e": 88000
+    },
+    {
+     "w": "competitors",
+     "s": 88000,
+     "e": 88500
+    },
+    {
+     "w": "learn",
+     "s": 88500,
+     "e": 88860
+    },
+    {
+     "w": "to",
+     "s": 88860,
+     "e": 89080
+    },
+    {
+     "w": "use",
+     "s": 89080,
+     "e": 89260
+    },
+    {
+     "w": "it",
+     "s": 89260,
+     "e": 89420
+    },
+    {
+     "w": "first.",
+     "s": 89420,
+     "e": 89700
+    }
+   ]
+  },
+  {
+   "text": "Then there is the timing.",
+   "s": 91120,
+   "e": 91960,
+   "words": [
+    {
+     "w": "Then",
+     "s": 91120,
+     "e": 91180
+    },
+    {
+     "w": "there",
+     "s": 91180,
+     "e": 91320
+    },
+    {
+     "w": "is",
+     "s": 91320,
+     "e": 91440
+    },
+    {
+     "w": "the",
+     "s": 91440,
+     "e": 91600
+    },
+    {
+     "w": "timing.",
+     "s": 91600,
+     "e": 91960
+    }
+   ]
+  },
+  {
+   "text": "OpenAI is racing Anthropic for business customers, and an initial public offering is widely expected next year.",
+   "s": 93300,
+   "e": 99560,
+   "words": [
+    {
+     "w": "OpenAI",
+     "s": 93300,
+     "e": 93500
+    },
+    {
+     "w": "is",
+     "s": 93500,
+     "e": 93820
+    },
+    {
+     "w": "racing",
+     "s": 93820,
+     "e": 94280
+    },
+    {
+     "w": "Anthropic",
+     "s": 94280,
+     "e": 94920
+    },
+    {
+     "w": "for",
+     "s": 94920,
+     "e": 95100
+    },
+    {
+     "w": "business",
+     "s": 95100,
+     "e": 95440
+    },
+    {
+     "w": "customers,",
+     "s": 95440,
+     "e": 95900
+    },
+    {
+     "w": "and",
+     "s": 96560,
+     "e": 96620
+    },
+    {
+     "w": "an",
+     "s": 96620,
+     "e": 96780
+    },
+    {
+     "w": "initial",
+     "s": 96780,
+     "e": 97100
+    },
+    {
+     "w": "public",
+     "s": 97100,
+     "e": 97420
+    },
+    {
+     "w": "offering",
+     "s": 97420,
+     "e": 97880
+    },
+    {
+     "w": "is",
+     "s": 97880,
+     "e": 98100
+    },
+    {
+     "w": "widely",
+     "s": 98100,
+     "e": 98460
+    },
+    {
+     "w": "expected",
+     "s": 98460,
+     "e": 98940
+    },
+    {
+     "w": "next",
+     "s": 98940,
+     "e": 99240
+    },
+    {
+     "w": "year.",
+     "s": 99240,
+     "e": 99560
+    }
+   ]
+  },
+  {
+   "text": "A scarce product with a famous name is a good story for investors.",
+   "s": 100760,
+   "e": 104240,
+   "words": [
+    {
+     "w": "A",
+     "s": 100760,
+     "e": 100880
+    },
+    {
+     "w": "scarce",
+     "s": 100880,
+     "e": 101140
+    },
+    {
+     "w": "product",
+     "s": 101140,
+     "e": 101580
+    },
+    {
+     "w": "with",
+     "s": 101580,
+     "e": 101820
+    },
+    {
+     "w": "a",
+     "s": 101820,
+     "e": 101960
+    },
+    {
+     "w": "famous",
+     "s": 101960,
+     "e": 102220
+    },
+    {
+     "w": "name",
+     "s": 102220,
+     "e": 102580
+    },
+    {
+     "w": "is",
+     "s": 102580,
+     "e": 102840
+    },
+    {
+     "w": "a",
+     "s": 102840,
+     "e": 103020
+    },
+    {
+     "w": "good",
+     "s": 103020,
+     "e": 103180
+    },
+    {
+     "w": "story",
+     "s": 103180,
+     "e": 103560
+    },
+    {
+     "w": "for",
+     "s": 103560,
+     "e": 103800
+    },
+    {
+     "w": "investors.",
+     "s": 103800,
+     "e": 104240
+    }
+   ]
+  },
+  {
+   "text": "Anthropic, meanwhile, spent the same week explaining what it will not do.",
+   "s": 105500,
+   "e": 108860,
+   "words": [
+    {
+     "w": "Anthropic,",
+     "s": 105500,
+     "e": 105960
+    },
+    {
+     "w": "meanwhile,",
+     "s": 106040,
+     "e": 106180
+    },
+    {
+     "w": "spent",
+     "s": 106480,
+     "e": 106680
+    },
+    {
+     "w": "the",
+     "s": 106680,
+     "e": 106860
+    },
+    {
+     "w": "same",
+     "s": 106860,
+     "e": 107080
+    },
+    {
+     "w": "week",
+     "s": 107080,
+     "e": 107340
+    },
+    {
+     "w": "explaining",
+     "s": 107340,
+     "e": 107780
+    },
+    {
+     "w": "what",
+     "s": 107780,
+     "e": 108040
+    },
+    {
+     "w": "it",
+     "s": 108040,
+     "e": 108160
+    },
+    {
+     "w": "will",
+     "s": 108160,
+     "e": 108320
+    },
+    {
+     "w": "not",
+     "s": 108320,
+     "e": 108580
+    },
+    {
+     "w": "do.",
+     "s": 108580,
+     "e": 108860
+    }
+   ]
+  },
+  {
+   "text": "Its co-founder said the next Opus model will be blocked from research on pretraining.",
+   "s": 108860,
+   "e": 113420,
+   "words": [
+    {
+     "w": "Its",
+     "s": 108860,
+     "e": 109880
+    },
+    {
+     "w": "co-founder",
+     "s": 109880,
+     "e": 110110
+    },
+    {
+     "w": "said",
+     "s": 110340,
+     "e": 110660
+    },
+    {
+     "w": "the",
+     "s": 110660,
+     "e": 110840
+    },
+    {
+     "w": "next",
+     "s": 110840,
+     "e": 111120
+    },
+    {
+     "w": "Opus",
+     "s": 111120,
+     "e": 111460
+    },
+    {
+     "w": "model",
+     "s": 111460,
+     "e": 111780
+    },
+    {
+     "w": "will",
+     "s": 111780,
+     "e": 112040
+    },
+    {
+     "w": "be",
+     "s": 112040,
+     "e": 112200
+    },
+    {
+     "w": "blocked",
+     "s": 112200,
+     "e": 112480
+    },
+    {
+     "w": "from",
+     "s": 112480,
+     "e": 112760
+    },
+    {
+     "w": "research",
+     "s": 112760,
+     "e": 113100
+    },
+    {
+     "w": "on",
+     "s": 113100,
+     "e": 113340
+    },
+    {
+     "w": "pretraining.",
+     "s": 113340,
+     "e": 113420
+    }
+   ]
+  },
+  {
+   "text": "Critics, including people who run competing labs, called the restriction a mistake that concentrates power in fewer hands.",
+   "s": 115260,
+   "e": 121400,
+   "words": [
+    {
+     "w": "Critics,",
+     "s": 115260,
+     "e": 115340
+    },
+    {
+     "w": "including",
+     "s": 115540,
+     "e": 115800
+    },
+    {
+     "w": "people",
+     "s": 115800,
+     "e": 116160
+    },
+    {
+     "w": "who",
+     "s": 116160,
+     "e": 116360
+    },
+    {
+     "w": "run",
+     "s": 116360,
+     "e": 116520
+    },
+    {
+     "w": "competing",
+     "s": 116520,
+     "e": 116980
+    },
+    {
+     "w": "labs,",
+     "s": 116980,
+     "e": 117420
+    },
+    {
+     "w": "called",
+     "s": 117600,
+     "e": 117920
+    },
+    {
+     "w": "the",
+     "s": 117920,
+     "e": 118060
+    },
+    {
+     "w": "restriction",
+     "s": 118060,
+     "e": 118440
+    },
+    {
+     "w": "a",
+     "s": 118440,
+     "e": 118680
+    },
+    {
+     "w": "mistake",
+     "s": 118680,
+     "e": 119040
+    },
+    {
+     "w": "that",
+     "s": 119040,
+     "e": 119520
+    },
+    {
+     "w": "concentrates",
+     "s": 119520,
+     "e": 120180
+    },
+    {
+     "w": "power",
+     "s": 120180,
+     "e": 120460
+    },
+    {
+     "w": "in",
+     "s": 120460,
+     "e": 120720
+    },
+    {
+     "w": "fewer",
+     "s": 120720,
+     "e": 120980
+    },
+    {
+     "w": "hands.",
+     "s": 120980,
+     "e": 121400
+    }
+   ]
+  },
+  {
+   "text": "Both companies are making the same bet in different language: capability is now something you ration.",
+   "s": 122660,
+   "e": 128280,
+   "words": [
+    {
+     "w": "Both",
+     "s": 122660,
+     "e": 122800
+    },
+    {
+     "w": "companies",
+     "s": 122800,
+     "e": 123140
+    },
+    {
+     "w": "are",
+     "s": 123140,
+     "e": 123420
+    },
+    {
+     "w": "making",
+     "s": 123420,
+     "e": 123660
+    },
+    {
+     "w": "the",
+     "s": 123660,
+     "e": 123920
+    },
+    {
+     "w": "same",
+     "s": 123920,
+     "e": 124180
+    },
+    {
+     "w": "bet",
+     "s": 124180,
+     "e": 124420
+    },
+    {
+     "w": "in",
+     "s": 124420,
+     "e": 124660
+    },
+    {
+     "w": "different",
+     "s": 124660,
+     "e": 124960
+    },
+    {
+     "w": "language:",
+     "s": 124960,
+     "e": 125460
+    },
+    {
+     "w": "capability",
+     "s": 126420,
+     "e": 126880
+    },
+    {
+     "w": "is",
+     "s": 126880,
+     "e": 127160
+    },
+    {
+     "w": "now",
+     "s": 127160,
+     "e": 127380
+    },
+    {
+     "w": "something",
+     "s": 127380,
+     "e": 127760
+    },
+    {
+     "w": "you",
+     "s": 127760,
+     "e": 127960
+    },
+    {
+     "w": "ration.",
+     "s": 127960,
+     "e": 128280
+    }
+   ]
+  },
+  {
+   "text": "For everyone outside the guest list, the lesson is practical.",
+   "s": 129580,
+   "e": 132740,
+   "words": [
+    {
+     "w": "For",
+     "s": 129580,
+     "e": 129780
+    },
+    {
+     "w": "everyone",
+     "s": 129780,
+     "e": 130140
+    },
+    {
+     "w": "outside",
+     "s": 130140,
+     "e": 130660
+    },
+    {
+     "w": "the",
+     "s": 130660,
+     "e": 130940
+    },
+    {
+     "w": "guest",
+     "s": 130940,
+     "e": 131100
+    },
+    {
+     "w": "list,",
+     "s": 131100,
+     "e": 131400
+    },
+    {
+     "w": "the",
+     "s": 131660,
+     "e": 131840
+    },
+    {
+     "w": "lesson",
+     "s": 131840,
+     "e": 132080
+    },
+    {
+     "w": "is",
+     "s": 132080,
+     "e": 132340
+    },
+    {
+     "w": "practical.",
+     "s": 132340,
+     "e": 132740
+    }
+   ]
+  },
+  {
+   "text": "When the strongest model is held back, the market splits into two speeds.",
+   "s": 133480,
+   "e": 138380,
+   "words": [
+    {
+     "w": "When",
+     "s": 133480,
+     "e": 133620
+    },
+    {
+     "w": "the",
+     "s": 133900,
+     "e": 134260
+    },
+    {
+     "w": "strongest",
+     "s": 134260,
+     "e": 134340
+    },
+    {
+     "w": "model",
+     "s": 134340,
+     "e": 134740
+    },
+    {
+     "w": "is",
+     "s": 134740,
+     "e": 135000
+    },
+    {
+     "w": "held",
+     "s": 135000,
+     "e": 135280
+    },
+    {
+     "w": "back,",
+     "s": 135280,
+     "e": 135680
+    },
+    {
+     "w": "the",
+     "s": 136220,
+     "e": 136320
+    },
+    {
+     "w": "market",
+     "s": 136320,
+     "e": 136640
+    },
+    {
+     "w": "splits",
+     "s": 136640,
+     "e": 137160
+    },
+    {
+     "w": "into",
+     "s": 137160,
+     "e": 137600
+    },
+    {
+     "w": "two",
+     "s": 137600,
+     "e": 137900
+    },
+    {
+     "w": "speeds.",
+     "s": 137900,
+     "e": 138380
+    }
+   ]
+  },
+  {
+   "text": "The insiders get better tools and better results.",
+   "s": 139180,
+   "e": 141940,
+   "words": [
+    {
+     "w": "The",
+     "s": 139180,
+     "e": 139340
+    },
+    {
+     "w": "insiders",
+     "s": 139340,
+     "e": 139740
+    },
+    {
+     "w": "get",
+     "s": 139740,
+     "e": 140180
+    },
+    {
+     "w": "better",
+     "s": 140180,
+     "e": 140480
+    },
+    {
+     "w": "tools",
+     "s": 140480,
+     "e": 140900
+    },
+    {
+     "w": "and",
+     "s": 140900,
+     "e": 141220
+    },
+    {
+     "w": "better",
+     "s": 141220,
+     "e": 141500
+    },
+    {
+     "w": "results.",
+     "s": 141500,
+     "e": 141940
+    }
+   ]
+  },
+  {
+   "text": "Everyone else gets a good tool with a ceiling.",
+   "s": 142780,
+   "e": 145360,
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 142780,
+     "e": 143080
+    },
+    {
+     "w": "else",
+     "s": 143080,
+     "e": 143360
+    },
+    {
+     "w": "gets",
+     "s": 143360,
+     "e": 143680
+    },
+    {
+     "w": "a",
+     "s": 143680,
+     "e": 143880
+    },
+    {
+     "w": "good",
+     "s": 143880,
+     "e": 144100
+    },
+    {
+     "w": "tool",
+     "s": 144100,
+     "e": 144480
+    },
+    {
+     "w": "with",
+     "s": 144480,
+     "e": 144900
+    },
+    {
+     "w": "a",
+     "s": 144900,
+     "e": 145060
+    },
+    {
+     "w": "ceiling.",
+     "s": 145060,
+     "e": 145360
+    }
+   ]
+  },
+  {
+   "text": "Marketing teams will feel this before anyone else, because their work depends on the quality of a draft, an image and an analysis, and a small gap in quality becomes a large gap in output.",
+   "s": 146880,
+   "e": 159060,
+   "words": [
+    {
+     "w": "Marketing",
+     "s": 146880,
+     "e": 146960
+    },
+    {
+     "w": "teams",
+     "s": 146960,
+     "e": 147320
+    },
+    {
+     "w": "will",
+     "s": 147320,
+     "e": 147560
+    },
+    {
+     "w": "feel",
+     "s": 147560,
+     "e": 147820
+    },
+    {
+     "w": "this",
+     "s": 147820,
+     "e": 148120
+    },
+    {
+     "w": "before",
+     "s": 148120,
+     "e": 148540
+    },
+    {
+     "w": "anyone",
+     "s": 148540,
+     "e": 148980
+    },
+    {
+     "w": "else,",
+     "s": 148980,
+     "e": 149360
+    },
+    {
+     "w": "because",
+     "s": 149480,
+     "e": 150020
+    },
+    {
+     "w": "their",
+     "s": 150020,
+     "e": 150240
+    },
+    {
+     "w": "work",
+     "s": 150240,
+     "e": 150500
+    },
+    {
+     "w": "depends",
+     "s": 150500,
+     "e": 150880
+    },
+    {
+     "w": "on",
+     "s": 150880,
+     "e": 151240
+    },
+    {
+     "w": "the",
+     "s": 151240,
+     "e": 151380
+    },
+    {
+     "w": "quality",
+     "s": 151380,
+     "e": 151680
+    },
+    {
+     "w": "of",
+     "s": 151680,
+     "e": 151900
+    },
+    {
+     "w": "a",
+     "s": 151900,
+     "e": 152000
+    },
+    {
+     "w": "draft,",
+     "s": 152000,
+     "e": 152380
+    },
+    {
+     "w": "an",
+     "s": 152880,
+     "e": 153000
+    },
+    {
+     "w": "image",
+     "s": 153000,
+     "e": 153360
+    },
+    {
+     "w": "and",
+     "s": 153640,
+     "e": 153800
+    },
+    {
+     "w": "an",
+     "s": 153800,
+     "e": 153920
+    },
+    {
+     "w": "analysis,",
+     "s": 153920,
+     "e": 154360
+    },
+    {
+     "w": "and",
+     "s": 155140,
+     "e": 155300
+    },
+    {
+     "w": "a",
+     "s": 155300,
+     "e": 155440
+    },
+    {
+     "w": "small",
+     "s": 155440,
+     "e": 155760
+    },
+    {
+     "w": "gap",
+     "s": 155760,
+     "e": 155980
+    },
+    {
+     "w": "in",
+     "s": 155980,
+     "e": 156200
+    },
+    {
+     "w": "quality",
+     "s": 156200,
+     "e": 156660
+    },
+    {
+     "w": "becomes",
+     "s": 156660,
+     "e": 157340
+    },
+    {
+     "w": "a",
+     "s": 157340,
+     "e": 157720
+    },
+    {
+     "w": "large",
+     "s": 157720,
+     "e": 158100
+    },
+    {
+     "w": "gap",
+     "s": 158100,
+     "e": 158380
+    },
+    {
+     "w": "in",
+     "s": 158380,
+     "e": 158700
+    },
+    {
+     "w": "output.",
+     "s": 158700,
+     "e": 159060
+    }
+   ]
+  },
+  {
+   "text": "The question for next year is not which model is best.",
+   "s": 159700,
+   "e": 163200,
+   "words": [
+    {
+     "w": "The",
+     "s": 159700,
+     "e": 160220
+    },
+    {
+     "w": "question",
+     "s": 160220,
+     "e": 160520
+    },
+    {
+     "w": "for",
+     "s": 160520,
+     "e": 160780
+    },
+    {
+     "w": "next",
+     "s": 160780,
+     "e": 161040
+    },
+    {
+     "w": "year",
+     "s": 161040,
+     "e": 161320
+    },
+    {
+     "w": "is",
+     "s": 161320,
+     "e": 161780
+    },
+    {
+     "w": "not",
+     "s": 161780,
+     "e": 162040
+    },
+    {
+     "w": "which",
+     "s": 162040,
+     "e": 162320
+    },
+    {
+     "w": "model",
+     "s": 162320,
+     "e": 162660
+    },
+    {
+     "w": "is",
+     "s": 162660,
+     "e": 162940
+    },
+    {
+     "w": "best.",
+     "s": 162940,
+     "e": 163200
+    }
+   ]
+  },
+  {
+   "text": "It is who is allowed to use it, and what they are willing to pay for the difference.",
+   "s": 163960,
+   "e": 167860,
+   "words": [
+    {
+     "w": "It",
+     "s": 163960,
+     "e": 164080
+    },
+    {
+     "w": "is",
+     "s": 164080,
+     "e": 164220
+    },
+    {
+     "w": "who",
+     "s": 164220,
+     "e": 164580
+    },
+    {
+     "w": "is",
+     "s": 164580,
+     "e": 164700
+    },
+    {
+     "w": "allowed",
+     "s": 164700,
+     "e": 164920
+    },
+    {
+     "w": "to",
+     "s": 164920,
+     "e": 165140
+    },
+    {
+     "w": "use",
+     "s": 165140,
+     "e": 165360
+    },
+    {
+     "w": "it,",
+     "s": 165360,
+     "e": 165560
+    },
+    {
+     "w": "and",
+     "s": 165560,
+     "e": 166120
+    },
+    {
+     "w": "what",
+     "s": 166120,
+     "e": 166300
+    },
+    {
+     "w": "they",
+     "s": 166300,
+     "e": 166520
+    },
+    {
+     "w": "are",
+     "s": 166520,
+     "e": 166600
+    },
+    {
+     "w": "willing",
+     "s": 166600,
+     "e": 166760
+    },
+    {
+     "w": "to",
+     "s": 166760,
+     "e": 166980
+    },
+    {
+     "w": "pay",
+     "s": 166980,
+     "e": 167220
+    },
+    {
+     "w": "for",
+     "s": 167220,
+     "e": 167480
+    },
+    {
+     "w": "the",
+     "s": 167480,
+     "e": 167580
+    },
+    {
+     "w": "difference.",
+     "s": 167580,
+     "e": 167860
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "compounds",
+   "en": "grows by adding to itself",
+   "ar": "بيتراكم ويكبر",
+   "ex": "A small improvement compounds into a large advantage."
+  },
+  {
+   "w": "head start",
+   "en": "an advantage gained by beginning earlier",
+   "ar": "سبق وبداية أسرع",
+   "ex": "The buyer is buying a head start."
+  },
+  {
+   "w": "waitlist",
+   "en": "a queue of people waiting to be let in",
+   "ar": "قائمة انتظار",
+   "ex": "Voyager is not a waitlist."
+  },
+  {
+   "w": "guest list",
+   "en": "the names of people allowed in",
+   "ar": "قائمة المعزومين",
+   "ex": "It is a guest list."
+  },
+  {
+   "w": "safeguards",
+   "en": "protections against harm",
+   "ar": "ضمانات حماية",
+   "ex": "OpenAI says it will refine safeguards."
+  },
+  {
+   "w": "scarce",
+   "en": "hard to get, in short supply",
+   "ar": "قليل ونادر",
+   "ex": "A scarce product with a famous name is a good story."
+  },
+  {
+   "w": "restriction",
+   "en": "a rule that limits what may be done",
+   "ar": "قيد أو تقييد",
+   "ex": "Critics called the restriction a mistake."
+  },
+  {
+   "w": "ration",
+   "en": "to limit how much each person gets",
+   "ar": "بيوزّع بالحصص",
+   "ex": "Capability is now something you ration."
+  },
+  {
+   "w": "insiders",
+   "en": "people with special access",
+   "ar": "الناس اللي جوه الدايرة",
+   "ex": "The insiders get better tools."
+  },
+  {
+   "w": "ceiling",
+   "en": "an upper limit",
+   "ar": "سقف وحد أقصى",
+   "ex": "Everyone else gets a good tool with a ceiling."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the Voyager program give a chosen group?",
+   "options": [
+    "a) Access to a new model called GPT-Ada",
+    "b) A discount on older models",
+    "c) A public interface open to anyone"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "According to the piece, what is the buyer really buying?",
+   "options": [
+    "a) A cheaper contract",
+    "b) A head start",
+    "c) A guarantee that the tool is safe"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say the real question is for next year?",
+   "options": [
+    "a) Which model scores highest on tests",
+    "b) Whether the public offering will happen",
+    "c) Who is allowed to use the strongest model, and what they pay"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.77,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 960,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 168.12,
+  "word_count": 423
+ }
+}
