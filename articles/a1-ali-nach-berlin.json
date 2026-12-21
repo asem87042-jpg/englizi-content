@@ -1,0 +1,520 @@
+{
+ "id": "a1-ali-nach-berlin",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Ali fährt nach Berlin",
+ "voice": "male (DE)",
+ "audio": "audio/a1-ali-nach-berlin.mp3",
+ "duration_s": 39.4,
+ "sentences": [
+  {
+   "text": "Ali fährt nach Berlin",
+   "s": 0,
+   "e": 2380,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 0,
+     "e": 700
+    },
+    {
+     "w": "fährt",
+     "s": 700,
+     "e": 1380
+    },
+    {
+     "w": "nach",
+     "s": 1380,
+     "e": 1820
+    },
+    {
+     "w": "Berlin",
+     "s": 1820,
+     "e": 2380
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag fährt Ali nach Berlin.",
+   "s": 3060,
+   "e": 6880,
+   "words": [
+    {
+     "w": "Am",
+     "s": 3060,
+     "e": 3940
+    },
+    {
+     "w": "Samstag",
+     "s": 3940,
+     "e": 4600
+    },
+    {
+     "w": "fährt",
+     "s": 4600,
+     "e": 5420
+    },
+    {
+     "w": "Ali",
+     "s": 5420,
+     "e": 5980
+    },
+    {
+     "w": "nach",
+     "s": 5980,
+     "e": 6480
+    },
+    {
+     "w": "Berlin.",
+     "s": 6480,
+     "e": 6880
+    }
+   ]
+  },
+  {
+   "text": "Der Zug fährt um neun Uhr von Gleis fünf.",
+   "s": 8180,
+   "e": 11420,
+   "words": [
+    {
+     "w": "Der",
+     "s": 8180,
+     "e": 8320
+    },
+    {
+     "w": "Zug",
+     "s": 8320,
+     "e": 8680
+    },
+    {
+     "w": "fährt",
+     "s": 8680,
+     "e": 9340
+    },
+    {
+     "w": "um",
+     "s": 9340,
+     "e": 9580
+    },
+    {
+     "w": "neun",
+     "s": 9580,
+     "e": 10000
+    },
+    {
+     "w": "Uhr",
+     "s": 10000,
+     "e": 10380
+    },
+    {
+     "w": "von",
+     "s": 10380,
+     "e": 10960
+    },
+    {
+     "w": "Gleis",
+     "s": 10960,
+     "e": 11340
+    },
+    {
+     "w": "fünf.",
+     "s": 11340,
+     "e": 11420
+    }
+   ]
+  },
+  {
+   "text": "Ali kauft eine Fahrkarte und ein Brot.",
+   "s": 12780,
+   "e": 16460,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 12780,
+     "e": 13340
+    },
+    {
+     "w": "kauft",
+     "s": 13340,
+     "e": 13880
+    },
+    {
+     "w": "eine",
+     "s": 13880,
+     "e": 14240
+    },
+    {
+     "w": "Fahrkarte",
+     "s": 14240,
+     "e": 15020
+    },
+    {
+     "w": "und",
+     "s": 15020,
+     "e": 15680
+    },
+    {
+     "w": "ein",
+     "s": 15680,
+     "e": 16020
+    },
+    {
+     "w": "Brot.",
+     "s": 16020,
+     "e": 16460
+    }
+   ]
+  },
+  {
+   "text": "Im Zug isst er das Brot.",
+   "s": 17460,
+   "e": 19500,
+   "words": [
+    {
+     "w": "Im",
+     "s": 17460,
+     "e": 17640
+    },
+    {
+     "w": "Zug",
+     "s": 17640,
+     "e": 18080
+    },
+    {
+     "w": "isst",
+     "s": 18080,
+     "e": 18320
+    },
+    {
+     "w": "er",
+     "s": 18560,
+     "e": 18840
+    },
+    {
+     "w": "das",
+     "s": 18840,
+     "e": 19080
+    },
+    {
+     "w": "Brot.",
+     "s": 19080,
+     "e": 19500
+    }
+   ]
+  },
+  {
+   "text": "Um zwölf Uhr ist er in Berlin.",
+   "s": 20600,
+   "e": 23320,
+   "words": [
+    {
+     "w": "Um",
+     "s": 20600,
+     "e": 20820
+    },
+    {
+     "w": "zwölf",
+     "s": 20820,
+     "e": 21460
+    },
+    {
+     "w": "Uhr",
+     "s": 21460,
+     "e": 21800
+    },
+    {
+     "w": "ist",
+     "s": 21800,
+     "e": 22500
+    },
+    {
+     "w": "er",
+     "s": 22500,
+     "e": 22800
+    },
+    {
+     "w": "in",
+     "s": 22800,
+     "e": 23040
+    },
+    {
+     "w": "Berlin.",
+     "s": 23040,
+     "e": 23320
+    }
+   ]
+  },
+  {
+   "text": "Seine Schwester ist am Bahnhof.",
+   "s": 24620,
+   "e": 26800,
+   "words": [
+    {
+     "w": "Seine",
+     "s": 24620,
+     "e": 25000
+    },
+    {
+     "w": "Schwester",
+     "s": 25000,
+     "e": 25460
+    },
+    {
+     "w": "ist",
+     "s": 25460,
+     "e": 26000
+    },
+    {
+     "w": "am",
+     "s": 26000,
+     "e": 26280
+    },
+    {
+     "w": "Bahnhof.",
+     "s": 26280,
+     "e": 26800
+    }
+   ]
+  },
+  {
+   "text": "Sie gehen zusammen in ein Restaurant und essen Suppe.",
+   "s": 26800,
+   "e": 31720,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 26800,
+     "e": 28200
+    },
+    {
+     "w": "gehen",
+     "s": 28200,
+     "e": 28500
+    },
+    {
+     "w": "zusammen",
+     "s": 28500,
+     "e": 28980
+    },
+    {
+     "w": "in",
+     "s": 28980,
+     "e": 29460
+    },
+    {
+     "w": "ein",
+     "s": 29460,
+     "e": 29620
+    },
+    {
+     "w": "Restaurant",
+     "s": 29620,
+     "e": 30080
+    },
+    {
+     "w": "und",
+     "s": 30080,
+     "e": 30820
+    },
+    {
+     "w": "essen",
+     "s": 30820,
+     "e": 31240
+    },
+    {
+     "w": "Suppe.",
+     "s": 31240,
+     "e": 31720
+    }
+   ]
+  },
+  {
+   "text": "Am Abend fährt Ali mit dem Zug zurück.",
+   "s": 32740,
+   "e": 35740,
+   "words": [
+    {
+     "w": "Am",
+     "s": 32740,
+     "e": 33020
+    },
+    {
+     "w": "Abend",
+     "s": 33020,
+     "e": 33540
+    },
+    {
+     "w": "fährt",
+     "s": 33540,
+     "e": 34040
+    },
+    {
+     "w": "Ali",
+     "s": 34040,
+     "e": 34460
+    },
+    {
+     "w": "mit",
+     "s": 34460,
+     "e": 34740
+    },
+    {
+     "w": "dem",
+     "s": 34740,
+     "e": 34900
+    },
+    {
+     "w": "Zug",
+     "s": 34900,
+     "e": 35220
+    },
+    {
+     "w": "zurück.",
+     "s": 35220,
+     "e": 35740
+    }
+   ]
+  },
+  {
+   "text": "Er ist müde, aber sehr glücklich.",
+   "s": 36740,
+   "e": 38960,
+   "words": [
+    {
+     "w": "Er",
+     "s": 36740,
+     "e": 36900
+    },
+    {
+     "w": "ist",
+     "s": 36900,
+     "e": 37120
+    },
+    {
+     "w": "müde,",
+     "s": 37120,
+     "e": 37580
+    },
+    {
+     "w": "aber",
+     "s": 37880,
+     "e": 38100
+    },
+    {
+     "w": "sehr",
+     "s": 38100,
+     "e": 38420
+    },
+    {
+     "w": "glücklich.",
+     "s": 38420,
+     "e": 38960
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Samstag",
+   "en": "Saturday",
+   "ar": "السبت",
+   "ex": "Am Samstag fährt Ali nach Berlin."
+  },
+  {
+   "w": "Zug",
+   "en": "train",
+   "ar": "القطر",
+   "ex": "Der Zug fährt um neun Uhr."
+  },
+  {
+   "w": "Gleis",
+   "en": "platform, track",
+   "ar": "رصيف القطر",
+   "ex": "Der Zug fährt von Gleis fünf."
+  },
+  {
+   "w": "Fahrkarte",
+   "en": "ticket",
+   "ar": "تذكرة",
+   "ex": "Ali kauft eine Fahrkarte."
+  },
+  {
+   "w": "Brot",
+   "en": "bread",
+   "ar": "عيش، خبز",
+   "ex": "Im Zug isst er das Brot."
+  },
+  {
+   "w": "Bahnhof",
+   "en": "train station",
+   "ar": "محطة القطر",
+   "ex": "Seine Schwester ist am Bahnhof."
+  },
+  {
+   "w": "zusammen",
+   "en": "together",
+   "ar": "مع بعض",
+   "ex": "Sie gehen zusammen in ein Restaurant."
+  },
+  {
+   "w": "Suppe",
+   "en": "soup",
+   "ar": "شوربة",
+   "ex": "Sie essen Suppe."
+  },
+  {
+   "w": "müde",
+   "en": "tired",
+   "ar": "تعبان",
+   "ex": "Er ist müde."
+  },
+  {
+   "w": "glücklich",
+   "en": "happy",
+   "ar": "مبسوط",
+   "ex": "Er ist sehr glücklich."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wann fährt der Zug?",
+   "options": [
+    "a) Um zwölf Uhr",
+    "b) Um neun Uhr",
+    "c) Am Abend"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wer ist am Bahnhof?",
+   "options": [
+    "a) Seine Schwester",
+    "b) Sein Bruder",
+    "c) Seine Mutter"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was essen Ali und seine Schwester?",
+   "options": [
+    "a) Brot",
+    "b) Fisch",
+    "c) Suppe"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.51,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 300,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 39.4,
+  "word_count": 67
+ }
+}
