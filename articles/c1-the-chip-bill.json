@@ -1,0 +1,1953 @@
+{
+ "id": "c1-the-chip-bill",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Chip Bill",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-chip-bill.mp3",
+ "duration_s": 117.72,
+ "sentences": [
+  {
+   "text": "The Chip Bill",
+   "s": 0,
+   "e": 860,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Chip",
+     "s": 400,
+     "e": 620
+    },
+    {
+     "w": "Bill",
+     "s": 620,
+     "e": 860
+    }
+   ]
+  },
+  {
+   "text": "On Sunday the United States Senate passed legislation that would tighten controls on exports of advanced artificial intelligence chips to China.",
+   "s": 1720,
+   "e": 10300,
+   "words": [
+    {
+     "w": "On",
+     "s": 1720,
+     "e": 2040
+    },
+    {
+     "w": "Sunday",
+     "s": 2040,
+     "e": 2400
+    },
+    {
+     "w": "the",
+     "s": 2940,
+     "e": 2960
+    },
+    {
+     "w": "United",
+     "s": 2960,
+     "e": 3180
+    },
+    {
+     "w": "States",
+     "s": 3180,
+     "e": 3600
+    },
+    {
+     "w": "Senate",
+     "s": 3600,
+     "e": 3880
+    },
+    {
+     "w": "passed",
+     "s": 3880,
+     "e": 4380
+    },
+    {
+     "w": "legislation",
+     "s": 4380,
+     "e": 5020
+    },
+    {
+     "w": "that",
+     "s": 5020,
+     "e": 5440
+    },
+    {
+     "w": "would",
+     "s": 5440,
+     "e": 5640
+    },
+    {
+     "w": "tighten",
+     "s": 5640,
+     "e": 5960
+    },
+    {
+     "w": "controls",
+     "s": 5960,
+     "e": 6580
+    },
+    {
+     "w": "on",
+     "s": 6580,
+     "e": 6920
+    },
+    {
+     "w": "exports",
+     "s": 6920,
+     "e": 7400
+    },
+    {
+     "w": "of",
+     "s": 7400,
+     "e": 7720
+    },
+    {
+     "w": "advanced",
+     "s": 7720,
+     "e": 8140
+    },
+    {
+     "w": "artificial",
+     "s": 8140,
+     "e": 8740
+    },
+    {
+     "w": "intelligence",
+     "s": 8740,
+     "e": 9460
+    },
+    {
+     "w": "chips",
+     "s": 9460,
+     "e": 9680
+    },
+    {
+     "w": "to",
+     "s": 9680,
+     "e": 9960
+    },
+    {
+     "w": "China.",
+     "s": 9960,
+     "e": 10300
+    }
+   ]
+  },
+  {
+   "text": "The bill carries provisions from several proposals, including measures on oversight of AI hardware and on the security of the chip supply chain.",
+   "s": 11360,
+   "e": 18900,
+   "words": [
+    {
+     "w": "The",
+     "s": 11360,
+     "e": 11400
+    },
+    {
+     "w": "bill",
+     "s": 11400,
+     "e": 11560
+    },
+    {
+     "w": "carries",
+     "s": 11560,
+     "e": 11880
+    },
+    {
+     "w": "provisions",
+     "s": 11880,
+     "e": 12320
+    },
+    {
+     "w": "from",
+     "s": 12320,
+     "e": 12620
+    },
+    {
+     "w": "several",
+     "s": 12620,
+     "e": 13000
+    },
+    {
+     "w": "proposals,",
+     "s": 13000,
+     "e": 13520
+    },
+    {
+     "w": "including",
+     "s": 14040,
+     "e": 14260
+    },
+    {
+     "w": "measures",
+     "s": 14260,
+     "e": 14620
+    },
+    {
+     "w": "on",
+     "s": 14620,
+     "e": 14920
+    },
+    {
+     "w": "oversight",
+     "s": 14920,
+     "e": 15420
+    },
+    {
+     "w": "of",
+     "s": 15420,
+     "e": 15620
+    },
+    {
+     "w": "AI",
+     "s": 15620,
+     "e": 15900
+    },
+    {
+     "w": "hardware",
+     "s": 15900,
+     "e": 16340
+    },
+    {
+     "w": "and",
+     "s": 16340,
+     "e": 16920
+    },
+    {
+     "w": "on",
+     "s": 16920,
+     "e": 17080
+    },
+    {
+     "w": "the",
+     "s": 17080,
+     "e": 17200
+    },
+    {
+     "w": "security",
+     "s": 17200,
+     "e": 17620
+    },
+    {
+     "w": "of",
+     "s": 17620,
+     "e": 17900
+    },
+    {
+     "w": "the",
+     "s": 17900,
+     "e": 18060
+    },
+    {
+     "w": "chip",
+     "s": 18060,
+     "e": 18260
+    },
+    {
+     "w": "supply",
+     "s": 18260,
+     "e": 18600
+    },
+    {
+     "w": "chain.",
+     "s": 18600,
+     "e": 18900
+    }
+   ]
+  },
+  {
+   "text": "It would give Congress a firmer hand over which advanced processors may be sold abroad, and to whom.",
+   "s": 19720,
+   "e": 24840,
+   "words": [
+    {
+     "w": "It",
+     "s": 19720,
+     "e": 19820
+    },
+    {
+     "w": "would",
+     "s": 19820,
+     "e": 19920
+    },
+    {
+     "w": "give",
+     "s": 19920,
+     "e": 20100
+    },
+    {
+     "w": "Congress",
+     "s": 20100,
+     "e": 20460
+    },
+    {
+     "w": "a",
+     "s": 20460,
+     "e": 20740
+    },
+    {
+     "w": "firmer",
+     "s": 20740,
+     "e": 21060
+    },
+    {
+     "w": "hand",
+     "s": 21060,
+     "e": 21340
+    },
+    {
+     "w": "over",
+     "s": 21340,
+     "e": 21680
+    },
+    {
+     "w": "which",
+     "s": 21680,
+     "e": 21880
+    },
+    {
+     "w": "advanced",
+     "s": 21880,
+     "e": 22340
+    },
+    {
+     "w": "processors",
+     "s": 22340,
+     "e": 22940
+    },
+    {
+     "w": "may",
+     "s": 22940,
+     "e": 23180
+    },
+    {
+     "w": "be",
+     "s": 23180,
+     "e": 23340
+    },
+    {
+     "w": "sold",
+     "s": 23340,
+     "e": 23560
+    },
+    {
+     "w": "abroad,",
+     "s": 23560,
+     "e": 23920
+    },
+    {
+     "w": "and",
+     "s": 23920,
+     "e": 24460
+    },
+    {
+     "w": "to",
+     "s": 24460,
+     "e": 24620
+    },
+    {
+     "w": "whom.",
+     "s": 24620,
+     "e": 24840
+    }
+   ]
+  },
+  {
+   "text": "The story arrived with a scandal attached, involving the head of Nvidia and a company accused of diverting chips.",
+   "s": 25420,
+   "e": 31580,
+   "words": [
+    {
+     "w": "The",
+     "s": 25420,
+     "e": 25960
+    },
+    {
+     "w": "story",
+     "s": 25960,
+     "e": 26240
+    },
+    {
+     "w": "arrived",
+     "s": 26240,
+     "e": 26620
+    },
+    {
+     "w": "with",
+     "s": 26620,
+     "e": 26820
+    },
+    {
+     "w": "a",
+     "s": 26820,
+     "e": 26960
+    },
+    {
+     "w": "scandal",
+     "s": 26960,
+     "e": 27280
+    },
+    {
+     "w": "attached,",
+     "s": 27280,
+     "e": 27740
+    },
+    {
+     "w": "involving",
+     "s": 28200,
+     "e": 28340
+    },
+    {
+     "w": "the",
+     "s": 28340,
+     "e": 28560
+    },
+    {
+     "w": "head",
+     "s": 28560,
+     "e": 28780
+    },
+    {
+     "w": "of",
+     "s": 28780,
+     "e": 28920
+    },
+    {
+     "w": "Nvidia",
+     "s": 28920,
+     "e": 29160
+    },
+    {
+     "w": "and",
+     "s": 29160,
+     "e": 29780
+    },
+    {
+     "w": "a",
+     "s": 29780,
+     "e": 29920
+    },
+    {
+     "w": "company",
+     "s": 29920,
+     "e": 30180
+    },
+    {
+     "w": "accused",
+     "s": 30180,
+     "e": 30600
+    },
+    {
+     "w": "of",
+     "s": 30600,
+     "e": 30940
+    },
+    {
+     "w": "diverting",
+     "s": 30940,
+     "e": 31340
+    },
+    {
+     "w": "chips.",
+     "s": 31340,
+     "e": 31580
+    }
+   ]
+  },
+  {
+   "text": "You might expect markets to fall on news like that.",
+   "s": 32520,
+   "e": 34940,
+   "words": [
+    {
+     "w": "You",
+     "s": 32520,
+     "e": 32640
+    },
+    {
+     "w": "might",
+     "s": 32640,
+     "e": 32780
+    },
+    {
+     "w": "expect",
+     "s": 32780,
+     "e": 33140
+    },
+    {
+     "w": "markets",
+     "s": 33140,
+     "e": 33540
+    },
+    {
+     "w": "to",
+     "s": 33540,
+     "e": 33820
+    },
+    {
+     "w": "fall",
+     "s": 33820,
+     "e": 34060
+    },
+    {
+     "w": "on",
+     "s": 34060,
+     "e": 34260
+    },
+    {
+     "w": "news",
+     "s": 34260,
+     "e": 34440
+    },
+    {
+     "w": "like",
+     "s": 34440,
+     "e": 34660
+    },
+    {
+     "w": "that.",
+     "s": 34660,
+     "e": 34940
+    }
+   ]
+  },
+  {
+   "text": "They did the opposite.",
+   "s": 35640,
+   "e": 36340,
+   "words": [
+    {
+     "w": "They",
+     "s": 35640,
+     "e": 35760
+    },
+    {
+     "w": "did",
+     "s": 35760,
+     "e": 35880
+    },
+    {
+     "w": "the",
+     "s": 35880,
+     "e": 36020
+    },
+    {
+     "w": "opposite.",
+     "s": 36020,
+     "e": 36340
+    }
+   ]
+  },
+  {
+   "text": "Technology stocks rose, and world shares advanced after Wall Street's best three-day run since April of last year.",
+   "s": 37600,
+   "e": 43240,
+   "words": [
+    {
+     "w": "Technology",
+     "s": 37600,
+     "e": 37680
+    },
+    {
+     "w": "stocks",
+     "s": 37680,
+     "e": 37900
+    },
+    {
+     "w": "rose,",
+     "s": 37900,
+     "e": 38320
+    },
+    {
+     "w": "and",
+     "s": 38320,
+     "e": 38860
+    },
+    {
+     "w": "world",
+     "s": 38860,
+     "e": 39120
+    },
+    {
+     "w": "shares",
+     "s": 39120,
+     "e": 39400
+    },
+    {
+     "w": "advanced",
+     "s": 39400,
+     "e": 39920
+    },
+    {
+     "w": "after",
+     "s": 39920,
+     "e": 40320
+    },
+    {
+     "w": "Wall",
+     "s": 40320,
+     "e": 40520
+    },
+    {
+     "w": "Street's",
+     "s": 40520,
+     "e": 40940
+    },
+    {
+     "w": "best",
+     "s": 40940,
+     "e": 41140
+    },
+    {
+     "w": "three-day",
+     "s": 41140,
+     "e": 41370
+    },
+    {
+     "w": "run",
+     "s": 41600,
+     "e": 41860
+    },
+    {
+     "w": "since",
+     "s": 41860,
+     "e": 42160
+    },
+    {
+     "w": "April",
+     "s": 42160,
+     "e": 42540
+    },
+    {
+     "w": "of",
+     "s": 42540,
+     "e": 42740
+    },
+    {
+     "w": "last",
+     "s": 42740,
+     "e": 42960
+    },
+    {
+     "w": "year.",
+     "s": 42960,
+     "e": 43240
+    }
+   ]
+  },
+  {
+   "text": "This is the part of the story worth studying, because it repeats.",
+   "s": 44040,
+   "e": 46840,
+   "words": [
+    {
+     "w": "This",
+     "s": 44040,
+     "e": 44200
+    },
+    {
+     "w": "is",
+     "s": 44200,
+     "e": 44320
+    },
+    {
+     "w": "the",
+     "s": 44320,
+     "e": 44460
+    },
+    {
+     "w": "part",
+     "s": 44460,
+     "e": 44620
+    },
+    {
+     "w": "of",
+     "s": 44620,
+     "e": 44740
+    },
+    {
+     "w": "the",
+     "s": 44740,
+     "e": 44840
+    },
+    {
+     "w": "story",
+     "s": 44840,
+     "e": 45120
+    },
+    {
+     "w": "worth",
+     "s": 45120,
+     "e": 45380
+    },
+    {
+     "w": "studying,",
+     "s": 45380,
+     "e": 45860
+    },
+    {
+     "w": "because",
+     "s": 46100,
+     "e": 46360
+    },
+    {
+     "w": "it",
+     "s": 46360,
+     "e": 46500
+    },
+    {
+     "w": "repeats.",
+     "s": 46500,
+     "e": 46840
+    }
+   ]
+  },
+  {
+   "text": "Investors have spent two years learning that export controls arrive slowly and leak in the enforcement.",
+   "s": 47840,
+   "e": 52820,
+   "words": [
+    {
+     "w": "Investors",
+     "s": 47840,
+     "e": 48100
+    },
+    {
+     "w": "have",
+     "s": 48100,
+     "e": 48400
+    },
+    {
+     "w": "spent",
+     "s": 48400,
+     "e": 48620
+    },
+    {
+     "w": "two",
+     "s": 48620,
+     "e": 48860
+    },
+    {
+     "w": "years",
+     "s": 48860,
+     "e": 49140
+    },
+    {
+     "w": "learning",
+     "s": 49140,
+     "e": 49480
+    },
+    {
+     "w": "that",
+     "s": 49480,
+     "e": 49720
+    },
+    {
+     "w": "export",
+     "s": 49720,
+     "e": 50100
+    },
+    {
+     "w": "controls",
+     "s": 50100,
+     "e": 50580
+    },
+    {
+     "w": "arrive",
+     "s": 50580,
+     "e": 50920
+    },
+    {
+     "w": "slowly",
+     "s": 50920,
+     "e": 51340
+    },
+    {
+     "w": "and",
+     "s": 51340,
+     "e": 51920
+    },
+    {
+     "w": "leak",
+     "s": 51920,
+     "e": 52120
+    },
+    {
+     "w": "in",
+     "s": 52120,
+     "e": 52320
+    },
+    {
+     "w": "the",
+     "s": 52320,
+     "e": 52400
+    },
+    {
+     "w": "enforcement.",
+     "s": 52400,
+     "e": 52820
+    }
+   ]
+  },
+  {
+   "text": "A bill passed by the Senate is not a rule that a factory has to obey on Monday.",
+   "s": 53580,
+   "e": 57440,
+   "words": [
+    {
+     "w": "A",
+     "s": 53580,
+     "e": 53720
+    },
+    {
+     "w": "bill",
+     "s": 53720,
+     "e": 53860
+    },
+    {
+     "w": "passed",
+     "s": 53860,
+     "e": 54200
+    },
+    {
+     "w": "by",
+     "s": 54200,
+     "e": 54420
+    },
+    {
+     "w": "the",
+     "s": 54420,
+     "e": 54580
+    },
+    {
+     "w": "Senate",
+     "s": 54580,
+     "e": 54760
+    },
+    {
+     "w": "is",
+     "s": 54760,
+     "e": 55080
+    },
+    {
+     "w": "not",
+     "s": 55080,
+     "e": 55260
+    },
+    {
+     "w": "a",
+     "s": 55260,
+     "e": 55440
+    },
+    {
+     "w": "rule",
+     "s": 55440,
+     "e": 55620
+    },
+    {
+     "w": "that",
+     "s": 55620,
+     "e": 55820
+    },
+    {
+     "w": "a",
+     "s": 55820,
+     "e": 55940
+    },
+    {
+     "w": "factory",
+     "s": 55940,
+     "e": 56260
+    },
+    {
+     "w": "has",
+     "s": 56260,
+     "e": 56500
+    },
+    {
+     "w": "to",
+     "s": 56500,
+     "e": 56680
+    },
+    {
+     "w": "obey",
+     "s": 56680,
+     "e": 56940
+    },
+    {
+     "w": "on",
+     "s": 56940,
+     "e": 57140
+    },
+    {
+     "w": "Monday.",
+     "s": 57140,
+     "e": 57440
+    }
+   ]
+  },
+  {
+   "text": "It travels through committees, amendments and a long implementation, and companies find routes around it in the meantime.",
+   "s": 58320,
+   "e": 64180,
+   "words": [
+    {
+     "w": "It",
+     "s": 58320,
+     "e": 58420
+    },
+    {
+     "w": "travels",
+     "s": 58420,
+     "e": 58760
+    },
+    {
+     "w": "through",
+     "s": 58760,
+     "e": 59040
+    },
+    {
+     "w": "committees,",
+     "s": 59040,
+     "e": 59420
+    },
+    {
+     "w": "amendments",
+     "s": 59860,
+     "e": 60020
+    },
+    {
+     "w": "and",
+     "s": 60440,
+     "e": 60520
+    },
+    {
+     "w": "a",
+     "s": 60520,
+     "e": 60620
+    },
+    {
+     "w": "long",
+     "s": 60620,
+     "e": 60840
+    },
+    {
+     "w": "implementation,",
+     "s": 60840,
+     "e": 61460
+    },
+    {
+     "w": "and",
+     "s": 61960,
+     "e": 62200
+    },
+    {
+     "w": "companies",
+     "s": 62200,
+     "e": 62540
+    },
+    {
+     "w": "find",
+     "s": 62540,
+     "e": 62800
+    },
+    {
+     "w": "routes",
+     "s": 62800,
+     "e": 63100
+    },
+    {
+     "w": "around",
+     "s": 63100,
+     "e": 63400
+    },
+    {
+     "w": "it",
+     "s": 63400,
+     "e": 63580
+    },
+    {
+     "w": "in",
+     "s": 63580,
+     "e": 63760
+    },
+    {
+     "w": "the",
+     "s": 63760,
+     "e": 63840
+    },
+    {
+     "w": "meantime.",
+     "s": 63840,
+     "e": 64180
+    }
+   ]
+  },
+  {
+   "text": "Markets price the most likely outcome rather than the headline, and the most likely outcome here is delay.",
+   "s": 65280,
+   "e": 69980,
+   "words": [
+    {
+     "w": "Markets",
+     "s": 65280,
+     "e": 65360
+    },
+    {
+     "w": "price",
+     "s": 65360,
+     "e": 65560
+    },
+    {
+     "w": "the",
+     "s": 65560,
+     "e": 65760
+    },
+    {
+     "w": "most",
+     "s": 65760,
+     "e": 65920
+    },
+    {
+     "w": "likely",
+     "s": 65920,
+     "e": 66280
+    },
+    {
+     "w": "outcome",
+     "s": 66280,
+     "e": 66660
+    },
+    {
+     "w": "rather",
+     "s": 66660,
+     "e": 67020
+    },
+    {
+     "w": "than",
+     "s": 67020,
+     "e": 67260
+    },
+    {
+     "w": "the",
+     "s": 67260,
+     "e": 67400
+    },
+    {
+     "w": "headline,",
+     "s": 67400,
+     "e": 67740
+    },
+    {
+     "w": "and",
+     "s": 67940,
+     "e": 68200
+    },
+    {
+     "w": "the",
+     "s": 68200,
+     "e": 68280
+    },
+    {
+     "w": "most",
+     "s": 68280,
+     "e": 68420
+    },
+    {
+     "w": "likely",
+     "s": 68420,
+     "e": 68720
+    },
+    {
+     "w": "outcome",
+     "s": 68720,
+     "e": 69040
+    },
+    {
+     "w": "here",
+     "s": 69040,
+     "e": 69340
+    },
+    {
+     "w": "is",
+     "s": 69340,
+     "e": 69660
+    },
+    {
+     "w": "delay.",
+     "s": 69660,
+     "e": 69980
+    }
+   ]
+  },
+  {
+   "text": "There is a second reason for the calm.",
+   "s": 70840,
+   "e": 72360,
+   "words": [
+    {
+     "w": "There",
+     "s": 70840,
+     "e": 71000
+    },
+    {
+     "w": "is",
+     "s": 71000,
+     "e": 71120
+    },
+    {
+     "w": "a",
+     "s": 71120,
+     "e": 71240
+    },
+    {
+     "w": "second",
+     "s": 71240,
+     "e": 71480
+    },
+    {
+     "w": "reason",
+     "s": 71480,
+     "e": 71760
+    },
+    {
+     "w": "for",
+     "s": 71760,
+     "e": 72020
+    },
+    {
+     "w": "the",
+     "s": 72020,
+     "e": 72260
+    },
+    {
+     "w": "calm.",
+     "s": 72260,
+     "e": 72360
+    }
+   ]
+  },
+  {
+   "text": "The largest chip companies have already lost the easiest Chinese sales, and their valuations have been rebuilt around demand from elsewhere.",
+   "s": 73220,
+   "e": 80060,
+   "words": [
+    {
+     "w": "The",
+     "s": 73220,
+     "e": 73400
+    },
+    {
+     "w": "largest",
+     "s": 73400,
+     "e": 73760
+    },
+    {
+     "w": "chip",
+     "s": 73760,
+     "e": 74040
+    },
+    {
+     "w": "companies",
+     "s": 74040,
+     "e": 74400
+    },
+    {
+     "w": "have",
+     "s": 74400,
+     "e": 74600
+    },
+    {
+     "w": "already",
+     "s": 74600,
+     "e": 74920
+    },
+    {
+     "w": "lost",
+     "s": 74920,
+     "e": 75260
+    },
+    {
+     "w": "the",
+     "s": 75260,
+     "e": 75520
+    },
+    {
+     "w": "easiest",
+     "s": 75520,
+     "e": 75900
+    },
+    {
+     "w": "Chinese",
+     "s": 75900,
+     "e": 76240
+    },
+    {
+     "w": "sales,",
+     "s": 76240,
+     "e": 76660
+    },
+    {
+     "w": "and",
+     "s": 77180,
+     "e": 77220
+    },
+    {
+     "w": "their",
+     "s": 77220,
+     "e": 77320
+    },
+    {
+     "w": "valuations",
+     "s": 77320,
+     "e": 77880
+    },
+    {
+     "w": "have",
+     "s": 77880,
+     "e": 78120
+    },
+    {
+     "w": "been",
+     "s": 78120,
+     "e": 78280
+    },
+    {
+     "w": "rebuilt",
+     "s": 78280,
+     "e": 78680
+    },
+    {
+     "w": "around",
+     "s": 78680,
+     "e": 79020
+    },
+    {
+     "w": "demand",
+     "s": 79020,
+     "e": 79400
+    },
+    {
+     "w": "from",
+     "s": 79400,
+     "e": 79640
+    },
+    {
+     "w": "elsewhere.",
+     "s": 79640,
+     "e": 80060
+    }
+   ]
+  },
+  {
+   "text": "A restriction that removes revenue already written off is not a shock.",
+   "s": 80980,
+   "e": 84140,
+   "words": [
+    {
+     "w": "A",
+     "s": 80980,
+     "e": 81020
+    },
+    {
+     "w": "restriction",
+     "s": 81020,
+     "e": 81300
+    },
+    {
+     "w": "that",
+     "s": 81300,
+     "e": 81580
+    },
+    {
+     "w": "removes",
+     "s": 81580,
+     "e": 81980
+    },
+    {
+     "w": "revenue",
+     "s": 81980,
+     "e": 82380
+    },
+    {
+     "w": "already",
+     "s": 82380,
+     "e": 82760
+    },
+    {
+     "w": "written",
+     "s": 82760,
+     "e": 83060
+    },
+    {
+     "w": "off",
+     "s": 83060,
+     "e": 83300
+    },
+    {
+     "w": "is",
+     "s": 83300,
+     "e": 83500
+    },
+    {
+     "w": "not",
+     "s": 83500,
+     "e": 83680
+    },
+    {
+     "w": "a",
+     "s": 83680,
+     "e": 83820
+    },
+    {
+     "w": "shock.",
+     "s": 83820,
+     "e": 84140
+    }
+   ]
+  },
+  {
+   "text": "It is a confirmation.",
+   "s": 84500,
+   "e": 85340,
+   "words": [
+    {
+     "w": "It",
+     "s": 84500,
+     "e": 84740
+    },
+    {
+     "w": "is",
+     "s": 84740,
+     "e": 84840
+    },
+    {
+     "w": "a",
+     "s": 84840,
+     "e": 84940
+    },
+    {
+     "w": "confirmation.",
+     "s": 84940,
+     "e": 85340
+    }
+   ]
+  },
+  {
+   "text": "None of this means the bill is unimportant.",
+   "s": 86380,
+   "e": 88240,
+   "words": [
+    {
+     "w": "None",
+     "s": 86380,
+     "e": 86500
+    },
+    {
+     "w": "of",
+     "s": 86500,
+     "e": 86660
+    },
+    {
+     "w": "this",
+     "s": 86660,
+     "e": 86780
+    },
+    {
+     "w": "means",
+     "s": 86780,
+     "e": 87020
+    },
+    {
+     "w": "the",
+     "s": 87020,
+     "e": 87240
+    },
+    {
+     "w": "bill",
+     "s": 87240,
+     "e": 87440
+    },
+    {
+     "w": "is",
+     "s": 87440,
+     "e": 87680
+    },
+    {
+     "w": "unimportant.",
+     "s": 87680,
+     "e": 88240
+    }
+   ]
+  },
+  {
+   "text": "Legislation changes the shape of an industry long before it changes a share price.",
+   "s": 89420,
+   "e": 92920,
+   "words": [
+    {
+     "w": "Legislation",
+     "s": 89420,
+     "e": 89500
+    },
+    {
+     "w": "changes",
+     "s": 89500,
+     "e": 90020
+    },
+    {
+     "w": "the",
+     "s": 90020,
+     "e": 90240
+    },
+    {
+     "w": "shape",
+     "s": 90240,
+     "e": 90440
+    },
+    {
+     "w": "of",
+     "s": 90440,
+     "e": 90600
+    },
+    {
+     "w": "an",
+     "s": 90600,
+     "e": 90700
+    },
+    {
+     "w": "industry",
+     "s": 90700,
+     "e": 91100
+    },
+    {
+     "w": "long",
+     "s": 91100,
+     "e": 91460
+    },
+    {
+     "w": "before",
+     "s": 91460,
+     "e": 91780
+    },
+    {
+     "w": "it",
+     "s": 91780,
+     "e": 91900
+    },
+    {
+     "w": "changes",
+     "s": 91900,
+     "e": 92240
+    },
+    {
+     "w": "a",
+     "s": 92240,
+     "e": 92420
+    },
+    {
+     "w": "share",
+     "s": 92420,
+     "e": 92600
+    },
+    {
+     "w": "price.",
+     "s": 92600,
+     "e": 92920
+    }
+   ]
+  },
+  {
+   "text": "It decides where factories are built, which customers are served and what a licence is worth.",
+   "s": 93500,
+   "e": 98440,
+   "words": [
+    {
+     "w": "It",
+     "s": 93500,
+     "e": 93640
+    },
+    {
+     "w": "decides",
+     "s": 93640,
+     "e": 93940
+    },
+    {
+     "w": "where",
+     "s": 93940,
+     "e": 94240
+    },
+    {
+     "w": "factories",
+     "s": 94240,
+     "e": 94640
+    },
+    {
+     "w": "are",
+     "s": 94640,
+     "e": 94860
+    },
+    {
+     "w": "built,",
+     "s": 94860,
+     "e": 95100
+    },
+    {
+     "w": "which",
+     "s": 95460,
+     "e": 95720
+    },
+    {
+     "w": "customers",
+     "s": 95720,
+     "e": 96060
+    },
+    {
+     "w": "are",
+     "s": 96060,
+     "e": 96340
+    },
+    {
+     "w": "served",
+     "s": 96340,
+     "e": 96700
+    },
+    {
+     "w": "and",
+     "s": 97020,
+     "e": 97220
+    },
+    {
+     "w": "what",
+     "s": 97220,
+     "e": 97440
+    },
+    {
+     "w": "a",
+     "s": 97440,
+     "e": 97640
+    },
+    {
+     "w": "licence",
+     "s": 97640,
+     "e": 97770
+    },
+    {
+     "w": "is",
+     "s": 97900,
+     "e": 98180
+    },
+    {
+     "w": "worth.",
+     "s": 98180,
+     "e": 98440
+    }
+   ]
+  },
+  {
+   "text": "The market is simply not the instrument that measures that, at least not on a Monday.",
+   "s": 99200,
+   "e": 103300,
+   "words": [
+    {
+     "w": "The",
+     "s": 99200,
+     "e": 99480
+    },
+    {
+     "w": "market",
+     "s": 99480,
+     "e": 99680
+    },
+    {
+     "w": "is",
+     "s": 99680,
+     "e": 99980
+    },
+    {
+     "w": "simply",
+     "s": 99980,
+     "e": 100260
+    },
+    {
+     "w": "not",
+     "s": 100260,
+     "e": 100480
+    },
+    {
+     "w": "the",
+     "s": 100480,
+     "e": 100640
+    },
+    {
+     "w": "instrument",
+     "s": 100640,
+     "e": 100960
+    },
+    {
+     "w": "that",
+     "s": 100960,
+     "e": 101200
+    },
+    {
+     "w": "measures",
+     "s": 101200,
+     "e": 101520
+    },
+    {
+     "w": "that,",
+     "s": 101520,
+     "e": 101860
+    },
+    {
+     "w": "at",
+     "s": 102200,
+     "e": 102360
+    },
+    {
+     "w": "least",
+     "s": 102360,
+     "e": 102500
+    },
+    {
+     "w": "not",
+     "s": 102500,
+     "e": 102780
+    },
+    {
+     "w": "on",
+     "s": 102780,
+     "e": 102960
+    },
+    {
+     "w": "a",
+     "s": 102960,
+     "e": 103080
+    },
+    {
+     "w": "Monday.",
+     "s": 103080,
+     "e": 103300
+    }
+   ]
+  },
+  {
+   "text": "For anyone reading business news, the lesson is about timing.",
+   "s": 103300,
+   "e": 107240,
+   "words": [
+    {
+     "w": "For",
+     "s": 103300,
+     "e": 104300
+    },
+    {
+     "w": "anyone",
+     "s": 104300,
+     "e": 104560
+    },
+    {
+     "w": "reading",
+     "s": 104560,
+     "e": 104880
+    },
+    {
+     "w": "business",
+     "s": 104880,
+     "e": 105280
+    },
+    {
+     "w": "news,",
+     "s": 105280,
+     "e": 105660
+    },
+    {
+     "w": "the",
+     "s": 106080,
+     "e": 106140
+    },
+    {
+     "w": "lesson",
+     "s": 106140,
+     "e": 106400
+    },
+    {
+     "w": "is",
+     "s": 106400,
+     "e": 106640
+    },
+    {
+     "w": "about",
+     "s": 106640,
+     "e": 106860
+    },
+    {
+     "w": "timing.",
+     "s": 106860,
+     "e": 107240
+    }
+   ]
+  },
+  {
+   "text": "A policy headline tells you what politicians intend.",
+   "s": 108200,
+   "e": 110580,
+   "words": [
+    {
+     "w": "A",
+     "s": 108200,
+     "e": 108220
+    },
+    {
+     "w": "policy",
+     "s": 108220,
+     "e": 108520
+    },
+    {
+     "w": "headline",
+     "s": 108520,
+     "e": 108920
+    },
+    {
+     "w": "tells",
+     "s": 108920,
+     "e": 109160
+    },
+    {
+     "w": "you",
+     "s": 109160,
+     "e": 109380
+    },
+    {
+     "w": "what",
+     "s": 109380,
+     "e": 109520
+    },
+    {
+     "w": "politicians",
+     "s": 109520,
+     "e": 110020
+    },
+    {
+     "w": "intend.",
+     "s": 110020,
+     "e": 110580
+    }
+   ]
+  },
+  {
+   "text": "A price tells you what investors expect to happen next, which is a different and often more useful question.",
+   "s": 111200,
+   "e": 117180,
+   "words": [
+    {
+     "w": "A",
+     "s": 111200,
+     "e": 111280
+    },
+    {
+     "w": "price",
+     "s": 111280,
+     "e": 111640
+    },
+    {
+     "w": "tells",
+     "s": 111640,
+     "e": 112160
+    },
+    {
+     "w": "you",
+     "s": 112160,
+     "e": 112380
+    },
+    {
+     "w": "what",
+     "s": 112380,
+     "e": 112480
+    },
+    {
+     "w": "investors",
+     "s": 112480,
+     "e": 112960
+    },
+    {
+     "w": "expect",
+     "s": 112960,
+     "e": 113420
+    },
+    {
+     "w": "to",
+     "s": 113420,
+     "e": 113600
+    },
+    {
+     "w": "happen",
+     "s": 113600,
+     "e": 113820
+    },
+    {
+     "w": "next,",
+     "s": 113820,
+     "e": 114220
+    },
+    {
+     "w": "which",
+     "s": 114600,
+     "e": 114760
+    },
+    {
+     "w": "is",
+     "s": 114760,
+     "e": 114960
+    },
+    {
+     "w": "a",
+     "s": 114960,
+     "e": 115120
+    },
+    {
+     "w": "different",
+     "s": 115120,
+     "e": 115380
+    },
+    {
+     "w": "and",
+     "s": 115380,
+     "e": 115880
+    },
+    {
+     "w": "often",
+     "s": 115880,
+     "e": 116140
+    },
+    {
+     "w": "more",
+     "s": 116140,
+     "e": 116420
+    },
+    {
+     "w": "useful",
+     "s": 116420,
+     "e": 116780
+    },
+    {
+     "w": "question.",
+     "s": 116780,
+     "e": 117180
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "legislation",
+   "en": "a set of laws passed by a parliament",
+   "ar": "تشريع",
+   "ex": "The Senate passed legislation on chip exports."
+  },
+  {
+   "w": "provisions",
+   "en": "the individual clauses inside a law",
+   "ar": "بنود",
+   "ex": "The bill carries provisions from several proposals."
+  },
+  {
+   "w": "firmer hand",
+   "en": "more control",
+   "ar": "قبضة أقوى",
+   "ex": "It would give Congress a firmer hand over which processors may be sold."
+  },
+  {
+   "w": "diverting",
+   "en": "sending something somewhere it should not go",
+   "ar": "تحويل مسار",
+   "ex": "A company accused of diverting chips."
+  },
+  {
+   "w": "enforcement",
+   "en": "making sure a rule is obeyed",
+   "ar": "تطبيق القانون",
+   "ex": "Export controls leak in the enforcement."
+  },
+  {
+   "w": "implementation",
+   "en": "the stage where a rule actually starts working",
+   "ar": "التنفيذ الفعلي",
+   "ex": "A long implementation follows the vote."
+  },
+  {
+   "w": "written off",
+   "en": "accepted as lost",
+   "ar": "مشطوب من الحسابات",
+   "ex": "Revenue already written off is not a shock."
+  },
+  {
+   "w": "confirmation",
+   "en": "proof that something already believed is true",
+   "ar": "تأكيد",
+   "ex": "A restriction that removes written-off revenue is a confirmation."
+  },
+  {
+   "w": "licence",
+   "en": "official permission to do something",
+   "ar": "ترخيص",
+   "ex": "It decides what a licence is worth."
+  },
+  {
+   "w": "intend",
+   "en": "plan to do",
+   "ar": "ينوي",
+   "ex": "A policy headline tells you what politicians intend."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did markets react to the chip export bill?",
+   "options": [
+    "a) Technology stocks rose",
+    "b) Technology stocks fell sharply",
+    "c) Trading was halted"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say investors stayed calm?",
+   "options": [
+    "a) Because the bill was withdrawn",
+    "b) Because rules arrive slowly and companies find routes around them",
+    "c) Because chips are no longer sold to China at all"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the lesson the piece draws for readers of business news?",
+   "options": [
+    "a) Policy news never matters",
+    "b) Prices always predict the law",
+    "c) A policy headline tells you intent, a price tells you what investors expect next"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 540,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 117.72,
+  "word_count": 334
+ }
+}
