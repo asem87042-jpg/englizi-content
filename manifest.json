@@ -433,12 +433,26 @@
       "audio": "audio/a1-ali-berlin-geschichte.mp3",
       "audioSha256": "c87437c7f1c3087a05ec8a7ad4629ff1d58fe8d94591f11936ce962c29a16a13",
       "image": "images/a1-ali-berlin-geschichte.jpg"
+    },
+    {
+      "id": "c1-the-model-in-the-building",
+      "ver": 1,
+      "level": "C1",
+      "title": "The Model in the Building",
+      "category": "Deep Dive",
+      "date": "2026-12-22",
+      "words": 423,
+      "durationS": 168.12,
+      "file": "articles/c1-the-model-in-the-building.json",
+      "audio": "audio/c1-the-model-in-the-building.mp3",
+      "audioSha256": "607d0ae209e393e6853e36fa85dd03c74e8a3576d0cb4e0df48c5ba4274cfdba",
+      "image": "images/c1-the-model-in-the-building.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
-  "updatedAt": "2026-12-21",
-  "version": 32,
+  "updatedAt": "2026-12-22",
+  "version": 33,
   "series": [
     {
       "id": "series-phrasal-verbs",
