@@ -489,12 +489,26 @@
       "audio": "audio/c1-the-discount-that-trains-you.mp3",
       "audioSha256": "368f057f5ea622ad76129f09bc3dde0f433bc30b7101ca91502656c2168dd44b",
       "image": "images/c1-the-discount-that-trains-you.jpg"
+    },
+    {
+      "id": "c1-the-price-of-staying",
+      "ver": 1,
+      "level": "C1",
+      "title": "The Price of Staying",
+      "category": "Deep Dive",
+      "date": "2026-12-22",
+      "words": 426,
+      "durationS": 160.32,
+      "file": "articles/c1-the-price-of-staying.json",
+      "audio": "audio/c1-the-price-of-staying.mp3",
+      "audioSha256": "e1e0e03ff5eedd8860bb584d7dd1c03e774732851a3c4a5ce983f1bb6949ec43",
+      "image": "images/c1-the-price-of-staying.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-22",
-  "version": 36,
+  "version": 37,
   "series": [
     {
       "id": "series-phrasal-verbs",
