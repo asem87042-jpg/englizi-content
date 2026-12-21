@@ -461,12 +461,26 @@
       "audio": "audio/c1-who-owns-the-answers.mp3",
       "audioSha256": "3c6dbe110fd817175660f1f2415c13ddc82edfe464babbf5a9ab009e98131cd0",
       "image": "images/c1-who-owns-the-answers.jpg"
+    },
+    {
+      "id": "c1-the-plugin-that-competes",
+      "ver": 1,
+      "level": "C1",
+      "title": "The Plugin That Competes With You",
+      "category": "Deep Dive",
+      "date": "2026-12-22",
+      "words": 489,
+      "durationS": 176.2,
+      "file": "articles/c1-the-plugin-that-competes.json",
+      "audio": "audio/c1-the-plugin-that-competes.mp3",
+      "audioSha256": "cb8032970fa347f37d0222cbd54b642fd6b179ef65c88ade06065bc0290c6292",
+      "image": "images/c1-the-plugin-that-competes.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-22",
-  "version": 34,
+  "version": 35,
   "series": [
     {
       "id": "series-phrasal-verbs",
