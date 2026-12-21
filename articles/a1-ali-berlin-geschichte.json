@@ -1,0 +1,798 @@
+{
+ "id": "a1-ali-berlin-geschichte",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Ali fährt nach Berlin — Die Geschichte",
+ "voice": "male (DE)",
+ "audio": "audio/a1-ali-berlin-geschichte.mp3",
+ "duration_s": 63.88,
+ "sentences": [
+  {
+   "text": "Ali fährt nach Berlin — Die Geschichte",
+   "s": 0,
+   "e": 3740,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 0,
+     "e": 640
+    },
+    {
+     "w": "fährt",
+     "s": 640,
+     "e": 1340
+    },
+    {
+     "w": "nach",
+     "s": 1340,
+     "e": 1660
+    },
+    {
+     "w": "Berlin",
+     "s": 1660,
+     "e": 2080
+    },
+    {
+     "w": "Die",
+     "s": 2980,
+     "e": 3280
+    },
+    {
+     "w": "Geschichte",
+     "s": 3280,
+     "e": 3740
+    }
+   ]
+  },
+  {
+   "text": "Ali steht früh auf.",
+   "s": 5260,
+   "e": 6960,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 5260,
+     "e": 5680
+    },
+    {
+     "w": "steht",
+     "s": 5680,
+     "e": 6160
+    },
+    {
+     "w": "früh",
+     "s": 6160,
+     "e": 6580
+    },
+    {
+     "w": "auf.",
+     "s": 6580,
+     "e": 6960
+    }
+   ]
+  },
+  {
+   "text": "Heute ist ein wichtiger Tag: Er fährt nach Berlin.",
+   "s": 7980,
+   "e": 12000,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 7980,
+     "e": 8280
+    },
+    {
+     "w": "ist",
+     "s": 8280,
+     "e": 8880
+    },
+    {
+     "w": "ein",
+     "s": 8880,
+     "e": 9160
+    },
+    {
+     "w": "wichtiger",
+     "s": 9160,
+     "e": 9680
+    },
+    {
+     "w": "Tag:",
+     "s": 9680,
+     "e": 10100
+    },
+    {
+     "w": "Er",
+     "s": 10980,
+     "e": 11160
+    },
+    {
+     "w": "fährt",
+     "s": 11160,
+     "e": 11380
+    },
+    {
+     "w": "nach",
+     "s": 11380,
+     "e": 11640
+    },
+    {
+     "w": "Berlin.",
+     "s": 11640,
+     "e": 12000
+    }
+   ]
+  },
+  {
+   "text": "Er räumt sein Zimmer auf und packt seine Tasche.",
+   "s": 13580,
+   "e": 16700,
+   "words": [
+    {
+     "w": "Er",
+     "s": 13580,
+     "e": 13740
+    },
+    {
+     "w": "räumt",
+     "s": 13740,
+     "e": 14100
+    },
+    {
+     "w": "sein",
+     "s": 14100,
+     "e": 14300
+    },
+    {
+     "w": "Zimmer",
+     "s": 14300,
+     "e": 14620
+    },
+    {
+     "w": "auf",
+     "s": 14620,
+     "e": 14980
+    },
+    {
+     "w": "und",
+     "s": 14980,
+     "e": 15660
+    },
+    {
+     "w": "packt",
+     "s": 15660,
+     "e": 16080
+    },
+    {
+     "w": "seine",
+     "s": 16080,
+     "e": 16260
+    },
+    {
+     "w": "Tasche.",
+     "s": 16260,
+     "e": 16700
+    }
+   ]
+  },
+  {
+   "text": "Am Bahnhof kauft er eine Fahrkarte.",
+   "s": 18180,
+   "e": 20860,
+   "words": [
+    {
+     "w": "Am",
+     "s": 18180,
+     "e": 18420
+    },
+    {
+     "w": "Bahnhof",
+     "s": 18420,
+     "e": 19060
+    },
+    {
+     "w": "kauft",
+     "s": 19060,
+     "e": 19660
+    },
+    {
+     "w": "er",
+     "s": 19660,
+     "e": 19900
+    },
+    {
+     "w": "eine",
+     "s": 19900,
+     "e": 20200
+    },
+    {
+     "w": "Fahrkarte.",
+     "s": 20200,
+     "e": 20860
+    }
+   ]
+  },
+  {
+   "text": "Der Zug fährt von Gleis drei.",
+   "s": 22200,
+   "e": 24020,
+   "words": [
+    {
+     "w": "Der",
+     "s": 22200,
+     "e": 22320
+    },
+    {
+     "w": "Zug",
+     "s": 22320,
+     "e": 22640
+    },
+    {
+     "w": "fährt",
+     "s": 22640,
+     "e": 23280
+    },
+    {
+     "w": "von",
+     "s": 23280,
+     "e": 23560
+    },
+    {
+     "w": "Gleis",
+     "s": 23560,
+     "e": 23940
+    },
+    {
+     "w": "drei.",
+     "s": 23940,
+     "e": 24020
+    }
+   ]
+  },
+  {
+   "text": "Ali hat Hunger.",
+   "s": 25340,
+   "e": 26880,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 25340,
+     "e": 26040
+    },
+    {
+     "w": "hat",
+     "s": 26040,
+     "e": 26560
+    },
+    {
+     "w": "Hunger.",
+     "s": 26560,
+     "e": 26880
+    }
+   ]
+  },
+  {
+   "text": "Er kauft eine Suppe und ein Brot.",
+   "s": 27580,
+   "e": 30300,
+   "words": [
+    {
+     "w": "Er",
+     "s": 27580,
+     "e": 28280
+    },
+    {
+     "w": "kauft",
+     "s": 28280,
+     "e": 28540
+    },
+    {
+     "w": "eine",
+     "s": 28540,
+     "e": 28800
+    },
+    {
+     "w": "Suppe",
+     "s": 28800,
+     "e": 29200
+    },
+    {
+     "w": "und",
+     "s": 29200,
+     "e": 29680
+    },
+    {
+     "w": "ein",
+     "s": 29680,
+     "e": 29900
+    },
+    {
+     "w": "Brot.",
+     "s": 29900,
+     "e": 30300
+    }
+   ]
+  },
+  {
+   "text": "Die Suppe ist heiß, und er isst schnell.",
+   "s": 31380,
+   "e": 34020,
+   "words": [
+    {
+     "w": "Die",
+     "s": 31380,
+     "e": 31640
+    },
+    {
+     "w": "Suppe",
+     "s": 31640,
+     "e": 31940
+    },
+    {
+     "w": "ist",
+     "s": 31940,
+     "e": 32100
+    },
+    {
+     "w": "heiß,",
+     "s": 32100,
+     "e": 32380
+    },
+    {
+     "w": "und",
+     "s": 32380,
+     "e": 33060
+    },
+    {
+     "w": "er",
+     "s": 33060,
+     "e": 33360
+    },
+    {
+     "w": "isst",
+     "s": 33360,
+     "e": 33490
+    },
+    {
+     "w": "schnell.",
+     "s": 33620,
+     "e": 34020
+    }
+   ]
+  },
+  {
+   "text": "Dann hört er eine Stimme: „Der Zug nach Berlin fährt jetzt!“",
+   "s": 35200,
+   "e": 39700,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 35200,
+     "e": 35640
+    },
+    {
+     "w": "hört",
+     "s": 35640,
+     "e": 36040
+    },
+    {
+     "w": "er",
+     "s": 36040,
+     "e": 36200
+    },
+    {
+     "w": "eine",
+     "s": 36200,
+     "e": 36420
+    },
+    {
+     "w": "Stimme:",
+     "s": 36420,
+     "e": 36720
+    },
+    {
+     "w": "„Der",
+     "s": 37700,
+     "e": 37820
+    },
+    {
+     "w": "Zug",
+     "s": 37820,
+     "e": 38120
+    },
+    {
+     "w": "nach",
+     "s": 38120,
+     "e": 38440
+    },
+    {
+     "w": "Berlin",
+     "s": 38440,
+     "e": 38800
+    },
+    {
+     "w": "fährt",
+     "s": 38800,
+     "e": 39380
+    },
+    {
+     "w": "jetzt!“",
+     "s": 39380,
+     "e": 39700
+    }
+   ]
+  },
+  {
+   "text": "Ali läuft schnell.",
+   "s": 40800,
+   "e": 42120,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 40800,
+     "e": 41420
+    },
+    {
+     "w": "läuft",
+     "s": 41420,
+     "e": 41800
+    },
+    {
+     "w": "schnell.",
+     "s": 41800,
+     "e": 42120
+    }
+   ]
+  },
+  {
+   "text": "Er hat seine Tasche.",
+   "s": 43100,
+   "e": 44180,
+   "words": [
+    {
+     "w": "Er",
+     "s": 43100,
+     "e": 43340
+    },
+    {
+     "w": "hat",
+     "s": 43340,
+     "e": 43520
+    },
+    {
+     "w": "seine",
+     "s": 43520,
+     "e": 43780
+    },
+    {
+     "w": "Tasche.",
+     "s": 43780,
+     "e": 44180
+    }
+   ]
+  },
+  {
+   "text": "Aber wo ist sein Buch?",
+   "s": 45100,
+   "e": 46600,
+   "words": [
+    {
+     "w": "Aber",
+     "s": 45100,
+     "e": 45440
+    },
+    {
+     "w": "wo",
+     "s": 45440,
+     "e": 46000
+    },
+    {
+     "w": "ist",
+     "s": 46000,
+     "e": 46180
+    },
+    {
+     "w": "sein",
+     "s": 46180,
+     "e": 46380
+    },
+    {
+     "w": "Buch?",
+     "s": 46380,
+     "e": 46600
+    }
+   ]
+  },
+  {
+   "text": "Eine Frau sitzt da und liest.",
+   "s": 47680,
+   "e": 49740,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 47680,
+     "e": 48040
+    },
+    {
+     "w": "Frau",
+     "s": 48040,
+     "e": 48280
+    },
+    {
+     "w": "sitzt",
+     "s": 48280,
+     "e": 48540
+    },
+    {
+     "w": "da",
+     "s": 48540,
+     "e": 48900
+    },
+    {
+     "w": "und",
+     "s": 48900,
+     "e": 49340
+    },
+    {
+     "w": "liest.",
+     "s": 49340,
+     "e": 49740
+    }
+   ]
+  },
+  {
+   "text": "Sie sagt: „Ist das dein Buch?“",
+   "s": 50560,
+   "e": 52820,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 50560,
+     "e": 50920
+    },
+    {
+     "w": "sagt:",
+     "s": 50920,
+     "e": 51180
+    },
+    {
+     "w": "„Ist",
+     "s": 51780,
+     "e": 51980
+    },
+    {
+     "w": "das",
+     "s": 51980,
+     "e": 52180
+    },
+    {
+     "w": "dein",
+     "s": 52180,
+     "e": 52500
+    },
+    {
+     "w": "Buch?“",
+     "s": 52500,
+     "e": 52820
+    }
+   ]
+  },
+  {
+   "text": "Ali lacht: „Ja! Danke schön!“",
+   "s": 53680,
+   "e": 56220,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 53680,
+     "e": 54400
+    },
+    {
+     "w": "lacht:",
+     "s": 54400,
+     "e": 54720
+    },
+    {
+     "w": "„Ja!",
+     "s": 55140,
+     "e": 55320
+    },
+    {
+     "w": "Danke",
+     "s": 55680,
+     "e": 55860
+    },
+    {
+     "w": "schön!“",
+     "s": 55860,
+     "e": 56220
+    }
+   ]
+  },
+  {
+   "text": "Der Zug fährt los.",
+   "s": 57440,
+   "e": 58280,
+   "words": [
+    {
+     "w": "Der",
+     "s": 57440,
+     "e": 57540
+    },
+    {
+     "w": "Zug",
+     "s": 57540,
+     "e": 57780
+    },
+    {
+     "w": "fährt",
+     "s": 57780,
+     "e": 58040
+    },
+    {
+     "w": "los.",
+     "s": 58040,
+     "e": 58280
+    }
+   ]
+  },
+  {
+   "text": "Ali sitzt und trinkt Kaffee.",
+   "s": 59120,
+   "e": 61240,
+   "words": [
+    {
+     "w": "Ali",
+     "s": 59120,
+     "e": 59580
+    },
+    {
+     "w": "sitzt",
+     "s": 59580,
+     "e": 59860
+    },
+    {
+     "w": "und",
+     "s": 59860,
+     "e": 60400
+    },
+    {
+     "w": "trinkt",
+     "s": 60400,
+     "e": 60880
+    },
+    {
+     "w": "Kaffee.",
+     "s": 60880,
+     "e": 61240
+    }
+   ]
+  },
+  {
+   "text": "Berlin kommt bald.",
+   "s": 61960,
+   "e": 63420,
+   "words": [
+    {
+     "w": "Berlin",
+     "s": 61960,
+     "e": 62460
+    },
+    {
+     "w": "kommt",
+     "s": 62460,
+     "e": 63100
+    },
+    {
+     "w": "bald.",
+     "s": 63100,
+     "e": 63420
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "wichtig",
+   "en": "important",
+   "ar": "مهم",
+   "ex": "Heute ist ein wichtiger Tag."
+  },
+  {
+   "w": "Zimmer",
+   "en": "room",
+   "ar": "أوضة",
+   "ex": "Er räumt sein Zimmer auf."
+  },
+  {
+   "w": "Tasche",
+   "en": "bag",
+   "ar": "شنطة",
+   "ex": "Er packt seine Tasche."
+  },
+  {
+   "w": "Fahrkarte",
+   "en": "ticket",
+   "ar": "تذكرة",
+   "ex": "Am Bahnhof kauft er eine Fahrkarte."
+  },
+  {
+   "w": "Gleis",
+   "en": "platform, track",
+   "ar": "رصيف القطر",
+   "ex": "Der Zug fährt von Gleis drei."
+  },
+  {
+   "w": "Hunger",
+   "en": "hunger",
+   "ar": "جوع",
+   "ex": "Ali hat Hunger."
+  },
+  {
+   "w": "Suppe",
+   "en": "soup",
+   "ar": "شوربة",
+   "ex": "Er kauft eine Suppe und ein Brot."
+  },
+  {
+   "w": "heiß",
+   "en": "hot",
+   "ar": "سخن",
+   "ex": "Die Suppe ist heiß."
+  },
+  {
+   "w": "Stimme",
+   "en": "voice",
+   "ar": "صوت",
+   "ex": "Dann hört er eine Stimme."
+  },
+  {
+   "w": "Kaffee",
+   "en": "coffee",
+   "ar": "قهوة",
+   "ex": "Ali sitzt und trinkt Kaffee."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Von welchem Gleis fährt der Zug?",
+   "options": [
+    "a) Von Gleis drei",
+    "b) Von Gleis fünf",
+    "c) Von Gleis eins"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wo ist Alis Buch?",
+   "options": [
+    "a) In seiner Tasche",
+    "b) Eine Frau sitzt da und liest darin",
+    "c) Er hat es zu Hause gelassen"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was macht Ali im Zug?",
+   "options": [
+    "a) Er schläft",
+    "b) Er liest ein Buch",
+    "c) Er trinkt Kaffee"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.09,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 980,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 63.88,
+  "word_count": 110
+ }
+}
