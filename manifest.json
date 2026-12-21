@@ -447,12 +447,26 @@
       "audio": "audio/c1-the-model-in-the-building.mp3",
       "audioSha256": "607d0ae209e393e6853e36fa85dd03c74e8a3576d0cb4e0df48c5ba4274cfdba",
       "image": "images/c1-the-model-in-the-building.jpg"
+    },
+    {
+      "id": "c1-who-owns-the-answers",
+      "ver": 1,
+      "level": "C1",
+      "title": "Who Owns the Answers",
+      "category": "Deep Dive",
+      "date": "2026-12-22",
+      "words": 460,
+      "durationS": 169.56,
+      "file": "articles/c1-who-owns-the-answers.json",
+      "audio": "audio/c1-who-owns-the-answers.mp3",
+      "audioSha256": "3c6dbe110fd817175660f1f2415c13ddc82edfe464babbf5a9ab009e98131cd0",
+      "image": "images/c1-who-owns-the-answers.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-22",
-  "version": 33,
+  "version": 34,
   "series": [
     {
       "id": "series-phrasal-verbs",
