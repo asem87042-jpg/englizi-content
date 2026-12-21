@@ -349,12 +349,26 @@
    "audio": "audio/c1-the-chip-bill.mp3",
    "audioSha256": "e2fc8599e4367301eb83ac1483180384fba66b982a36c5fa49c6c9d0b5fddb9d",
    "image": "images/c1-the-chip-bill.jpg"
+  },
+  {
+   "id": "c1-the-helium-squeeze",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Helium Squeeze",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 315,
+   "durationS": 112.4,
+   "file": "articles/c1-the-helium-squeeze.json",
+   "audio": "audio/c1-the-helium-squeeze.mp3",
+   "audioSha256": "b9452fd6e6a117f5e3aa29d742ccb52851a84d06485d208416a51aba000ccd53",
+   "image": "images/c1-the-helium-squeeze.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 26,
+ "version": 27,
  "series": [
   {
    "id": "series-phrasal-verbs",
