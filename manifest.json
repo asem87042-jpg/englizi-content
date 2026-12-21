@@ -335,12 +335,26 @@
    "audio": "audio/c1-nike-spends-less.mp3",
    "audioSha256": "3d0b8492f2e5f8848f6230316f04bc34c8593b6f6f9c15f79d636f2527c6c934",
    "image": "images/c1-nike-spends-less.jpg"
+  },
+  {
+   "id": "c1-the-chip-bill",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Chip Bill",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 334,
+   "durationS": 117.72,
+   "file": "articles/c1-the-chip-bill.json",
+   "audio": "audio/c1-the-chip-bill.mp3",
+   "audioSha256": "e2fc8599e4367301eb83ac1483180384fba66b982a36c5fa49c6c9d0b5fddb9d",
+   "image": "images/c1-the-chip-bill.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 25,
+ "version": 26,
  "series": [
   {
    "id": "series-phrasal-verbs",
