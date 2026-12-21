@@ -475,12 +475,26 @@
       "audio": "audio/c1-the-plugin-that-competes.mp3",
       "audioSha256": "cb8032970fa347f37d0222cbd54b642fd6b179ef65c88ade06065bc0290c6292",
       "image": "images/c1-the-plugin-that-competes.jpg"
+    },
+    {
+      "id": "c1-the-discount-that-trains-you",
+      "ver": 1,
+      "level": "C1",
+      "title": "The Discount That Trains You",
+      "category": "Deep Dive",
+      "date": "2026-12-22",
+      "words": 425,
+      "durationS": 151.76,
+      "file": "articles/c1-the-discount-that-trains-you.json",
+      "audio": "audio/c1-the-discount-that-trains-you.mp3",
+      "audioSha256": "368f057f5ea622ad76129f09bc3dde0f433bc30b7101ca91502656c2168dd44b",
+      "image": "images/c1-the-discount-that-trains-you.jpg"
     }
   ],
   "minAppVersion": 1,
   "retracted": [],
   "updatedAt": "2026-12-22",
-  "version": 35,
+  "version": 36,
   "series": [
     {
       "id": "series-phrasal-verbs",
