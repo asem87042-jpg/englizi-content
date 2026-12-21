@@ -1,0 +1,816 @@
+{
+ "id": "a1-umzug-neue-wohnung",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Umzug in die neue Wohnung",
+ "voice": "male (DE)",
+ "audio": "audio/a1-umzug-neue-wohnung.mp3",
+ "duration_s": 63.96,
+ "sentences": [
+  {
+   "text": "Umzug in die neue Wohnung",
+   "s": 0,
+   "e": 2580,
+   "words": [
+    {
+     "w": "Umzug",
+     "s": 0,
+     "e": 860
+    },
+    {
+     "w": "in",
+     "s": 860,
+     "e": 1400
+    },
+    {
+     "w": "die",
+     "s": 1400,
+     "e": 1580
+    },
+    {
+     "w": "neue",
+     "s": 1580,
+     "e": 1960
+    },
+    {
+     "w": "Wohnung",
+     "s": 1960,
+     "e": 2580
+    }
+   ]
+  },
+  {
+   "text": "Heute ziehe ich in eine neue Wohnung.",
+   "s": 4060,
+   "e": 7200,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 4060,
+     "e": 4560
+    },
+    {
+     "w": "ziehe",
+     "s": 4560,
+     "e": 5340
+    },
+    {
+     "w": "ich",
+     "s": 5340,
+     "e": 5600
+    },
+    {
+     "w": "in",
+     "s": 5600,
+     "e": 5940
+    },
+    {
+     "w": "eine",
+     "s": 5940,
+     "e": 6280
+    },
+    {
+     "w": "neue",
+     "s": 6280,
+     "e": 6680
+    },
+    {
+     "w": "Wohnung.",
+     "s": 6680,
+     "e": 7200
+    }
+   ]
+  },
+  {
+   "text": "Meine Schwester hilft mir.",
+   "s": 8140,
+   "e": 9720,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 8140,
+     "e": 8380
+    },
+    {
+     "w": "Schwester",
+     "s": 8380,
+     "e": 8960
+    },
+    {
+     "w": "hilft",
+     "s": 8960,
+     "e": 9400
+    },
+    {
+     "w": "mir.",
+     "s": 9400,
+     "e": 9720
+    }
+   ]
+  },
+  {
+   "text": "Sie hat mir den ganzen Tag geholfen.",
+   "s": 10780,
+   "e": 13520,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 10780,
+     "e": 10980
+    },
+    {
+     "w": "hat",
+     "s": 10980,
+     "e": 11220
+    },
+    {
+     "w": "mir",
+     "s": 11220,
+     "e": 11420
+    },
+    {
+     "w": "den",
+     "s": 11420,
+     "e": 11640
+    },
+    {
+     "w": "ganzen",
+     "s": 11640,
+     "e": 12200
+    },
+    {
+     "w": "Tag",
+     "s": 12200,
+     "e": 12760
+    },
+    {
+     "w": "geholfen.",
+     "s": 12760,
+     "e": 13520
+    }
+   ]
+  },
+  {
+   "text": "Wir haben alles in Kisten gepackt.",
+   "s": 14760,
+   "e": 17140,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 14760,
+     "e": 14940
+    },
+    {
+     "w": "haben",
+     "s": 14940,
+     "e": 15240
+    },
+    {
+     "w": "alles",
+     "s": 15240,
+     "e": 15740
+    },
+    {
+     "w": "in",
+     "s": 15740,
+     "e": 16140
+    },
+    {
+     "w": "Kisten",
+     "s": 16140,
+     "e": 16580
+    },
+    {
+     "w": "gepackt.",
+     "s": 16580,
+     "e": 17140
+    }
+   ]
+  },
+  {
+   "text": "Die Kisten sind sehr schwer.",
+   "s": 17980,
+   "e": 19760,
+   "words": [
+    {
+     "w": "Die",
+     "s": 17980,
+     "e": 18140
+    },
+    {
+     "w": "Kisten",
+     "s": 18140,
+     "e": 18580
+    },
+    {
+     "w": "sind",
+     "s": 18580,
+     "e": 18920
+    },
+    {
+     "w": "sehr",
+     "s": 18920,
+     "e": 19360
+    },
+    {
+     "w": "schwer.",
+     "s": 19360,
+     "e": 19760
+    }
+   ]
+  },
+  {
+   "text": "Ich muss dreimal nach oben gehen.",
+   "s": 20800,
+   "e": 23240,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 20800,
+     "e": 21000
+    },
+    {
+     "w": "muss",
+     "s": 21000,
+     "e": 21220
+    },
+    {
+     "w": "dreimal",
+     "s": 21220,
+     "e": 22200
+    },
+    {
+     "w": "nach",
+     "s": 22200,
+     "e": 22560
+    },
+    {
+     "w": "oben",
+     "s": 22560,
+     "e": 22900
+    },
+    {
+     "w": "gehen.",
+     "s": 22900,
+     "e": 23240
+    }
+   ]
+  },
+  {
+   "text": "Die Wohnung ist im dritten Stock.",
+   "s": 24220,
+   "e": 26540,
+   "words": [
+    {
+     "w": "Die",
+     "s": 24220,
+     "e": 24500
+    },
+    {
+     "w": "Wohnung",
+     "s": 24500,
+     "e": 24840
+    },
+    {
+     "w": "ist",
+     "s": 24840,
+     "e": 25380
+    },
+    {
+     "w": "im",
+     "s": 25380,
+     "e": 25660
+    },
+    {
+     "w": "dritten",
+     "s": 25660,
+     "e": 26160
+    },
+    {
+     "w": "Stock.",
+     "s": 26160,
+     "e": 26540
+    }
+   ]
+  },
+  {
+   "text": "Sie hat zwei Zimmer und eine kleine Küche.",
+   "s": 27300,
+   "e": 31220,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 27300,
+     "e": 28060
+    },
+    {
+     "w": "hat",
+     "s": 28060,
+     "e": 28360
+    },
+    {
+     "w": "zwei",
+     "s": 28360,
+     "e": 28800
+    },
+    {
+     "w": "Zimmer",
+     "s": 28800,
+     "e": 29220
+    },
+    {
+     "w": "und",
+     "s": 29220,
+     "e": 29980
+    },
+    {
+     "w": "eine",
+     "s": 29980,
+     "e": 30420
+    },
+    {
+     "w": "kleine",
+     "s": 30420,
+     "e": 30760
+    },
+    {
+     "w": "Küche.",
+     "s": 30760,
+     "e": 31220
+    }
+   ]
+  },
+  {
+   "text": "Mein Nachbar heißt Herr Weber.",
+   "s": 32440,
+   "e": 34200,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 32440,
+     "e": 32660
+    },
+    {
+     "w": "Nachbar",
+     "s": 32660,
+     "e": 33180
+    },
+    {
+     "w": "heißt",
+     "s": 33180,
+     "e": 33660
+    },
+    {
+     "w": "Herr",
+     "s": 33660,
+     "e": 33980
+    },
+    {
+     "w": "Weber.",
+     "s": 33980,
+     "e": 34200
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Komm herein und trink einen Kaffee!“",
+   "s": 35160,
+   "e": 38840,
+   "words": [
+    {
+     "w": "Er",
+     "s": 35160,
+     "e": 35340
+    },
+    {
+     "w": "sagt:",
+     "s": 35340,
+     "e": 35600
+    },
+    {
+     "w": "„Komm",
+     "s": 36480,
+     "e": 36640
+    },
+    {
+     "w": "herein",
+     "s": 36640,
+     "e": 37300
+    },
+    {
+     "w": "und",
+     "s": 37300,
+     "e": 37680
+    },
+    {
+     "w": "trink",
+     "s": 37680,
+     "e": 38000
+    },
+    {
+     "w": "einen",
+     "s": 38000,
+     "e": 38320
+    },
+    {
+     "w": "Kaffee!“",
+     "s": 38320,
+     "e": 38840
+    }
+   ]
+  },
+  {
+   "text": "Wir trinken Kaffee in seinem Zimmer.",
+   "s": 39880,
+   "e": 42000,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 39880,
+     "e": 40140
+    },
+    {
+     "w": "trinken",
+     "s": 40140,
+     "e": 40500
+    },
+    {
+     "w": "Kaffee",
+     "s": 40500,
+     "e": 41140
+    },
+    {
+     "w": "in",
+     "s": 41140,
+     "e": 41340
+    },
+    {
+     "w": "seinem",
+     "s": 41340,
+     "e": 41640
+    },
+    {
+     "w": "Zimmer.",
+     "s": 41640,
+     "e": 42000
+    }
+   ]
+  },
+  {
+   "text": "Dann sagt er: „Du musst die Tür langsam zumachen.“",
+   "s": 42940,
+   "e": 46680,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 42940,
+     "e": 43340
+    },
+    {
+     "w": "sagt",
+     "s": 43340,
+     "e": 43620
+    },
+    {
+     "w": "er:",
+     "s": 43620,
+     "e": 43880
+    },
+    {
+     "w": "„Du",
+     "s": 44680,
+     "e": 44820
+    },
+    {
+     "w": "musst",
+     "s": 44820,
+     "e": 45060
+    },
+    {
+     "w": "die",
+     "s": 45060,
+     "e": 45240
+    },
+    {
+     "w": "Tür",
+     "s": 45240,
+     "e": 45540
+    },
+    {
+     "w": "langsam",
+     "s": 45540,
+     "e": 46000
+    },
+    {
+     "w": "zumachen.“",
+     "s": 46000,
+     "e": 46680
+    }
+   ]
+  },
+  {
+   "text": "Am Abend sind wir fertig.",
+   "s": 48100,
+   "e": 50060,
+   "words": [
+    {
+     "w": "Am",
+     "s": 48100,
+     "e": 48560
+    },
+    {
+     "w": "Abend",
+     "s": 48560,
+     "e": 49060
+    },
+    {
+     "w": "sind",
+     "s": 49060,
+     "e": 49500
+    },
+    {
+     "w": "wir",
+     "s": 49500,
+     "e": 49680
+    },
+    {
+     "w": "fertig.",
+     "s": 49680,
+     "e": 50060
+    }
+   ]
+  },
+  {
+   "text": "Ich sitze auf dem Boden und esse Brot mit Käse.",
+   "s": 51040,
+   "e": 54480,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 51040,
+     "e": 51220
+    },
+    {
+     "w": "sitze",
+     "s": 51220,
+     "e": 51500
+    },
+    {
+     "w": "auf",
+     "s": 51500,
+     "e": 51700
+    },
+    {
+     "w": "dem",
+     "s": 51700,
+     "e": 51860
+    },
+    {
+     "w": "Boden",
+     "s": 51860,
+     "e": 52200
+    },
+    {
+     "w": "und",
+     "s": 52200,
+     "e": 52580
+    },
+    {
+     "w": "esse",
+     "s": 52980,
+     "e": 53260
+    },
+    {
+     "w": "Brot",
+     "s": 53260,
+     "e": 53800
+    },
+    {
+     "w": "mit",
+     "s": 53800,
+     "e": 53980
+    },
+    {
+     "w": "Käse.",
+     "s": 53980,
+     "e": 54480
+    }
+   ]
+  },
+  {
+   "text": "Meine Schwester sagt: „Mach das Licht an!“",
+   "s": 55180,
+   "e": 57840,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 55180,
+     "e": 55640
+    },
+    {
+     "w": "Schwester",
+     "s": 55640,
+     "e": 56080
+    },
+    {
+     "w": "sagt:",
+     "s": 56080,
+     "e": 56400
+    },
+    {
+     "w": "„Mach",
+     "s": 56960,
+     "e": 57120
+    },
+    {
+     "w": "das",
+     "s": 57120,
+     "e": 57340
+    },
+    {
+     "w": "Licht",
+     "s": 57340,
+     "e": 57560
+    },
+    {
+     "w": "an!“",
+     "s": 57560,
+     "e": 57840
+    }
+   ]
+  },
+  {
+   "text": "Jetzt ist das Zimmer hell.",
+   "s": 58880,
+   "e": 60220,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 58880,
+     "e": 59160
+    },
+    {
+     "w": "ist",
+     "s": 59160,
+     "e": 59420
+    },
+    {
+     "w": "das",
+     "s": 59420,
+     "e": 59580
+    },
+    {
+     "w": "Zimmer",
+     "s": 59580,
+     "e": 59840
+    },
+    {
+     "w": "hell.",
+     "s": 59840,
+     "e": 60220
+    }
+   ]
+  },
+  {
+   "text": "Ich bin müde, aber sehr glücklich.",
+   "s": 61020,
+   "e": 63560,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 61020,
+     "e": 61260
+    },
+    {
+     "w": "bin",
+     "s": 61260,
+     "e": 61400
+    },
+    {
+     "w": "müde,",
+     "s": 61400,
+     "e": 61880
+    },
+    {
+     "w": "aber",
+     "s": 62420,
+     "e": 62700
+    },
+    {
+     "w": "sehr",
+     "s": 62700,
+     "e": 63080
+    },
+    {
+     "w": "glücklich.",
+     "s": 63080,
+     "e": 63560
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Kiste",
+   "en": "box",
+   "ar": "كرتونة",
+   "ex": "Wir haben alles in Kisten gepackt."
+  },
+  {
+   "w": "schwer",
+   "en": "heavy",
+   "ar": "تقيل",
+   "ex": "Die Kisten sind sehr schwer."
+  },
+  {
+   "w": "Stock",
+   "en": "floor, storey",
+   "ar": "الدور",
+   "ex": "Die Wohnung ist im dritten Stock."
+  },
+  {
+   "w": "Nachbar",
+   "en": "neighbour",
+   "ar": "الجار",
+   "ex": "Mein Nachbar heißt Herr Weber."
+  },
+  {
+   "w": "herein",
+   "en": "in, come in",
+   "ar": "ادخل، تعالى جوه",
+   "ex": "Komm herein und trink einen Kaffee!"
+  },
+  {
+   "w": "zumachen",
+   "en": "to close",
+   "ar": "يقفل",
+   "ex": "Du musst die Tür langsam zumachen."
+  },
+  {
+   "w": "Boden",
+   "en": "floor, ground",
+   "ar": "الأرض",
+   "ex": "Ich sitze auf dem Boden."
+  },
+  {
+   "w": "Licht",
+   "en": "light",
+   "ar": "النور",
+   "ex": "Mach das Licht an!"
+  },
+  {
+   "w": "hell",
+   "en": "bright",
+   "ar": "منوّر، مضوي",
+   "ex": "Jetzt ist das Zimmer hell."
+  },
+  {
+   "w": "müde",
+   "en": "tired",
+   "ar": "تعبان",
+   "ex": "Ich bin müde, aber sehr glücklich."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wer hilft der Person beim Umzug?",
+   "options": [
+    "a) Ihre Schwester",
+    "b) Herr Weber",
+    "c) Der Nachbar"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "In welchem Stock ist die neue Wohnung?",
+   "options": [
+    "a) Im ersten Stock",
+    "b) Im dritten Stock",
+    "c) Im fünften Stock"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was isst die Person am Abend?",
+   "options": [
+    "a) Eine Suppe",
+    "b) Nur Kaffee",
+    "c) Brot mit Käse"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 880,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 63.96,
+  "word_count": 115
+ }
+}
