@@ -1,0 +1,1837 @@
+{
+ "id": "c1-the-helium-squeeze",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Helium Squeeze",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-helium-squeeze.mp3",
+ "duration_s": 112.4,
+ "sentences": [
+  {
+   "text": "The Helium Squeeze",
+   "s": 0,
+   "e": 2160,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Helium",
+     "s": 360,
+     "e": 1000
+    },
+    {
+     "w": "Squeeze",
+     "s": 1000,
+     "e": 2160
+    }
+   ]
+  },
+  {
+   "text": "Every few months a new model arrives and the headlines ask how intelligent it is.",
+   "s": 2160,
+   "e": 7920,
+   "words": [
+    {
+     "w": "Every",
+     "s": 2160,
+     "e": 3100
+    },
+    {
+     "w": "few",
+     "s": 3100,
+     "e": 3400
+    },
+    {
+     "w": "months",
+     "s": 3400,
+     "e": 3740
+    },
+    {
+     "w": "a",
+     "s": 3980,
+     "e": 4120
+    },
+    {
+     "w": "new",
+     "s": 4120,
+     "e": 4360
+    },
+    {
+     "w": "model",
+     "s": 4360,
+     "e": 4700
+    },
+    {
+     "w": "arrives",
+     "s": 4700,
+     "e": 5200
+    },
+    {
+     "w": "and",
+     "s": 5200,
+     "e": 5440
+    },
+    {
+     "w": "the",
+     "s": 5440,
+     "e": 5580
+    },
+    {
+     "w": "headlines",
+     "s": 5580,
+     "e": 5920
+    },
+    {
+     "w": "ask",
+     "s": 5920,
+     "e": 6340
+    },
+    {
+     "w": "how",
+     "s": 6340,
+     "e": 6720
+    },
+    {
+     "w": "intelligent",
+     "s": 6720,
+     "e": 7320
+    },
+    {
+     "w": "it",
+     "s": 7320,
+     "e": 7580
+    },
+    {
+     "w": "is.",
+     "s": 7580,
+     "e": 7920
+    }
+   ]
+  },
+  {
+   "text": "The more useful question is usually how much it costs to run.",
+   "s": 8400,
+   "e": 11960,
+   "words": [
+    {
+     "w": "The",
+     "s": 8400,
+     "e": 8600
+    },
+    {
+     "w": "more",
+     "s": 8600,
+     "e": 8760
+    },
+    {
+     "w": "useful",
+     "s": 8760,
+     "e": 9140
+    },
+    {
+     "w": "question",
+     "s": 9140,
+     "e": 9480
+    },
+    {
+     "w": "is",
+     "s": 9480,
+     "e": 9840
+    },
+    {
+     "w": "usually",
+     "s": 9840,
+     "e": 10320
+    },
+    {
+     "w": "how",
+     "s": 10320,
+     "e": 10680
+    },
+    {
+     "w": "much",
+     "s": 10680,
+     "e": 10840
+    },
+    {
+     "w": "it",
+     "s": 10840,
+     "e": 11020
+    },
+    {
+     "w": "costs",
+     "s": 11020,
+     "e": 11360
+    },
+    {
+     "w": "to",
+     "s": 11360,
+     "e": 11740
+    },
+    {
+     "w": "run.",
+     "s": 11740,
+     "e": 11960
+    }
+   ]
+  },
+  {
+   "text": "Google released a model called Gemini Helium on the nineteenth of December, and the announcement is unusually honest about what it is for.",
+   "s": 13120,
+   "e": 20520,
+   "words": [
+    {
+     "w": "Google",
+     "s": 13120,
+     "e": 13280
+    },
+    {
+     "w": "released",
+     "s": 13280,
+     "e": 13700
+    },
+    {
+     "w": "a",
+     "s": 13700,
+     "e": 13900
+    },
+    {
+     "w": "model",
+     "s": 13900,
+     "e": 14140
+    },
+    {
+     "w": "called",
+     "s": 14140,
+     "e": 14500
+    },
+    {
+     "w": "Gemini",
+     "s": 14500,
+     "e": 15000
+    },
+    {
+     "w": "Helium",
+     "s": 15000,
+     "e": 15620
+    },
+    {
+     "w": "on",
+     "s": 15620,
+     "e": 15940
+    },
+    {
+     "w": "the",
+     "s": 15940,
+     "e": 16040
+    },
+    {
+     "w": "nineteenth",
+     "s": 16040,
+     "e": 16270
+    },
+    {
+     "w": "of",
+     "s": 16500,
+     "e": 16620
+    },
+    {
+     "w": "December,",
+     "s": 16620,
+     "e": 16960
+    },
+    {
+     "w": "and",
+     "s": 17300,
+     "e": 17540
+    },
+    {
+     "w": "the",
+     "s": 17540,
+     "e": 17640
+    },
+    {
+     "w": "announcement",
+     "s": 17640,
+     "e": 17920
+    },
+    {
+     "w": "is",
+     "s": 17920,
+     "e": 18300
+    },
+    {
+     "w": "unusually",
+     "s": 18300,
+     "e": 18940
+    },
+    {
+     "w": "honest",
+     "s": 18940,
+     "e": 19400
+    },
+    {
+     "w": "about",
+     "s": 19400,
+     "e": 19720
+    },
+    {
+     "w": "what",
+     "s": 19720,
+     "e": 19980
+    },
+    {
+     "w": "it",
+     "s": 19980,
+     "e": 20080
+    },
+    {
+     "w": "is",
+     "s": 20080,
+     "e": 20240
+    },
+    {
+     "w": "for.",
+     "s": 20240,
+     "e": 20520
+    }
+   ]
+  },
+  {
+   "text": "Helium is not presented as the smartest system available.",
+   "s": 21360,
+   "e": 24300,
+   "words": [
+    {
+     "w": "Helium",
+     "s": 21360,
+     "e": 21780
+    },
+    {
+     "w": "is",
+     "s": 21780,
+     "e": 21940
+    },
+    {
+     "w": "not",
+     "s": 21940,
+     "e": 22160
+    },
+    {
+     "w": "presented",
+     "s": 22160,
+     "e": 22580
+    },
+    {
+     "w": "as",
+     "s": 22580,
+     "e": 22880
+    },
+    {
+     "w": "the",
+     "s": 22880,
+     "e": 23080
+    },
+    {
+     "w": "smartest",
+     "s": 23080,
+     "e": 23440
+    },
+    {
+     "w": "system",
+     "s": 23440,
+     "e": 23920
+    },
+    {
+     "w": "available.",
+     "s": 23920,
+     "e": 24300
+    }
+   ]
+  },
+  {
+   "text": "It is presented as the cheapest way to do a very large amount of ordinary work.",
+   "s": 24720,
+   "e": 28940,
+   "words": [
+    {
+     "w": "It",
+     "s": 24720,
+     "e": 24880
+    },
+    {
+     "w": "is",
+     "s": 24880,
+     "e": 25000
+    },
+    {
+     "w": "presented",
+     "s": 25000,
+     "e": 25320
+    },
+    {
+     "w": "as",
+     "s": 25320,
+     "e": 25720
+    },
+    {
+     "w": "the",
+     "s": 25720,
+     "e": 25880
+    },
+    {
+     "w": "cheapest",
+     "s": 25880,
+     "e": 26200
+    },
+    {
+     "w": "way",
+     "s": 26200,
+     "e": 26560
+    },
+    {
+     "w": "to",
+     "s": 26560,
+     "e": 26780
+    },
+    {
+     "w": "do",
+     "s": 26780,
+     "e": 26880
+    },
+    {
+     "w": "a",
+     "s": 26880,
+     "e": 27020
+    },
+    {
+     "w": "very",
+     "s": 27020,
+     "e": 27240
+    },
+    {
+     "w": "large",
+     "s": 27240,
+     "e": 27620
+    },
+    {
+     "w": "amount",
+     "s": 27620,
+     "e": 27880
+    },
+    {
+     "w": "of",
+     "s": 27880,
+     "e": 28120
+    },
+    {
+     "w": "ordinary",
+     "s": 28120,
+     "e": 28540
+    },
+    {
+     "w": "work.",
+     "s": 28540,
+     "e": 28940
+    }
+   ]
+  },
+  {
+   "text": "At its default setting, Google says it matches the previous model's best score while producing more than forty percent fewer output tokens.",
+   "s": 28940,
+   "e": 37480,
+   "words": [
+    {
+     "w": "At",
+     "s": 28940,
+     "e": 30180
+    },
+    {
+     "w": "its",
+     "s": 30180,
+     "e": 30340
+    },
+    {
+     "w": "default",
+     "s": 30340,
+     "e": 30620
+    },
+    {
+     "w": "setting,",
+     "s": 30620,
+     "e": 31040
+    },
+    {
+     "w": "Google",
+     "s": 31440,
+     "e": 31540
+    },
+    {
+     "w": "says",
+     "s": 31540,
+     "e": 31840
+    },
+    {
+     "w": "it",
+     "s": 31840,
+     "e": 32000
+    },
+    {
+     "w": "matches",
+     "s": 32000,
+     "e": 32380
+    },
+    {
+     "w": "the",
+     "s": 32380,
+     "e": 32660
+    },
+    {
+     "w": "previous",
+     "s": 32660,
+     "e": 33020
+    },
+    {
+     "w": "model's",
+     "s": 33020,
+     "e": 33520
+    },
+    {
+     "w": "best",
+     "s": 33520,
+     "e": 33700
+    },
+    {
+     "w": "score",
+     "s": 33700,
+     "e": 34160
+    },
+    {
+     "w": "while",
+     "s": 34160,
+     "e": 34480
+    },
+    {
+     "w": "producing",
+     "s": 34480,
+     "e": 34880
+    },
+    {
+     "w": "more",
+     "s": 34880,
+     "e": 35100
+    },
+    {
+     "w": "than",
+     "s": 35100,
+     "e": 35300
+    },
+    {
+     "w": "forty",
+     "s": 35300,
+     "e": 35593
+    },
+    {
+     "w": "percent",
+     "s": 35593,
+     "e": 35887
+    },
+    {
+     "w": "fewer",
+     "s": 36180,
+     "e": 36580
+    },
+    {
+     "w": "output",
+     "s": 36580,
+     "e": 37020
+    },
+    {
+     "w": "tokens.",
+     "s": 37020,
+     "e": 37480
+    }
+   ]
+  },
+  {
+   "text": "In internal coding tests, it cut estimated costs by twenty to thirty percent and finished some coding turns twice as fast.",
+   "s": 38340,
+   "e": 45600,
+   "words": [
+    {
+     "w": "In",
+     "s": 38340,
+     "e": 38520
+    },
+    {
+     "w": "internal",
+     "s": 38520,
+     "e": 38940
+    },
+    {
+     "w": "coding",
+     "s": 38940,
+     "e": 39260
+    },
+    {
+     "w": "tests,",
+     "s": 39260,
+     "e": 39700
+    },
+    {
+     "w": "it",
+     "s": 40000,
+     "e": 40100
+    },
+    {
+     "w": "cut",
+     "s": 40100,
+     "e": 40320
+    },
+    {
+     "w": "estimated",
+     "s": 40320,
+     "e": 40820
+    },
+    {
+     "w": "costs",
+     "s": 40820,
+     "e": 41200
+    },
+    {
+     "w": "by",
+     "s": 41200,
+     "e": 41540
+    },
+    {
+     "w": "twenty",
+     "s": 41540,
+     "e": 41800
+    },
+    {
+     "w": "to",
+     "s": 42060,
+     "e": 42200
+    },
+    {
+     "w": "thirty",
+     "s": 42200,
+     "e": 42433
+    },
+    {
+     "w": "percent",
+     "s": 42433,
+     "e": 42667
+    },
+    {
+     "w": "and",
+     "s": 42900,
+     "e": 43460
+    },
+    {
+     "w": "finished",
+     "s": 43460,
+     "e": 43700
+    },
+    {
+     "w": "some",
+     "s": 43700,
+     "e": 44020
+    },
+    {
+     "w": "coding",
+     "s": 44020,
+     "e": 44300
+    },
+    {
+     "w": "turns",
+     "s": 44300,
+     "e": 44700
+    },
+    {
+     "w": "twice",
+     "s": 44700,
+     "e": 45020
+    },
+    {
+     "w": "as",
+     "s": 45020,
+     "e": 45220
+    },
+    {
+     "w": "fast.",
+     "s": 45220,
+     "e": 45600
+    }
+   ]
+  },
+  {
+   "text": "The pricing is one and a half dollars per million input tokens, and seven and a half dollars per million output.",
+   "s": 46340,
+   "e": 52060,
+   "words": [
+    {
+     "w": "The",
+     "s": 46340,
+     "e": 46520
+    },
+    {
+     "w": "pricing",
+     "s": 46520,
+     "e": 46760
+    },
+    {
+     "w": "is",
+     "s": 46760,
+     "e": 47060
+    },
+    {
+     "w": "one",
+     "s": 47060,
+     "e": 47177
+    },
+    {
+     "w": "and",
+     "s": 47177,
+     "e": 47293
+    },
+    {
+     "w": "a",
+     "s": 47293,
+     "e": 47410
+    },
+    {
+     "w": "half",
+     "s": 47410,
+     "e": 47527
+    },
+    {
+     "w": "dollars",
+     "s": 47527,
+     "e": 47643
+    },
+    {
+     "w": "per",
+     "s": 47760,
+     "e": 48340
+    },
+    {
+     "w": "million",
+     "s": 48340,
+     "e": 48620
+    },
+    {
+     "w": "input",
+     "s": 48620,
+     "e": 49100
+    },
+    {
+     "w": "tokens,",
+     "s": 49100,
+     "e": 49520
+    },
+    {
+     "w": "and",
+     "s": 49520,
+     "e": 50040
+    },
+    {
+     "w": "seven",
+     "s": 50040,
+     "e": 50157
+    },
+    {
+     "w": "and",
+     "s": 50157,
+     "e": 50273
+    },
+    {
+     "w": "a",
+     "s": 50273,
+     "e": 50390
+    },
+    {
+     "w": "half",
+     "s": 50390,
+     "e": 50507
+    },
+    {
+     "w": "dollars",
+     "s": 50507,
+     "e": 50623
+    },
+    {
+     "w": "per",
+     "s": 50740,
+     "e": 51320
+    },
+    {
+     "w": "million",
+     "s": 51320,
+     "e": 51580
+    },
+    {
+     "w": "output.",
+     "s": 51580,
+     "e": 52060
+    }
+   ]
+  },
+  {
+   "text": "That is the sentence worth understanding.",
+   "s": 52600,
+   "e": 55000,
+   "words": [
+    {
+     "w": "That",
+     "s": 52600,
+     "e": 53260
+    },
+    {
+     "w": "is",
+     "s": 53260,
+     "e": 53540
+    },
+    {
+     "w": "the",
+     "s": 53540,
+     "e": 53700
+    },
+    {
+     "w": "sentence",
+     "s": 53700,
+     "e": 54080
+    },
+    {
+     "w": "worth",
+     "s": 54080,
+     "e": 54440
+    },
+    {
+     "w": "understanding.",
+     "s": 54440,
+     "e": 55000
+    }
+   ]
+  },
+  {
+   "text": "When a technology is new, buyers pay for capability.",
+   "s": 55000,
+   "e": 59020,
+   "words": [
+    {
+     "w": "When",
+     "s": 55000,
+     "e": 56100
+    },
+    {
+     "w": "a",
+     "s": 56100,
+     "e": 56240
+    },
+    {
+     "w": "technology",
+     "s": 56240,
+     "e": 56560
+    },
+    {
+     "w": "is",
+     "s": 56560,
+     "e": 56960
+    },
+    {
+     "w": "new,",
+     "s": 56960,
+     "e": 57320
+    },
+    {
+     "w": "buyers",
+     "s": 57640,
+     "e": 57920
+    },
+    {
+     "w": "pay",
+     "s": 57920,
+     "e": 58260
+    },
+    {
+     "w": "for",
+     "s": 58260,
+     "e": 58500
+    },
+    {
+     "w": "capability.",
+     "s": 58500,
+     "e": 59020
+    }
+   ]
+  },
+  {
+   "text": "When it becomes infrastructure, buyers pay for cost per unit of work, and capability becomes a floor rather than a selling point.",
+   "s": 59740,
+   "e": 66700,
+   "words": [
+    {
+     "w": "When",
+     "s": 59740,
+     "e": 59960
+    },
+    {
+     "w": "it",
+     "s": 59960,
+     "e": 60080
+    },
+    {
+     "w": "becomes",
+     "s": 60080,
+     "e": 60380
+    },
+    {
+     "w": "infrastructure,",
+     "s": 60380,
+     "e": 61020
+    },
+    {
+     "w": "buyers",
+     "s": 61520,
+     "e": 61740
+    },
+    {
+     "w": "pay",
+     "s": 61740,
+     "e": 61980
+    },
+    {
+     "w": "for",
+     "s": 61980,
+     "e": 62180
+    },
+    {
+     "w": "cost",
+     "s": 62180,
+     "e": 62480
+    },
+    {
+     "w": "per",
+     "s": 62480,
+     "e": 62740
+    },
+    {
+     "w": "unit",
+     "s": 62740,
+     "e": 63040
+    },
+    {
+     "w": "of",
+     "s": 63040,
+     "e": 63260
+    },
+    {
+     "w": "work,",
+     "s": 63260,
+     "e": 63520
+    },
+    {
+     "w": "and",
+     "s": 63980,
+     "e": 64160
+    },
+    {
+     "w": "capability",
+     "s": 64160,
+     "e": 64560
+    },
+    {
+     "w": "becomes",
+     "s": 64560,
+     "e": 65020
+    },
+    {
+     "w": "a",
+     "s": 65020,
+     "e": 65180
+    },
+    {
+     "w": "floor",
+     "s": 65180,
+     "e": 65500
+    },
+    {
+     "w": "rather",
+     "s": 65500,
+     "e": 65840
+    },
+    {
+     "w": "than",
+     "s": 65840,
+     "e": 66100
+    },
+    {
+     "w": "a",
+     "s": 66100,
+     "e": 66200
+    },
+    {
+     "w": "selling",
+     "s": 66200,
+     "e": 66440
+    },
+    {
+     "w": "point.",
+     "s": 66440,
+     "e": 66700
+    }
+   ]
+  },
+  {
+   "text": "The numbers behind that shift are dull and decisive.",
+   "s": 67480,
+   "e": 70220,
+   "words": [
+    {
+     "w": "The",
+     "s": 67480,
+     "e": 67760
+    },
+    {
+     "w": "numbers",
+     "s": 67760,
+     "e": 67980
+    },
+    {
+     "w": "behind",
+     "s": 67980,
+     "e": 68380
+    },
+    {
+     "w": "that",
+     "s": 68380,
+     "e": 68600
+    },
+    {
+     "w": "shift",
+     "s": 68600,
+     "e": 68840
+    },
+    {
+     "w": "are",
+     "s": 68840,
+     "e": 69140
+    },
+    {
+     "w": "dull",
+     "s": 69140,
+     "e": 69460
+    },
+    {
+     "w": "and",
+     "s": 69460,
+     "e": 69780
+    },
+    {
+     "w": "decisive.",
+     "s": 69780,
+     "e": 70220
+    }
+   ]
+  },
+  {
+   "text": "A company running millions of automated tasks does not care whether a model is five percent cleverer.",
+   "s": 71300,
+   "e": 76460,
+   "words": [
+    {
+     "w": "A",
+     "s": 71300,
+     "e": 71440
+    },
+    {
+     "w": "company",
+     "s": 71440,
+     "e": 71660
+    },
+    {
+     "w": "running",
+     "s": 71660,
+     "e": 72040
+    },
+    {
+     "w": "millions",
+     "s": 72040,
+     "e": 72340
+    },
+    {
+     "w": "of",
+     "s": 72340,
+     "e": 72700
+    },
+    {
+     "w": "automated",
+     "s": 72700,
+     "e": 73020
+    },
+    {
+     "w": "tasks",
+     "s": 73020,
+     "e": 73520
+    },
+    {
+     "w": "does",
+     "s": 73520,
+     "e": 74000
+    },
+    {
+     "w": "not",
+     "s": 74000,
+     "e": 74220
+    },
+    {
+     "w": "care",
+     "s": 74220,
+     "e": 74460
+    },
+    {
+     "w": "whether",
+     "s": 74460,
+     "e": 74700
+    },
+    {
+     "w": "a",
+     "s": 74700,
+     "e": 74900
+    },
+    {
+     "w": "model",
+     "s": 74900,
+     "e": 75100
+    },
+    {
+     "w": "is",
+     "s": 75100,
+     "e": 75360
+    },
+    {
+     "w": "five",
+     "s": 75360,
+     "e": 75560
+    },
+    {
+     "w": "percent",
+     "s": 75560,
+     "e": 75760
+    },
+    {
+     "w": "cleverer.",
+     "s": 75960,
+     "e": 76460
+    }
+   ]
+  },
+  {
+   "text": "It cares whether the monthly bill doubles.",
+   "s": 76880,
+   "e": 78700,
+   "words": [
+    {
+     "w": "It",
+     "s": 76880,
+     "e": 77060
+    },
+    {
+     "w": "cares",
+     "s": 77060,
+     "e": 77300
+    },
+    {
+     "w": "whether",
+     "s": 77300,
+     "e": 77600
+    },
+    {
+     "w": "the",
+     "s": 77600,
+     "e": 77800
+    },
+    {
+     "w": "monthly",
+     "s": 77800,
+     "e": 78020
+    },
+    {
+     "w": "bill",
+     "s": 78020,
+     "e": 78320
+    },
+    {
+     "w": "doubles.",
+     "s": 78320,
+     "e": 78700
+    }
+   ]
+  },
+  {
+   "text": "Google is therefore competing on the part of the market that scales, not the part that wins benchmarks.",
+   "s": 79820,
+   "e": 84620,
+   "words": [
+    {
+     "w": "Google",
+     "s": 79820,
+     "e": 79940
+    },
+    {
+     "w": "is",
+     "s": 79940,
+     "e": 80220
+    },
+    {
+     "w": "therefore",
+     "s": 80220,
+     "e": 80580
+    },
+    {
+     "w": "competing",
+     "s": 80580,
+     "e": 81000
+    },
+    {
+     "w": "on",
+     "s": 81000,
+     "e": 81220
+    },
+    {
+     "w": "the",
+     "s": 81220,
+     "e": 81360
+    },
+    {
+     "w": "part",
+     "s": 81360,
+     "e": 81540
+    },
+    {
+     "w": "of",
+     "s": 81540,
+     "e": 81700
+    },
+    {
+     "w": "the",
+     "s": 81700,
+     "e": 81800
+    },
+    {
+     "w": "market",
+     "s": 81800,
+     "e": 82020
+    },
+    {
+     "w": "that",
+     "s": 82020,
+     "e": 82260
+    },
+    {
+     "w": "scales,",
+     "s": 82260,
+     "e": 82680
+    },
+    {
+     "w": "not",
+     "s": 82680,
+     "e": 83260
+    },
+    {
+     "w": "the",
+     "s": 83260,
+     "e": 83460
+    },
+    {
+     "w": "part",
+     "s": 83460,
+     "e": 83620
+    },
+    {
+     "w": "that",
+     "s": 83620,
+     "e": 83840
+    },
+    {
+     "w": "wins",
+     "s": 83840,
+     "e": 84100
+    },
+    {
+     "w": "benchmarks.",
+     "s": 84100,
+     "e": 84620
+    }
+   ]
+  },
+  {
+   "text": "There is a catch, and it is the same catch as always.",
+   "s": 85760,
+   "e": 88140,
+   "words": [
+    {
+     "w": "There",
+     "s": 85760,
+     "e": 85840
+    },
+    {
+     "w": "is",
+     "s": 85840,
+     "e": 85980
+    },
+    {
+     "w": "a",
+     "s": 85980,
+     "e": 86120
+    },
+    {
+     "w": "catch,",
+     "s": 86120,
+     "e": 86400
+    },
+    {
+     "w": "and",
+     "s": 86740,
+     "e": 86860
+    },
+    {
+     "w": "it",
+     "s": 86860,
+     "e": 86980
+    },
+    {
+     "w": "is",
+     "s": 86980,
+     "e": 87120
+    },
+    {
+     "w": "the",
+     "s": 87120,
+     "e": 87260
+    },
+    {
+     "w": "same",
+     "s": 87260,
+     "e": 87420
+    },
+    {
+     "w": "catch",
+     "s": 87420,
+     "e": 87640
+    },
+    {
+     "w": "as",
+     "s": 87640,
+     "e": 87800
+    },
+    {
+     "w": "always.",
+     "s": 87800,
+     "e": 88140
+    }
+   ]
+  },
+  {
+   "text": "Cheaper tokens make it easy to do more work, and doing more work is not the same as doing better work.",
+   "s": 89140,
+   "e": 94700,
+   "words": [
+    {
+     "w": "Cheaper",
+     "s": 89140,
+     "e": 89300
+    },
+    {
+     "w": "tokens",
+     "s": 89300,
+     "e": 89680
+    },
+    {
+     "w": "make",
+     "s": 89680,
+     "e": 89980
+    },
+    {
+     "w": "it",
+     "s": 89980,
+     "e": 90100
+    },
+    {
+     "w": "easy",
+     "s": 90100,
+     "e": 90360
+    },
+    {
+     "w": "to",
+     "s": 90360,
+     "e": 90620
+    },
+    {
+     "w": "do",
+     "s": 90620,
+     "e": 90780
+    },
+    {
+     "w": "more",
+     "s": 90780,
+     "e": 91020
+    },
+    {
+     "w": "work,",
+     "s": 91020,
+     "e": 91360
+    },
+    {
+     "w": "and",
+     "s": 91820,
+     "e": 91980
+    },
+    {
+     "w": "doing",
+     "s": 91980,
+     "e": 92180
+    },
+    {
+     "w": "more",
+     "s": 92180,
+     "e": 92420
+    },
+    {
+     "w": "work",
+     "s": 92420,
+     "e": 92680
+    },
+    {
+     "w": "is",
+     "s": 92680,
+     "e": 92840
+    },
+    {
+     "w": "not",
+     "s": 92840,
+     "e": 93000
+    },
+    {
+     "w": "the",
+     "s": 93000,
+     "e": 93180
+    },
+    {
+     "w": "same",
+     "s": 93180,
+     "e": 93460
+    },
+    {
+     "w": "as",
+     "s": 93460,
+     "e": 93740
+    },
+    {
+     "w": "doing",
+     "s": 93740,
+     "e": 94000
+    },
+    {
+     "w": "better",
+     "s": 94000,
+     "e": 94280
+    },
+    {
+     "w": "work.",
+     "s": 94280,
+     "e": 94700
+    }
+   ]
+  },
+  {
+   "text": "A team that spends the savings on twice as many automated tasks has bought speed, not judgement.",
+   "s": 95320,
+   "e": 100060,
+   "words": [
+    {
+     "w": "A",
+     "s": 95320,
+     "e": 95580
+    },
+    {
+     "w": "team",
+     "s": 95580,
+     "e": 95740
+    },
+    {
+     "w": "that",
+     "s": 95740,
+     "e": 95920
+    },
+    {
+     "w": "spends",
+     "s": 95920,
+     "e": 96200
+    },
+    {
+     "w": "the",
+     "s": 96200,
+     "e": 96440
+    },
+    {
+     "w": "savings",
+     "s": 96440,
+     "e": 96760
+    },
+    {
+     "w": "on",
+     "s": 96760,
+     "e": 97040
+    },
+    {
+     "w": "twice",
+     "s": 97040,
+     "e": 97320
+    },
+    {
+     "w": "as",
+     "s": 97320,
+     "e": 97540
+    },
+    {
+     "w": "many",
+     "s": 97540,
+     "e": 97780
+    },
+    {
+     "w": "automated",
+     "s": 97780,
+     "e": 98200
+    },
+    {
+     "w": "tasks",
+     "s": 98200,
+     "e": 98640
+    },
+    {
+     "w": "has",
+     "s": 98640,
+     "e": 98920
+    },
+    {
+     "w": "bought",
+     "s": 98920,
+     "e": 99140
+    },
+    {
+     "w": "speed,",
+     "s": 99140,
+     "e": 99600
+    },
+    {
+     "w": "not",
+     "s": 99840,
+     "e": 99980
+    },
+    {
+     "w": "judgement.",
+     "s": 99980,
+     "e": 100060
+    }
+   ]
+  },
+  {
+   "text": "The interesting question for the next year is not which model tops the table.",
+   "s": 101140,
+   "e": 105340,
+   "words": [
+    {
+     "w": "The",
+     "s": 101140,
+     "e": 101520
+    },
+    {
+     "w": "interesting",
+     "s": 101520,
+     "e": 101840
+    },
+    {
+     "w": "question",
+     "s": 101840,
+     "e": 102220
+    },
+    {
+     "w": "for",
+     "s": 102220,
+     "e": 102540
+    },
+    {
+     "w": "the",
+     "s": 102540,
+     "e": 102640
+    },
+    {
+     "w": "next",
+     "s": 102640,
+     "e": 102820
+    },
+    {
+     "w": "year",
+     "s": 102820,
+     "e": 103160
+    },
+    {
+     "w": "is",
+     "s": 103160,
+     "e": 103560
+    },
+    {
+     "w": "not",
+     "s": 103560,
+     "e": 103780
+    },
+    {
+     "w": "which",
+     "s": 103780,
+     "e": 104060
+    },
+    {
+     "w": "model",
+     "s": 104060,
+     "e": 104480
+    },
+    {
+     "w": "tops",
+     "s": 104480,
+     "e": 104800
+    },
+    {
+     "w": "the",
+     "s": 104800,
+     "e": 105020
+    },
+    {
+     "w": "table.",
+     "s": 105020,
+     "e": 105340
+    }
+   ]
+  },
+  {
+   "text": "It is which companies notice that their bill went down, and decide to spend the difference on thinking rather than volume.",
+   "s": 105920,
+   "e": 111940,
+   "words": [
+    {
+     "w": "It",
+     "s": 105920,
+     "e": 106160
+    },
+    {
+     "w": "is",
+     "s": 106160,
+     "e": 106280
+    },
+    {
+     "w": "which",
+     "s": 106280,
+     "e": 106520
+    },
+    {
+     "w": "companies",
+     "s": 106520,
+     "e": 107000
+    },
+    {
+     "w": "notice",
+     "s": 107000,
+     "e": 107190
+    },
+    {
+     "w": "that",
+     "s": 107380,
+     "e": 107680
+    },
+    {
+     "w": "their",
+     "s": 107680,
+     "e": 107840
+    },
+    {
+     "w": "bill",
+     "s": 107840,
+     "e": 108020
+    },
+    {
+     "w": "went",
+     "s": 108020,
+     "e": 108220
+    },
+    {
+     "w": "down,",
+     "s": 108220,
+     "e": 108580
+    },
+    {
+     "w": "and",
+     "s": 108580,
+     "e": 109040
+    },
+    {
+     "w": "decide",
+     "s": 109040,
+     "e": 109320
+    },
+    {
+     "w": "to",
+     "s": 109320,
+     "e": 109520
+    },
+    {
+     "w": "spend",
+     "s": 109520,
+     "e": 109700
+    },
+    {
+     "w": "the",
+     "s": 109700,
+     "e": 109860
+    },
+    {
+     "w": "difference",
+     "s": 109860,
+     "e": 110200
+    },
+    {
+     "w": "on",
+     "s": 110200,
+     "e": 110500
+    },
+    {
+     "w": "thinking",
+     "s": 110500,
+     "e": 110900
+    },
+    {
+     "w": "rather",
+     "s": 110900,
+     "e": 111360
+    },
+    {
+     "w": "than",
+     "s": 111360,
+     "e": 111640
+    },
+    {
+     "w": "volume.",
+     "s": 111640,
+     "e": 111940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "headlines",
+   "en": "the titles and lead stories in the news",
+   "ar": "العناوين",
+   "ex": "The headlines ask how intelligent it is."
+  },
+  {
+   "w": "unusually honest",
+   "en": "more direct than such announcements usually are",
+   "ar": "صريح أكتر من المعتاد",
+   "ex": "The announcement is unusually honest about what it is for."
+  },
+  {
+   "w": "output tokens",
+   "en": "the units of text a model produces",
+   "ar": "وحدات النص اللي بيطلعها الموديل",
+   "ex": "It produces forty percent fewer output tokens."
+  },
+  {
+   "w": "infrastructure",
+   "en": "the basic systems everything else runs on",
+   "ar": "بنية أساسية",
+   "ex": "When a technology becomes infrastructure, buyers pay for cost per unit of work."
+  },
+  {
+   "w": "a floor rather than a selling point",
+   "en": "a minimum requirement instead of an advantage",
+   "ar": "حد أدنى مش ميزة بيع",
+   "ex": "Capability becomes a floor rather than a selling point."
+  },
+  {
+   "w": "decisive",
+   "en": "settling the question",
+   "ar": "حاسم",
+   "ex": "The numbers behind that shift are dull and decisive."
+  },
+  {
+   "w": "cleverer",
+   "en": "more intelligent",
+   "ar": "أذكى",
+   "ex": "A company does not care whether a model is five percent cleverer."
+  },
+  {
+   "w": "scales",
+   "en": "grows without breaking",
+   "ar": "يكبر من غير ما يقع",
+   "ex": "Google is competing on the part of the market that scales."
+  },
+  {
+   "w": "automated tasks",
+   "en": "jobs a machine performs without a person",
+   "ar": "مهام آلية",
+   "ex": "A team can buy twice as many automated tasks."
+  },
+  {
+   "w": "judgement",
+   "en": "the ability to decide well",
+   "ar": "الحكم والتقدير",
+   "ex": "They bought speed, not judgement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does Google emphasise about Gemini Helium?",
+   "options": [
+    "a) That it is the smartest model available",
+    "b) That it is the cheapest way to do a large amount of ordinary work",
+    "c) That it replaces every other model"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What happens to a technology market when a product becomes infrastructure?",
+   "options": [
+    "a) Buyers pay for cost per unit of work",
+    "b) Buyers stop caring about price",
+    "c) Capability stops mattering at all"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the catch the piece points to?",
+   "options": [
+    "a) Cheaper tokens make models less accurate",
+    "b) Google cannot supply enough capacity",
+    "c) Teams may spend the savings on more volume instead of better thinking"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.39,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 500,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 112.4,
+  "word_count": 315
+ }
+}
