@@ -405,12 +405,26 @@
    "audio": "audio/a1-ali-nach-berlin.mp3",
    "audioSha256": "bf57adf7cf90b07f48130fcd7cc390fd04f829270beb05953f06b1cb12144b82",
    "image": "images/a1-ali-nach-berlin.jpg"
+  },
+  {
+   "id": "c1-buying-without-buying",
+   "ver": 1,
+   "level": "C1",
+   "title": "Buying a Company Without Buying It",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 1146,
+   "durationS": 394.12,
+   "file": "articles/c1-buying-without-buying.json",
+   "audio": "audio/c1-buying-without-buying.mp3",
+   "audioSha256": "cb096b275398c249079c1a83681ded81a7a4393fac3639e50c94a32f58e25285",
+   "image": "images/c1-buying-without-buying.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 30,
+ "version": 31,
  "series": [
   {
    "id": "series-phrasal-verbs",
