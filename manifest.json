@@ -237,12 +237,26 @@
    "audio": "audio/c1-marketing-capsule-ep5.mp3",
    "audioSha256": "e89c4077c05e209626436afba0013a8479e48e9865621a5f4e9075d3cbe5b7b6",
    "image": "images/c1-marketing-capsule-ep5.jpg"
+  },
+  {
+   "id": "c1-subscription-economy",
+   "ver": 1,
+   "level": "C1",
+   "title": "Why Everything Became a Subscription",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 525,
+   "durationS": 186.84,
+   "file": "articles/c1-subscription-economy.json",
+   "audio": "audio/c1-subscription-economy.mp3",
+   "audioSha256": "5d76f185f8163e1ea5557630a0a1960746218462f4a92a1c5686b11aa57aa085",
+   "image": "images/c1-subscription-economy.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 18,
+ "version": 19,
  "series": [
   {
    "id": "series-phrasal-verbs",
