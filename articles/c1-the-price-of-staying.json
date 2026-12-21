@@ -1,0 +1,2476 @@
+{
+ "id": "c1-the-price-of-staying",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Price of Staying",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-price-of-staying.mp3",
+ "duration_s": 160.32,
+ "sentences": [
+  {
+   "text": "The Price of Staying",
+   "s": 0,
+   "e": 1560,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Price",
+     "s": 440,
+     "e": 720
+    },
+    {
+     "w": "of",
+     "s": 720,
+     "e": 1060
+    },
+    {
+     "w": "Staying",
+     "s": 1060,
+     "e": 1560
+    }
+   ]
+  },
+  {
+   "text": "There is a strange moment in the life of many subscriptions when the customer becomes less valuable by staying.",
+   "s": 2520,
+   "e": 9060,
+   "words": [
+    {
+     "w": "There",
+     "s": 2520,
+     "e": 3120
+    },
+    {
+     "w": "is",
+     "s": 3120,
+     "e": 3260
+    },
+    {
+     "w": "a",
+     "s": 3260,
+     "e": 3460
+    },
+    {
+     "w": "strange",
+     "s": 3460,
+     "e": 3780
+    },
+    {
+     "w": "moment",
+     "s": 3780,
+     "e": 4260
+    },
+    {
+     "w": "in",
+     "s": 4260,
+     "e": 4560
+    },
+    {
+     "w": "the",
+     "s": 4560,
+     "e": 4660
+    },
+    {
+     "w": "life",
+     "s": 4660,
+     "e": 4860
+    },
+    {
+     "w": "of",
+     "s": 4860,
+     "e": 5080
+    },
+    {
+     "w": "many",
+     "s": 5080,
+     "e": 5360
+    },
+    {
+     "w": "subscriptions",
+     "s": 5360,
+     "e": 5940
+    },
+    {
+     "w": "when",
+     "s": 5940,
+     "e": 6600
+    },
+    {
+     "w": "the",
+     "s": 6600,
+     "e": 6740
+    },
+    {
+     "w": "customer",
+     "s": 6740,
+     "e": 7120
+    },
+    {
+     "w": "becomes",
+     "s": 7120,
+     "e": 7560
+    },
+    {
+     "w": "less",
+     "s": 7560,
+     "e": 7860
+    },
+    {
+     "w": "valuable",
+     "s": 7860,
+     "e": 8320
+    },
+    {
+     "w": "by",
+     "s": 8320,
+     "e": 8640
+    },
+    {
+     "w": "staying.",
+     "s": 8640,
+     "e": 9060
+    }
+   ]
+  },
+  {
+   "text": "The first year is discounted, bundled and advertised.",
+   "s": 9980,
+   "e": 13020,
+   "words": [
+    {
+     "w": "The",
+     "s": 9980,
+     "e": 10140
+    },
+    {
+     "w": "first",
+     "s": 10140,
+     "e": 10320
+    },
+    {
+     "w": "year",
+     "s": 10320,
+     "e": 10580
+    },
+    {
+     "w": "is",
+     "s": 10580,
+     "e": 10840
+    },
+    {
+     "w": "discounted,",
+     "s": 10840,
+     "e": 11360
+    },
+    {
+     "w": "bundled",
+     "s": 11840,
+     "e": 12020
+    },
+    {
+     "w": "and",
+     "s": 12480,
+     "e": 12520
+    },
+    {
+     "w": "advertised.",
+     "s": 12520,
+     "e": 13020
+    }
+   ]
+  },
+  {
+   "text": "The second year quietly renews at a higher price, and the difference is rarely explained.",
+   "s": 13860,
+   "e": 18400,
+   "words": [
+    {
+     "w": "The",
+     "s": 13860,
+     "e": 14000
+    },
+    {
+     "w": "second",
+     "s": 14000,
+     "e": 14240
+    },
+    {
+     "w": "year",
+     "s": 14240,
+     "e": 14500
+    },
+    {
+     "w": "quietly",
+     "s": 14500,
+     "e": 14900
+    },
+    {
+     "w": "renews",
+     "s": 14900,
+     "e": 15420
+    },
+    {
+     "w": "at",
+     "s": 15420,
+     "e": 15520
+    },
+    {
+     "w": "a",
+     "s": 15520,
+     "e": 15640
+    },
+    {
+     "w": "higher",
+     "s": 15640,
+     "e": 15860
+    },
+    {
+     "w": "price,",
+     "s": 15860,
+     "e": 16260
+    },
+    {
+     "w": "and",
+     "s": 16260,
+     "e": 16880
+    },
+    {
+     "w": "the",
+     "s": 16880,
+     "e": 16980
+    },
+    {
+     "w": "difference",
+     "s": 16980,
+     "e": 17280
+    },
+    {
+     "w": "is",
+     "s": 17280,
+     "e": 17480
+    },
+    {
+     "w": "rarely",
+     "s": 17480,
+     "e": 17780
+    },
+    {
+     "w": "explained.",
+     "s": 17780,
+     "e": 18400
+    }
+   ]
+  },
+  {
+   "text": "Economists have a name for this, and it is not flattering: the loyalty penalty.",
+   "s": 19640,
+   "e": 24020,
+   "words": [
+    {
+     "w": "Economists",
+     "s": 19640,
+     "e": 20060
+    },
+    {
+     "w": "have",
+     "s": 20060,
+     "e": 20260
+    },
+    {
+     "w": "a",
+     "s": 20260,
+     "e": 20380
+    },
+    {
+     "w": "name",
+     "s": 20380,
+     "e": 20520
+    },
+    {
+     "w": "for",
+     "s": 20520,
+     "e": 20720
+    },
+    {
+     "w": "this,",
+     "s": 20720,
+     "e": 20980
+    },
+    {
+     "w": "and",
+     "s": 20980,
+     "e": 21520
+    },
+    {
+     "w": "it",
+     "s": 21520,
+     "e": 21700
+    },
+    {
+     "w": "is",
+     "s": 21700,
+     "e": 21820
+    },
+    {
+     "w": "not",
+     "s": 21820,
+     "e": 22000
+    },
+    {
+     "w": "flattering:",
+     "s": 22000,
+     "e": 22420
+    },
+    {
+     "w": "the",
+     "s": 23040,
+     "e": 23160
+    },
+    {
+     "w": "loyalty",
+     "s": 23160,
+     "e": 23480
+    },
+    {
+     "w": "penalty.",
+     "s": 23480,
+     "e": 24020
+    }
+   ]
+  },
+  {
+   "text": "The logic behind it is not stupid.",
+   "s": 25100,
+   "e": 26620,
+   "words": [
+    {
+     "w": "The",
+     "s": 25100,
+     "e": 25180
+    },
+    {
+     "w": "logic",
+     "s": 25180,
+     "e": 25460
+    },
+    {
+     "w": "behind",
+     "s": 25460,
+     "e": 25780
+    },
+    {
+     "w": "it",
+     "s": 25780,
+     "e": 25940
+    },
+    {
+     "w": "is",
+     "s": 25940,
+     "e": 26060
+    },
+    {
+     "w": "not",
+     "s": 26060,
+     "e": 26260
+    },
+    {
+     "w": "stupid.",
+     "s": 26260,
+     "e": 26620
+    }
+   ]
+  },
+  {
+   "text": "Winning a customer costs money, so the offer is designed to win.",
+   "s": 26620,
+   "e": 31140,
+   "words": [
+    {
+     "w": "Winning",
+     "s": 26620,
+     "e": 27700
+    },
+    {
+     "w": "a",
+     "s": 27700,
+     "e": 27940
+    },
+    {
+     "w": "customer",
+     "s": 27940,
+     "e": 28300
+    },
+    {
+     "w": "costs",
+     "s": 28300,
+     "e": 28680
+    },
+    {
+     "w": "money,",
+     "s": 28680,
+     "e": 29180
+    },
+    {
+     "w": "so",
+     "s": 29560,
+     "e": 29760
+    },
+    {
+     "w": "the",
+     "s": 29760,
+     "e": 29880
+    },
+    {
+     "w": "offer",
+     "s": 29880,
+     "e": 30100
+    },
+    {
+     "w": "is",
+     "s": 30100,
+     "e": 30320
+    },
+    {
+     "w": "designed",
+     "s": 30320,
+     "e": 30640
+    },
+    {
+     "w": "to",
+     "s": 30640,
+     "e": 30920
+    },
+    {
+     "w": "win.",
+     "s": 30920,
+     "e": 31140
+    }
+   ]
+  },
+  {
+   "text": "Keeping a customer is assumed to be automatic, so the renewal is designed to earn.",
+   "s": 32180,
+   "e": 36580,
+   "words": [
+    {
+     "w": "Keeping",
+     "s": 32180,
+     "e": 32280
+    },
+    {
+     "w": "a",
+     "s": 32280,
+     "e": 32520
+    },
+    {
+     "w": "customer",
+     "s": 32520,
+     "e": 32880
+    },
+    {
+     "w": "is",
+     "s": 32880,
+     "e": 33120
+    },
+    {
+     "w": "assumed",
+     "s": 33120,
+     "e": 33480
+    },
+    {
+     "w": "to",
+     "s": 33480,
+     "e": 33760
+    },
+    {
+     "w": "be",
+     "s": 33760,
+     "e": 33900
+    },
+    {
+     "w": "automatic,",
+     "s": 33900,
+     "e": 34320
+    },
+    {
+     "w": "so",
+     "s": 34780,
+     "e": 35020
+    },
+    {
+     "w": "the",
+     "s": 35020,
+     "e": 35140
+    },
+    {
+     "w": "renewal",
+     "s": 35140,
+     "e": 35420
+    },
+    {
+     "w": "is",
+     "s": 35420,
+     "e": 35660
+    },
+    {
+     "w": "designed",
+     "s": 35660,
+     "e": 36000
+    },
+    {
+     "w": "to",
+     "s": 36000,
+     "e": 36300
+    },
+    {
+     "w": "earn.",
+     "s": 36300,
+     "e": 36580
+    }
+   ]
+  },
+  {
+   "text": "Add a little friction, a contract, a cancellation flow with three steps, and the arithmetic looks excellent.",
+   "s": 37620,
+   "e": 43640,
+   "words": [
+    {
+     "w": "Add",
+     "s": 37620,
+     "e": 37760
+    },
+    {
+     "w": "a",
+     "s": 37760,
+     "e": 37880
+    },
+    {
+     "w": "little",
+     "s": 37880,
+     "e": 38040
+    },
+    {
+     "w": "friction,",
+     "s": 38040,
+     "e": 38420
+    },
+    {
+     "w": "a",
+     "s": 38940,
+     "e": 39140
+    },
+    {
+     "w": "contract,",
+     "s": 39140,
+     "e": 39600
+    },
+    {
+     "w": "a",
+     "s": 40060,
+     "e": 40160
+    },
+    {
+     "w": "cancellation",
+     "s": 40160,
+     "e": 40520
+    },
+    {
+     "w": "flow",
+     "s": 40520,
+     "e": 40920
+    },
+    {
+     "w": "with",
+     "s": 40920,
+     "e": 41140
+    },
+    {
+     "w": "three",
+     "s": 41140,
+     "e": 41360
+    },
+    {
+     "w": "steps,",
+     "s": 41360,
+     "e": 41660
+    },
+    {
+     "w": "and",
+     "s": 42120,
+     "e": 42300
+    },
+    {
+     "w": "the",
+     "s": 42300,
+     "e": 42420
+    },
+    {
+     "w": "arithmetic",
+     "s": 42420,
+     "e": 42760
+    },
+    {
+     "w": "looks",
+     "s": 42760,
+     "e": 43160
+    },
+    {
+     "w": "excellent.",
+     "s": 43160,
+     "e": 43640
+    }
+   ]
+  },
+  {
+   "text": "For a while it is.",
+   "s": 44620,
+   "e": 45520,
+   "words": [
+    {
+     "w": "For",
+     "s": 44620,
+     "e": 44780
+    },
+    {
+     "w": "a",
+     "s": 44780,
+     "e": 44900
+    },
+    {
+     "w": "while",
+     "s": 44900,
+     "e": 45080
+    },
+    {
+     "w": "it",
+     "s": 45080,
+     "e": 45280
+    },
+    {
+     "w": "is.",
+     "s": 45280,
+     "e": 45520
+    }
+   ]
+  },
+  {
+   "text": "The problem is that the arithmetic describes a customer who never notices.",
+   "s": 46320,
+   "e": 49980,
+   "words": [
+    {
+     "w": "The",
+     "s": 46320,
+     "e": 46540
+    },
+    {
+     "w": "problem",
+     "s": 46540,
+     "e": 46840
+    },
+    {
+     "w": "is",
+     "s": 46840,
+     "e": 47180
+    },
+    {
+     "w": "that",
+     "s": 47180,
+     "e": 47320
+    },
+    {
+     "w": "the",
+     "s": 47320,
+     "e": 47440
+    },
+    {
+     "w": "arithmetic",
+     "s": 47440,
+     "e": 47900
+    },
+    {
+     "w": "describes",
+     "s": 47900,
+     "e": 48400
+    },
+    {
+     "w": "a",
+     "s": 48400,
+     "e": 48700
+    },
+    {
+     "w": "customer",
+     "s": 48700,
+     "e": 49060
+    },
+    {
+     "w": "who",
+     "s": 49060,
+     "e": 49320
+    },
+    {
+     "w": "never",
+     "s": 49320,
+     "e": 49540
+    },
+    {
+     "w": "notices.",
+     "s": 49540,
+     "e": 49980
+    }
+   ]
+  },
+  {
+   "text": "Real customers notice.",
+   "s": 50940,
+   "e": 51900,
+   "words": [
+    {
+     "w": "Real",
+     "s": 50940,
+     "e": 51080
+    },
+    {
+     "w": "customers",
+     "s": 51080,
+     "e": 51520
+    },
+    {
+     "w": "notice.",
+     "s": 51520,
+     "e": 51900
+    }
+   ]
+  },
+  {
+   "text": "They notice when a friend pays less for the same thing.",
+   "s": 52900,
+   "e": 55240,
+   "words": [
+    {
+     "w": "They",
+     "s": 52900,
+     "e": 52980
+    },
+    {
+     "w": "notice",
+     "s": 52980,
+     "e": 53140
+    },
+    {
+     "w": "when",
+     "s": 53140,
+     "e": 53380
+    },
+    {
+     "w": "a",
+     "s": 53380,
+     "e": 53500
+    },
+    {
+     "w": "friend",
+     "s": 53500,
+     "e": 53740
+    },
+    {
+     "w": "pays",
+     "s": 53740,
+     "e": 54040
+    },
+    {
+     "w": "less",
+     "s": 54040,
+     "e": 54320
+    },
+    {
+     "w": "for",
+     "s": 54320,
+     "e": 54540
+    },
+    {
+     "w": "the",
+     "s": 54540,
+     "e": 54660
+    },
+    {
+     "w": "same",
+     "s": 54660,
+     "e": 54880
+    },
+    {
+     "w": "thing.",
+     "s": 54880,
+     "e": 55240
+    }
+   ]
+  },
+  {
+   "text": "They notice when the special offer appears on the website the day after they cancel.",
+   "s": 55840,
+   "e": 59420,
+   "words": [
+    {
+     "w": "They",
+     "s": 55840,
+     "e": 55980
+    },
+    {
+     "w": "notice",
+     "s": 55980,
+     "e": 56200
+    },
+    {
+     "w": "when",
+     "s": 56200,
+     "e": 56420
+    },
+    {
+     "w": "the",
+     "s": 56420,
+     "e": 56540
+    },
+    {
+     "w": "special",
+     "s": 56540,
+     "e": 56820
+    },
+    {
+     "w": "offer",
+     "s": 56820,
+     "e": 57100
+    },
+    {
+     "w": "appears",
+     "s": 57100,
+     "e": 57480
+    },
+    {
+     "w": "on",
+     "s": 57480,
+     "e": 57660
+    },
+    {
+     "w": "the",
+     "s": 57660,
+     "e": 57780
+    },
+    {
+     "w": "website",
+     "s": 57780,
+     "e": 58120
+    },
+    {
+     "w": "the",
+     "s": 58120,
+     "e": 58400
+    },
+    {
+     "w": "day",
+     "s": 58400,
+     "e": 58560
+    },
+    {
+     "w": "after",
+     "s": 58560,
+     "e": 58920
+    },
+    {
+     "w": "they",
+     "s": 58920,
+     "e": 59120
+    },
+    {
+     "w": "cancel.",
+     "s": 59120,
+     "e": 59420
+    }
+   ]
+  },
+  {
+   "text": "At that point the relationship changes shape.",
+   "s": 60280,
+   "e": 62440,
+   "words": [
+    {
+     "w": "At",
+     "s": 60280,
+     "e": 60440
+    },
+    {
+     "w": "that",
+     "s": 60440,
+     "e": 60620
+    },
+    {
+     "w": "point",
+     "s": 60620,
+     "e": 60880
+    },
+    {
+     "w": "the",
+     "s": 61080,
+     "e": 61180
+    },
+    {
+     "w": "relationship",
+     "s": 61180,
+     "e": 61540
+    },
+    {
+     "w": "changes",
+     "s": 61540,
+     "e": 62100
+    },
+    {
+     "w": "shape.",
+     "s": 62100,
+     "e": 62440
+    }
+   ]
+  },
+  {
+   "text": "The customer is no longer loyal.",
+   "s": 63260,
+   "e": 64760,
+   "words": [
+    {
+     "w": "The",
+     "s": 63260,
+     "e": 63440
+    },
+    {
+     "w": "customer",
+     "s": 63440,
+     "e": 63720
+    },
+    {
+     "w": "is",
+     "s": 63720,
+     "e": 64000
+    },
+    {
+     "w": "no",
+     "s": 64000,
+     "e": 64160
+    },
+    {
+     "w": "longer",
+     "s": 64160,
+     "e": 64440
+    },
+    {
+     "w": "loyal.",
+     "s": 64440,
+     "e": 64760
+    }
+   ]
+  },
+  {
+   "text": "The customer is trapped, or worse, the customer becomes a negotiator, and every renewal turns into a small argument.",
+   "s": 65500,
+   "e": 72700,
+   "words": [
+    {
+     "w": "The",
+     "s": 65500,
+     "e": 65660
+    },
+    {
+     "w": "customer",
+     "s": 65660,
+     "e": 66040
+    },
+    {
+     "w": "is",
+     "s": 66040,
+     "e": 66280
+    },
+    {
+     "w": "trapped,",
+     "s": 66280,
+     "e": 66600
+    },
+    {
+     "w": "or",
+     "s": 67520,
+     "e": 67740
+    },
+    {
+     "w": "worse,",
+     "s": 67740,
+     "e": 67980
+    },
+    {
+     "w": "the",
+     "s": 68300,
+     "e": 68420
+    },
+    {
+     "w": "customer",
+     "s": 68420,
+     "e": 68740
+    },
+    {
+     "w": "becomes",
+     "s": 68740,
+     "e": 69120
+    },
+    {
+     "w": "a",
+     "s": 69120,
+     "e": 69320
+    },
+    {
+     "w": "negotiator,",
+     "s": 69320,
+     "e": 69760
+    },
+    {
+     "w": "and",
+     "s": 70380,
+     "e": 70540
+    },
+    {
+     "w": "every",
+     "s": 70540,
+     "e": 70840
+    },
+    {
+     "w": "renewal",
+     "s": 70840,
+     "e": 71220
+    },
+    {
+     "w": "turns",
+     "s": 71220,
+     "e": 71540
+    },
+    {
+     "w": "into",
+     "s": 71540,
+     "e": 71820
+    },
+    {
+     "w": "a",
+     "s": 71820,
+     "e": 71980
+    },
+    {
+     "w": "small",
+     "s": 71980,
+     "e": 72240
+    },
+    {
+     "w": "argument.",
+     "s": 72240,
+     "e": 72700
+    }
+   ]
+  },
+  {
+   "text": "Brands then spend money on retention teams to solve a problem their own pricing created.",
+   "s": 73920,
+   "e": 78160,
+   "words": [
+    {
+     "w": "Brands",
+     "s": 73920,
+     "e": 74000
+    },
+    {
+     "w": "then",
+     "s": 74000,
+     "e": 74220
+    },
+    {
+     "w": "spend",
+     "s": 74220,
+     "e": 74520
+    },
+    {
+     "w": "money",
+     "s": 74520,
+     "e": 74760
+    },
+    {
+     "w": "on",
+     "s": 74760,
+     "e": 74960
+    },
+    {
+     "w": "retention",
+     "s": 74960,
+     "e": 75340
+    },
+    {
+     "w": "teams",
+     "s": 75340,
+     "e": 75840
+    },
+    {
+     "w": "to",
+     "s": 75840,
+     "e": 76140
+    },
+    {
+     "w": "solve",
+     "s": 76140,
+     "e": 76340
+    },
+    {
+     "w": "a",
+     "s": 76340,
+     "e": 76500
+    },
+    {
+     "w": "problem",
+     "s": 76500,
+     "e": 76840
+    },
+    {
+     "w": "their",
+     "s": 76840,
+     "e": 77040
+    },
+    {
+     "w": "own",
+     "s": 77040,
+     "e": 77280
+    },
+    {
+     "w": "pricing",
+     "s": 77280,
+     "e": 77660
+    },
+    {
+     "w": "created.",
+     "s": 77660,
+     "e": 78160
+    }
+   ]
+  },
+  {
+   "text": "The costs arrive slowly and then all at once.",
+   "s": 78160,
+   "e": 81940,
+   "words": [
+    {
+     "w": "The",
+     "s": 78160,
+     "e": 79240
+    },
+    {
+     "w": "costs",
+     "s": 79240,
+     "e": 79660
+    },
+    {
+     "w": "arrive",
+     "s": 79660,
+     "e": 80060
+    },
+    {
+     "w": "slowly",
+     "s": 80060,
+     "e": 80520
+    },
+    {
+     "w": "and",
+     "s": 80860,
+     "e": 81000
+    },
+    {
+     "w": "then",
+     "s": 81000,
+     "e": 81180
+    },
+    {
+     "w": "all",
+     "s": 81180,
+     "e": 81440
+    },
+    {
+     "w": "at",
+     "s": 81440,
+     "e": 81580
+    },
+    {
+     "w": "once.",
+     "s": 81580,
+     "e": 81940
+    }
+   ]
+  },
+  {
+   "text": "Referrals stop, because nobody recommends a company that charges them more for staying.",
+   "s": 82920,
+   "e": 86900,
+   "words": [
+    {
+     "w": "Referrals",
+     "s": 82920,
+     "e": 83080
+    },
+    {
+     "w": "stop,",
+     "s": 83080,
+     "e": 83380
+    },
+    {
+     "w": "because",
+     "s": 83860,
+     "e": 84120
+    },
+    {
+     "w": "nobody",
+     "s": 84120,
+     "e": 84400
+    },
+    {
+     "w": "recommends",
+     "s": 84400,
+     "e": 84880
+    },
+    {
+     "w": "a",
+     "s": 84880,
+     "e": 85080
+    },
+    {
+     "w": "company",
+     "s": 85080,
+     "e": 85360
+    },
+    {
+     "w": "that",
+     "s": 85360,
+     "e": 85600
+    },
+    {
+     "w": "charges",
+     "s": 85600,
+     "e": 85900
+    },
+    {
+     "w": "them",
+     "s": 85900,
+     "e": 86160
+    },
+    {
+     "w": "more",
+     "s": 86160,
+     "e": 86380
+    },
+    {
+     "w": "for",
+     "s": 86380,
+     "e": 86580
+    },
+    {
+     "w": "staying.",
+     "s": 86580,
+     "e": 86900
+    }
+   ]
+  },
+  {
+   "text": "Reviews turn, and the review that says the price jumps in year two is more persuasive than any advertisement.",
+   "s": 88040,
+   "e": 93340,
+   "words": [
+    {
+     "w": "Reviews",
+     "s": 88040,
+     "e": 88120
+    },
+    {
+     "w": "turn,",
+     "s": 88120,
+     "e": 88400
+    },
+    {
+     "w": "and",
+     "s": 88900,
+     "e": 89100
+    },
+    {
+     "w": "the",
+     "s": 89100,
+     "e": 89200
+    },
+    {
+     "w": "review",
+     "s": 89200,
+     "e": 89460
+    },
+    {
+     "w": "that",
+     "s": 89460,
+     "e": 89640
+    },
+    {
+     "w": "says",
+     "s": 89640,
+     "e": 89800
+    },
+    {
+     "w": "the",
+     "s": 89800,
+     "e": 90000
+    },
+    {
+     "w": "price",
+     "s": 90000,
+     "e": 90220
+    },
+    {
+     "w": "jumps",
+     "s": 90220,
+     "e": 90540
+    },
+    {
+     "w": "in",
+     "s": 90540,
+     "e": 90740
+    },
+    {
+     "w": "year",
+     "s": 90740,
+     "e": 90880
+    },
+    {
+     "w": "two",
+     "s": 90880,
+     "e": 91180
+    },
+    {
+     "w": "is",
+     "s": 91180,
+     "e": 91600
+    },
+    {
+     "w": "more",
+     "s": 91600,
+     "e": 91800
+    },
+    {
+     "w": "persuasive",
+     "s": 91800,
+     "e": 92260
+    },
+    {
+     "w": "than",
+     "s": 92260,
+     "e": 92560
+    },
+    {
+     "w": "any",
+     "s": 92560,
+     "e": 92820
+    },
+    {
+     "w": "advertisement.",
+     "s": 92820,
+     "e": 93340
+    }
+   ]
+  },
+  {
+   "text": "Worst of all, the company loses the ability to raise prices honestly, because every increase now looks like the same trick.",
+   "s": 94440,
+   "e": 100760,
+   "words": [
+    {
+     "w": "Worst",
+     "s": 94440,
+     "e": 94560
+    },
+    {
+     "w": "of",
+     "s": 94560,
+     "e": 94680
+    },
+    {
+     "w": "all,",
+     "s": 94680,
+     "e": 94860
+    },
+    {
+     "w": "the",
+     "s": 95160,
+     "e": 95300
+    },
+    {
+     "w": "company",
+     "s": 95300,
+     "e": 95600
+    },
+    {
+     "w": "loses",
+     "s": 95600,
+     "e": 95920
+    },
+    {
+     "w": "the",
+     "s": 95920,
+     "e": 96200
+    },
+    {
+     "w": "ability",
+     "s": 96200,
+     "e": 96480
+    },
+    {
+     "w": "to",
+     "s": 96480,
+     "e": 96780
+    },
+    {
+     "w": "raise",
+     "s": 96780,
+     "e": 96980
+    },
+    {
+     "w": "prices",
+     "s": 96980,
+     "e": 97400
+    },
+    {
+     "w": "honestly,",
+     "s": 97400,
+     "e": 97840
+    },
+    {
+     "w": "because",
+     "s": 98420,
+     "e": 98720
+    },
+    {
+     "w": "every",
+     "s": 98720,
+     "e": 99020
+    },
+    {
+     "w": "increase",
+     "s": 99020,
+     "e": 99460
+    },
+    {
+     "w": "now",
+     "s": 99460,
+     "e": 99700
+    },
+    {
+     "w": "looks",
+     "s": 99700,
+     "e": 99900
+    },
+    {
+     "w": "like",
+     "s": 99900,
+     "e": 100100
+    },
+    {
+     "w": "the",
+     "s": 100100,
+     "e": 100260
+    },
+    {
+     "w": "same",
+     "s": 100260,
+     "e": 100480
+    },
+    {
+     "w": "trick.",
+     "s": 100480,
+     "e": 100760
+    }
+   ]
+  },
+  {
+   "text": "The defence is always the same: winning customers is expensive, and someone has to pay for the discount.",
+   "s": 101540,
+   "e": 107320,
+   "words": [
+    {
+     "w": "The",
+     "s": 101540,
+     "e": 101720
+    },
+    {
+     "w": "defence",
+     "s": 101720,
+     "e": 101860
+    },
+    {
+     "w": "is",
+     "s": 102000,
+     "e": 102260
+    },
+    {
+     "w": "always",
+     "s": 102260,
+     "e": 102480
+    },
+    {
+     "w": "the",
+     "s": 102480,
+     "e": 102660
+    },
+    {
+     "w": "same:",
+     "s": 102660,
+     "e": 102920
+    },
+    {
+     "w": "winning",
+     "s": 103920,
+     "e": 104000
+    },
+    {
+     "w": "customers",
+     "s": 104000,
+     "e": 104420
+    },
+    {
+     "w": "is",
+     "s": 104420,
+     "e": 104700
+    },
+    {
+     "w": "expensive,",
+     "s": 104700,
+     "e": 105100
+    },
+    {
+     "w": "and",
+     "s": 105600,
+     "e": 105900
+    },
+    {
+     "w": "someone",
+     "s": 105900,
+     "e": 106180
+    },
+    {
+     "w": "has",
+     "s": 106180,
+     "e": 106380
+    },
+    {
+     "w": "to",
+     "s": 106380,
+     "e": 106540
+    },
+    {
+     "w": "pay",
+     "s": 106540,
+     "e": 106700
+    },
+    {
+     "w": "for",
+     "s": 106700,
+     "e": 106880
+    },
+    {
+     "w": "the",
+     "s": 106880,
+     "e": 106980
+    },
+    {
+     "w": "discount.",
+     "s": 106980,
+     "e": 107320
+    }
+   ]
+  },
+  {
+   "text": "That is true, and it is also an accounting choice.",
+   "s": 107320,
+   "e": 110760,
+   "words": [
+    {
+     "w": "That",
+     "s": 107320,
+     "e": 108220
+    },
+    {
+     "w": "is",
+     "s": 108220,
+     "e": 108360
+    },
+    {
+     "w": "true,",
+     "s": 108360,
+     "e": 108580
+    },
+    {
+     "w": "and",
+     "s": 109200,
+     "e": 109380
+    },
+    {
+     "w": "it",
+     "s": 109380,
+     "e": 109540
+    },
+    {
+     "w": "is",
+     "s": 109540,
+     "e": 109660
+    },
+    {
+     "w": "also",
+     "s": 109660,
+     "e": 109900
+    },
+    {
+     "w": "an",
+     "s": 109900,
+     "e": 110060
+    },
+    {
+     "w": "accounting",
+     "s": 110060,
+     "e": 110360
+    },
+    {
+     "w": "choice.",
+     "s": 110360,
+     "e": 110760
+    }
+   ]
+  },
+  {
+   "text": "A business can recover the cost from the new customer over a longer period, or spread it across everyone, or simply charge a fair price and grow more slowly.",
+   "s": 111680,
+   "e": 119980,
+   "words": [
+    {
+     "w": "A",
+     "s": 111680,
+     "e": 111760
+    },
+    {
+     "w": "business",
+     "s": 111760,
+     "e": 111980
+    },
+    {
+     "w": "can",
+     "s": 111980,
+     "e": 112260
+    },
+    {
+     "w": "recover",
+     "s": 112260,
+     "e": 112600
+    },
+    {
+     "w": "the",
+     "s": 112600,
+     "e": 112800
+    },
+    {
+     "w": "cost",
+     "s": 112800,
+     "e": 113020
+    },
+    {
+     "w": "from",
+     "s": 113020,
+     "e": 113260
+    },
+    {
+     "w": "the",
+     "s": 113260,
+     "e": 113360
+    },
+    {
+     "w": "new",
+     "s": 113360,
+     "e": 113500
+    },
+    {
+     "w": "customer",
+     "s": 113500,
+     "e": 113900
+    },
+    {
+     "w": "over",
+     "s": 113900,
+     "e": 114200
+    },
+    {
+     "w": "a",
+     "s": 114200,
+     "e": 114380
+    },
+    {
+     "w": "longer",
+     "s": 114380,
+     "e": 114580
+    },
+    {
+     "w": "period,",
+     "s": 114580,
+     "e": 115040
+    },
+    {
+     "w": "or",
+     "s": 115560,
+     "e": 115820
+    },
+    {
+     "w": "spread",
+     "s": 115820,
+     "e": 116100
+    },
+    {
+     "w": "it",
+     "s": 116100,
+     "e": 116220
+    },
+    {
+     "w": "across",
+     "s": 116220,
+     "e": 116460
+    },
+    {
+     "w": "everyone,",
+     "s": 116460,
+     "e": 116960
+    },
+    {
+     "w": "or",
+     "s": 117440,
+     "e": 117600
+    },
+    {
+     "w": "simply",
+     "s": 117600,
+     "e": 117940
+    },
+    {
+     "w": "charge",
+     "s": 117940,
+     "e": 118220
+    },
+    {
+     "w": "a",
+     "s": 118220,
+     "e": 118400
+    },
+    {
+     "w": "fair",
+     "s": 118400,
+     "e": 118580
+    },
+    {
+     "w": "price",
+     "s": 118580,
+     "e": 118940
+    },
+    {
+     "w": "and",
+     "s": 118940,
+     "e": 119200
+    },
+    {
+     "w": "grow",
+     "s": 119200,
+     "e": 119380
+    },
+    {
+     "w": "more",
+     "s": 119380,
+     "e": 119600
+    },
+    {
+     "w": "slowly.",
+     "s": 119600,
+     "e": 119980
+    }
+   ]
+  },
+  {
+   "text": "Each of those is a decision about who pays, and the customer who stays usually has the least power to refuse.",
+   "s": 120900,
+   "e": 127020,
+   "words": [
+    {
+     "w": "Each",
+     "s": 120900,
+     "e": 121060
+    },
+    {
+     "w": "of",
+     "s": 121060,
+     "e": 121240
+    },
+    {
+     "w": "those",
+     "s": 121240,
+     "e": 121380
+    },
+    {
+     "w": "is",
+     "s": 121380,
+     "e": 121620
+    },
+    {
+     "w": "a",
+     "s": 121620,
+     "e": 121740
+    },
+    {
+     "w": "decision",
+     "s": 121740,
+     "e": 122060
+    },
+    {
+     "w": "about",
+     "s": 122060,
+     "e": 122400
+    },
+    {
+     "w": "who",
+     "s": 122400,
+     "e": 122640
+    },
+    {
+     "w": "pays,",
+     "s": 122640,
+     "e": 122920
+    },
+    {
+     "w": "and",
+     "s": 123480,
+     "e": 123720
+    },
+    {
+     "w": "the",
+     "s": 123720,
+     "e": 123820
+    },
+    {
+     "w": "customer",
+     "s": 123820,
+     "e": 124160
+    },
+    {
+     "w": "who",
+     "s": 124160,
+     "e": 124380
+    },
+    {
+     "w": "stays",
+     "s": 124380,
+     "e": 124780
+    },
+    {
+     "w": "usually",
+     "s": 124780,
+     "e": 125360
+    },
+    {
+     "w": "has",
+     "s": 125360,
+     "e": 125740
+    },
+    {
+     "w": "the",
+     "s": 125740,
+     "e": 125940
+    },
+    {
+     "w": "least",
+     "s": 125940,
+     "e": 126100
+    },
+    {
+     "w": "power",
+     "s": 126100,
+     "e": 126440
+    },
+    {
+     "w": "to",
+     "s": 126440,
+     "e": 126680
+    },
+    {
+     "w": "refuse.",
+     "s": 126680,
+     "e": 127020
+    }
+   ]
+  },
+  {
+   "text": "Regulators have started to notice the pattern in insurance, telecoms and banking, where the loyal customer is often the most expensive one on the books.",
+   "s": 127920,
+   "e": 137280,
+   "words": [
+    {
+     "w": "Regulators",
+     "s": 127920,
+     "e": 128300
+    },
+    {
+     "w": "have",
+     "s": 128300,
+     "e": 128640
+    },
+    {
+     "w": "started",
+     "s": 128640,
+     "e": 128960
+    },
+    {
+     "w": "to",
+     "s": 128960,
+     "e": 129240
+    },
+    {
+     "w": "notice",
+     "s": 129240,
+     "e": 129600
+    },
+    {
+     "w": "the",
+     "s": 129600,
+     "e": 129840
+    },
+    {
+     "w": "pattern",
+     "s": 129840,
+     "e": 130220
+    },
+    {
+     "w": "in",
+     "s": 130220,
+     "e": 130800
+    },
+    {
+     "w": "insurance,",
+     "s": 130800,
+     "e": 131360
+    },
+    {
+     "w": "telecoms",
+     "s": 131920,
+     "e": 132620
+    },
+    {
+     "w": "and",
+     "s": 132620,
+     "e": 132840
+    },
+    {
+     "w": "banking,",
+     "s": 132840,
+     "e": 133260
+    },
+    {
+     "w": "where",
+     "s": 133260,
+     "e": 133860
+    },
+    {
+     "w": "the",
+     "s": 133860,
+     "e": 134020
+    },
+    {
+     "w": "loyal",
+     "s": 134020,
+     "e": 134320
+    },
+    {
+     "w": "customer",
+     "s": 134320,
+     "e": 134800
+    },
+    {
+     "w": "is",
+     "s": 134800,
+     "e": 135140
+    },
+    {
+     "w": "often",
+     "s": 135140,
+     "e": 135400
+    },
+    {
+     "w": "the",
+     "s": 135400,
+     "e": 135640
+    },
+    {
+     "w": "most",
+     "s": 135640,
+     "e": 135840
+    },
+    {
+     "w": "expensive",
+     "s": 135840,
+     "e": 136320
+    },
+    {
+     "w": "one",
+     "s": 136320,
+     "e": 136700
+    },
+    {
+     "w": "on",
+     "s": 136700,
+     "e": 136860
+    },
+    {
+     "w": "the",
+     "s": 136860,
+     "e": 136980
+    },
+    {
+     "w": "books.",
+     "s": 136980,
+     "e": 137280
+    }
+   ]
+  },
+  {
+   "text": "The fix is not complicated.",
+   "s": 138440,
+   "e": 139920,
+   "words": [
+    {
+     "w": "The",
+     "s": 138440,
+     "e": 138620
+    },
+    {
+     "w": "fix",
+     "s": 138620,
+     "e": 138840
+    },
+    {
+     "w": "is",
+     "s": 138840,
+     "e": 139160
+    },
+    {
+     "w": "not",
+     "s": 139160,
+     "e": 139380
+    },
+    {
+     "w": "complicated.",
+     "s": 139380,
+     "e": 139920
+    }
+   ]
+  },
+  {
+   "text": "Tell people when the discount ends.",
+   "s": 140820,
+   "e": 142620,
+   "words": [
+    {
+     "w": "Tell",
+     "s": 140820,
+     "e": 140940
+    },
+    {
+     "w": "people",
+     "s": 140940,
+     "e": 141300
+    },
+    {
+     "w": "when",
+     "s": 141300,
+     "e": 141580
+    },
+    {
+     "w": "the",
+     "s": 141580,
+     "e": 141780
+    },
+    {
+     "w": "discount",
+     "s": 141780,
+     "e": 142140
+    },
+    {
+     "w": "ends.",
+     "s": 142140,
+     "e": 142620
+    }
+   ]
+  },
+  {
+   "text": "Give the person who renews the same price as the person who arrives.",
+   "s": 143320,
+   "e": 146860,
+   "words": [
+    {
+     "w": "Give",
+     "s": 143320,
+     "e": 143420
+    },
+    {
+     "w": "the",
+     "s": 143420,
+     "e": 143600
+    },
+    {
+     "w": "person",
+     "s": 143600,
+     "e": 143920
+    },
+    {
+     "w": "who",
+     "s": 143920,
+     "e": 144140
+    },
+    {
+     "w": "renews",
+     "s": 144140,
+     "e": 144760
+    },
+    {
+     "w": "the",
+     "s": 144760,
+     "e": 144900
+    },
+    {
+     "w": "same",
+     "s": 144900,
+     "e": 145160
+    },
+    {
+     "w": "price",
+     "s": 145160,
+     "e": 145480
+    },
+    {
+     "w": "as",
+     "s": 145480,
+     "e": 145800
+    },
+    {
+     "w": "the",
+     "s": 145800,
+     "e": 145940
+    },
+    {
+     "w": "person",
+     "s": 145940,
+     "e": 146220
+    },
+    {
+     "w": "who",
+     "s": 146220,
+     "e": 146420
+    },
+    {
+     "w": "arrives.",
+     "s": 146420,
+     "e": 146860
+    }
+   ]
+  },
+  {
+   "text": "Make leaving easy, and then earn the stay.",
+   "s": 147480,
+   "e": 150120,
+   "words": [
+    {
+     "w": "Make",
+     "s": 147480,
+     "e": 147720
+    },
+    {
+     "w": "leaving",
+     "s": 147720,
+     "e": 148080
+    },
+    {
+     "w": "easy,",
+     "s": 148080,
+     "e": 148580
+    },
+    {
+     "w": "and",
+     "s": 148920,
+     "e": 149160
+    },
+    {
+     "w": "then",
+     "s": 149160,
+     "e": 149280
+    },
+    {
+     "w": "earn",
+     "s": 149280,
+     "e": 149600
+    },
+    {
+     "w": "the",
+     "s": 149600,
+     "e": 149800
+    },
+    {
+     "w": "stay.",
+     "s": 149800,
+     "e": 150120
+    }
+   ]
+  },
+  {
+   "text": "A company that only keeps customers because leaving is hard does not have a subscription business.",
+   "s": 151140,
+   "e": 156580,
+   "words": [
+    {
+     "w": "A",
+     "s": 151140,
+     "e": 151360
+    },
+    {
+     "w": "company",
+     "s": 151360,
+     "e": 151520
+    },
+    {
+     "w": "that",
+     "s": 151520,
+     "e": 151860
+    },
+    {
+     "w": "only",
+     "s": 151860,
+     "e": 152120
+    },
+    {
+     "w": "keeps",
+     "s": 152120,
+     "e": 152520
+    },
+    {
+     "w": "customers",
+     "s": 152520,
+     "e": 153020
+    },
+    {
+     "w": "because",
+     "s": 153020,
+     "e": 153500
+    },
+    {
+     "w": "leaving",
+     "s": 153500,
+     "e": 153860
+    },
+    {
+     "w": "is",
+     "s": 153860,
+     "e": 154100
+    },
+    {
+     "w": "hard",
+     "s": 154100,
+     "e": 154500
+    },
+    {
+     "w": "does",
+     "s": 154500,
+     "e": 155000
+    },
+    {
+     "w": "not",
+     "s": 155000,
+     "e": 155280
+    },
+    {
+     "w": "have",
+     "s": 155280,
+     "e": 155500
+    },
+    {
+     "w": "a",
+     "s": 155500,
+     "e": 155600
+    },
+    {
+     "w": "subscription",
+     "s": 155600,
+     "e": 156020
+    },
+    {
+     "w": "business.",
+     "s": 156020,
+     "e": 156580
+    }
+   ]
+  },
+  {
+   "text": "It has a hostage situation with a billing cycle.",
+   "s": 157080,
+   "e": 159880,
+   "words": [
+    {
+     "w": "It",
+     "s": 157080,
+     "e": 157280
+    },
+    {
+     "w": "has",
+     "s": 157280,
+     "e": 157460
+    },
+    {
+     "w": "a",
+     "s": 157460,
+     "e": 157640
+    },
+    {
+     "w": "hostage",
+     "s": 157640,
+     "e": 158040
+    },
+    {
+     "w": "situation",
+     "s": 158040,
+     "e": 158600
+    },
+    {
+     "w": "with",
+     "s": 158600,
+     "e": 159160
+    },
+    {
+     "w": "a",
+     "s": 159160,
+     "e": 159300
+    },
+    {
+     "w": "billing",
+     "s": 159300,
+     "e": 159500
+    },
+    {
+     "w": "cycle.",
+     "s": 159500,
+     "e": 159880
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "penalty",
+   "en": "a punishment or an extra cost",
+   "ar": "غرامة أو عقوبة",
+   "ex": "Economists call it the loyalty penalty."
+  },
+  {
+   "w": "friction",
+   "en": "anything that makes an action harder",
+   "ar": "تعقيد وتعييق",
+   "ex": "Add a little friction, a contract, three steps."
+  },
+  {
+   "w": "arithmetic",
+   "en": "the calculation behind the numbers",
+   "ar": "الحسابات",
+   "ex": "The arithmetic looks excellent."
+  },
+  {
+   "w": "negotiator",
+   "en": "someone who argues over terms",
+   "ar": "اللي بيفاصل",
+   "ex": "The customer becomes a negotiator."
+  },
+  {
+   "w": "retention",
+   "en": "keeping customers from leaving",
+   "ar": "الحفاظ على العملاء",
+   "ex": "Brands spend money on retention teams."
+  },
+  {
+   "w": "referrals",
+   "en": "new customers sent by existing ones",
+   "ar": "عملاء بيجوا بترشيح من غيرهم",
+   "ex": "Referrals stop."
+  },
+  {
+   "w": "persuasive",
+   "en": "good at changing someone's mind",
+   "ar": "مقنع",
+   "ex": "More persuasive than any advertisement."
+  },
+  {
+   "w": "spread",
+   "en": "to share the cost across many",
+   "ar": "يوزّع",
+   "ex": "Or spread it across everyone."
+  },
+  {
+   "w": "renewal",
+   "en": "the moment a subscription continues",
+   "ar": "التجديد",
+   "ex": "The renewal is designed to earn."
+  },
+  {
+   "w": "hostage",
+   "en": "someone held and not free to leave",
+   "ar": "رهينة",
+   "ex": "It has a hostage situation with a billing cycle."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the loyalty penalty?",
+   "options": [
+    "a) Long-standing customers paying more than new ones",
+    "b) A fine for cancelling early",
+    "c) A reward for renewing on time"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the piece say happens to referrals?",
+   "options": [
+    "a) They increase over time",
+    "b) They stop, because nobody recommends a company that charges more for staying",
+    "c) They stay the same"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece call the fix?",
+   "options": [
+    "a) Longer contracts",
+    "b) A bigger budget for winning customers",
+    "c) Saying when the discount ends and giving renewing customers the same price"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.77,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1000,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 160.32,
+  "word_count": 426
+ }
+}
