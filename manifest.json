@@ -223,12 +223,26 @@
    "words": 612,
    "image": "images/a2-my-grandmothers-kitchen.jpg",
    "audioSha256": "e2243ec90b2d38d7848e45684dd630c6108c6a0ad087b93038016c11cdca07d3"
+  },
+  {
+   "id": "c1-marketing-capsule-ep5",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 5: Google Finally Shows Its Work",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 1650,
+   "durationS": 689.8,
+   "file": "articles/c1-marketing-capsule-ep5.json",
+   "audio": "audio/c1-marketing-capsule-ep5.mp3",
+   "audioSha256": "e89c4077c05e209626436afba0013a8479e48e9865621a5f4e9075d3cbe5b7b6",
+   "image": "images/c1-marketing-capsule-ep5.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-01",
- "version": 17,
+ "updatedAt": "2026-12-21",
+ "version": 18,
  "series": [
   {
    "id": "series-phrasal-verbs",
@@ -241,6 +255,12 @@
    "title": "What's Up, America?",
    "category": "What's Up, America?",
    "description": "Short pieces about everyday life, culture and curiosities in America — told through an Egyptian abroad."
+  },
+  {
+   "id": "series-deep-dive",
+   "title": "Deep Dive",
+   "category": "Deep Dive",
+   "description": "Real-world English at full speed: news, business, marketing and AI — the daily Marketing Capsule and other advanced listening for staying sharp and staying updated. Not lessons; the real thing."
   }
  ],
  "books": [
