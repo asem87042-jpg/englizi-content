@@ -1,0 +1,2345 @@
+{
+ "id": "c1-the-demo-problem",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Demo Problem",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-demo-problem.mp3",
+ "duration_s": 146.4,
+ "sentences": [
+  {
+   "text": "The Demo Problem",
+   "s": 0,
+   "e": 1220,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Demo",
+     "s": 420,
+     "e": 760
+    },
+    {
+     "w": "Problem",
+     "s": 760,
+     "e": 1220
+    }
+   ]
+  },
+  {
+   "text": "A demonstration is a performance, and a product is a promise that survives Tuesday.",
+   "s": 2080,
+   "e": 7960,
+   "words": [
+    {
+     "w": "A",
+     "s": 2080,
+     "e": 2720
+    },
+    {
+     "w": "demonstration",
+     "s": 2720,
+     "e": 3280
+    },
+    {
+     "w": "is",
+     "s": 3280,
+     "e": 3860
+    },
+    {
+     "w": "a",
+     "s": 3860,
+     "e": 4000
+    },
+    {
+     "w": "performance,",
+     "s": 4000,
+     "e": 4460
+    },
+    {
+     "w": "and",
+     "s": 4940,
+     "e": 5260
+    },
+    {
+     "w": "a",
+     "s": 5260,
+     "e": 5400
+    },
+    {
+     "w": "product",
+     "s": 5400,
+     "e": 5760
+    },
+    {
+     "w": "is",
+     "s": 5760,
+     "e": 6100
+    },
+    {
+     "w": "a",
+     "s": 6100,
+     "e": 6340
+    },
+    {
+     "w": "promise",
+     "s": 6340,
+     "e": 6700
+    },
+    {
+     "w": "that",
+     "s": 6700,
+     "e": 7020
+    },
+    {
+     "w": "survives",
+     "s": 7020,
+     "e": 7500
+    },
+    {
+     "w": "Tuesday.",
+     "s": 7500,
+     "e": 7960
+    }
+   ]
+  },
+  {
+   "text": "The gap between the two has ended more software companies than any technical failure.",
+   "s": 9060,
+   "e": 13460,
+   "words": [
+    {
+     "w": "The",
+     "s": 9060,
+     "e": 9260
+    },
+    {
+     "w": "gap",
+     "s": 9260,
+     "e": 9460
+    },
+    {
+     "w": "between",
+     "s": 9460,
+     "e": 9840
+    },
+    {
+     "w": "the",
+     "s": 9840,
+     "e": 10060
+    },
+    {
+     "w": "two",
+     "s": 10060,
+     "e": 10280
+    },
+    {
+     "w": "has",
+     "s": 10280,
+     "e": 10480
+    },
+    {
+     "w": "ended",
+     "s": 10480,
+     "e": 10780
+    },
+    {
+     "w": "more",
+     "s": 10780,
+     "e": 11080
+    },
+    {
+     "w": "software",
+     "s": 11080,
+     "e": 11560
+    },
+    {
+     "w": "companies",
+     "s": 11560,
+     "e": 11980
+    },
+    {
+     "w": "than",
+     "s": 11980,
+     "e": 12260
+    },
+    {
+     "w": "any",
+     "s": 12260,
+     "e": 12580
+    },
+    {
+     "w": "technical",
+     "s": 12580,
+     "e": 13000
+    },
+    {
+     "w": "failure.",
+     "s": 13000,
+     "e": 13460
+    }
+   ]
+  },
+  {
+   "text": "In a demo, the room is quiet, the data is clean and the happy path has been rehearsed.",
+   "s": 14540,
+   "e": 20280,
+   "words": [
+    {
+     "w": "In",
+     "s": 14540,
+     "e": 14760
+    },
+    {
+     "w": "a",
+     "s": 14760,
+     "e": 14900
+    },
+    {
+     "w": "demo,",
+     "s": 14900,
+     "e": 15180
+    },
+    {
+     "w": "the",
+     "s": 15500,
+     "e": 15680
+    },
+    {
+     "w": "room",
+     "s": 15680,
+     "e": 15900
+    },
+    {
+     "w": "is",
+     "s": 15900,
+     "e": 16180
+    },
+    {
+     "w": "quiet,",
+     "s": 16180,
+     "e": 16560
+    },
+    {
+     "w": "the",
+     "s": 17000,
+     "e": 17220
+    },
+    {
+     "w": "data",
+     "s": 17220,
+     "e": 17440
+    },
+    {
+     "w": "is",
+     "s": 17440,
+     "e": 17660
+    },
+    {
+     "w": "clean",
+     "s": 17660,
+     "e": 18000
+    },
+    {
+     "w": "and",
+     "s": 18380,
+     "e": 18540
+    },
+    {
+     "w": "the",
+     "s": 18540,
+     "e": 18660
+    },
+    {
+     "w": "happy",
+     "s": 18660,
+     "e": 18920
+    },
+    {
+     "w": "path",
+     "s": 18920,
+     "e": 19300
+    },
+    {
+     "w": "has",
+     "s": 19300,
+     "e": 19500
+    },
+    {
+     "w": "been",
+     "s": 19500,
+     "e": 19680
+    },
+    {
+     "w": "rehearsed.",
+     "s": 19680,
+     "e": 20280
+    }
+   ]
+  },
+  {
+   "text": "In production, the data arrives late, half of it is wrong, and the person using the system has three other things to do.",
+   "s": 21100,
+   "e": 28100,
+   "words": [
+    {
+     "w": "In",
+     "s": 21100,
+     "e": 21360
+    },
+    {
+     "w": "production,",
+     "s": 21360,
+     "e": 21680
+    },
+    {
+     "w": "the",
+     "s": 22160,
+     "e": 22340
+    },
+    {
+     "w": "data",
+     "s": 22340,
+     "e": 22560
+    },
+    {
+     "w": "arrives",
+     "s": 22560,
+     "e": 22940
+    },
+    {
+     "w": "late,",
+     "s": 22940,
+     "e": 23260
+    },
+    {
+     "w": "half",
+     "s": 23740,
+     "e": 23900
+    },
+    {
+     "w": "of",
+     "s": 23900,
+     "e": 24080
+    },
+    {
+     "w": "it",
+     "s": 24080,
+     "e": 24200
+    },
+    {
+     "w": "is",
+     "s": 24200,
+     "e": 24320
+    },
+    {
+     "w": "wrong,",
+     "s": 24320,
+     "e": 24640
+    },
+    {
+     "w": "and",
+     "s": 24980,
+     "e": 25140
+    },
+    {
+     "w": "the",
+     "s": 25140,
+     "e": 25260
+    },
+    {
+     "w": "person",
+     "s": 25260,
+     "e": 25480
+    },
+    {
+     "w": "using",
+     "s": 25480,
+     "e": 25840
+    },
+    {
+     "w": "the",
+     "s": 25840,
+     "e": 26080
+    },
+    {
+     "w": "system",
+     "s": 26080,
+     "e": 26380
+    },
+    {
+     "w": "has",
+     "s": 26380,
+     "e": 26680
+    },
+    {
+     "w": "three",
+     "s": 26680,
+     "e": 27080
+    },
+    {
+     "w": "other",
+     "s": 27080,
+     "e": 27300
+    },
+    {
+     "w": "things",
+     "s": 27300,
+     "e": 27540
+    },
+    {
+     "w": "to",
+     "s": 27540,
+     "e": 27780
+    },
+    {
+     "w": "do.",
+     "s": 27780,
+     "e": 28100
+    }
+   ]
+  },
+  {
+   "text": "None of that is dishonest.",
+   "s": 28900,
+   "e": 30500,
+   "words": [
+    {
+     "w": "None",
+     "s": 28900,
+     "e": 29460
+    },
+    {
+     "w": "of",
+     "s": 29460,
+     "e": 29600
+    },
+    {
+     "w": "that",
+     "s": 29600,
+     "e": 29760
+    },
+    {
+     "w": "is",
+     "s": 29760,
+     "e": 30040
+    },
+    {
+     "w": "dishonest.",
+     "s": 30040,
+     "e": 30500
+    }
+   ]
+  },
+  {
+   "text": "It is simply that a demo answers a question nobody asked: what does this look like when it works?",
+   "s": 31200,
+   "e": 36620,
+   "words": [
+    {
+     "w": "It",
+     "s": 31200,
+     "e": 31320
+    },
+    {
+     "w": "is",
+     "s": 31320,
+     "e": 31460
+    },
+    {
+     "w": "simply",
+     "s": 31460,
+     "e": 31740
+    },
+    {
+     "w": "that",
+     "s": 31740,
+     "e": 32000
+    },
+    {
+     "w": "a",
+     "s": 32000,
+     "e": 32140
+    },
+    {
+     "w": "demo",
+     "s": 32140,
+     "e": 32400
+    },
+    {
+     "w": "answers",
+     "s": 32400,
+     "e": 32820
+    },
+    {
+     "w": "a",
+     "s": 32820,
+     "e": 33000
+    },
+    {
+     "w": "question",
+     "s": 33000,
+     "e": 33360
+    },
+    {
+     "w": "nobody",
+     "s": 33360,
+     "e": 33680
+    },
+    {
+     "w": "asked:",
+     "s": 33680,
+     "e": 34260
+    },
+    {
+     "w": "what",
+     "s": 34920,
+     "e": 35000
+    },
+    {
+     "w": "does",
+     "s": 35000,
+     "e": 35200
+    },
+    {
+     "w": "this",
+     "s": 35200,
+     "e": 35440
+    },
+    {
+     "w": "look",
+     "s": 35440,
+     "e": 35660
+    },
+    {
+     "w": "like",
+     "s": 35660,
+     "e": 35920
+    },
+    {
+     "w": "when",
+     "s": 35920,
+     "e": 36160
+    },
+    {
+     "w": "it",
+     "s": 36160,
+     "e": 36300
+    },
+    {
+     "w": "works?",
+     "s": 36300,
+     "e": 36620
+    }
+   ]
+  },
+  {
+   "text": "A buyer needs a different question answered: what happens when it does not?",
+   "s": 37580,
+   "e": 41580,
+   "words": [
+    {
+     "w": "A",
+     "s": 37580,
+     "e": 37840
+    },
+    {
+     "w": "buyer",
+     "s": 37840,
+     "e": 38120
+    },
+    {
+     "w": "needs",
+     "s": 38120,
+     "e": 38360
+    },
+    {
+     "w": "a",
+     "s": 38360,
+     "e": 38560
+    },
+    {
+     "w": "different",
+     "s": 38560,
+     "e": 38820
+    },
+    {
+     "w": "question",
+     "s": 38820,
+     "e": 39180
+    },
+    {
+     "w": "answered:",
+     "s": 39180,
+     "e": 39600
+    },
+    {
+     "w": "what",
+     "s": 40100,
+     "e": 40200
+    },
+    {
+     "w": "happens",
+     "s": 40200,
+     "e": 40600
+    },
+    {
+     "w": "when",
+     "s": 40600,
+     "e": 41020
+    },
+    {
+     "w": "it",
+     "s": 41020,
+     "e": 41140
+    },
+    {
+     "w": "does",
+     "s": 41140,
+     "e": 41320
+    },
+    {
+     "w": "not?",
+     "s": 41320,
+     "e": 41580
+    }
+   ]
+  },
+  {
+   "text": "This is especially true of systems built on artificial intelligence, because their failures are quiet.",
+   "s": 42560,
+   "e": 48220,
+   "words": [
+    {
+     "w": "This",
+     "s": 42560,
+     "e": 42860
+    },
+    {
+     "w": "is",
+     "s": 42860,
+     "e": 43020
+    },
+    {
+     "w": "especially",
+     "s": 43020,
+     "e": 43460
+    },
+    {
+     "w": "true",
+     "s": 43460,
+     "e": 43940
+    },
+    {
+     "w": "of",
+     "s": 43940,
+     "e": 44180
+    },
+    {
+     "w": "systems",
+     "s": 44180,
+     "e": 44560
+    },
+    {
+     "w": "built",
+     "s": 44560,
+     "e": 44840
+    },
+    {
+     "w": "on",
+     "s": 44840,
+     "e": 45120
+    },
+    {
+     "w": "artificial",
+     "s": 45120,
+     "e": 45540
+    },
+    {
+     "w": "intelligence,",
+     "s": 45540,
+     "e": 46240
+    },
+    {
+     "w": "because",
+     "s": 46440,
+     "e": 46900
+    },
+    {
+     "w": "their",
+     "s": 46900,
+     "e": 47100
+    },
+    {
+     "w": "failures",
+     "s": 47100,
+     "e": 47520
+    },
+    {
+     "w": "are",
+     "s": 47520,
+     "e": 47800
+    },
+    {
+     "w": "quiet.",
+     "s": 47800,
+     "e": 48220
+    }
+   ]
+  },
+  {
+   "text": "A broken page announces itself.",
+   "s": 48920,
+   "e": 50720,
+   "words": [
+    {
+     "w": "A",
+     "s": 48920,
+     "e": 49140
+    },
+    {
+     "w": "broken",
+     "s": 49140,
+     "e": 49400
+    },
+    {
+     "w": "page",
+     "s": 49400,
+     "e": 49780
+    },
+    {
+     "w": "announces",
+     "s": 49780,
+     "e": 50260
+    },
+    {
+     "w": "itself.",
+     "s": 50260,
+     "e": 50720
+    }
+   ]
+  },
+  {
+   "text": "A model that is confidently wrong does not.",
+   "s": 51280,
+   "e": 53780,
+   "words": [
+    {
+     "w": "A",
+     "s": 51280,
+     "e": 51460
+    },
+    {
+     "w": "model",
+     "s": 51460,
+     "e": 51700
+    },
+    {
+     "w": "that",
+     "s": 51700,
+     "e": 51900
+    },
+    {
+     "w": "is",
+     "s": 51900,
+     "e": 52040
+    },
+    {
+     "w": "confidently",
+     "s": 52040,
+     "e": 52520
+    },
+    {
+     "w": "wrong",
+     "s": 52520,
+     "e": 53020
+    },
+    {
+     "w": "does",
+     "s": 53020,
+     "e": 53500
+    },
+    {
+     "w": "not.",
+     "s": 53500,
+     "e": 53780
+    }
+   ]
+  },
+  {
+   "text": "It produces a fluent paragraph with one wrong figure inside it, and the paragraph looks exactly like the correct version.",
+   "s": 53780,
+   "e": 61100,
+   "words": [
+    {
+     "w": "It",
+     "s": 53780,
+     "e": 54800
+    },
+    {
+     "w": "produces",
+     "s": 54800,
+     "e": 55120
+    },
+    {
+     "w": "a",
+     "s": 55120,
+     "e": 55400
+    },
+    {
+     "w": "fluent",
+     "s": 55400,
+     "e": 55640
+    },
+    {
+     "w": "paragraph",
+     "s": 55640,
+     "e": 56180
+    },
+    {
+     "w": "with",
+     "s": 56180,
+     "e": 56460
+    },
+    {
+     "w": "one",
+     "s": 56460,
+     "e": 56820
+    },
+    {
+     "w": "wrong",
+     "s": 56820,
+     "e": 57100
+    },
+    {
+     "w": "figure",
+     "s": 57100,
+     "e": 57500
+    },
+    {
+     "w": "inside",
+     "s": 57500,
+     "e": 57920
+    },
+    {
+     "w": "it,",
+     "s": 57920,
+     "e": 58280
+    },
+    {
+     "w": "and",
+     "s": 58340,
+     "e": 58620
+    },
+    {
+     "w": "the",
+     "s": 58620,
+     "e": 58720
+    },
+    {
+     "w": "paragraph",
+     "s": 58720,
+     "e": 59080
+    },
+    {
+     "w": "looks",
+     "s": 59080,
+     "e": 59400
+    },
+    {
+     "w": "exactly",
+     "s": 59400,
+     "e": 59900
+    },
+    {
+     "w": "like",
+     "s": 59900,
+     "e": 60260
+    },
+    {
+     "w": "the",
+     "s": 60260,
+     "e": 60440
+    },
+    {
+     "w": "correct",
+     "s": 60440,
+     "e": 60700
+    },
+    {
+     "w": "version.",
+     "s": 60700,
+     "e": 61100
+    }
+   ]
+  },
+  {
+   "text": "The cost of that failure is not the error itself.",
+   "s": 62340,
+   "e": 64800,
+   "words": [
+    {
+     "w": "The",
+     "s": 62340,
+     "e": 62520
+    },
+    {
+     "w": "cost",
+     "s": 62520,
+     "e": 62780
+    },
+    {
+     "w": "of",
+     "s": 62780,
+     "e": 63020
+    },
+    {
+     "w": "that",
+     "s": 63020,
+     "e": 63180
+    },
+    {
+     "w": "failure",
+     "s": 63180,
+     "e": 63520
+    },
+    {
+     "w": "is",
+     "s": 63520,
+     "e": 63740
+    },
+    {
+     "w": "not",
+     "s": 63740,
+     "e": 63960
+    },
+    {
+     "w": "the",
+     "s": 63960,
+     "e": 64160
+    },
+    {
+     "w": "error",
+     "s": 64160,
+     "e": 64420
+    },
+    {
+     "w": "itself.",
+     "s": 64420,
+     "e": 64800
+    }
+   ]
+  },
+  {
+   "text": "It is the review that now has to happen after every output, which is the work the system was supposed to remove.",
+   "s": 65340,
+   "e": 71140,
+   "words": [
+    {
+     "w": "It",
+     "s": 65340,
+     "e": 65580
+    },
+    {
+     "w": "is",
+     "s": 65580,
+     "e": 65680
+    },
+    {
+     "w": "the",
+     "s": 65680,
+     "e": 65840
+    },
+    {
+     "w": "review",
+     "s": 65840,
+     "e": 66180
+    },
+    {
+     "w": "that",
+     "s": 66180,
+     "e": 66400
+    },
+    {
+     "w": "now",
+     "s": 66400,
+     "e": 66580
+    },
+    {
+     "w": "has",
+     "s": 66580,
+     "e": 66760
+    },
+    {
+     "w": "to",
+     "s": 66760,
+     "e": 66900
+    },
+    {
+     "w": "happen",
+     "s": 66900,
+     "e": 67200
+    },
+    {
+     "w": "after",
+     "s": 67200,
+     "e": 67520
+    },
+    {
+     "w": "every",
+     "s": 67520,
+     "e": 67940
+    },
+    {
+     "w": "output,",
+     "s": 67940,
+     "e": 68400
+    },
+    {
+     "w": "which",
+     "s": 68760,
+     "e": 68920
+    },
+    {
+     "w": "is",
+     "s": 68920,
+     "e": 69160
+    },
+    {
+     "w": "the",
+     "s": 69160,
+     "e": 69320
+    },
+    {
+     "w": "work",
+     "s": 69320,
+     "e": 69520
+    },
+    {
+     "w": "the",
+     "s": 69520,
+     "e": 69740
+    },
+    {
+     "w": "system",
+     "s": 69740,
+     "e": 70000
+    },
+    {
+     "w": "was",
+     "s": 70000,
+     "e": 70180
+    },
+    {
+     "w": "supposed",
+     "s": 70180,
+     "e": 70440
+    },
+    {
+     "w": "to",
+     "s": 70440,
+     "e": 70680
+    },
+    {
+     "w": "remove.",
+     "s": 70680,
+     "e": 71140
+    }
+   ]
+  },
+  {
+   "text": "Experienced buyers have learned to ask for something less impressive than a demo.",
+   "s": 72100,
+   "e": 75960,
+   "words": [
+    {
+     "w": "Experienced",
+     "s": 72100,
+     "e": 72620
+    },
+    {
+     "w": "buyers",
+     "s": 72620,
+     "e": 72940
+    },
+    {
+     "w": "have",
+     "s": 72940,
+     "e": 73260
+    },
+    {
+     "w": "learned",
+     "s": 73260,
+     "e": 73460
+    },
+    {
+     "w": "to",
+     "s": 73460,
+     "e": 73680
+    },
+    {
+     "w": "ask",
+     "s": 73680,
+     "e": 73920
+    },
+    {
+     "w": "for",
+     "s": 73920,
+     "e": 74140
+    },
+    {
+     "w": "something",
+     "s": 74140,
+     "e": 74460
+    },
+    {
+     "w": "less",
+     "s": 74460,
+     "e": 74780
+    },
+    {
+     "w": "impressive",
+     "s": 74780,
+     "e": 75240
+    },
+    {
+     "w": "than",
+     "s": 75240,
+     "e": 75600
+    },
+    {
+     "w": "a",
+     "s": 75600,
+     "e": 75720
+    },
+    {
+     "w": "demo.",
+     "s": 75720,
+     "e": 75960
+    }
+   ]
+  },
+  {
+   "text": "They ask for the failure modes, in order, with the frequency of each.",
+   "s": 76580,
+   "e": 80060,
+   "words": [
+    {
+     "w": "They",
+     "s": 76580,
+     "e": 76800
+    },
+    {
+     "w": "ask",
+     "s": 76800,
+     "e": 77020
+    },
+    {
+     "w": "for",
+     "s": 77020,
+     "e": 77260
+    },
+    {
+     "w": "the",
+     "s": 77260,
+     "e": 77400
+    },
+    {
+     "w": "failure",
+     "s": 77400,
+     "e": 77700
+    },
+    {
+     "w": "modes,",
+     "s": 77700,
+     "e": 78100
+    },
+    {
+     "w": "in",
+     "s": 78280,
+     "e": 78440
+    },
+    {
+     "w": "order,",
+     "s": 78440,
+     "e": 78720
+    },
+    {
+     "w": "with",
+     "s": 78960,
+     "e": 79120
+    },
+    {
+     "w": "the",
+     "s": 79120,
+     "e": 79240
+    },
+    {
+     "w": "frequency",
+     "s": 79240,
+     "e": 79580
+    },
+    {
+     "w": "of",
+     "s": 79580,
+     "e": 79860
+    },
+    {
+     "w": "each.",
+     "s": 79860,
+     "e": 80060
+    }
+   ]
+  },
+  {
+   "text": "They ask what the system does when its input is missing, duplicated or hostile.",
+   "s": 80680,
+   "e": 85140,
+   "words": [
+    {
+     "w": "They",
+     "s": 80680,
+     "e": 81240
+    },
+    {
+     "w": "ask",
+     "s": 81240,
+     "e": 81500
+    },
+    {
+     "w": "what",
+     "s": 81500,
+     "e": 81680
+    },
+    {
+     "w": "the",
+     "s": 81680,
+     "e": 81840
+    },
+    {
+     "w": "system",
+     "s": 81840,
+     "e": 82100
+    },
+    {
+     "w": "does",
+     "s": 82100,
+     "e": 82380
+    },
+    {
+     "w": "when",
+     "s": 82380,
+     "e": 82620
+    },
+    {
+     "w": "its",
+     "s": 82620,
+     "e": 82760
+    },
+    {
+     "w": "input",
+     "s": 82760,
+     "e": 83060
+    },
+    {
+     "w": "is",
+     "s": 83060,
+     "e": 83220
+    },
+    {
+     "w": "missing,",
+     "s": 83220,
+     "e": 83620
+    },
+    {
+     "w": "duplicated",
+     "s": 83940,
+     "e": 84440
+    },
+    {
+     "w": "or",
+     "s": 84620,
+     "e": 84740
+    },
+    {
+     "w": "hostile.",
+     "s": 84740,
+     "e": 85140
+    }
+   ]
+  },
+  {
+   "text": "They ask who is accountable when it is wrong, which is a question about people rather than technology.",
+   "s": 86020,
+   "e": 91020,
+   "words": [
+    {
+     "w": "They",
+     "s": 86020,
+     "e": 86100
+    },
+    {
+     "w": "ask",
+     "s": 86100,
+     "e": 86380
+    },
+    {
+     "w": "who",
+     "s": 86380,
+     "e": 86600
+    },
+    {
+     "w": "is",
+     "s": 86600,
+     "e": 86700
+    },
+    {
+     "w": "accountable",
+     "s": 86700,
+     "e": 87200
+    },
+    {
+     "w": "when",
+     "s": 87200,
+     "e": 87500
+    },
+    {
+     "w": "it",
+     "s": 87500,
+     "e": 87620
+    },
+    {
+     "w": "is",
+     "s": 87620,
+     "e": 87800
+    },
+    {
+     "w": "wrong,",
+     "s": 87800,
+     "e": 88080
+    },
+    {
+     "w": "which",
+     "s": 88400,
+     "e": 88640
+    },
+    {
+     "w": "is",
+     "s": 88640,
+     "e": 88740
+    },
+    {
+     "w": "a",
+     "s": 88740,
+     "e": 88880
+    },
+    {
+     "w": "question",
+     "s": 88880,
+     "e": 89080
+    },
+    {
+     "w": "about",
+     "s": 89080,
+     "e": 89360
+    },
+    {
+     "w": "people",
+     "s": 89360,
+     "e": 89800
+    },
+    {
+     "w": "rather",
+     "s": 89800,
+     "e": 90180
+    },
+    {
+     "w": "than",
+     "s": 90180,
+     "e": 90460
+    },
+    {
+     "w": "technology.",
+     "s": 90460,
+     "e": 91020
+    }
+   ]
+  },
+  {
+   "text": "Vendors who can answer those questions are usually the ones worth talking to.",
+   "s": 92160,
+   "e": 95600,
+   "words": [
+    {
+     "w": "Vendors",
+     "s": 92160,
+     "e": 92400
+    },
+    {
+     "w": "who",
+     "s": 92400,
+     "e": 92560
+    },
+    {
+     "w": "can",
+     "s": 92560,
+     "e": 92680
+    },
+    {
+     "w": "answer",
+     "s": 92680,
+     "e": 92960
+    },
+    {
+     "w": "those",
+     "s": 92960,
+     "e": 93180
+    },
+    {
+     "w": "questions",
+     "s": 93180,
+     "e": 93580
+    },
+    {
+     "w": "are",
+     "s": 93580,
+     "e": 93880
+    },
+    {
+     "w": "usually",
+     "s": 93880,
+     "e": 94240
+    },
+    {
+     "w": "the",
+     "s": 94240,
+     "e": 94460
+    },
+    {
+     "w": "ones",
+     "s": 94460,
+     "e": 94660
+    },
+    {
+     "w": "worth",
+     "s": 94660,
+     "e": 94920
+    },
+    {
+     "w": "talking",
+     "s": 94920,
+     "e": 95300
+    },
+    {
+     "w": "to.",
+     "s": 95300,
+     "e": 95600
+    }
+   ]
+  },
+  {
+   "text": "There is a commercial reason this is hard.",
+   "s": 96420,
+   "e": 98500,
+   "words": [
+    {
+     "w": "There",
+     "s": 96420,
+     "e": 96640
+    },
+    {
+     "w": "is",
+     "s": 96640,
+     "e": 96840
+    },
+    {
+     "w": "a",
+     "s": 96840,
+     "e": 97020
+    },
+    {
+     "w": "commercial",
+     "s": 97020,
+     "e": 97360
+    },
+    {
+     "w": "reason",
+     "s": 97360,
+     "e": 97840
+    },
+    {
+     "w": "this",
+     "s": 97840,
+     "e": 98040
+    },
+    {
+     "w": "is",
+     "s": 98040,
+     "e": 98180
+    },
+    {
+     "w": "hard.",
+     "s": 98180,
+     "e": 98500
+    }
+   ]
+  },
+  {
+   "text": "Sales cycles reward the confident demonstration, and nobody was ever fired for a beautiful slide.",
+   "s": 99540,
+   "e": 104580,
+   "words": [
+    {
+     "w": "Sales",
+     "s": 99540,
+     "e": 99620
+    },
+    {
+     "w": "cycles",
+     "s": 99620,
+     "e": 99900
+    },
+    {
+     "w": "reward",
+     "s": 99900,
+     "e": 100440
+    },
+    {
+     "w": "the",
+     "s": 100440,
+     "e": 100700
+    },
+    {
+     "w": "confident",
+     "s": 100700,
+     "e": 101140
+    },
+    {
+     "w": "demonstration,",
+     "s": 101140,
+     "e": 101740
+    },
+    {
+     "w": "and",
+     "s": 102280,
+     "e": 102400
+    },
+    {
+     "w": "nobody",
+     "s": 102400,
+     "e": 102620
+    },
+    {
+     "w": "was",
+     "s": 102620,
+     "e": 102860
+    },
+    {
+     "w": "ever",
+     "s": 102860,
+     "e": 103120
+    },
+    {
+     "w": "fired",
+     "s": 103120,
+     "e": 103440
+    },
+    {
+     "w": "for",
+     "s": 103440,
+     "e": 103700
+    },
+    {
+     "w": "a",
+     "s": 103700,
+     "e": 103860
+    },
+    {
+     "w": "beautiful",
+     "s": 103860,
+     "e": 104160
+    },
+    {
+     "w": "slide.",
+     "s": 104160,
+     "e": 104580
+    }
+   ]
+  },
+  {
+   "text": "The honest vendor who says \"this fails on scanned documents\" loses the deal to the one who does not mention it.",
+   "s": 104580,
+   "e": 111460,
+   "words": [
+    {
+     "w": "The",
+     "s": 104580,
+     "e": 105560
+    },
+    {
+     "w": "honest",
+     "s": 105560,
+     "e": 105960
+    },
+    {
+     "w": "vendor",
+     "s": 105960,
+     "e": 106320
+    },
+    {
+     "w": "who",
+     "s": 106320,
+     "e": 106540
+    },
+    {
+     "w": "says",
+     "s": 106540,
+     "e": 106760
+    },
+    {
+     "w": "\"this",
+     "s": 106760,
+     "e": 107140
+    },
+    {
+     "w": "fails",
+     "s": 107140,
+     "e": 107440
+    },
+    {
+     "w": "on",
+     "s": 107440,
+     "e": 107700
+    },
+    {
+     "w": "scanned",
+     "s": 107700,
+     "e": 108040
+    },
+    {
+     "w": "documents\"",
+     "s": 108040,
+     "e": 108660
+    },
+    {
+     "w": "loses",
+     "s": 108660,
+     "e": 109140
+    },
+    {
+     "w": "the",
+     "s": 109140,
+     "e": 109460
+    },
+    {
+     "w": "deal",
+     "s": 109460,
+     "e": 109660
+    },
+    {
+     "w": "to",
+     "s": 109660,
+     "e": 109860
+    },
+    {
+     "w": "the",
+     "s": 109860,
+     "e": 109980
+    },
+    {
+     "w": "one",
+     "s": 109980,
+     "e": 110180
+    },
+    {
+     "w": "who",
+     "s": 110180,
+     "e": 110360
+    },
+    {
+     "w": "does",
+     "s": 110360,
+     "e": 110500
+    },
+    {
+     "w": "not",
+     "s": 110500,
+     "e": 110680
+    },
+    {
+     "w": "mention",
+     "s": 110680,
+     "e": 110980
+    },
+    {
+     "w": "it.",
+     "s": 110980,
+     "e": 111460
+    }
+   ]
+  },
+  {
+   "text": "Over time, the market selects for confidence rather than candour, and then complains that the software does not work.",
+   "s": 112040,
+   "e": 118120,
+   "words": [
+    {
+     "w": "Over",
+     "s": 112040,
+     "e": 112300
+    },
+    {
+     "w": "time,",
+     "s": 112300,
+     "e": 112620
+    },
+    {
+     "w": "the",
+     "s": 112840,
+     "e": 113060
+    },
+    {
+     "w": "market",
+     "s": 113060,
+     "e": 113260
+    },
+    {
+     "w": "selects",
+     "s": 113260,
+     "e": 113680
+    },
+    {
+     "w": "for",
+     "s": 113680,
+     "e": 113980
+    },
+    {
+     "w": "confidence",
+     "s": 113980,
+     "e": 114460
+    },
+    {
+     "w": "rather",
+     "s": 114460,
+     "e": 114820
+    },
+    {
+     "w": "than",
+     "s": 114820,
+     "e": 115120
+    },
+    {
+     "w": "candour,",
+     "s": 115120,
+     "e": 115430
+    },
+    {
+     "w": "and",
+     "s": 115740,
+     "e": 116020
+    },
+    {
+     "w": "then",
+     "s": 116020,
+     "e": 116160
+    },
+    {
+     "w": "complains",
+     "s": 116160,
+     "e": 116560
+    },
+    {
+     "w": "that",
+     "s": 116560,
+     "e": 116820
+    },
+    {
+     "w": "the",
+     "s": 116820,
+     "e": 116960
+    },
+    {
+     "w": "software",
+     "s": 116960,
+     "e": 117400
+    },
+    {
+     "w": "does",
+     "s": 117400,
+     "e": 117620
+    },
+    {
+     "w": "not",
+     "s": 117620,
+     "e": 117800
+    },
+    {
+     "w": "work.",
+     "s": 117800,
+     "e": 118120
+    }
+   ]
+  },
+  {
+   "text": "The remedy is not cynicism.",
+   "s": 119060,
+   "e": 120420,
+   "words": [
+    {
+     "w": "The",
+     "s": 119060,
+     "e": 119240
+    },
+    {
+     "w": "remedy",
+     "s": 119240,
+     "e": 119500
+    },
+    {
+     "w": "is",
+     "s": 119500,
+     "e": 119760
+    },
+    {
+     "w": "not",
+     "s": 119760,
+     "e": 119960
+    },
+    {
+     "w": "cynicism.",
+     "s": 119960,
+     "e": 120420
+    }
+   ]
+  },
+  {
+   "text": "It is a better test.",
+   "s": 120960,
+   "e": 122140,
+   "words": [
+    {
+     "w": "It",
+     "s": 120960,
+     "e": 121080
+    },
+    {
+     "w": "is",
+     "s": 121080,
+     "e": 121240
+    },
+    {
+     "w": "a",
+     "s": 121240,
+     "e": 121480
+    },
+    {
+     "w": "better",
+     "s": 121480,
+     "e": 121700
+    },
+    {
+     "w": "test.",
+     "s": 121700,
+     "e": 122140
+    }
+   ]
+  },
+  {
+   "text": "Give the system your ugliest real data, not the sample file.",
+   "s": 123060,
+   "e": 126960,
+   "words": [
+    {
+     "w": "Give",
+     "s": 123060,
+     "e": 123180
+    },
+    {
+     "w": "the",
+     "s": 123180,
+     "e": 123380
+    },
+    {
+     "w": "system",
+     "s": 123380,
+     "e": 123700
+    },
+    {
+     "w": "your",
+     "s": 123700,
+     "e": 124020
+    },
+    {
+     "w": "ugliest",
+     "s": 124020,
+     "e": 124580
+    },
+    {
+     "w": "real",
+     "s": 124580,
+     "e": 125000
+    },
+    {
+     "w": "data,",
+     "s": 125000,
+     "e": 125440
+    },
+    {
+     "w": "not",
+     "s": 125820,
+     "e": 126120
+    },
+    {
+     "w": "the",
+     "s": 126120,
+     "e": 126340
+    },
+    {
+     "w": "sample",
+     "s": 126340,
+     "e": 126600
+    },
+    {
+     "w": "file.",
+     "s": 126600,
+     "e": 126960
+    }
+   ]
+  },
+  {
+   "text": "Watch it fail, and watch how the team reacts to the failure.",
+   "s": 127540,
+   "e": 131240,
+   "words": [
+    {
+     "w": "Watch",
+     "s": 127540,
+     "e": 127820
+    },
+    {
+     "w": "it",
+     "s": 127820,
+     "e": 128000
+    },
+    {
+     "w": "fail,",
+     "s": 128000,
+     "e": 128360
+    },
+    {
+     "w": "and",
+     "s": 128920,
+     "e": 129180
+    },
+    {
+     "w": "watch",
+     "s": 129180,
+     "e": 129420
+    },
+    {
+     "w": "how",
+     "s": 129420,
+     "e": 129640
+    },
+    {
+     "w": "the",
+     "s": 129640,
+     "e": 129760
+    },
+    {
+     "w": "team",
+     "s": 129760,
+     "e": 130000
+    },
+    {
+     "w": "reacts",
+     "s": 130000,
+     "e": 130380
+    },
+    {
+     "w": "to",
+     "s": 130380,
+     "e": 130760
+    },
+    {
+     "w": "the",
+     "s": 130760,
+     "e": 130900
+    },
+    {
+     "w": "failure.",
+     "s": 130900,
+     "e": 131240
+    }
+   ]
+  },
+  {
+   "text": "Ask what it would take to run this for a month without supervision, and listen for whether the answer is a number or a feeling.",
+   "s": 131900,
+   "e": 138980,
+   "words": [
+    {
+     "w": "Ask",
+     "s": 131900,
+     "e": 132380
+    },
+    {
+     "w": "what",
+     "s": 132380,
+     "e": 132600
+    },
+    {
+     "w": "it",
+     "s": 132600,
+     "e": 132700
+    },
+    {
+     "w": "would",
+     "s": 132700,
+     "e": 132860
+    },
+    {
+     "w": "take",
+     "s": 132860,
+     "e": 133100
+    },
+    {
+     "w": "to",
+     "s": 133100,
+     "e": 133360
+    },
+    {
+     "w": "run",
+     "s": 133360,
+     "e": 133560
+    },
+    {
+     "w": "this",
+     "s": 133560,
+     "e": 133780
+    },
+    {
+     "w": "for",
+     "s": 133780,
+     "e": 134000
+    },
+    {
+     "w": "a",
+     "s": 134000,
+     "e": 134180
+    },
+    {
+     "w": "month",
+     "s": 134180,
+     "e": 134380
+    },
+    {
+     "w": "without",
+     "s": 134380,
+     "e": 134860
+    },
+    {
+     "w": "supervision,",
+     "s": 134860,
+     "e": 135440
+    },
+    {
+     "w": "and",
+     "s": 135780,
+     "e": 136240
+    },
+    {
+     "w": "listen",
+     "s": 136240,
+     "e": 136420
+    },
+    {
+     "w": "for",
+     "s": 136420,
+     "e": 136720
+    },
+    {
+     "w": "whether",
+     "s": 136720,
+     "e": 136900
+    },
+    {
+     "w": "the",
+     "s": 136900,
+     "e": 137120
+    },
+    {
+     "w": "answer",
+     "s": 137120,
+     "e": 137360
+    },
+    {
+     "w": "is",
+     "s": 137360,
+     "e": 137660
+    },
+    {
+     "w": "a",
+     "s": 137660,
+     "e": 137800
+    },
+    {
+     "w": "number",
+     "s": 137800,
+     "e": 138020
+    },
+    {
+     "w": "or",
+     "s": 138020,
+     "e": 138580
+    },
+    {
+     "w": "a",
+     "s": 138580,
+     "e": 138680
+    },
+    {
+     "w": "feeling.",
+     "s": 138680,
+     "e": 138980
+    }
+   ]
+  },
+  {
+   "text": "A demo shows you what a product can do.",
+   "s": 139980,
+   "e": 142040,
+   "words": [
+    {
+     "w": "A",
+     "s": 139980,
+     "e": 140120
+    },
+    {
+     "w": "demo",
+     "s": 140120,
+     "e": 140400
+    },
+    {
+     "w": "shows",
+     "s": 140400,
+     "e": 140720
+    },
+    {
+     "w": "you",
+     "s": 140720,
+     "e": 140960
+    },
+    {
+     "w": "what",
+     "s": 140960,
+     "e": 141100
+    },
+    {
+     "w": "a",
+     "s": 141100,
+     "e": 141220
+    },
+    {
+     "w": "product",
+     "s": 141220,
+     "e": 141480
+    },
+    {
+     "w": "can",
+     "s": 141480,
+     "e": 141780
+    },
+    {
+     "w": "do.",
+     "s": 141780,
+     "e": 142040
+    }
+   ]
+  },
+  {
+   "text": "A trial shows you what a company is like when its product does not.",
+   "s": 142560,
+   "e": 146020,
+   "words": [
+    {
+     "w": "A",
+     "s": 142560,
+     "e": 142680
+    },
+    {
+     "w": "trial",
+     "s": 142680,
+     "e": 143060
+    },
+    {
+     "w": "shows",
+     "s": 143060,
+     "e": 143360
+    },
+    {
+     "w": "you",
+     "s": 143360,
+     "e": 143580
+    },
+    {
+     "w": "what",
+     "s": 143580,
+     "e": 143720
+    },
+    {
+     "w": "a",
+     "s": 143720,
+     "e": 143840
+    },
+    {
+     "w": "company",
+     "s": 143840,
+     "e": 144080
+    },
+    {
+     "w": "is",
+     "s": 144080,
+     "e": 144280
+    },
+    {
+     "w": "like",
+     "s": 144280,
+     "e": 144540
+    },
+    {
+     "w": "when",
+     "s": 144540,
+     "e": 144800
+    },
+    {
+     "w": "its",
+     "s": 144800,
+     "e": 144960
+    },
+    {
+     "w": "product",
+     "s": 144960,
+     "e": 145340
+    },
+    {
+     "w": "does",
+     "s": 145340,
+     "e": 145740
+    },
+    {
+     "w": "not.",
+     "s": 145740,
+     "e": 146020
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "rehearsed",
+   "en": "practised in advance",
+   "ar": "متدرّب عليه",
+   "ex": "The happy path has been rehearsed."
+  },
+  {
+   "w": "happy path",
+   "en": "the route where nothing goes wrong",
+   "ar": "المسار اللي كل حاجة فيه ماشية",
+   "ex": "In a demo, the happy path works."
+  },
+  {
+   "w": "fluent",
+   "en": "smooth and confident in language",
+   "ar": "طليق",
+   "ex": "It produces a fluent paragraph with one wrong figure inside it."
+  },
+  {
+   "w": "failure modes",
+   "en": "the ways a system can go wrong",
+   "ar": "أنماط الفشل",
+   "ex": "Buyers ask for the failure modes, in order."
+  },
+  {
+   "w": "hostile",
+   "en": "deliberately unhelpful or attacking",
+   "ar": "عدائي",
+   "ex": "They ask what happens when the input is hostile."
+  },
+  {
+   "w": "accountable",
+   "en": "responsible and answerable for the result",
+   "ar": "مسؤول ومحاسب",
+   "ex": "They ask who is accountable when it is wrong."
+  },
+  {
+   "w": "candour",
+   "en": "honest, direct speech",
+   "ar": "صراحة",
+   "ex": "The market selects for confidence rather than candour."
+  },
+  {
+   "w": "cynicism",
+   "en": "believing everyone acts from bad motives",
+   "ar": "تشاؤم وعدم ثقة",
+   "ex": "The remedy is not cynicism."
+  },
+  {
+   "w": "supervision",
+   "en": "someone watching and checking the work",
+   "ar": "إشراف",
+   "ex": "Ask what it would take to run this for a month without supervision."
+  },
+  {
+   "w": "ugliest",
+   "en": "the worst-looking, least tidy",
+   "ar": "الأبشع",
+   "ex": "Give the system your ugliest real data."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What question does a demo answer?",
+   "options": [
+    "a) What does this look like when it works",
+    "b) What happens when the data is wrong",
+    "c) Who is accountable for failures"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why are failures of AI systems harder to notice?",
+   "options": [
+    "a) They crash the page immediately",
+    "b) They look fluent and confident even when wrong",
+    "c) They only happen at night"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece recommend instead of a demo?",
+   "options": [
+    "a) A longer slide deck",
+    "b) A cheaper contract",
+    "c) A trial on your ugliest real data, watching how the team reacts to failure"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.5,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 146.4,
+  "word_count": 404
+ }
+}
