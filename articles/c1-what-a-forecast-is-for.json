@@ -1,0 +1,2315 @@
+{
+ "id": "c1-what-a-forecast-is-for",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "What a Forecast Is For",
+ "voice": "male (US)",
+ "audio": "audio/c1-what-a-forecast-is-for.mp3",
+ "duration_s": 151.2,
+ "sentences": [
+  {
+   "text": "What a Forecast Is For",
+   "s": 0,
+   "e": 1640,
+   "words": [
+    {
+     "w": "What",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "a",
+     "s": 460,
+     "e": 580
+    },
+    {
+     "w": "Forecast",
+     "s": 580,
+     "e": 1000
+    },
+    {
+     "w": "Is",
+     "s": 1000,
+     "e": 1300
+    },
+    {
+     "w": "For",
+     "s": 1300,
+     "e": 1640
+    }
+   ]
+  },
+  {
+   "text": "Every business runs on forecasts, and almost every forecast is wrong.",
+   "s": 2860,
+   "e": 7000,
+   "words": [
+    {
+     "w": "Every",
+     "s": 2860,
+     "e": 3040
+    },
+    {
+     "w": "business",
+     "s": 3040,
+     "e": 3360
+    },
+    {
+     "w": "runs",
+     "s": 3360,
+     "e": 3720
+    },
+    {
+     "w": "on",
+     "s": 3720,
+     "e": 4040
+    },
+    {
+     "w": "forecasts,",
+     "s": 4040,
+     "e": 4500
+    },
+    {
+     "w": "and",
+     "s": 4500,
+     "e": 5160
+    },
+    {
+     "w": "almost",
+     "s": 5160,
+     "e": 5560
+    },
+    {
+     "w": "every",
+     "s": 5560,
+     "e": 5900
+    },
+    {
+     "w": "forecast",
+     "s": 5900,
+     "e": 6360
+    },
+    {
+     "w": "is",
+     "s": 6360,
+     "e": 6680
+    },
+    {
+     "w": "wrong.",
+     "s": 6680,
+     "e": 7000
+    }
+   ]
+  },
+  {
+   "text": "The interesting question is not whether the number was right.",
+   "s": 8020,
+   "e": 10980,
+   "words": [
+    {
+     "w": "The",
+     "s": 8020,
+     "e": 8360
+    },
+    {
+     "w": "interesting",
+     "s": 8360,
+     "e": 8700
+    },
+    {
+     "w": "question",
+     "s": 8700,
+     "e": 9040
+    },
+    {
+     "w": "is",
+     "s": 9040,
+     "e": 9460
+    },
+    {
+     "w": "not",
+     "s": 9460,
+     "e": 9660
+    },
+    {
+     "w": "whether",
+     "s": 9660,
+     "e": 9900
+    },
+    {
+     "w": "the",
+     "s": 9900,
+     "e": 10140
+    },
+    {
+     "w": "number",
+     "s": 10140,
+     "e": 10320
+    },
+    {
+     "w": "was",
+     "s": 10320,
+     "e": 10640
+    },
+    {
+     "w": "right.",
+     "s": 10640,
+     "e": 10980
+    }
+   ]
+  },
+  {
+   "text": "It is what the number was for.",
+   "s": 11440,
+   "e": 13020,
+   "words": [
+    {
+     "w": "It",
+     "s": 11440,
+     "e": 11720
+    },
+    {
+     "w": "is",
+     "s": 11720,
+     "e": 11860
+    },
+    {
+     "w": "what",
+     "s": 11860,
+     "e": 12080
+    },
+    {
+     "w": "the",
+     "s": 12080,
+     "e": 12240
+    },
+    {
+     "w": "number",
+     "s": 12240,
+     "e": 12440
+    },
+    {
+     "w": "was",
+     "s": 12440,
+     "e": 12700
+    },
+    {
+     "w": "for.",
+     "s": 12700,
+     "e": 13020
+    }
+   ]
+  },
+  {
+   "text": "A forecast does three separate jobs, and they are usually confused with one another.",
+   "s": 14060,
+   "e": 18320,
+   "words": [
+    {
+     "w": "A",
+     "s": 14060,
+     "e": 14460
+    },
+    {
+     "w": "forecast",
+     "s": 14460,
+     "e": 14800
+    },
+    {
+     "w": "does",
+     "s": 14800,
+     "e": 15100
+    },
+    {
+     "w": "three",
+     "s": 15100,
+     "e": 15400
+    },
+    {
+     "w": "separate",
+     "s": 15400,
+     "e": 15760
+    },
+    {
+     "w": "jobs,",
+     "s": 15760,
+     "e": 16140
+    },
+    {
+     "w": "and",
+     "s": 16140,
+     "e": 16640
+    },
+    {
+     "w": "they",
+     "s": 16640,
+     "e": 16780
+    },
+    {
+     "w": "are",
+     "s": 16780,
+     "e": 16900
+    },
+    {
+     "w": "usually",
+     "s": 16900,
+     "e": 17180
+    },
+    {
+     "w": "confused",
+     "s": 17180,
+     "e": 17640
+    },
+    {
+     "w": "with",
+     "s": 17640,
+     "e": 17900
+    },
+    {
+     "w": "one",
+     "s": 17900,
+     "e": 18040
+    },
+    {
+     "w": "another.",
+     "s": 18040,
+     "e": 18320
+    }
+   ]
+  },
+  {
+   "text": "The first is prediction: what will happen next quarter?",
+   "s": 19220,
+   "e": 22380,
+   "words": [
+    {
+     "w": "The",
+     "s": 19220,
+     "e": 19480
+    },
+    {
+     "w": "first",
+     "s": 19480,
+     "e": 19680
+    },
+    {
+     "w": "is",
+     "s": 19680,
+     "e": 19980
+    },
+    {
+     "w": "prediction:",
+     "s": 19980,
+     "e": 20320
+    },
+    {
+     "w": "what",
+     "s": 21160,
+     "e": 21320
+    },
+    {
+     "w": "will",
+     "s": 21320,
+     "e": 21460
+    },
+    {
+     "w": "happen",
+     "s": 21460,
+     "e": 21740
+    },
+    {
+     "w": "next",
+     "s": 21740,
+     "e": 22060
+    },
+    {
+     "w": "quarter?",
+     "s": 22060,
+     "e": 22380
+    }
+   ]
+  },
+  {
+   "text": "The second is coordination: how many people do we hire, how much stock do we hold, what do we promise a customer?",
+   "s": 23280,
+   "e": 30240,
+   "words": [
+    {
+     "w": "The",
+     "s": 23280,
+     "e": 23540
+    },
+    {
+     "w": "second",
+     "s": 23540,
+     "e": 23800
+    },
+    {
+     "w": "is",
+     "s": 23800,
+     "e": 24080
+    },
+    {
+     "w": "coordination:",
+     "s": 24080,
+     "e": 24600
+    },
+    {
+     "w": "how",
+     "s": 25380,
+     "e": 25640
+    },
+    {
+     "w": "many",
+     "s": 25640,
+     "e": 25800
+    },
+    {
+     "w": "people",
+     "s": 25800,
+     "e": 26100
+    },
+    {
+     "w": "do",
+     "s": 26100,
+     "e": 26280
+    },
+    {
+     "w": "we",
+     "s": 26280,
+     "e": 26420
+    },
+    {
+     "w": "hire,",
+     "s": 26420,
+     "e": 26660
+    },
+    {
+     "w": "how",
+     "s": 27160,
+     "e": 27340
+    },
+    {
+     "w": "much",
+     "s": 27340,
+     "e": 27520
+    },
+    {
+     "w": "stock",
+     "s": 27520,
+     "e": 27800
+    },
+    {
+     "w": "do",
+     "s": 27800,
+     "e": 27980
+    },
+    {
+     "w": "we",
+     "s": 27980,
+     "e": 28100
+    },
+    {
+     "w": "hold,",
+     "s": 28100,
+     "e": 28380
+    },
+    {
+     "w": "what",
+     "s": 28380,
+     "e": 29160
+    },
+    {
+     "w": "do",
+     "s": 29160,
+     "e": 29280
+    },
+    {
+     "w": "we",
+     "s": 29280,
+     "e": 29400
+    },
+    {
+     "w": "promise",
+     "s": 29400,
+     "e": 29720
+    },
+    {
+     "w": "a",
+     "s": 29720,
+     "e": 29940
+    },
+    {
+     "w": "customer?",
+     "s": 29940,
+     "e": 30240
+    }
+   ]
+  },
+  {
+   "text": "The third is permission: what is the largest number that will still be believed?",
+   "s": 31420,
+   "e": 35720,
+   "words": [
+    {
+     "w": "The",
+     "s": 31420,
+     "e": 31440
+    },
+    {
+     "w": "third",
+     "s": 31440,
+     "e": 31700
+    },
+    {
+     "w": "is",
+     "s": 31700,
+     "e": 32040
+    },
+    {
+     "w": "permission:",
+     "s": 32040,
+     "e": 32420
+    },
+    {
+     "w": "what",
+     "s": 33300,
+     "e": 33320
+    },
+    {
+     "w": "is",
+     "s": 33320,
+     "e": 33440
+    },
+    {
+     "w": "the",
+     "s": 33440,
+     "e": 33620
+    },
+    {
+     "w": "largest",
+     "s": 33620,
+     "e": 33960
+    },
+    {
+     "w": "number",
+     "s": 33960,
+     "e": 34380
+    },
+    {
+     "w": "that",
+     "s": 34380,
+     "e": 34660
+    },
+    {
+     "w": "will",
+     "s": 34660,
+     "e": 34840
+    },
+    {
+     "w": "still",
+     "s": 34840,
+     "e": 35080
+    },
+    {
+     "w": "be",
+     "s": 35080,
+     "e": 35260
+    },
+    {
+     "w": "believed?",
+     "s": 35260,
+     "e": 35720
+    }
+   ]
+  },
+  {
+   "text": "A single spreadsheet is asked to do all three, and that is where the trouble starts.",
+   "s": 37320,
+   "e": 41500,
+   "words": [
+    {
+     "w": "A",
+     "s": 37320,
+     "e": 37400
+    },
+    {
+     "w": "single",
+     "s": 37400,
+     "e": 37560
+    },
+    {
+     "w": "spreadsheet",
+     "s": 37560,
+     "e": 38100
+    },
+    {
+     "w": "is",
+     "s": 38100,
+     "e": 38400
+    },
+    {
+     "w": "asked",
+     "s": 38400,
+     "e": 38660
+    },
+    {
+     "w": "to",
+     "s": 38660,
+     "e": 38840
+    },
+    {
+     "w": "do",
+     "s": 38840,
+     "e": 38960
+    },
+    {
+     "w": "all",
+     "s": 38960,
+     "e": 39220
+    },
+    {
+     "w": "three,",
+     "s": 39220,
+     "e": 39580
+    },
+    {
+     "w": "and",
+     "s": 39980,
+     "e": 40160
+    },
+    {
+     "w": "that",
+     "s": 40160,
+     "e": 40380
+    },
+    {
+     "w": "is",
+     "s": 40380,
+     "e": 40540
+    },
+    {
+     "w": "where",
+     "s": 40540,
+     "e": 40700
+    },
+    {
+     "w": "the",
+     "s": 40700,
+     "e": 40840
+    },
+    {
+     "w": "trouble",
+     "s": 40840,
+     "e": 41060
+    },
+    {
+     "w": "starts.",
+     "s": 41060,
+     "e": 41500
+    }
+   ]
+  },
+  {
+   "text": "Prediction is the job with the worst odds.",
+   "s": 42920,
+   "e": 44740,
+   "words": [
+    {
+     "w": "Prediction",
+     "s": 42920,
+     "e": 43060
+    },
+    {
+     "w": "is",
+     "s": 43060,
+     "e": 43480
+    },
+    {
+     "w": "the",
+     "s": 43480,
+     "e": 43620
+    },
+    {
+     "w": "job",
+     "s": 43620,
+     "e": 43840
+    },
+    {
+     "w": "with",
+     "s": 43840,
+     "e": 44040
+    },
+    {
+     "w": "the",
+     "s": 44040,
+     "e": 44160
+    },
+    {
+     "w": "worst",
+     "s": 44160,
+     "e": 44380
+    },
+    {
+     "w": "odds.",
+     "s": 44380,
+     "e": 44740
+    }
+   ]
+  },
+  {
+   "text": "Markets move, competitors surprise, and the further out you look the wider the range should be.",
+   "s": 45780,
+   "e": 50860,
+   "words": [
+    {
+     "w": "Markets",
+     "s": 45780,
+     "e": 45860
+    },
+    {
+     "w": "move,",
+     "s": 45860,
+     "e": 46140
+    },
+    {
+     "w": "competitors",
+     "s": 46920,
+     "e": 47000
+    },
+    {
+     "w": "surprise,",
+     "s": 47000,
+     "e": 47440
+    },
+    {
+     "w": "and",
+     "s": 47840,
+     "e": 48200
+    },
+    {
+     "w": "the",
+     "s": 48200,
+     "e": 48320
+    },
+    {
+     "w": "further",
+     "s": 48320,
+     "e": 48520
+    },
+    {
+     "w": "out",
+     "s": 48520,
+     "e": 48760
+    },
+    {
+     "w": "you",
+     "s": 48760,
+     "e": 48940
+    },
+    {
+     "w": "look",
+     "s": 48940,
+     "e": 49180
+    },
+    {
+     "w": "the",
+     "s": 49480,
+     "e": 49600
+    },
+    {
+     "w": "wider",
+     "s": 49600,
+     "e": 49880
+    },
+    {
+     "w": "the",
+     "s": 49880,
+     "e": 50100
+    },
+    {
+     "w": "range",
+     "s": 50100,
+     "e": 50320
+    },
+    {
+     "w": "should",
+     "s": 50320,
+     "e": 50540
+    },
+    {
+     "w": "be.",
+     "s": 50540,
+     "e": 50860
+    }
+   ]
+  },
+  {
+   "text": "A serious forecaster gives a range and a set of assumptions, not a point.",
+   "s": 51580,
+   "e": 55560,
+   "words": [
+    {
+     "w": "A",
+     "s": 51580,
+     "e": 51900
+    },
+    {
+     "w": "serious",
+     "s": 51900,
+     "e": 52180
+    },
+    {
+     "w": "forecaster",
+     "s": 52180,
+     "e": 52720
+    },
+    {
+     "w": "gives",
+     "s": 52720,
+     "e": 53000
+    },
+    {
+     "w": "a",
+     "s": 53000,
+     "e": 53180
+    },
+    {
+     "w": "range",
+     "s": 53180,
+     "e": 53520
+    },
+    {
+     "w": "and",
+     "s": 53520,
+     "e": 53740
+    },
+    {
+     "w": "a",
+     "s": 53740,
+     "e": 53860
+    },
+    {
+     "w": "set",
+     "s": 53860,
+     "e": 54020
+    },
+    {
+     "w": "of",
+     "s": 54020,
+     "e": 54140
+    },
+    {
+     "w": "assumptions,",
+     "s": 54140,
+     "e": 54600
+    },
+    {
+     "w": "not",
+     "s": 54940,
+     "e": 55160
+    },
+    {
+     "w": "a",
+     "s": 55160,
+     "e": 55320
+    },
+    {
+     "w": "point.",
+     "s": 55320,
+     "e": 55560
+    }
+   ]
+  },
+  {
+   "text": "Coordination is a different problem, and it does not require accuracy.",
+   "s": 56700,
+   "e": 60460,
+   "words": [
+    {
+     "w": "Coordination",
+     "s": 56700,
+     "e": 57340
+    },
+    {
+     "w": "is",
+     "s": 57340,
+     "e": 57660
+    },
+    {
+     "w": "a",
+     "s": 57660,
+     "e": 57820
+    },
+    {
+     "w": "different",
+     "s": 57820,
+     "e": 58080
+    },
+    {
+     "w": "problem,",
+     "s": 58080,
+     "e": 58460
+    },
+    {
+     "w": "and",
+     "s": 58860,
+     "e": 58980
+    },
+    {
+     "w": "it",
+     "s": 58980,
+     "e": 59160
+    },
+    {
+     "w": "does",
+     "s": 59160,
+     "e": 59260
+    },
+    {
+     "w": "not",
+     "s": 59260,
+     "e": 59440
+    },
+    {
+     "w": "require",
+     "s": 59440,
+     "e": 59860
+    },
+    {
+     "w": "accuracy.",
+     "s": 59860,
+     "e": 60460
+    }
+   ]
+  },
+  {
+   "text": "It requires agreement.",
+   "s": 61060,
+   "e": 62080,
+   "words": [
+    {
+     "w": "It",
+     "s": 61060,
+     "e": 61140
+    },
+    {
+     "w": "requires",
+     "s": 61140,
+     "e": 61540
+    },
+    {
+     "w": "agreement.",
+     "s": 61540,
+     "e": 62080
+    }
+   ]
+  },
+  {
+   "text": "An operations team can plan perfectly well around a number everyone knows is approximate, because what matters is that everyone is planning around the same one.",
+   "s": 63100,
+   "e": 71080,
+   "words": [
+    {
+     "w": "An",
+     "s": 63100,
+     "e": 63120
+    },
+    {
+     "w": "operations",
+     "s": 63120,
+     "e": 63560
+    },
+    {
+     "w": "team",
+     "s": 63560,
+     "e": 63900
+    },
+    {
+     "w": "can",
+     "s": 63900,
+     "e": 64160
+    },
+    {
+     "w": "plan",
+     "s": 64160,
+     "e": 64400
+    },
+    {
+     "w": "perfectly",
+     "s": 64400,
+     "e": 64820
+    },
+    {
+     "w": "well",
+     "s": 64820,
+     "e": 65220
+    },
+    {
+     "w": "around",
+     "s": 65220,
+     "e": 65480
+    },
+    {
+     "w": "a",
+     "s": 65480,
+     "e": 65640
+    },
+    {
+     "w": "number",
+     "s": 65640,
+     "e": 65860
+    },
+    {
+     "w": "everyone",
+     "s": 65860,
+     "e": 66280
+    },
+    {
+     "w": "knows",
+     "s": 66280,
+     "e": 66580
+    },
+    {
+     "w": "is",
+     "s": 66580,
+     "e": 66780
+    },
+    {
+     "w": "approximate,",
+     "s": 66780,
+     "e": 67300
+    },
+    {
+     "w": "because",
+     "s": 67640,
+     "e": 68180
+    },
+    {
+     "w": "what",
+     "s": 68180,
+     "e": 68380
+    },
+    {
+     "w": "matters",
+     "s": 68380,
+     "e": 68700
+    },
+    {
+     "w": "is",
+     "s": 68700,
+     "e": 69020
+    },
+    {
+     "w": "that",
+     "s": 69020,
+     "e": 69180
+    },
+    {
+     "w": "everyone",
+     "s": 69180,
+     "e": 69500
+    },
+    {
+     "w": "is",
+     "s": 69500,
+     "e": 69720
+    },
+    {
+     "w": "planning",
+     "s": 69720,
+     "e": 70080
+    },
+    {
+     "w": "around",
+     "s": 70080,
+     "e": 70380
+    },
+    {
+     "w": "the",
+     "s": 70380,
+     "e": 70560
+    },
+    {
+     "w": "same",
+     "s": 70560,
+     "e": 70780
+    },
+    {
+     "w": "one.",
+     "s": 70780,
+     "e": 71080
+    }
+   ]
+  },
+  {
+   "text": "Permission is where forecasts become dangerous.",
+   "s": 72200,
+   "e": 74360,
+   "words": [
+    {
+     "w": "Permission",
+     "s": 72200,
+     "e": 72460
+    },
+    {
+     "w": "is",
+     "s": 72460,
+     "e": 72780
+    },
+    {
+     "w": "where",
+     "s": 72780,
+     "e": 72980
+    },
+    {
+     "w": "forecasts",
+     "s": 72980,
+     "e": 73460
+    },
+    {
+     "w": "become",
+     "s": 73460,
+     "e": 73860
+    },
+    {
+     "w": "dangerous.",
+     "s": 73860,
+     "e": 74360
+    }
+   ]
+  },
+  {
+   "text": "When a number is used to unlock a budget or a hiring round, the incentive is to produce the number that unlocks it.",
+   "s": 75160,
+   "e": 81240,
+   "words": [
+    {
+     "w": "When",
+     "s": 75160,
+     "e": 75300
+    },
+    {
+     "w": "a",
+     "s": 75300,
+     "e": 75440
+    },
+    {
+     "w": "number",
+     "s": 75440,
+     "e": 75620
+    },
+    {
+     "w": "is",
+     "s": 75620,
+     "e": 75860
+    },
+    {
+     "w": "used",
+     "s": 75860,
+     "e": 76080
+    },
+    {
+     "w": "to",
+     "s": 76080,
+     "e": 76300
+    },
+    {
+     "w": "unlock",
+     "s": 76300,
+     "e": 76620
+    },
+    {
+     "w": "a",
+     "s": 76620,
+     "e": 76820
+    },
+    {
+     "w": "budget",
+     "s": 76820,
+     "e": 77140
+    },
+    {
+     "w": "or",
+     "s": 77140,
+     "e": 77400
+    },
+    {
+     "w": "a",
+     "s": 77400,
+     "e": 77500
+    },
+    {
+     "w": "hiring",
+     "s": 77500,
+     "e": 77820
+    },
+    {
+     "w": "round,",
+     "s": 77820,
+     "e": 78140
+    },
+    {
+     "w": "the",
+     "s": 78600,
+     "e": 78800
+    },
+    {
+     "w": "incentive",
+     "s": 78800,
+     "e": 79140
+    },
+    {
+     "w": "is",
+     "s": 79140,
+     "e": 79500
+    },
+    {
+     "w": "to",
+     "s": 79500,
+     "e": 79640
+    },
+    {
+     "w": "produce",
+     "s": 79640,
+     "e": 79880
+    },
+    {
+     "w": "the",
+     "s": 79880,
+     "e": 80120
+    },
+    {
+     "w": "number",
+     "s": 80120,
+     "e": 80360
+    },
+    {
+     "w": "that",
+     "s": 80360,
+     "e": 80580
+    },
+    {
+     "w": "unlocks",
+     "s": 80580,
+     "e": 80920
+    },
+    {
+     "w": "it.",
+     "s": 80920,
+     "e": 81240
+    }
+   ]
+  },
+  {
+   "text": "The forecast stops describing the world and starts describing the organisation's ambition.",
+   "s": 81900,
+   "e": 86480,
+   "words": [
+    {
+     "w": "The",
+     "s": 81900,
+     "e": 82120
+    },
+    {
+     "w": "forecast",
+     "s": 82120,
+     "e": 82460
+    },
+    {
+     "w": "stops",
+     "s": 82460,
+     "e": 82840
+    },
+    {
+     "w": "describing",
+     "s": 82840,
+     "e": 83280
+    },
+    {
+     "w": "the",
+     "s": 83280,
+     "e": 83500
+    },
+    {
+     "w": "world",
+     "s": 83500,
+     "e": 83780
+    },
+    {
+     "w": "and",
+     "s": 83780,
+     "e": 84300
+    },
+    {
+     "w": "starts",
+     "s": 84300,
+     "e": 84520
+    },
+    {
+     "w": "describing",
+     "s": 84520,
+     "e": 85060
+    },
+    {
+     "w": "the",
+     "s": 85060,
+     "e": 85280
+    },
+    {
+     "w": "organisation's",
+     "s": 85280,
+     "e": 85680
+    },
+    {
+     "w": "ambition.",
+     "s": 86080,
+     "e": 86480
+    }
+   ]
+  },
+  {
+   "text": "There is a familiar pattern in companies that live through this.",
+   "s": 87900,
+   "e": 90520,
+   "words": [
+    {
+     "w": "There",
+     "s": 87900,
+     "e": 87980
+    },
+    {
+     "w": "is",
+     "s": 87980,
+     "e": 88120
+    },
+    {
+     "w": "a",
+     "s": 88120,
+     "e": 88240
+    },
+    {
+     "w": "familiar",
+     "s": 88240,
+     "e": 88500
+    },
+    {
+     "w": "pattern",
+     "s": 88500,
+     "e": 88900
+    },
+    {
+     "w": "in",
+     "s": 88900,
+     "e": 89140
+    },
+    {
+     "w": "companies",
+     "s": 89140,
+     "e": 89480
+    },
+    {
+     "w": "that",
+     "s": 89480,
+     "e": 89720
+    },
+    {
+     "w": "live",
+     "s": 89720,
+     "e": 89900
+    },
+    {
+     "w": "through",
+     "s": 89900,
+     "e": 90160
+    },
+    {
+     "w": "this.",
+     "s": 90160,
+     "e": 90520
+    }
+   ]
+  },
+  {
+   "text": "The plan is met for two quarters, then missed badly, then replaced with a new plan that is met for two quarters.",
+   "s": 91220,
+   "e": 96540,
+   "words": [
+    {
+     "w": "The",
+     "s": 91220,
+     "e": 91240
+    },
+    {
+     "w": "plan",
+     "s": 91240,
+     "e": 91440
+    },
+    {
+     "w": "is",
+     "s": 91440,
+     "e": 91600
+    },
+    {
+     "w": "met",
+     "s": 91600,
+     "e": 91760
+    },
+    {
+     "w": "for",
+     "s": 91760,
+     "e": 91960
+    },
+    {
+     "w": "two",
+     "s": 91960,
+     "e": 92140
+    },
+    {
+     "w": "quarters,",
+     "s": 92140,
+     "e": 92480
+    },
+    {
+     "w": "then",
+     "s": 92960,
+     "e": 93080
+    },
+    {
+     "w": "missed",
+     "s": 93080,
+     "e": 93320
+    },
+    {
+     "w": "badly,",
+     "s": 93320,
+     "e": 93760
+    },
+    {
+     "w": "then",
+     "s": 94280,
+     "e": 94380
+    },
+    {
+     "w": "replaced",
+     "s": 94380,
+     "e": 94660
+    },
+    {
+     "w": "with",
+     "s": 94660,
+     "e": 94880
+    },
+    {
+     "w": "a",
+     "s": 94880,
+     "e": 94960
+    },
+    {
+     "w": "new",
+     "s": 94960,
+     "e": 95120
+    },
+    {
+     "w": "plan",
+     "s": 95120,
+     "e": 95400
+    },
+    {
+     "w": "that",
+     "s": 95400,
+     "e": 95600
+    },
+    {
+     "w": "is",
+     "s": 95600,
+     "e": 95700
+    },
+    {
+     "w": "met",
+     "s": 95700,
+     "e": 95860
+    },
+    {
+     "w": "for",
+     "s": 95860,
+     "e": 96020
+    },
+    {
+     "w": "two",
+     "s": 96020,
+     "e": 96220
+    },
+    {
+     "w": "quarters.",
+     "s": 96220,
+     "e": 96540
+    }
+   ]
+  },
+  {
+   "text": "Nobody is lying.",
+   "s": 97400,
+   "e": 98140,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 97400,
+     "e": 97640
+    },
+    {
+     "w": "is",
+     "s": 97640,
+     "e": 97820
+    },
+    {
+     "w": "lying.",
+     "s": 97820,
+     "e": 98140
+    }
+   ]
+  },
+  {
+   "text": "Each function is optimising the number it was measured on, and the aggregate of those optimisations is a fiction with a schedule.",
+   "s": 98860,
+   "e": 105040,
+   "words": [
+    {
+     "w": "Each",
+     "s": 98860,
+     "e": 99060
+    },
+    {
+     "w": "function",
+     "s": 99060,
+     "e": 99320
+    },
+    {
+     "w": "is",
+     "s": 99320,
+     "e": 99560
+    },
+    {
+     "w": "optimising",
+     "s": 99560,
+     "e": 99790
+    },
+    {
+     "w": "the",
+     "s": 100020,
+     "e": 100340
+    },
+    {
+     "w": "number",
+     "s": 100340,
+     "e": 100560
+    },
+    {
+     "w": "it",
+     "s": 100560,
+     "e": 100760
+    },
+    {
+     "w": "was",
+     "s": 100760,
+     "e": 100900
+    },
+    {
+     "w": "measured",
+     "s": 100900,
+     "e": 101180
+    },
+    {
+     "w": "on,",
+     "s": 101180,
+     "e": 101440
+    },
+    {
+     "w": "and",
+     "s": 101800,
+     "e": 102000
+    },
+    {
+     "w": "the",
+     "s": 102000,
+     "e": 102100
+    },
+    {
+     "w": "aggregate",
+     "s": 102100,
+     "e": 102420
+    },
+    {
+     "w": "of",
+     "s": 102420,
+     "e": 102640
+    },
+    {
+     "w": "those",
+     "s": 102640,
+     "e": 102780
+    },
+    {
+     "w": "optimisations",
+     "s": 102780,
+     "e": 103040
+    },
+    {
+     "w": "is",
+     "s": 103300,
+     "e": 103800
+    },
+    {
+     "w": "a",
+     "s": 103800,
+     "e": 103980
+    },
+    {
+     "w": "fiction",
+     "s": 103980,
+     "e": 104280
+    },
+    {
+     "w": "with",
+     "s": 104280,
+     "e": 104600
+    },
+    {
+     "w": "a",
+     "s": 104600,
+     "e": 104740
+    },
+    {
+     "w": "schedule.",
+     "s": 104740,
+     "e": 105040
+    }
+   ]
+  },
+  {
+   "text": "The fix is structural rather than moral.",
+   "s": 106000,
+   "e": 108120,
+   "words": [
+    {
+     "w": "The",
+     "s": 106000,
+     "e": 106260
+    },
+    {
+     "w": "fix",
+     "s": 106260,
+     "e": 106480
+    },
+    {
+     "w": "is",
+     "s": 106480,
+     "e": 106760
+    },
+    {
+     "w": "structural",
+     "s": 106760,
+     "e": 107240
+    },
+    {
+     "w": "rather",
+     "s": 107240,
+     "e": 107580
+    },
+    {
+     "w": "than",
+     "s": 107580,
+     "e": 107840
+    },
+    {
+     "w": "moral.",
+     "s": 107840,
+     "e": 108120
+    }
+   ]
+  },
+  {
+   "text": "Separate the numbers by purpose: a range for prediction, a single figure for coordination, and an explicit, written assumption list for anything that unlocks money.",
+   "s": 108120,
+   "e": 118160,
+   "words": [
+    {
+     "w": "Separate",
+     "s": 108120,
+     "e": 109300
+    },
+    {
+     "w": "the",
+     "s": 109300,
+     "e": 109440
+    },
+    {
+     "w": "numbers",
+     "s": 109440,
+     "e": 109680
+    },
+    {
+     "w": "by",
+     "s": 109680,
+     "e": 109960
+    },
+    {
+     "w": "purpose:",
+     "s": 109960,
+     "e": 110360
+    },
+    {
+     "w": "a",
+     "s": 110360,
+     "e": 110727
+    },
+    {
+     "w": "range",
+     "s": 110727,
+     "e": 111093
+    },
+    {
+     "w": "for",
+     "s": 111460,
+     "e": 111620
+    },
+    {
+     "w": "prediction,",
+     "s": 111620,
+     "e": 112000
+    },
+    {
+     "w": "a",
+     "s": 112640,
+     "e": 112740
+    },
+    {
+     "w": "single",
+     "s": 112740,
+     "e": 112980
+    },
+    {
+     "w": "figure",
+     "s": 112980,
+     "e": 113280
+    },
+    {
+     "w": "for",
+     "s": 113280,
+     "e": 113580
+    },
+    {
+     "w": "coordination,",
+     "s": 113580,
+     "e": 114040
+    },
+    {
+     "w": "and",
+     "s": 114860,
+     "e": 114920
+    },
+    {
+     "w": "an",
+     "s": 114920,
+     "e": 115040
+    },
+    {
+     "w": "explicit,",
+     "s": 115040,
+     "e": 115480
+    },
+    {
+     "w": "written",
+     "s": 115480,
+     "e": 115940
+    },
+    {
+     "w": "assumption",
+     "s": 115940,
+     "e": 116360
+    },
+    {
+     "w": "list",
+     "s": 116360,
+     "e": 116660
+    },
+    {
+     "w": "for",
+     "s": 116660,
+     "e": 116880
+    },
+    {
+     "w": "anything",
+     "s": 116880,
+     "e": 117220
+    },
+    {
+     "w": "that",
+     "s": 117220,
+     "e": 117460
+    },
+    {
+     "w": "unlocks",
+     "s": 117460,
+     "e": 117820
+    },
+    {
+     "w": "money.",
+     "s": 117820,
+     "e": 118160
+    }
+   ]
+  },
+  {
+   "text": "Make the assumptions the thing that gets reviewed, because assumptions can be checked and totals cannot.",
+   "s": 119180,
+   "e": 124360,
+   "words": [
+    {
+     "w": "Make",
+     "s": 119180,
+     "e": 119300
+    },
+    {
+     "w": "the",
+     "s": 119300,
+     "e": 119460
+    },
+    {
+     "w": "assumptions",
+     "s": 119460,
+     "e": 119940
+    },
+    {
+     "w": "the",
+     "s": 119940,
+     "e": 120220
+    },
+    {
+     "w": "thing",
+     "s": 120220,
+     "e": 120420
+    },
+    {
+     "w": "that",
+     "s": 120420,
+     "e": 120560
+    },
+    {
+     "w": "gets",
+     "s": 120560,
+     "e": 120720
+    },
+    {
+     "w": "reviewed,",
+     "s": 120720,
+     "e": 121140
+    },
+    {
+     "w": "because",
+     "s": 121640,
+     "e": 121840
+    },
+    {
+     "w": "assumptions",
+     "s": 121840,
+     "e": 122220
+    },
+    {
+     "w": "can",
+     "s": 122220,
+     "e": 122500
+    },
+    {
+     "w": "be",
+     "s": 122500,
+     "e": 122640
+    },
+    {
+     "w": "checked",
+     "s": 122640,
+     "e": 122920
+    },
+    {
+     "w": "and",
+     "s": 123500,
+     "e": 123640
+    },
+    {
+     "w": "totals",
+     "s": 123640,
+     "e": 123920
+    },
+    {
+     "w": "cannot.",
+     "s": 123920,
+     "e": 124360
+    }
+   ]
+  },
+  {
+   "text": "Reward the person who says \"the range is wide and here is why\", not only the one who lands inside it.",
+   "s": 124980,
+   "e": 132380,
+   "words": [
+    {
+     "w": "Reward",
+     "s": 124980,
+     "e": 125320
+    },
+    {
+     "w": "the",
+     "s": 125320,
+     "e": 125540
+    },
+    {
+     "w": "person",
+     "s": 125540,
+     "e": 125880
+    },
+    {
+     "w": "who",
+     "s": 125880,
+     "e": 126120
+    },
+    {
+     "w": "says",
+     "s": 126120,
+     "e": 126440
+    },
+    {
+     "w": "\"the",
+     "s": 127020,
+     "e": 127060
+    },
+    {
+     "w": "range",
+     "s": 127060,
+     "e": 127420
+    },
+    {
+     "w": "is",
+     "s": 127420,
+     "e": 127660
+    },
+    {
+     "w": "wide",
+     "s": 127660,
+     "e": 128100
+    },
+    {
+     "w": "and",
+     "s": 128100,
+     "e": 128640
+    },
+    {
+     "w": "here",
+     "s": 128640,
+     "e": 128880
+    },
+    {
+     "w": "is",
+     "s": 128880,
+     "e": 129060
+    },
+    {
+     "w": "why\",",
+     "s": 129060,
+     "e": 129460
+    },
+    {
+     "w": "not",
+     "s": 129880,
+     "e": 130120
+    },
+    {
+     "w": "only",
+     "s": 130120,
+     "e": 130440
+    },
+    {
+     "w": "the",
+     "s": 130440,
+     "e": 130600
+    },
+    {
+     "w": "one",
+     "s": 130600,
+     "e": 130820
+    },
+    {
+     "w": "who",
+     "s": 130820,
+     "e": 131100
+    },
+    {
+     "w": "lands",
+     "s": 131100,
+     "e": 131360
+    },
+    {
+     "w": "inside",
+     "s": 131360,
+     "e": 131940
+    },
+    {
+     "w": "it.",
+     "s": 131940,
+     "e": 132380
+    }
+   ]
+  },
+  {
+   "text": "None of this removes uncertainty.",
+   "s": 133240,
+   "e": 135040,
+   "words": [
+    {
+     "w": "None",
+     "s": 133240,
+     "e": 133440
+    },
+    {
+     "w": "of",
+     "s": 133440,
+     "e": 133600
+    },
+    {
+     "w": "this",
+     "s": 133600,
+     "e": 133760
+    },
+    {
+     "w": "removes",
+     "s": 133760,
+     "e": 134360
+    },
+    {
+     "w": "uncertainty.",
+     "s": 134360,
+     "e": 135040
+    }
+   ]
+  },
+  {
+   "text": "It just stops a company from mistaking its own optimism for evidence.",
+   "s": 135040,
+   "e": 140020,
+   "words": [
+    {
+     "w": "It",
+     "s": 135040,
+     "e": 135880
+    },
+    {
+     "w": "just",
+     "s": 135880,
+     "e": 136080
+    },
+    {
+     "w": "stops",
+     "s": 136080,
+     "e": 136580
+    },
+    {
+     "w": "a",
+     "s": 136580,
+     "e": 136740
+    },
+    {
+     "w": "company",
+     "s": 136740,
+     "e": 137000
+    },
+    {
+     "w": "from",
+     "s": 137000,
+     "e": 137360
+    },
+    {
+     "w": "mistaking",
+     "s": 137360,
+     "e": 137880
+    },
+    {
+     "w": "its",
+     "s": 137880,
+     "e": 138140
+    },
+    {
+     "w": "own",
+     "s": 138140,
+     "e": 138420
+    },
+    {
+     "w": "optimism",
+     "s": 138420,
+     "e": 139000
+    },
+    {
+     "w": "for",
+     "s": 139000,
+     "e": 139600
+    },
+    {
+     "w": "evidence.",
+     "s": 139600,
+     "e": 140020
+    }
+   ]
+  },
+  {
+   "text": "A forecast is a tool for thinking in advance.",
+   "s": 140960,
+   "e": 143620,
+   "words": [
+    {
+     "w": "A",
+     "s": 140960,
+     "e": 141000
+    },
+    {
+     "w": "forecast",
+     "s": 141000,
+     "e": 141340
+    },
+    {
+     "w": "is",
+     "s": 141340,
+     "e": 141780
+    },
+    {
+     "w": "a",
+     "s": 141780,
+     "e": 142000
+    },
+    {
+     "w": "tool",
+     "s": 142000,
+     "e": 142220
+    },
+    {
+     "w": "for",
+     "s": 142220,
+     "e": 142580
+    },
+    {
+     "w": "thinking",
+     "s": 142580,
+     "e": 142900
+    },
+    {
+     "w": "in",
+     "s": 142900,
+     "e": 143220
+    },
+    {
+     "w": "advance.",
+     "s": 143220,
+     "e": 143620
+    }
+   ]
+  },
+  {
+   "text": "The moment it becomes a target, it stops being a forecast and becomes a negotiation with a deadline.",
+   "s": 144440,
+   "e": 150640,
+   "words": [
+    {
+     "w": "The",
+     "s": 144440,
+     "e": 144600
+    },
+    {
+     "w": "moment",
+     "s": 144600,
+     "e": 144780
+    },
+    {
+     "w": "it",
+     "s": 144780,
+     "e": 145080
+    },
+    {
+     "w": "becomes",
+     "s": 145080,
+     "e": 145400
+    },
+    {
+     "w": "a",
+     "s": 145400,
+     "e": 145680
+    },
+    {
+     "w": "target,",
+     "s": 145680,
+     "e": 146000
+    },
+    {
+     "w": "it",
+     "s": 146180,
+     "e": 146620
+    },
+    {
+     "w": "stops",
+     "s": 146620,
+     "e": 146920
+    },
+    {
+     "w": "being",
+     "s": 146920,
+     "e": 147280
+    },
+    {
+     "w": "a",
+     "s": 147280,
+     "e": 147500
+    },
+    {
+     "w": "forecast",
+     "s": 147500,
+     "e": 147900
+    },
+    {
+     "w": "and",
+     "s": 147900,
+     "e": 148520
+    },
+    {
+     "w": "becomes",
+     "s": 148520,
+     "e": 148840
+    },
+    {
+     "w": "a",
+     "s": 148840,
+     "e": 149140
+    },
+    {
+     "w": "negotiation",
+     "s": 149140,
+     "e": 149660
+    },
+    {
+     "w": "with",
+     "s": 149660,
+     "e": 150300
+    },
+    {
+     "w": "a",
+     "s": 150300,
+     "e": 150440
+    },
+    {
+     "w": "deadline.",
+     "s": 150440,
+     "e": 150640
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "forecast",
+   "en": "a statement about what is likely to happen",
+   "ar": "توقّع",
+   "ex": "Almost every forecast is wrong."
+  },
+  {
+   "w": "coordination",
+   "en": "getting people to act together",
+   "ar": "تنسيق",
+   "ex": "The second job is coordination."
+  },
+  {
+   "w": "permission",
+   "en": "the right to go ahead",
+   "ar": "إذن",
+   "ex": "The third is permission."
+  },
+  {
+   "w": "point",
+   "en": "a single figure, not a range",
+   "ar": "رقم واحد",
+   "ex": "A serious forecaster gives a range, not a point."
+  },
+  {
+   "w": "approximate",
+   "en": "close but not exact",
+   "ar": "تقريبي",
+   "ex": "Everyone knows the number is approximate."
+  },
+  {
+   "w": "unlock",
+   "en": "release something that was blocked",
+   "ar": "يفتح الباب لـ",
+   "ex": "A number is used to unlock a budget."
+  },
+  {
+   "w": "incentive",
+   "en": "a reason that pushes behaviour",
+   "ar": "حافز",
+   "ex": "The incentive is to produce the number that unlocks it."
+  },
+  {
+   "w": "aggregate",
+   "en": "the combined total",
+   "ar": "الإجمالي المجمّع",
+   "ex": "The aggregate of those optimisations is a fiction."
+  },
+  {
+   "w": "assumptions",
+   "en": "things taken as true without proof",
+   "ar": "افتراضات",
+   "ex": "Make the assumptions the thing that gets reviewed."
+  },
+  {
+   "w": "uncertainty",
+   "en": "not knowing what will happen",
+   "ar": "عدم اليقين",
+   "ex": "None of this removes uncertainty."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which job does the piece say has the worst odds?",
+   "options": [
+    "a) Prediction",
+    "b) Coordination",
+    "c) Hiring"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why is a forecast used as permission dangerous?",
+   "options": [
+    "a) Because spreadsheets are expensive",
+    "b) Because the incentive is to produce the number that unlocks the budget",
+    "c) Because managers dislike numbers"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What fix does the piece recommend?",
+   "options": [
+    "a) Stop forecasting entirely",
+    "b) Use one number for everything",
+    "c) Separate the numbers by purpose and review the assumptions"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.74,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 880,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 151.2,
+  "word_count": 398
+ }
+}
