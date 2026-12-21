@@ -265,12 +265,26 @@
    "audio": "audio/c1-the-index-effect.mp3",
    "audioSha256": "bc7e987e1e44832f57d28f7daec8e203d3547f9c6ef5d14c5b9292776a3e9481",
    "image": "images/c1-the-index-effect.jpg"
+  },
+  {
+   "id": "c1-the-ad-breaks",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Ad Breaks",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 372,
+   "durationS": 135.44,
+   "file": "articles/c1-the-ad-breaks.json",
+   "audio": "audio/c1-the-ad-breaks.mp3",
+   "audioSha256": "0a5be7852fb5523c369cdfa66d14a489a4db06ff1d95410876af403580802b8a",
+   "image": "images/c1-the-ad-breaks.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 20,
+ "version": 21,
  "series": [
   {
    "id": "series-phrasal-verbs",
