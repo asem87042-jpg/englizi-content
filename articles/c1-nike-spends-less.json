@@ -1,0 +1,2109 @@
+{
+ "id": "c1-nike-spends-less",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "Nike Spends Less",
+ "voice": "male (US)",
+ "audio": "audio/c1-nike-spends-less.mp3",
+ "duration_s": 130.72,
+ "sentences": [
+  {
+   "text": "Nike Spends Less",
+   "s": 0,
+   "e": 1480,
+   "words": [
+    {
+     "w": "Nike",
+     "s": 0,
+     "e": 640
+    },
+    {
+     "w": "Spends",
+     "s": 640,
+     "e": 1120
+    },
+    {
+     "w": "Less",
+     "s": 1120,
+     "e": 1480
+    }
+   ]
+  },
+  {
+   "text": "Nike built one of the most recognisable brands in the world by spending heavily on advertising.",
+   "s": 2240,
+   "e": 7760,
+   "words": [
+    {
+     "w": "Nike",
+     "s": 2240,
+     "e": 2920
+    },
+    {
+     "w": "built",
+     "s": 2920,
+     "e": 3180
+    },
+    {
+     "w": "one",
+     "s": 3180,
+     "e": 3460
+    },
+    {
+     "w": "of",
+     "s": 3460,
+     "e": 3580
+    },
+    {
+     "w": "the",
+     "s": 3580,
+     "e": 3640
+    },
+    {
+     "w": "most",
+     "s": 3640,
+     "e": 3860
+    },
+    {
+     "w": "recognisable",
+     "s": 3860,
+     "e": 4180
+    },
+    {
+     "w": "brands",
+     "s": 4500,
+     "e": 5040
+    },
+    {
+     "w": "in",
+     "s": 5040,
+     "e": 5300
+    },
+    {
+     "w": "the",
+     "s": 5300,
+     "e": 5400
+    },
+    {
+     "w": "world",
+     "s": 5400,
+     "e": 5760
+    },
+    {
+     "w": "by",
+     "s": 5760,
+     "e": 6120
+    },
+    {
+     "w": "spending",
+     "s": 6120,
+     "e": 6500
+    },
+    {
+     "w": "heavily",
+     "s": 6500,
+     "e": 6900
+    },
+    {
+     "w": "on",
+     "s": 6900,
+     "e": 7280
+    },
+    {
+     "w": "advertising.",
+     "s": 7280,
+     "e": 7760
+    }
+   ]
+  },
+  {
+   "text": "This month it announced the opposite move.",
+   "s": 8600,
+   "e": 10840,
+   "words": [
+    {
+     "w": "This",
+     "s": 8600,
+     "e": 8900
+    },
+    {
+     "w": "month",
+     "s": 8900,
+     "e": 9120
+    },
+    {
+     "w": "it",
+     "s": 9380,
+     "e": 9400
+    },
+    {
+     "w": "announced",
+     "s": 9400,
+     "e": 9740
+    },
+    {
+     "w": "the",
+     "s": 9740,
+     "e": 9960
+    },
+    {
+     "w": "opposite",
+     "s": 9960,
+     "e": 10360
+    },
+    {
+     "w": "move.",
+     "s": 10360,
+     "e": 10840
+    }
+   ]
+  },
+  {
+   "text": "The company reported an eleven percent drop in sales and a ten percent cut to its marketing budget.",
+   "s": 11460,
+   "e": 17060,
+   "words": [
+    {
+     "w": "The",
+     "s": 11460,
+     "e": 11740
+    },
+    {
+     "w": "company",
+     "s": 11740,
+     "e": 11980
+    },
+    {
+     "w": "reported",
+     "s": 11980,
+     "e": 12500
+    },
+    {
+     "w": "an",
+     "s": 12500,
+     "e": 12760
+    },
+    {
+     "w": "eleven",
+     "s": 12760,
+     "e": 13027
+    },
+    {
+     "w": "percent",
+     "s": 13027,
+     "e": 13293
+    },
+    {
+     "w": "drop",
+     "s": 13560,
+     "e": 13880
+    },
+    {
+     "w": "in",
+     "s": 13880,
+     "e": 14100
+    },
+    {
+     "w": "sales",
+     "s": 14100,
+     "e": 14380
+    },
+    {
+     "w": "and",
+     "s": 14380,
+     "e": 14920
+    },
+    {
+     "w": "a",
+     "s": 14920,
+     "e": 15060
+    },
+    {
+     "w": "ten",
+     "s": 15060,
+     "e": 15267
+    },
+    {
+     "w": "percent",
+     "s": 15267,
+     "e": 15473
+    },
+    {
+     "w": "cut",
+     "s": 15680,
+     "e": 15940
+    },
+    {
+     "w": "to",
+     "s": 15940,
+     "e": 16200
+    },
+    {
+     "w": "its",
+     "s": 16200,
+     "e": 16340
+    },
+    {
+     "w": "marketing",
+     "s": 16340,
+     "e": 16680
+    },
+    {
+     "w": "budget.",
+     "s": 16680,
+     "e": 17060
+    }
+   ]
+  },
+  {
+   "text": "Total revenue fell to eleven billion dollars in the second quarter.",
+   "s": 18020,
+   "e": 21120,
+   "words": [
+    {
+     "w": "Total",
+     "s": 18020,
+     "e": 18160
+    },
+    {
+     "w": "revenue",
+     "s": 18160,
+     "e": 18580
+    },
+    {
+     "w": "fell",
+     "s": 18580,
+     "e": 18860
+    },
+    {
+     "w": "to",
+     "s": 18860,
+     "e": 19100
+    },
+    {
+     "w": "eleven",
+     "s": 19100,
+     "e": 19280
+    },
+    {
+     "w": "billion",
+     "s": 19460,
+     "e": 19860
+    },
+    {
+     "w": "dollars",
+     "s": 19860,
+     "e": 19940
+    },
+    {
+     "w": "in",
+     "s": 19940,
+     "e": 20420
+    },
+    {
+     "w": "the",
+     "s": 20420,
+     "e": 20540
+    },
+    {
+     "w": "second",
+     "s": 20540,
+     "e": 20800
+    },
+    {
+     "w": "quarter.",
+     "s": 20800,
+     "e": 21120
+    }
+   ]
+  },
+  {
+   "text": "The Nike brand itself fell eleven percent, to ten point eight billion.",
+   "s": 21760,
+   "e": 25760,
+   "words": [
+    {
+     "w": "The",
+     "s": 21760,
+     "e": 21960
+    },
+    {
+     "w": "Nike",
+     "s": 21960,
+     "e": 22240
+    },
+    {
+     "w": "brand",
+     "s": 22240,
+     "e": 22560
+    },
+    {
+     "w": "itself",
+     "s": 22560,
+     "e": 22960
+    },
+    {
+     "w": "fell",
+     "s": 22960,
+     "e": 23380
+    },
+    {
+     "w": "eleven",
+     "s": 23380,
+     "e": 23680
+    },
+    {
+     "w": "percent,",
+     "s": 23680,
+     "e": 23980
+    },
+    {
+     "w": "to",
+     "s": 24280,
+     "e": 24740
+    },
+    {
+     "w": "ten",
+     "s": 24740,
+     "e": 24930
+    },
+    {
+     "w": "point",
+     "s": 24930,
+     "e": 25120
+    },
+    {
+     "w": "eight",
+     "s": 25120,
+     "e": 25310
+    },
+    {
+     "w": "billion.",
+     "s": 25500,
+     "e": 25760
+    }
+   ]
+  },
+  {
+   "text": "Jordan sales sank thirteen percent, and Converse plunged twenty-seven percent.",
+   "s": 26560,
+   "e": 31480,
+   "words": [
+    {
+     "w": "Jordan",
+     "s": 26560,
+     "e": 27020
+    },
+    {
+     "w": "sales",
+     "s": 27020,
+     "e": 27320
+    },
+    {
+     "w": "sank",
+     "s": 27320,
+     "e": 27680
+    },
+    {
+     "w": "thirteen",
+     "s": 27680,
+     "e": 27930
+    },
+    {
+     "w": "percent,",
+     "s": 28180,
+     "e": 28620
+    },
+    {
+     "w": "and",
+     "s": 28620,
+     "e": 29140
+    },
+    {
+     "w": "Converse",
+     "s": 29140,
+     "e": 29580
+    },
+    {
+     "w": "plunged",
+     "s": 29580,
+     "e": 29920
+    },
+    {
+     "w": "twenty-seven",
+     "s": 29920,
+     "e": 30340
+    },
+    {
+     "w": "percent.",
+     "s": 30760,
+     "e": 31480
+    }
+   ]
+  },
+  {
+   "text": "Operating income dropped eighteen percent, to eight hundred and twenty million dollars.",
+   "s": 32680,
+   "e": 36060,
+   "words": [
+    {
+     "w": "Operating",
+     "s": 32680,
+     "e": 32760
+    },
+    {
+     "w": "income",
+     "s": 32760,
+     "e": 33140
+    },
+    {
+     "w": "dropped",
+     "s": 33140,
+     "e": 33500
+    },
+    {
+     "w": "eighteen",
+     "s": 33500,
+     "e": 33770
+    },
+    {
+     "w": "percent,",
+     "s": 34040,
+     "e": 34500
+    },
+    {
+     "w": "to",
+     "s": 34500,
+     "e": 34780
+    },
+    {
+     "w": "eight",
+     "s": 34780,
+     "e": 34928
+    },
+    {
+     "w": "hundred",
+     "s": 34928,
+     "e": 35076
+    },
+    {
+     "w": "and",
+     "s": 35076,
+     "e": 35224
+    },
+    {
+     "w": "twenty",
+     "s": 35224,
+     "e": 35372
+    },
+    {
+     "w": "million",
+     "s": 35520,
+     "e": 35980
+    },
+    {
+     "w": "dollars.",
+     "s": 35980,
+     "e": 36060
+    }
+   ]
+  },
+  {
+   "text": "The chief executive, Elliott Hill, did not present the cut as a retreat.",
+   "s": 37020,
+   "e": 41060,
+   "words": [
+    {
+     "w": "The",
+     "s": 37020,
+     "e": 37700
+    },
+    {
+     "w": "chief",
+     "s": 37700,
+     "e": 37860
+    },
+    {
+     "w": "executive,",
+     "s": 37860,
+     "e": 38380
+    },
+    {
+     "w": "Elliott",
+     "s": 38380,
+     "e": 38620
+    },
+    {
+     "w": "Hill,",
+     "s": 38860,
+     "e": 39120
+    },
+    {
+     "w": "did",
+     "s": 39520,
+     "e": 39620
+    },
+    {
+     "w": "not",
+     "s": 39620,
+     "e": 39820
+    },
+    {
+     "w": "present",
+     "s": 39820,
+     "e": 40080
+    },
+    {
+     "w": "the",
+     "s": 40080,
+     "e": 40280
+    },
+    {
+     "w": "cut",
+     "s": 40280,
+     "e": 40420
+    },
+    {
+     "w": "as",
+     "s": 40420,
+     "e": 40600
+    },
+    {
+     "w": "a",
+     "s": 40600,
+     "e": 40720
+    },
+    {
+     "w": "retreat.",
+     "s": 40720,
+     "e": 41060
+    }
+   ]
+  },
+  {
+   "text": "He described it as a different way of spending.",
+   "s": 41740,
+   "e": 43780,
+   "words": [
+    {
+     "w": "He",
+     "s": 41740,
+     "e": 41860
+    },
+    {
+     "w": "described",
+     "s": 41860,
+     "e": 42220
+    },
+    {
+     "w": "it",
+     "s": 42220,
+     "e": 42400
+    },
+    {
+     "w": "as",
+     "s": 42400,
+     "e": 42540
+    },
+    {
+     "w": "a",
+     "s": 42540,
+     "e": 42660
+    },
+    {
+     "w": "different",
+     "s": 42660,
+     "e": 42940
+    },
+    {
+     "w": "way",
+     "s": 42940,
+     "e": 43240
+    },
+    {
+     "w": "of",
+     "s": 43240,
+     "e": 43400
+    },
+    {
+     "w": "spending.",
+     "s": 43400,
+     "e": 43780
+    }
+   ]
+  },
+  {
+   "text": "The company is moving money away from large global campaigns and towards product launches and sports moments.",
+   "s": 44700,
+   "e": 50280,
+   "words": [
+    {
+     "w": "The",
+     "s": 44700,
+     "e": 44800
+    },
+    {
+     "w": "company",
+     "s": 44800,
+     "e": 45000
+    },
+    {
+     "w": "is",
+     "s": 45000,
+     "e": 45260
+    },
+    {
+     "w": "moving",
+     "s": 45260,
+     "e": 45500
+    },
+    {
+     "w": "money",
+     "s": 45500,
+     "e": 45820
+    },
+    {
+     "w": "away",
+     "s": 45820,
+     "e": 46160
+    },
+    {
+     "w": "from",
+     "s": 46160,
+     "e": 46440
+    },
+    {
+     "w": "large",
+     "s": 46440,
+     "e": 46820
+    },
+    {
+     "w": "global",
+     "s": 46820,
+     "e": 47140
+    },
+    {
+     "w": "campaigns",
+     "s": 47140,
+     "e": 47780
+    },
+    {
+     "w": "and",
+     "s": 47780,
+     "e": 48180
+    },
+    {
+     "w": "towards",
+     "s": 48180,
+     "e": 48420
+    },
+    {
+     "w": "product",
+     "s": 48420,
+     "e": 48900
+    },
+    {
+     "w": "launches",
+     "s": 48900,
+     "e": 49320
+    },
+    {
+     "w": "and",
+     "s": 49320,
+     "e": 49600
+    },
+    {
+     "w": "sports",
+     "s": 49600,
+     "e": 49920
+    },
+    {
+     "w": "moments.",
+     "s": 49920,
+     "e": 50280
+    }
+   ]
+  },
+  {
+   "text": "It will invest at a global level two or three times a year, he said, and let the rest happen closer to customers.",
+   "s": 51080,
+   "e": 56700,
+   "words": [
+    {
+     "w": "It",
+     "s": 51080,
+     "e": 51260
+    },
+    {
+     "w": "will",
+     "s": 51260,
+     "e": 51380
+    },
+    {
+     "w": "invest",
+     "s": 51380,
+     "e": 51640
+    },
+    {
+     "w": "at",
+     "s": 51640,
+     "e": 51860
+    },
+    {
+     "w": "a",
+     "s": 51860,
+     "e": 51980
+    },
+    {
+     "w": "global",
+     "s": 51980,
+     "e": 52180
+    },
+    {
+     "w": "level",
+     "s": 52180,
+     "e": 52520
+    },
+    {
+     "w": "two",
+     "s": 52520,
+     "e": 52780
+    },
+    {
+     "w": "or",
+     "s": 52780,
+     "e": 52880
+    },
+    {
+     "w": "three",
+     "s": 52880,
+     "e": 53120
+    },
+    {
+     "w": "times",
+     "s": 53120,
+     "e": 53420
+    },
+    {
+     "w": "a",
+     "s": 53420,
+     "e": 53560
+    },
+    {
+     "w": "year,",
+     "s": 53560,
+     "e": 53840
+    },
+    {
+     "w": "he",
+     "s": 53840,
+     "e": 54040
+    },
+    {
+     "w": "said,",
+     "s": 54040,
+     "e": 54240
+    },
+    {
+     "w": "and",
+     "s": 54620,
+     "e": 54820
+    },
+    {
+     "w": "let",
+     "s": 54820,
+     "e": 54960
+    },
+    {
+     "w": "the",
+     "s": 54960,
+     "e": 55100
+    },
+    {
+     "w": "rest",
+     "s": 55100,
+     "e": 55260
+    },
+    {
+     "w": "happen",
+     "s": 55260,
+     "e": 55660
+    },
+    {
+     "w": "closer",
+     "s": 55660,
+     "e": 55980
+    },
+    {
+     "w": "to",
+     "s": 55980,
+     "e": 56300
+    },
+    {
+     "w": "customers.",
+     "s": 56300,
+     "e": 56700
+    }
+   ]
+  },
+  {
+   "text": "Read that again, because it is the interesting part.",
+   "s": 57420,
+   "e": 59760,
+   "words": [
+    {
+     "w": "Read",
+     "s": 57420,
+     "e": 57540
+    },
+    {
+     "w": "that",
+     "s": 57540,
+     "e": 57720
+    },
+    {
+     "w": "again,",
+     "s": 57720,
+     "e": 58040
+    },
+    {
+     "w": "because",
+     "s": 58400,
+     "e": 58580
+    },
+    {
+     "w": "it",
+     "s": 58580,
+     "e": 58760
+    },
+    {
+     "w": "is",
+     "s": 58760,
+     "e": 58880
+    },
+    {
+     "w": "the",
+     "s": 58880,
+     "e": 59000
+    },
+    {
+     "w": "interesting",
+     "s": 59000,
+     "e": 59360
+    },
+    {
+     "w": "part.",
+     "s": 59360,
+     "e": 59760
+    }
+   ]
+  },
+  {
+   "text": "Nike is not saying that brand building does not matter.",
+   "s": 60660,
+   "e": 63060,
+   "words": [
+    {
+     "w": "Nike",
+     "s": 60660,
+     "e": 60760
+    },
+    {
+     "w": "is",
+     "s": 60760,
+     "e": 61060
+    },
+    {
+     "w": "not",
+     "s": 61060,
+     "e": 61260
+    },
+    {
+     "w": "saying",
+     "s": 61260,
+     "e": 61580
+    },
+    {
+     "w": "that",
+     "s": 61580,
+     "e": 61780
+    },
+    {
+     "w": "brand",
+     "s": 61780,
+     "e": 62000
+    },
+    {
+     "w": "building",
+     "s": 62000,
+     "e": 62280
+    },
+    {
+     "w": "does",
+     "s": 62280,
+     "e": 62480
+    },
+    {
+     "w": "not",
+     "s": 62480,
+     "e": 62700
+    },
+    {
+     "w": "matter.",
+     "s": 62700,
+     "e": 63060
+    }
+   ]
+  },
+  {
+   "text": "It is saying that brand building has become too expensive to run continuously.",
+   "s": 63620,
+   "e": 67320,
+   "words": [
+    {
+     "w": "It",
+     "s": 63620,
+     "e": 63740
+    },
+    {
+     "w": "is",
+     "s": 63740,
+     "e": 63860
+    },
+    {
+     "w": "saying",
+     "s": 63860,
+     "e": 64080
+    },
+    {
+     "w": "that",
+     "s": 64080,
+     "e": 64280
+    },
+    {
+     "w": "brand",
+     "s": 64280,
+     "e": 64540
+    },
+    {
+     "w": "building",
+     "s": 64540,
+     "e": 64820
+    },
+    {
+     "w": "has",
+     "s": 64820,
+     "e": 65020
+    },
+    {
+     "w": "become",
+     "s": 65020,
+     "e": 65320
+    },
+    {
+     "w": "too",
+     "s": 65320,
+     "e": 65600
+    },
+    {
+     "w": "expensive",
+     "s": 65600,
+     "e": 66080
+    },
+    {
+     "w": "to",
+     "s": 66080,
+     "e": 66420
+    },
+    {
+     "w": "run",
+     "s": 66420,
+     "e": 66640
+    },
+    {
+     "w": "continuously.",
+     "s": 66640,
+     "e": 67320
+    }
+   ]
+  },
+  {
+   "text": "There is a hard trade inside every marketing budget.",
+   "s": 68280,
+   "e": 70700,
+   "words": [
+    {
+     "w": "There",
+     "s": 68280,
+     "e": 68380
+    },
+    {
+     "w": "is",
+     "s": 68380,
+     "e": 68480
+    },
+    {
+     "w": "a",
+     "s": 68480,
+     "e": 68620
+    },
+    {
+     "w": "hard",
+     "s": 68620,
+     "e": 68900
+    },
+    {
+     "w": "trade",
+     "s": 68900,
+     "e": 69260
+    },
+    {
+     "w": "inside",
+     "s": 69260,
+     "e": 69640
+    },
+    {
+     "w": "every",
+     "s": 69640,
+     "e": 70000
+    },
+    {
+     "w": "marketing",
+     "s": 70000,
+     "e": 70340
+    },
+    {
+     "w": "budget.",
+     "s": 70340,
+     "e": 70700
+    }
+   ]
+  },
+  {
+   "text": "Money spent on a campaign that nobody can measure competes with money spent on a promotion that can be measured precisely.",
+   "s": 71440,
+   "e": 77140,
+   "words": [
+    {
+     "w": "Money",
+     "s": 71440,
+     "e": 71560
+    },
+    {
+     "w": "spent",
+     "s": 71560,
+     "e": 71900
+    },
+    {
+     "w": "on",
+     "s": 71900,
+     "e": 72100
+    },
+    {
+     "w": "a",
+     "s": 72100,
+     "e": 72240
+    },
+    {
+     "w": "campaign",
+     "s": 72240,
+     "e": 72580
+    },
+    {
+     "w": "that",
+     "s": 72580,
+     "e": 72800
+    },
+    {
+     "w": "nobody",
+     "s": 72800,
+     "e": 73080
+    },
+    {
+     "w": "can",
+     "s": 73080,
+     "e": 73380
+    },
+    {
+     "w": "measure",
+     "s": 73380,
+     "e": 73740
+    },
+    {
+     "w": "competes",
+     "s": 73740,
+     "e": 74440
+    },
+    {
+     "w": "with",
+     "s": 74440,
+     "e": 74560
+    },
+    {
+     "w": "money",
+     "s": 74560,
+     "e": 74800
+    },
+    {
+     "w": "spent",
+     "s": 74800,
+     "e": 75080
+    },
+    {
+     "w": "on",
+     "s": 75080,
+     "e": 75280
+    },
+    {
+     "w": "a",
+     "s": 75280,
+     "e": 75360
+    },
+    {
+     "w": "promotion",
+     "s": 75360,
+     "e": 75780
+    },
+    {
+     "w": "that",
+     "s": 75780,
+     "e": 76000
+    },
+    {
+     "w": "can",
+     "s": 76000,
+     "e": 76180
+    },
+    {
+     "w": "be",
+     "s": 76180,
+     "e": 76320
+    },
+    {
+     "w": "measured",
+     "s": 76320,
+     "e": 76600
+    },
+    {
+     "w": "precisely.",
+     "s": 76600,
+     "e": 77140
+    }
+   ]
+  },
+  {
+   "text": "The measurable option usually wins the meeting, and the brand slowly pays for it.",
+   "s": 77140,
+   "e": 82780,
+   "words": [
+    {
+     "w": "The",
+     "s": 77140,
+     "e": 78240
+    },
+    {
+     "w": "measurable",
+     "s": 78240,
+     "e": 78600
+    },
+    {
+     "w": "option",
+     "s": 78600,
+     "e": 79120
+    },
+    {
+     "w": "usually",
+     "s": 79120,
+     "e": 79440
+    },
+    {
+     "w": "wins",
+     "s": 79440,
+     "e": 79880
+    },
+    {
+     "w": "the",
+     "s": 79880,
+     "e": 80060
+    },
+    {
+     "w": "meeting,",
+     "s": 80060,
+     "e": 80340
+    },
+    {
+     "w": "and",
+     "s": 80700,
+     "e": 80840
+    },
+    {
+     "w": "the",
+     "s": 80840,
+     "e": 80980
+    },
+    {
+     "w": "brand",
+     "s": 80980,
+     "e": 81260
+    },
+    {
+     "w": "slowly",
+     "s": 81260,
+     "e": 81720
+    },
+    {
+     "w": "pays",
+     "s": 81720,
+     "e": 82040
+    },
+    {
+     "w": "for",
+     "s": 82040,
+     "e": 82360
+    },
+    {
+     "w": "it.",
+     "s": 82360,
+     "e": 82780
+    }
+   ]
+  },
+  {
+   "text": "Nike is now trying to have both: fewer, bigger moments, and cheaper, sharper execution around them.",
+   "s": 83600,
+   "e": 89520,
+   "words": [
+    {
+     "w": "Nike",
+     "s": 83600,
+     "e": 83680
+    },
+    {
+     "w": "is",
+     "s": 83680,
+     "e": 83880
+    },
+    {
+     "w": "now",
+     "s": 83880,
+     "e": 84100
+    },
+    {
+     "w": "trying",
+     "s": 84100,
+     "e": 84380
+    },
+    {
+     "w": "to",
+     "s": 84380,
+     "e": 84520
+    },
+    {
+     "w": "have",
+     "s": 84520,
+     "e": 84740
+    },
+    {
+     "w": "both:",
+     "s": 84740,
+     "e": 85020
+    },
+    {
+     "w": "fewer,",
+     "s": 85780,
+     "e": 86140
+    },
+    {
+     "w": "bigger",
+     "s": 86300,
+     "e": 86460
+    },
+    {
+     "w": "moments,",
+     "s": 86460,
+     "e": 86860
+    },
+    {
+     "w": "and",
+     "s": 87320,
+     "e": 87400
+    },
+    {
+     "w": "cheaper,",
+     "s": 87400,
+     "e": 87780
+    },
+    {
+     "w": "sharper",
+     "s": 88060,
+     "e": 88240
+    },
+    {
+     "w": "execution",
+     "s": 88240,
+     "e": 88860
+    },
+    {
+     "w": "around",
+     "s": 88860,
+     "e": 89260
+    },
+    {
+     "w": "them.",
+     "s": 89260,
+     "e": 89520
+    }
+   ]
+  },
+  {
+   "text": "The risk is obvious to anyone who has watched a brand lose its edge.",
+   "s": 90340,
+   "e": 93460,
+   "words": [
+    {
+     "w": "The",
+     "s": 90340,
+     "e": 90460
+    },
+    {
+     "w": "risk",
+     "s": 90460,
+     "e": 90680
+    },
+    {
+     "w": "is",
+     "s": 90680,
+     "e": 90880
+    },
+    {
+     "w": "obvious",
+     "s": 90880,
+     "e": 91240
+    },
+    {
+     "w": "to",
+     "s": 91240,
+     "e": 91480
+    },
+    {
+     "w": "anyone",
+     "s": 91480,
+     "e": 91780
+    },
+    {
+     "w": "who",
+     "s": 91780,
+     "e": 91980
+    },
+    {
+     "w": "has",
+     "s": 91980,
+     "e": 92080
+    },
+    {
+     "w": "watched",
+     "s": 92080,
+     "e": 92380
+    },
+    {
+     "w": "a",
+     "s": 92380,
+     "e": 92540
+    },
+    {
+     "w": "brand",
+     "s": 92540,
+     "e": 92780
+    },
+    {
+     "w": "lose",
+     "s": 92780,
+     "e": 92980
+    },
+    {
+     "w": "its",
+     "s": 92980,
+     "e": 93180
+    },
+    {
+     "w": "edge.",
+     "s": 93180,
+     "e": 93460
+    }
+   ]
+  },
+  {
+   "text": "A brand is a memory, and memories fade when nobody refreshes them.",
+   "s": 94120,
+   "e": 97920,
+   "words": [
+    {
+     "w": "A",
+     "s": 94120,
+     "e": 94320
+    },
+    {
+     "w": "brand",
+     "s": 94320,
+     "e": 94600
+    },
+    {
+     "w": "is",
+     "s": 94600,
+     "e": 94820
+    },
+    {
+     "w": "a",
+     "s": 94820,
+     "e": 94960
+    },
+    {
+     "w": "memory,",
+     "s": 94960,
+     "e": 95200
+    },
+    {
+     "w": "and",
+     "s": 95620,
+     "e": 95860
+    },
+    {
+     "w": "memories",
+     "s": 95860,
+     "e": 96160
+    },
+    {
+     "w": "fade",
+     "s": 96160,
+     "e": 96520
+    },
+    {
+     "w": "when",
+     "s": 96520,
+     "e": 96800
+    },
+    {
+     "w": "nobody",
+     "s": 96800,
+     "e": 97120
+    },
+    {
+     "w": "refreshes",
+     "s": 97120,
+     "e": 97660
+    },
+    {
+     "w": "them.",
+     "s": 97660,
+     "e": 97920
+    }
+   ]
+  },
+  {
+   "text": "Cut the spending that creates the memory, and the next quarter looks better while the next three years look worse.",
+   "s": 98680,
+   "e": 103780,
+   "words": [
+    {
+     "w": "Cut",
+     "s": 98680,
+     "e": 98860
+    },
+    {
+     "w": "the",
+     "s": 98860,
+     "e": 99040
+    },
+    {
+     "w": "spending",
+     "s": 99040,
+     "e": 99300
+    },
+    {
+     "w": "that",
+     "s": 99300,
+     "e": 99520
+    },
+    {
+     "w": "creates",
+     "s": 99520,
+     "e": 99800
+    },
+    {
+     "w": "the",
+     "s": 99800,
+     "e": 100020
+    },
+    {
+     "w": "memory,",
+     "s": 100020,
+     "e": 100300
+    },
+    {
+     "w": "and",
+     "s": 100640,
+     "e": 100820
+    },
+    {
+     "w": "the",
+     "s": 100820,
+     "e": 100920
+    },
+    {
+     "w": "next",
+     "s": 100920,
+     "e": 101140
+    },
+    {
+     "w": "quarter",
+     "s": 101140,
+     "e": 101360
+    },
+    {
+     "w": "looks",
+     "s": 101360,
+     "e": 101580
+    },
+    {
+     "w": "better",
+     "s": 101580,
+     "e": 101960
+    },
+    {
+     "w": "while",
+     "s": 102220,
+     "e": 102420
+    },
+    {
+     "w": "the",
+     "s": 102420,
+     "e": 102560
+    },
+    {
+     "w": "next",
+     "s": 102560,
+     "e": 102720
+    },
+    {
+     "w": "three",
+     "s": 102720,
+     "e": 102940
+    },
+    {
+     "w": "years",
+     "s": 102940,
+     "e": 103240
+    },
+    {
+     "w": "look",
+     "s": 103240,
+     "e": 103500
+    },
+    {
+     "w": "worse.",
+     "s": 103500,
+     "e": 103780
+    }
+   ]
+  },
+  {
+   "text": "The counter-argument is just as strong.",
+   "s": 104480,
+   "e": 106420,
+   "words": [
+    {
+     "w": "The",
+     "s": 104480,
+     "e": 104780
+    },
+    {
+     "w": "counter-argument",
+     "s": 104780,
+     "e": 105090
+    },
+    {
+     "w": "is",
+     "s": 105400,
+     "e": 105700
+    },
+    {
+     "w": "just",
+     "s": 105700,
+     "e": 105940
+    },
+    {
+     "w": "as",
+     "s": 105940,
+     "e": 106120
+    },
+    {
+     "w": "strong.",
+     "s": 106120,
+     "e": 106420
+    }
+   ]
+  },
+  {
+   "text": "Nike spent enormous sums for years, and its sales still fell.",
+   "s": 106420,
+   "e": 110620,
+   "words": [
+    {
+     "w": "Nike",
+     "s": 106420,
+     "e": 107260
+    },
+    {
+     "w": "spent",
+     "s": 107260,
+     "e": 107600
+    },
+    {
+     "w": "enormous",
+     "s": 107600,
+     "e": 108080
+    },
+    {
+     "w": "sums",
+     "s": 108080,
+     "e": 108420
+    },
+    {
+     "w": "for",
+     "s": 108420,
+     "e": 108720
+    },
+    {
+     "w": "years,",
+     "s": 108720,
+     "e": 109040
+    },
+    {
+     "w": "and",
+     "s": 109040,
+     "e": 109460
+    },
+    {
+     "w": "its",
+     "s": 109460,
+     "e": 109600
+    },
+    {
+     "w": "sales",
+     "s": 109600,
+     "e": 109880
+    },
+    {
+     "w": "still",
+     "s": 109880,
+     "e": 110300
+    },
+    {
+     "w": "fell.",
+     "s": 110300,
+     "e": 110620
+    }
+   ]
+  },
+  {
+   "text": "A budget is not a strategy, and spending more on a weak idea only makes the weakness louder.",
+   "s": 111400,
+   "e": 116200,
+   "words": [
+    {
+     "w": "A",
+     "s": 111400,
+     "e": 111480
+    },
+    {
+     "w": "budget",
+     "s": 111480,
+     "e": 111700
+    },
+    {
+     "w": "is",
+     "s": 111700,
+     "e": 111960
+    },
+    {
+     "w": "not",
+     "s": 111960,
+     "e": 112140
+    },
+    {
+     "w": "a",
+     "s": 112140,
+     "e": 112260
+    },
+    {
+     "w": "strategy,",
+     "s": 112260,
+     "e": 112680
+    },
+    {
+     "w": "and",
+     "s": 112680,
+     "e": 113240
+    },
+    {
+     "w": "spending",
+     "s": 113240,
+     "e": 113520
+    },
+    {
+     "w": "more",
+     "s": 113520,
+     "e": 113860
+    },
+    {
+     "w": "on",
+     "s": 113860,
+     "e": 114040
+    },
+    {
+     "w": "a",
+     "s": 114040,
+     "e": 114120
+    },
+    {
+     "w": "weak",
+     "s": 114120,
+     "e": 114280
+    },
+    {
+     "w": "idea",
+     "s": 114280,
+     "e": 114700
+    },
+    {
+     "w": "only",
+     "s": 114700,
+     "e": 115180
+    },
+    {
+     "w": "makes",
+     "s": 115180,
+     "e": 115440
+    },
+    {
+     "w": "the",
+     "s": 115440,
+     "e": 115600
+    },
+    {
+     "w": "weakness",
+     "s": 115600,
+     "e": 115840
+    },
+    {
+     "w": "louder.",
+     "s": 115840,
+     "e": 116200
+    }
+   ]
+  },
+  {
+   "text": "What the company is really testing is whether a brand can be maintained with fewer, better-aimed appearances.",
+   "s": 116980,
+   "e": 123720,
+   "words": [
+    {
+     "w": "What",
+     "s": 116980,
+     "e": 117060
+    },
+    {
+     "w": "the",
+     "s": 117060,
+     "e": 117240
+    },
+    {
+     "w": "company",
+     "s": 117240,
+     "e": 117520
+    },
+    {
+     "w": "is",
+     "s": 117520,
+     "e": 117860
+    },
+    {
+     "w": "really",
+     "s": 117860,
+     "e": 118180
+    },
+    {
+     "w": "testing",
+     "s": 118180,
+     "e": 118620
+    },
+    {
+     "w": "is",
+     "s": 118620,
+     "e": 119100
+    },
+    {
+     "w": "whether",
+     "s": 119100,
+     "e": 119340
+    },
+    {
+     "w": "a",
+     "s": 119340,
+     "e": 119600
+    },
+    {
+     "w": "brand",
+     "s": 119600,
+     "e": 119960
+    },
+    {
+     "w": "can",
+     "s": 119960,
+     "e": 120200
+    },
+    {
+     "w": "be",
+     "s": 120200,
+     "e": 120380
+    },
+    {
+     "w": "maintained",
+     "s": 120380,
+     "e": 120940
+    },
+    {
+     "w": "with",
+     "s": 120940,
+     "e": 121420
+    },
+    {
+     "w": "fewer,",
+     "s": 121420,
+     "e": 121900
+    },
+    {
+     "w": "better-aimed",
+     "s": 121900,
+     "e": 122770
+    },
+    {
+     "w": "appearances.",
+     "s": 123640,
+     "e": 123720
+    }
+   ]
+  },
+  {
+   "text": "That is a question every large consumer business is asking this year, and almost none of them know the answer.",
+   "s": 124300,
+   "e": 130260,
+   "words": [
+    {
+     "w": "That",
+     "s": 124300,
+     "e": 124640
+    },
+    {
+     "w": "is",
+     "s": 124640,
+     "e": 124780
+    },
+    {
+     "w": "a",
+     "s": 124780,
+     "e": 124900
+    },
+    {
+     "w": "question",
+     "s": 124900,
+     "e": 125160
+    },
+    {
+     "w": "every",
+     "s": 125160,
+     "e": 125720
+    },
+    {
+     "w": "large",
+     "s": 125720,
+     "e": 126100
+    },
+    {
+     "w": "consumer",
+     "s": 126100,
+     "e": 126500
+    },
+    {
+     "w": "business",
+     "s": 126500,
+     "e": 126880
+    },
+    {
+     "w": "is",
+     "s": 126880,
+     "e": 127200
+    },
+    {
+     "w": "asking",
+     "s": 127200,
+     "e": 127520
+    },
+    {
+     "w": "this",
+     "s": 127520,
+     "e": 127740
+    },
+    {
+     "w": "year,",
+     "s": 127740,
+     "e": 128040
+    },
+    {
+     "w": "and",
+     "s": 128040,
+     "e": 128600
+    },
+    {
+     "w": "almost",
+     "s": 128600,
+     "e": 128980
+    },
+    {
+     "w": "none",
+     "s": 128980,
+     "e": 129320
+    },
+    {
+     "w": "of",
+     "s": 129320,
+     "e": 129440
+    },
+    {
+     "w": "them",
+     "s": 129440,
+     "e": 129620
+    },
+    {
+     "w": "know",
+     "s": 129620,
+     "e": 129820
+    },
+    {
+     "w": "the",
+     "s": 129820,
+     "e": 129980
+    },
+    {
+     "w": "answer.",
+     "s": 129980,
+     "e": 130260
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "recognisable",
+   "en": "easy to know or identify",
+   "ar": "معروف وسهل تميّزه",
+   "ex": "Nike built one of the most recognisable brands in the world."
+  },
+  {
+   "w": "retreat",
+   "en": "a move backwards, away from a fight",
+   "ar": "انسحاب",
+   "ex": "He did not present the cut as a retreat."
+  },
+  {
+   "w": "plunged",
+   "en": "fell suddenly and by a lot",
+   "ar": "هبط بشدة",
+   "ex": "Converse plunged twenty-seven percent."
+  },
+  {
+   "w": "measurable",
+   "en": "able to be counted and checked",
+   "ar": "قابل للقياس",
+   "ex": "The measurable option usually wins the meeting."
+  },
+  {
+   "w": "precisely",
+   "en": "exactly, with no approximation",
+   "ar": "بدقة",
+   "ex": "Money spent on a promotion can be measured precisely."
+  },
+  {
+   "w": "sharper execution",
+   "en": "doing the work cleanly and well",
+   "ar": "تنفيذ محكم",
+   "ex": "Nike wants cheaper, sharper execution around its big moments."
+  },
+  {
+   "w": "lose its edge",
+   "en": "stop being better than the competition",
+   "ar": "يفقد تفوّقه",
+   "ex": "Anyone who has watched a brand lose its edge knows the risk."
+  },
+  {
+   "w": "refreshes",
+   "en": "makes something feel new again",
+   "ar": "بيجدّد",
+   "ex": "Memories fade when nobody refreshes them."
+  },
+  {
+   "w": "counter-argument",
+   "en": "a reason against the first argument",
+   "ar": "حجة مضادة",
+   "ex": "The counter-argument is just as strong."
+  },
+  {
+   "w": "better-aimed",
+   "en": "directed at the right people more carefully",
+   "ar": "أدق توجيهًا",
+   "ex": "A brand can be maintained with fewer, better-aimed appearances."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Nike do to its marketing budget?",
+   "options": [
+    "a) Raised it by ten percent",
+    "b) Cut it by ten percent",
+    "c) Left it unchanged"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the piece say the measurable option wins the meeting?",
+   "options": [
+    "a) Because a promotion can be measured precisely while a brand campaign cannot",
+    "b) Because promotions always cost less",
+    "c) Because brand campaigns are illegal in some markets"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the real question the company is testing?",
+   "options": [
+    "a) Whether advertising can be stopped completely",
+    "b) Whether sports sponsorships still work",
+    "c) Whether a brand can be maintained with fewer, better-aimed appearances"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.32,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 870,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 130.72,
+  "word_count": 361
+ }
+}
