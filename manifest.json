@@ -293,12 +293,26 @@
    "audio": "audio/c1-the-loophole-closes.mp3",
    "audioSha256": "852e4f5d2a476276b2c22f9605867c6a1010a0cbf958ffca1d3c4a3c6750367d",
    "image": "images/c1-the-loophole-closes.jpg"
+  },
+  {
+   "id": "c1-the-cost-of-being-reachable",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Cost of Being Reachable",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 770,
+   "durationS": 270.4,
+   "file": "articles/c1-the-cost-of-being-reachable.json",
+   "audio": "audio/c1-the-cost-of-being-reachable.mp3",
+   "audioSha256": "a7c8794cb19fd3006180e762c1e57b65abbec4d202523209905b2ce03eae958a",
+   "image": "images/c1-the-cost-of-being-reachable.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 22,
+ "version": 23,
  "series": [
   {
    "id": "series-phrasal-verbs",
