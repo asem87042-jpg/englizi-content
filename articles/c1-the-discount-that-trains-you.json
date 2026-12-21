@@ -1,0 +1,2471 @@
+{
+ "id": "c1-the-discount-that-trains-you",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Discount That Trains You",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-discount-that-trains-you.mp3",
+ "duration_s": 151.76,
+ "sentences": [
+  {
+   "text": "The Discount That Trains You",
+   "s": 0,
+   "e": 2580,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 480
+    },
+    {
+     "w": "Discount",
+     "s": 480,
+     "e": 940
+    },
+    {
+     "w": "That",
+     "s": 940,
+     "e": 1340
+    },
+    {
+     "w": "Trains",
+     "s": 1340,
+     "e": 1640
+    },
+    {
+     "w": "You",
+     "s": 1640,
+     "e": 2580
+    }
+   ]
+  },
+  {
+   "text": "Every discount is a lesson, and the customer is the one taking notes.",
+   "s": 3060,
+   "e": 6880,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3060,
+     "e": 3280
+    },
+    {
+     "w": "discount",
+     "s": 3280,
+     "e": 3740
+    },
+    {
+     "w": "is",
+     "s": 3740,
+     "e": 4020
+    },
+    {
+     "w": "a",
+     "s": 4020,
+     "e": 4180
+    },
+    {
+     "w": "lesson,",
+     "s": 4180,
+     "e": 4480
+    },
+    {
+     "w": "and",
+     "s": 4820,
+     "e": 5120
+    },
+    {
+     "w": "the",
+     "s": 5120,
+     "e": 5240
+    },
+    {
+     "w": "customer",
+     "s": 5240,
+     "e": 5560
+    },
+    {
+     "w": "is",
+     "s": 5560,
+     "e": 5920
+    },
+    {
+     "w": "the",
+     "s": 5920,
+     "e": 6080
+    },
+    {
+     "w": "one",
+     "s": 6080,
+     "e": 6240
+    },
+    {
+     "w": "taking",
+     "s": 6240,
+     "e": 6480
+    },
+    {
+     "w": "notes.",
+     "s": 6480,
+     "e": 6880
+    }
+   ]
+  },
+  {
+   "text": "The first time a shop cuts its price, buyers read it as luck.",
+   "s": 7860,
+   "e": 11420,
+   "words": [
+    {
+     "w": "The",
+     "s": 7860,
+     "e": 8060
+    },
+    {
+     "w": "first",
+     "s": 8060,
+     "e": 8280
+    },
+    {
+     "w": "time",
+     "s": 8280,
+     "e": 8520
+    },
+    {
+     "w": "a",
+     "s": 8520,
+     "e": 8680
+    },
+    {
+     "w": "shop",
+     "s": 8680,
+     "e": 8820
+    },
+    {
+     "w": "cuts",
+     "s": 8820,
+     "e": 9060
+    },
+    {
+     "w": "its",
+     "s": 9060,
+     "e": 9260
+    },
+    {
+     "w": "price,",
+     "s": 9260,
+     "e": 9640
+    },
+    {
+     "w": "buyers",
+     "s": 10420,
+     "e": 10500
+    },
+    {
+     "w": "read",
+     "s": 10500,
+     "e": 10740
+    },
+    {
+     "w": "it",
+     "s": 10740,
+     "e": 10920
+    },
+    {
+     "w": "as",
+     "s": 10920,
+     "e": 11120
+    },
+    {
+     "w": "luck.",
+     "s": 11120,
+     "e": 11420
+    }
+   ]
+  },
+  {
+   "text": "The second time, they read it as a pattern.",
+   "s": 12080,
+   "e": 14440,
+   "words": [
+    {
+     "w": "The",
+     "s": 12080,
+     "e": 12340
+    },
+    {
+     "w": "second",
+     "s": 12340,
+     "e": 12560
+    },
+    {
+     "w": "time,",
+     "s": 12560,
+     "e": 12980
+    },
+    {
+     "w": "they",
+     "s": 13120,
+     "e": 13440
+    },
+    {
+     "w": "read",
+     "s": 13440,
+     "e": 13620
+    },
+    {
+     "w": "it",
+     "s": 13620,
+     "e": 13800
+    },
+    {
+     "w": "as",
+     "s": 13800,
+     "e": 14000
+    },
+    {
+     "w": "a",
+     "s": 14000,
+     "e": 14120
+    },
+    {
+     "w": "pattern.",
+     "s": 14120,
+     "e": 14440
+    }
+   ]
+  },
+  {
+   "text": "By the third, they stop buying at full price and start waiting, because waiting has started to pay.",
+   "s": 15340,
+   "e": 21440,
+   "words": [
+    {
+     "w": "By",
+     "s": 15340,
+     "e": 15580
+    },
+    {
+     "w": "the",
+     "s": 15580,
+     "e": 15760
+    },
+    {
+     "w": "third,",
+     "s": 15760,
+     "e": 16020
+    },
+    {
+     "w": "they",
+     "s": 16440,
+     "e": 16640
+    },
+    {
+     "w": "stop",
+     "s": 16640,
+     "e": 16940
+    },
+    {
+     "w": "buying",
+     "s": 16940,
+     "e": 17280
+    },
+    {
+     "w": "at",
+     "s": 17280,
+     "e": 17480
+    },
+    {
+     "w": "full",
+     "s": 17480,
+     "e": 17720
+    },
+    {
+     "w": "price",
+     "s": 17720,
+     "e": 18020
+    },
+    {
+     "w": "and",
+     "s": 18020,
+     "e": 18600
+    },
+    {
+     "w": "start",
+     "s": 18600,
+     "e": 18840
+    },
+    {
+     "w": "waiting,",
+     "s": 18840,
+     "e": 19180
+    },
+    {
+     "w": "because",
+     "s": 19560,
+     "e": 19920
+    },
+    {
+     "w": "waiting",
+     "s": 19920,
+     "e": 20260
+    },
+    {
+     "w": "has",
+     "s": 20260,
+     "e": 20620
+    },
+    {
+     "w": "started",
+     "s": 20620,
+     "e": 20940
+    },
+    {
+     "w": "to",
+     "s": 20940,
+     "e": 21160
+    },
+    {
+     "w": "pay.",
+     "s": 21160,
+     "e": 21440
+    }
+   ]
+  },
+  {
+   "text": "Nothing in that sequence is irrational.",
+   "s": 22400,
+   "e": 24480,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 22400,
+     "e": 22740
+    },
+    {
+     "w": "in",
+     "s": 22740,
+     "e": 23060
+    },
+    {
+     "w": "that",
+     "s": 23060,
+     "e": 23200
+    },
+    {
+     "w": "sequence",
+     "s": 23200,
+     "e": 23640
+    },
+    {
+     "w": "is",
+     "s": 23640,
+     "e": 24000
+    },
+    {
+     "w": "irrational.",
+     "s": 24000,
+     "e": 24480
+    }
+   ]
+  },
+  {
+   "text": "It is exactly what the shop taught them.",
+   "s": 25080,
+   "e": 26940,
+   "words": [
+    {
+     "w": "It",
+     "s": 25080,
+     "e": 25240
+    },
+    {
+     "w": "is",
+     "s": 25240,
+     "e": 25360
+    },
+    {
+     "w": "exactly",
+     "s": 25360,
+     "e": 25720
+    },
+    {
+     "w": "what",
+     "s": 25720,
+     "e": 26000
+    },
+    {
+     "w": "the",
+     "s": 26000,
+     "e": 26140
+    },
+    {
+     "w": "shop",
+     "s": 26140,
+     "e": 26340
+    },
+    {
+     "w": "taught",
+     "s": 26340,
+     "e": 26600
+    },
+    {
+     "w": "them.",
+     "s": 26600,
+     "e": 26940
+    }
+   ]
+  },
+  {
+   "text": "This is the quiet cost of discounting, and it almost never appears in the report that approved the discount.",
+   "s": 26940,
+   "e": 33500,
+   "words": [
+    {
+     "w": "This",
+     "s": 26940,
+     "e": 27880
+    },
+    {
+     "w": "is",
+     "s": 27880,
+     "e": 28120
+    },
+    {
+     "w": "the",
+     "s": 28120,
+     "e": 28300
+    },
+    {
+     "w": "quiet",
+     "s": 28300,
+     "e": 28680
+    },
+    {
+     "w": "cost",
+     "s": 28680,
+     "e": 29060
+    },
+    {
+     "w": "of",
+     "s": 29060,
+     "e": 29360
+    },
+    {
+     "w": "discounting,",
+     "s": 29360,
+     "e": 30100
+    },
+    {
+     "w": "and",
+     "s": 30360,
+     "e": 30560
+    },
+    {
+     "w": "it",
+     "s": 30560,
+     "e": 30660
+    },
+    {
+     "w": "almost",
+     "s": 30660,
+     "e": 30860
+    },
+    {
+     "w": "never",
+     "s": 30860,
+     "e": 31140
+    },
+    {
+     "w": "appears",
+     "s": 31140,
+     "e": 31580
+    },
+    {
+     "w": "in",
+     "s": 31580,
+     "e": 31840
+    },
+    {
+     "w": "the",
+     "s": 31840,
+     "e": 31960
+    },
+    {
+     "w": "report",
+     "s": 31960,
+     "e": 32280
+    },
+    {
+     "w": "that",
+     "s": 32280,
+     "e": 32520
+    },
+    {
+     "w": "approved",
+     "s": 32520,
+     "e": 32860
+    },
+    {
+     "w": "the",
+     "s": 32860,
+     "e": 33120
+    },
+    {
+     "w": "discount.",
+     "s": 33120,
+     "e": 33500
+    }
+   ]
+  },
+  {
+   "text": "The report shows the extra units sold this month.",
+   "s": 34280,
+   "e": 36880,
+   "words": [
+    {
+     "w": "The",
+     "s": 34280,
+     "e": 34440
+    },
+    {
+     "w": "report",
+     "s": 34440,
+     "e": 34760
+    },
+    {
+     "w": "shows",
+     "s": 34760,
+     "e": 35060
+    },
+    {
+     "w": "the",
+     "s": 35060,
+     "e": 35300
+    },
+    {
+     "w": "extra",
+     "s": 35300,
+     "e": 35680
+    },
+    {
+     "w": "units",
+     "s": 35680,
+     "e": 35980
+    },
+    {
+     "w": "sold",
+     "s": 35980,
+     "e": 36300
+    },
+    {
+     "w": "this",
+     "s": 36300,
+     "e": 36640
+    },
+    {
+     "w": "month.",
+     "s": 36640,
+     "e": 36880
+    }
+   ]
+  },
+  {
+   "text": "It does not show the customers who will now sit out next month.",
+   "s": 37600,
+   "e": 40640,
+   "words": [
+    {
+     "w": "It",
+     "s": 37600,
+     "e": 37800
+    },
+    {
+     "w": "does",
+     "s": 37800,
+     "e": 37920
+    },
+    {
+     "w": "not",
+     "s": 37920,
+     "e": 38120
+    },
+    {
+     "w": "show",
+     "s": 38120,
+     "e": 38340
+    },
+    {
+     "w": "the",
+     "s": 38340,
+     "e": 38500
+    },
+    {
+     "w": "customers",
+     "s": 38500,
+     "e": 38900
+    },
+    {
+     "w": "who",
+     "s": 38900,
+     "e": 39300
+    },
+    {
+     "w": "will",
+     "s": 39300,
+     "e": 39420
+    },
+    {
+     "w": "now",
+     "s": 39420,
+     "e": 39600
+    },
+    {
+     "w": "sit",
+     "s": 39600,
+     "e": 39820
+    },
+    {
+     "w": "out",
+     "s": 39820,
+     "e": 40000
+    },
+    {
+     "w": "next",
+     "s": 40000,
+     "e": 40280
+    },
+    {
+     "w": "month.",
+     "s": 40280,
+     "e": 40640
+    }
+   ]
+  },
+  {
+   "text": "A price cut does two things at once.",
+   "s": 41460,
+   "e": 43540,
+   "words": [
+    {
+     "w": "A",
+     "s": 41460,
+     "e": 41600
+    },
+    {
+     "w": "price",
+     "s": 41600,
+     "e": 41820
+    },
+    {
+     "w": "cut",
+     "s": 41820,
+     "e": 42080
+    },
+    {
+     "w": "does",
+     "s": 42080,
+     "e": 42340
+    },
+    {
+     "w": "two",
+     "s": 42340,
+     "e": 42640
+    },
+    {
+     "w": "things",
+     "s": 42640,
+     "e": 42940
+    },
+    {
+     "w": "at",
+     "s": 42940,
+     "e": 43180
+    },
+    {
+     "w": "once.",
+     "s": 43180,
+     "e": 43540
+    }
+   ]
+  },
+  {
+   "text": "It moves product today, and it moves the reference price in the buyer's head.",
+   "s": 44060,
+   "e": 48240,
+   "words": [
+    {
+     "w": "It",
+     "s": 44060,
+     "e": 44280
+    },
+    {
+     "w": "moves",
+     "s": 44280,
+     "e": 44500
+    },
+    {
+     "w": "product",
+     "s": 44500,
+     "e": 44840
+    },
+    {
+     "w": "today,",
+     "s": 44840,
+     "e": 45260
+    },
+    {
+     "w": "and",
+     "s": 45760,
+     "e": 45900
+    },
+    {
+     "w": "it",
+     "s": 45900,
+     "e": 46000
+    },
+    {
+     "w": "moves",
+     "s": 46000,
+     "e": 46280
+    },
+    {
+     "w": "the",
+     "s": 46280,
+     "e": 46500
+    },
+    {
+     "w": "reference",
+     "s": 46500,
+     "e": 46880
+    },
+    {
+     "w": "price",
+     "s": 46880,
+     "e": 47240
+    },
+    {
+     "w": "in",
+     "s": 47240,
+     "e": 47520
+    },
+    {
+     "w": "the",
+     "s": 47520,
+     "e": 47660
+    },
+    {
+     "w": "buyer's",
+     "s": 47660,
+     "e": 48040
+    },
+    {
+     "w": "head.",
+     "s": 48040,
+     "e": 48240
+    }
+   ]
+  },
+  {
+   "text": "The reference price is the number people carry around and compare against.",
+   "s": 48960,
+   "e": 52640,
+   "words": [
+    {
+     "w": "The",
+     "s": 48960,
+     "e": 49240
+    },
+    {
+     "w": "reference",
+     "s": 49240,
+     "e": 49600
+    },
+    {
+     "w": "price",
+     "s": 49600,
+     "e": 49900
+    },
+    {
+     "w": "is",
+     "s": 49900,
+     "e": 50180
+    },
+    {
+     "w": "the",
+     "s": 50180,
+     "e": 50380
+    },
+    {
+     "w": "number",
+     "s": 50380,
+     "e": 50560
+    },
+    {
+     "w": "people",
+     "s": 50560,
+     "e": 50840
+    },
+    {
+     "w": "carry",
+     "s": 50840,
+     "e": 51240
+    },
+    {
+     "w": "around",
+     "s": 51240,
+     "e": 51600
+    },
+    {
+     "w": "and",
+     "s": 51600,
+     "e": 51900
+    },
+    {
+     "w": "compare",
+     "s": 51900,
+     "e": 52280
+    },
+    {
+     "w": "against.",
+     "s": 52280,
+     "e": 52640
+    }
+   ]
+  },
+  {
+   "text": "Once it drops, the old price stops looking normal and starts looking expensive.",
+   "s": 53000,
+   "e": 58000,
+   "words": [
+    {
+     "w": "Once",
+     "s": 53000,
+     "e": 53580
+    },
+    {
+     "w": "it",
+     "s": 53580,
+     "e": 53740
+    },
+    {
+     "w": "drops,",
+     "s": 53740,
+     "e": 53980
+    },
+    {
+     "w": "the",
+     "s": 54540,
+     "e": 54620
+    },
+    {
+     "w": "old",
+     "s": 54620,
+     "e": 54860
+    },
+    {
+     "w": "price",
+     "s": 54860,
+     "e": 55120
+    },
+    {
+     "w": "stops",
+     "s": 55120,
+     "e": 55560
+    },
+    {
+     "w": "looking",
+     "s": 55560,
+     "e": 55940
+    },
+    {
+     "w": "normal",
+     "s": 55940,
+     "e": 56320
+    },
+    {
+     "w": "and",
+     "s": 56320,
+     "e": 56780
+    },
+    {
+     "w": "starts",
+     "s": 56780,
+     "e": 57040
+    },
+    {
+     "w": "looking",
+     "s": 57040,
+     "e": 57420
+    },
+    {
+     "w": "expensive.",
+     "s": 57420,
+     "e": 58000
+    }
+   ]
+  },
+  {
+   "text": "So the next campaign has to be deeper than the last one to feel like a deal.",
+   "s": 58740,
+   "e": 62980,
+   "words": [
+    {
+     "w": "So",
+     "s": 58740,
+     "e": 58980
+    },
+    {
+     "w": "the",
+     "s": 58980,
+     "e": 59120
+    },
+    {
+     "w": "next",
+     "s": 59120,
+     "e": 59360
+    },
+    {
+     "w": "campaign",
+     "s": 59360,
+     "e": 59780
+    },
+    {
+     "w": "has",
+     "s": 59780,
+     "e": 60280
+    },
+    {
+     "w": "to",
+     "s": 60280,
+     "e": 60440
+    },
+    {
+     "w": "be",
+     "s": 60440,
+     "e": 60600
+    },
+    {
+     "w": "deeper",
+     "s": 60600,
+     "e": 60880
+    },
+    {
+     "w": "than",
+     "s": 60880,
+     "e": 61180
+    },
+    {
+     "w": "the",
+     "s": 61180,
+     "e": 61320
+    },
+    {
+     "w": "last",
+     "s": 61320,
+     "e": 61580
+    },
+    {
+     "w": "one",
+     "s": 61580,
+     "e": 61860
+    },
+    {
+     "w": "to",
+     "s": 61860,
+     "e": 62220
+    },
+    {
+     "w": "feel",
+     "s": 62220,
+     "e": 62420
+    },
+    {
+     "w": "like",
+     "s": 62420,
+     "e": 62640
+    },
+    {
+     "w": "a",
+     "s": 62640,
+     "e": 62760
+    },
+    {
+     "w": "deal.",
+     "s": 62760,
+     "e": 62980
+    }
+   ]
+  },
+  {
+   "text": "That is how a brand ends up with a permanent sale and a shrinking margin.",
+   "s": 63660,
+   "e": 67460,
+   "words": [
+    {
+     "w": "That",
+     "s": 63660,
+     "e": 63940
+    },
+    {
+     "w": "is",
+     "s": 63940,
+     "e": 64120
+    },
+    {
+     "w": "how",
+     "s": 64120,
+     "e": 64280
+    },
+    {
+     "w": "a",
+     "s": 64280,
+     "e": 64420
+    },
+    {
+     "w": "brand",
+     "s": 64420,
+     "e": 64640
+    },
+    {
+     "w": "ends",
+     "s": 64640,
+     "e": 64920
+    },
+    {
+     "w": "up",
+     "s": 64920,
+     "e": 65120
+    },
+    {
+     "w": "with",
+     "s": 65120,
+     "e": 65300
+    },
+    {
+     "w": "a",
+     "s": 65300,
+     "e": 65420
+    },
+    {
+     "w": "permanent",
+     "s": 65420,
+     "e": 65760
+    },
+    {
+     "w": "sale",
+     "s": 65760,
+     "e": 66140
+    },
+    {
+     "w": "and",
+     "s": 66140,
+     "e": 66640
+    },
+    {
+     "w": "a",
+     "s": 66640,
+     "e": 66780
+    },
+    {
+     "w": "shrinking",
+     "s": 66780,
+     "e": 67000
+    },
+    {
+     "w": "margin.",
+     "s": 67000,
+     "e": 67460
+    }
+   ]
+  },
+  {
+   "text": "It is also how a limited offer becomes a calendar event that shoppers plan around.",
+   "s": 68240,
+   "e": 72600,
+   "words": [
+    {
+     "w": "It",
+     "s": 68240,
+     "e": 68380
+    },
+    {
+     "w": "is",
+     "s": 68380,
+     "e": 68480
+    },
+    {
+     "w": "also",
+     "s": 68480,
+     "e": 68760
+    },
+    {
+     "w": "how",
+     "s": 68760,
+     "e": 69000
+    },
+    {
+     "w": "a",
+     "s": 69000,
+     "e": 69160
+    },
+    {
+     "w": "limited",
+     "s": 69160,
+     "e": 69420
+    },
+    {
+     "w": "offer",
+     "s": 69420,
+     "e": 69880
+    },
+    {
+     "w": "becomes",
+     "s": 69880,
+     "e": 70440
+    },
+    {
+     "w": "a",
+     "s": 70440,
+     "e": 70640
+    },
+    {
+     "w": "calendar",
+     "s": 70640,
+     "e": 70980
+    },
+    {
+     "w": "event",
+     "s": 70980,
+     "e": 71380
+    },
+    {
+     "w": "that",
+     "s": 71380,
+     "e": 71660
+    },
+    {
+     "w": "shoppers",
+     "s": 71660,
+     "e": 71940
+    },
+    {
+     "w": "plan",
+     "s": 71940,
+     "e": 72300
+    },
+    {
+     "w": "around.",
+     "s": 72300,
+     "e": 72600
+    }
+   ]
+  },
+  {
+   "text": "There is a second effect, and it is worse.",
+   "s": 73460,
+   "e": 75840,
+   "words": [
+    {
+     "w": "There",
+     "s": 73460,
+     "e": 73720
+    },
+    {
+     "w": "is",
+     "s": 73720,
+     "e": 73860
+    },
+    {
+     "w": "a",
+     "s": 73860,
+     "e": 74000
+    },
+    {
+     "w": "second",
+     "s": 74000,
+     "e": 74260
+    },
+    {
+     "w": "effect,",
+     "s": 74260,
+     "e": 74620
+    },
+    {
+     "w": "and",
+     "s": 75040,
+     "e": 75240
+    },
+    {
+     "w": "it",
+     "s": 75240,
+     "e": 75400
+    },
+    {
+     "w": "is",
+     "s": 75400,
+     "e": 75540
+    },
+    {
+     "w": "worse.",
+     "s": 75540,
+     "e": 75840
+    }
+   ]
+  },
+  {
+   "text": "Discounts reward the wrong behaviour.",
+   "s": 77160,
+   "e": 78420,
+   "words": [
+    {
+     "w": "Discounts",
+     "s": 77160,
+     "e": 77520
+    },
+    {
+     "w": "reward",
+     "s": 77520,
+     "e": 77800
+    },
+    {
+     "w": "the",
+     "s": 77800,
+     "e": 78060
+    },
+    {
+     "w": "wrong",
+     "s": 78060,
+     "e": 78340
+    },
+    {
+     "w": "behaviour.",
+     "s": 78340,
+     "e": 78420
+    }
+   ]
+  },
+  {
+   "text": "They reward the person who waited, and they punish the person who bought early, who is usually the person who likes you most.",
+   "s": 79700,
+   "e": 86080,
+   "words": [
+    {
+     "w": "They",
+     "s": 79700,
+     "e": 79940
+    },
+    {
+     "w": "reward",
+     "s": 79940,
+     "e": 80220
+    },
+    {
+     "w": "the",
+     "s": 80220,
+     "e": 80420
+    },
+    {
+     "w": "person",
+     "s": 80420,
+     "e": 80720
+    },
+    {
+     "w": "who",
+     "s": 80720,
+     "e": 80940
+    },
+    {
+     "w": "waited,",
+     "s": 80940,
+     "e": 81240
+    },
+    {
+     "w": "and",
+     "s": 81720,
+     "e": 81820
+    },
+    {
+     "w": "they",
+     "s": 81820,
+     "e": 81960
+    },
+    {
+     "w": "punish",
+     "s": 81960,
+     "e": 82160
+    },
+    {
+     "w": "the",
+     "s": 82160,
+     "e": 82400
+    },
+    {
+     "w": "person",
+     "s": 82400,
+     "e": 82680
+    },
+    {
+     "w": "who",
+     "s": 82680,
+     "e": 82900
+    },
+    {
+     "w": "bought",
+     "s": 82900,
+     "e": 83100
+    },
+    {
+     "w": "early,",
+     "s": 83100,
+     "e": 83540
+    },
+    {
+     "w": "who",
+     "s": 84060,
+     "e": 84200
+    },
+    {
+     "w": "is",
+     "s": 84200,
+     "e": 84320
+    },
+    {
+     "w": "usually",
+     "s": 84320,
+     "e": 84640
+    },
+    {
+     "w": "the",
+     "s": 84640,
+     "e": 84860
+    },
+    {
+     "w": "person",
+     "s": 84860,
+     "e": 85140
+    },
+    {
+     "w": "who",
+     "s": 85140,
+     "e": 85400
+    },
+    {
+     "w": "likes",
+     "s": 85400,
+     "e": 85560
+    },
+    {
+     "w": "you",
+     "s": 85560,
+     "e": 85820
+    },
+    {
+     "w": "most.",
+     "s": 85820,
+     "e": 86080
+    }
+   ]
+  },
+  {
+   "text": "Do that often enough and your best customers learn to behave like strangers.",
+   "s": 86860,
+   "e": 90700,
+   "words": [
+    {
+     "w": "Do",
+     "s": 86860,
+     "e": 87060
+    },
+    {
+     "w": "that",
+     "s": 87060,
+     "e": 87240
+    },
+    {
+     "w": "often",
+     "s": 87240,
+     "e": 87540
+    },
+    {
+     "w": "enough",
+     "s": 87540,
+     "e": 87820
+    },
+    {
+     "w": "and",
+     "s": 88120,
+     "e": 88340
+    },
+    {
+     "w": "your",
+     "s": 88340,
+     "e": 88460
+    },
+    {
+     "w": "best",
+     "s": 88460,
+     "e": 88720
+    },
+    {
+     "w": "customers",
+     "s": 88720,
+     "e": 89200
+    },
+    {
+     "w": "learn",
+     "s": 89200,
+     "e": 89560
+    },
+    {
+     "w": "to",
+     "s": 89560,
+     "e": 89740
+    },
+    {
+     "w": "behave",
+     "s": 89740,
+     "e": 90020
+    },
+    {
+     "w": "like",
+     "s": 90020,
+     "e": 90280
+    },
+    {
+     "w": "strangers.",
+     "s": 90280,
+     "e": 90700
+    }
+   ]
+  },
+  {
+   "text": "None of this means discounts are a mistake.",
+   "s": 91760,
+   "e": 93600,
+   "words": [
+    {
+     "w": "None",
+     "s": 91760,
+     "e": 91860
+    },
+    {
+     "w": "of",
+     "s": 91860,
+     "e": 92020
+    },
+    {
+     "w": "this",
+     "s": 92020,
+     "e": 92180
+    },
+    {
+     "w": "means",
+     "s": 92180,
+     "e": 92440
+    },
+    {
+     "w": "discounts",
+     "s": 92440,
+     "e": 92880
+    },
+    {
+     "w": "are",
+     "s": 92880,
+     "e": 93200
+    },
+    {
+     "w": "a",
+     "s": 93200,
+     "e": 93300
+    },
+    {
+     "w": "mistake.",
+     "s": 93300,
+     "e": 93600
+    }
+   ]
+  },
+  {
+   "text": "A discount is the right tool when you have stock you cannot store, a season you cannot extend, or a product whose value falls every week.",
+   "s": 94440,
+   "e": 103020,
+   "words": [
+    {
+     "w": "A",
+     "s": 94440,
+     "e": 94580
+    },
+    {
+     "w": "discount",
+     "s": 94580,
+     "e": 94900
+    },
+    {
+     "w": "is",
+     "s": 94900,
+     "e": 95160
+    },
+    {
+     "w": "the",
+     "s": 95160,
+     "e": 95320
+    },
+    {
+     "w": "right",
+     "s": 95320,
+     "e": 95500
+    },
+    {
+     "w": "tool",
+     "s": 95500,
+     "e": 95820
+    },
+    {
+     "w": "when",
+     "s": 95820,
+     "e": 96280
+    },
+    {
+     "w": "you",
+     "s": 96280,
+     "e": 96400
+    },
+    {
+     "w": "have",
+     "s": 96400,
+     "e": 96540
+    },
+    {
+     "w": "stock",
+     "s": 96540,
+     "e": 96860
+    },
+    {
+     "w": "you",
+     "s": 96860,
+     "e": 97120
+    },
+    {
+     "w": "cannot",
+     "s": 97120,
+     "e": 97380
+    },
+    {
+     "w": "store,",
+     "s": 97380,
+     "e": 97800
+    },
+    {
+     "w": "a",
+     "s": 98320,
+     "e": 98520
+    },
+    {
+     "w": "season",
+     "s": 98520,
+     "e": 98820
+    },
+    {
+     "w": "you",
+     "s": 98820,
+     "e": 99180
+    },
+    {
+     "w": "cannot",
+     "s": 99180,
+     "e": 99480
+    },
+    {
+     "w": "extend,",
+     "s": 99480,
+     "e": 99920
+    },
+    {
+     "w": "or",
+     "s": 100360,
+     "e": 100700
+    },
+    {
+     "w": "a",
+     "s": 100700,
+     "e": 100820
+    },
+    {
+     "w": "product",
+     "s": 100820,
+     "e": 101180
+    },
+    {
+     "w": "whose",
+     "s": 101180,
+     "e": 101560
+    },
+    {
+     "w": "value",
+     "s": 101560,
+     "e": 101900
+    },
+    {
+     "w": "falls",
+     "s": 101900,
+     "e": 102260
+    },
+    {
+     "w": "every",
+     "s": 102260,
+     "e": 102740
+    },
+    {
+     "w": "week.",
+     "s": 102740,
+     "e": 103020
+    }
+   ]
+  },
+  {
+   "text": "It is the wrong tool when the only problem is that this month's target is short.",
+   "s": 103860,
+   "e": 108000,
+   "words": [
+    {
+     "w": "It",
+     "s": 103860,
+     "e": 104040
+    },
+    {
+     "w": "is",
+     "s": 104040,
+     "e": 104140
+    },
+    {
+     "w": "the",
+     "s": 104140,
+     "e": 104320
+    },
+    {
+     "w": "wrong",
+     "s": 104320,
+     "e": 104540
+    },
+    {
+     "w": "tool",
+     "s": 104540,
+     "e": 104860
+    },
+    {
+     "w": "when",
+     "s": 104860,
+     "e": 105280
+    },
+    {
+     "w": "the",
+     "s": 105280,
+     "e": 105400
+    },
+    {
+     "w": "only",
+     "s": 105400,
+     "e": 105640
+    },
+    {
+     "w": "problem",
+     "s": 105640,
+     "e": 106000
+    },
+    {
+     "w": "is",
+     "s": 106000,
+     "e": 106260
+    },
+    {
+     "w": "that",
+     "s": 106260,
+     "e": 106460
+    },
+    {
+     "w": "this",
+     "s": 106460,
+     "e": 106740
+    },
+    {
+     "w": "month's",
+     "s": 106740,
+     "e": 107220
+    },
+    {
+     "w": "target",
+     "s": 107220,
+     "e": 107440
+    },
+    {
+     "w": "is",
+     "s": 107440,
+     "e": 107720
+    },
+    {
+     "w": "short.",
+     "s": 107720,
+     "e": 108000
+    }
+   ]
+  },
+  {
+   "text": "The difference is whether you are pricing to clear something or pricing to hit a number.",
+   "s": 108840,
+   "e": 112960,
+   "words": [
+    {
+     "w": "The",
+     "s": 108840,
+     "e": 108920
+    },
+    {
+     "w": "difference",
+     "s": 108920,
+     "e": 109220
+    },
+    {
+     "w": "is",
+     "s": 109220,
+     "e": 109500
+    },
+    {
+     "w": "whether",
+     "s": 109500,
+     "e": 109700
+    },
+    {
+     "w": "you",
+     "s": 109700,
+     "e": 109900
+    },
+    {
+     "w": "are",
+     "s": 109900,
+     "e": 110020
+    },
+    {
+     "w": "pricing",
+     "s": 110020,
+     "e": 110300
+    },
+    {
+     "w": "to",
+     "s": 110300,
+     "e": 110600
+    },
+    {
+     "w": "clear",
+     "s": 110600,
+     "e": 110860
+    },
+    {
+     "w": "something",
+     "s": 110860,
+     "e": 111280
+    },
+    {
+     "w": "or",
+     "s": 111280,
+     "e": 111800
+    },
+    {
+     "w": "pricing",
+     "s": 111800,
+     "e": 112140
+    },
+    {
+     "w": "to",
+     "s": 112140,
+     "e": 112400
+    },
+    {
+     "w": "hit",
+     "s": 112400,
+     "e": 112580
+    },
+    {
+     "w": "a",
+     "s": 112580,
+     "e": 112700
+    },
+    {
+     "w": "number.",
+     "s": 112700,
+     "e": 112960
+    }
+   ]
+  },
+  {
+   "text": "Brands that discount well tend to follow a few habits.",
+   "s": 114120,
+   "e": 116660,
+   "words": [
+    {
+     "w": "Brands",
+     "s": 114120,
+     "e": 114200
+    },
+    {
+     "w": "that",
+     "s": 114200,
+     "e": 114400
+    },
+    {
+     "w": "discount",
+     "s": 114400,
+     "e": 114800
+    },
+    {
+     "w": "well",
+     "s": 114800,
+     "e": 115100
+    },
+    {
+     "w": "tend",
+     "s": 115100,
+     "e": 115460
+    },
+    {
+     "w": "to",
+     "s": 115460,
+     "e": 115640
+    },
+    {
+     "w": "follow",
+     "s": 115640,
+     "e": 115900
+    },
+    {
+     "w": "a",
+     "s": 115900,
+     "e": 116080
+    },
+    {
+     "w": "few",
+     "s": 116080,
+     "e": 116260
+    },
+    {
+     "w": "habits.",
+     "s": 116260,
+     "e": 116660
+    }
+   ]
+  },
+  {
+   "text": "They discount rarely, and they say why.",
+   "s": 117340,
+   "e": 119420,
+   "words": [
+    {
+     "w": "They",
+     "s": 117340,
+     "e": 117520
+    },
+    {
+     "w": "discount",
+     "s": 117520,
+     "e": 117880
+    },
+    {
+     "w": "rarely,",
+     "s": 117880,
+     "e": 118280
+    },
+    {
+     "w": "and",
+     "s": 118280,
+     "e": 118800
+    },
+    {
+     "w": "they",
+     "s": 118800,
+     "e": 118940
+    },
+    {
+     "w": "say",
+     "s": 118940,
+     "e": 119120
+    },
+    {
+     "w": "why.",
+     "s": 119120,
+     "e": 119420
+    }
+   ]
+  },
+  {
+   "text": "They protect the entry price and give value somewhere else, in a bundle, a longer warranty, a better return policy.",
+   "s": 120260,
+   "e": 127480,
+   "words": [
+    {
+     "w": "They",
+     "s": 120260,
+     "e": 120460
+    },
+    {
+     "w": "protect",
+     "s": 120460,
+     "e": 120760
+    },
+    {
+     "w": "the",
+     "s": 120760,
+     "e": 120940
+    },
+    {
+     "w": "entry",
+     "s": 120940,
+     "e": 121280
+    },
+    {
+     "w": "price",
+     "s": 121280,
+     "e": 121580
+    },
+    {
+     "w": "and",
+     "s": 121580,
+     "e": 122040
+    },
+    {
+     "w": "give",
+     "s": 122040,
+     "e": 122220
+    },
+    {
+     "w": "value",
+     "s": 122220,
+     "e": 122500
+    },
+    {
+     "w": "somewhere",
+     "s": 122500,
+     "e": 122980
+    },
+    {
+     "w": "else,",
+     "s": 122980,
+     "e": 123380
+    },
+    {
+     "w": "in",
+     "s": 123960,
+     "e": 124160
+    },
+    {
+     "w": "a",
+     "s": 124160,
+     "e": 124300
+    },
+    {
+     "w": "bundle,",
+     "s": 124300,
+     "e": 124580
+    },
+    {
+     "w": "a",
+     "s": 124980,
+     "e": 125120
+    },
+    {
+     "w": "longer",
+     "s": 125120,
+     "e": 125360
+    },
+    {
+     "w": "warranty,",
+     "s": 125360,
+     "e": 125920
+    },
+    {
+     "w": "a",
+     "s": 126300,
+     "e": 126460
+    },
+    {
+     "w": "better",
+     "s": 126460,
+     "e": 126620
+    },
+    {
+     "w": "return",
+     "s": 126620,
+     "e": 127020
+    },
+    {
+     "w": "policy.",
+     "s": 127020,
+     "e": 127480
+    }
+   ]
+  },
+  {
+   "text": "They keep full price meaningful by making it worth paying.",
+   "s": 128140,
+   "e": 131620,
+   "words": [
+    {
+     "w": "They",
+     "s": 128140,
+     "e": 128300
+    },
+    {
+     "w": "keep",
+     "s": 128300,
+     "e": 128580
+    },
+    {
+     "w": "full",
+     "s": 128580,
+     "e": 128980
+    },
+    {
+     "w": "price",
+     "s": 128980,
+     "e": 129400
+    },
+    {
+     "w": "meaningful",
+     "s": 129400,
+     "e": 130000
+    },
+    {
+     "w": "by",
+     "s": 130000,
+     "e": 130540
+    },
+    {
+     "w": "making",
+     "s": 130540,
+     "e": 130820
+    },
+    {
+     "w": "it",
+     "s": 130820,
+     "e": 131000
+    },
+    {
+     "w": "worth",
+     "s": 131000,
+     "e": 131200
+    },
+    {
+     "w": "paying.",
+     "s": 131200,
+     "e": 131620
+    }
+   ]
+  },
+  {
+   "text": "And they let loyal customers feel the difference instead of charging them for it.",
+   "s": 132360,
+   "e": 136680,
+   "words": [
+    {
+     "w": "And",
+     "s": 132360,
+     "e": 132580
+    },
+    {
+     "w": "they",
+     "s": 132580,
+     "e": 132680
+    },
+    {
+     "w": "let",
+     "s": 132680,
+     "e": 132860
+    },
+    {
+     "w": "loyal",
+     "s": 132860,
+     "e": 133260
+    },
+    {
+     "w": "customers",
+     "s": 133260,
+     "e": 133800
+    },
+    {
+     "w": "feel",
+     "s": 133800,
+     "e": 134140
+    },
+    {
+     "w": "the",
+     "s": 134140,
+     "e": 134360
+    },
+    {
+     "w": "difference",
+     "s": 134360,
+     "e": 134760
+    },
+    {
+     "w": "instead",
+     "s": 134760,
+     "e": 135380
+    },
+    {
+     "w": "of",
+     "s": 135380,
+     "e": 135520
+    },
+    {
+     "w": "charging",
+     "s": 135520,
+     "e": 135820
+    },
+    {
+     "w": "them",
+     "s": 135820,
+     "e": 136060
+    },
+    {
+     "w": "for",
+     "s": 136060,
+     "e": 136280
+    },
+    {
+     "w": "it.",
+     "s": 136280,
+     "e": 136680
+    }
+   ]
+  },
+  {
+   "text": "A discount is not really a message about the product.",
+   "s": 137520,
+   "e": 140420,
+   "words": [
+    {
+     "w": "A",
+     "s": 137520,
+     "e": 137600
+    },
+    {
+     "w": "discount",
+     "s": 137600,
+     "e": 137960
+    },
+    {
+     "w": "is",
+     "s": 137960,
+     "e": 138260
+    },
+    {
+     "w": "not",
+     "s": 138260,
+     "e": 138500
+    },
+    {
+     "w": "really",
+     "s": 138500,
+     "e": 138860
+    },
+    {
+     "w": "a",
+     "s": 138860,
+     "e": 139140
+    },
+    {
+     "w": "message",
+     "s": 139140,
+     "e": 139460
+    },
+    {
+     "w": "about",
+     "s": 139460,
+     "e": 139880
+    },
+    {
+     "w": "the",
+     "s": 139880,
+     "e": 140060
+    },
+    {
+     "w": "product.",
+     "s": 140060,
+     "e": 140420
+    }
+   ]
+  },
+  {
+   "text": "It is a message about how the product is priced, and customers are extremely good at reading that message.",
+   "s": 141040,
+   "e": 147300,
+   "words": [
+    {
+     "w": "It",
+     "s": 141040,
+     "e": 141220
+    },
+    {
+     "w": "is",
+     "s": 141220,
+     "e": 141340
+    },
+    {
+     "w": "a",
+     "s": 141340,
+     "e": 141480
+    },
+    {
+     "w": "message",
+     "s": 141480,
+     "e": 141720
+    },
+    {
+     "w": "about",
+     "s": 141720,
+     "e": 142060
+    },
+    {
+     "w": "how",
+     "s": 142060,
+     "e": 142340
+    },
+    {
+     "w": "the",
+     "s": 142340,
+     "e": 142540
+    },
+    {
+     "w": "product",
+     "s": 142540,
+     "e": 142880
+    },
+    {
+     "w": "is",
+     "s": 142880,
+     "e": 143080
+    },
+    {
+     "w": "priced,",
+     "s": 143080,
+     "e": 143460
+    },
+    {
+     "w": "and",
+     "s": 143460,
+     "e": 144320
+    },
+    {
+     "w": "customers",
+     "s": 144320,
+     "e": 144760
+    },
+    {
+     "w": "are",
+     "s": 144760,
+     "e": 145060
+    },
+    {
+     "w": "extremely",
+     "s": 145060,
+     "e": 145540
+    },
+    {
+     "w": "good",
+     "s": 145540,
+     "e": 146020
+    },
+    {
+     "w": "at",
+     "s": 146020,
+     "e": 146320
+    },
+    {
+     "w": "reading",
+     "s": 146320,
+     "e": 146620
+    },
+    {
+     "w": "that",
+     "s": 146620,
+     "e": 146880
+    },
+    {
+     "w": "message.",
+     "s": 146880,
+     "e": 147300
+    }
+   ]
+  },
+  {
+   "text": "Ask what you are teaching before you ask what you are earning.",
+   "s": 148260,
+   "e": 151400,
+   "words": [
+    {
+     "w": "Ask",
+     "s": 148260,
+     "e": 148360
+    },
+    {
+     "w": "what",
+     "s": 148360,
+     "e": 148560
+    },
+    {
+     "w": "you",
+     "s": 148560,
+     "e": 148700
+    },
+    {
+     "w": "are",
+     "s": 148700,
+     "e": 148820
+    },
+    {
+     "w": "teaching",
+     "s": 148820,
+     "e": 149240
+    },
+    {
+     "w": "before",
+     "s": 149240,
+     "e": 150060
+    },
+    {
+     "w": "you",
+     "s": 150060,
+     "e": 150360
+    },
+    {
+     "w": "ask",
+     "s": 150360,
+     "e": 150620
+    },
+    {
+     "w": "what",
+     "s": 150620,
+     "e": 150860
+    },
+    {
+     "w": "you",
+     "s": 150860,
+     "e": 151020
+    },
+    {
+     "w": "are",
+     "s": 151020,
+     "e": 151140
+    },
+    {
+     "w": "earning.",
+     "s": 151140,
+     "e": 151400
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "sequence",
+   "en": "a series of steps in order",
+   "ar": "تسلسل",
+   "ex": "Nothing in that sequence is irrational."
+  },
+  {
+   "w": "irrational",
+   "en": "not based on reason",
+   "ar": "غير منطقي",
+   "ex": "Nothing in that sequence is irrational."
+  },
+  {
+   "w": "reference price",
+   "en": "the number a buyer keeps in mind for comparison",
+   "ar": "السعر المرجعي في دماغه",
+   "ex": "It moves the reference price in the buyer's head."
+  },
+  {
+   "w": "permanent",
+   "en": "lasting, with no end date",
+   "ar": "دائم",
+   "ex": "A brand ends up with a permanent sale."
+  },
+  {
+   "w": "margin",
+   "en": "the money left after costs",
+   "ar": "هامش الربح",
+   "ex": "A permanent sale and a shrinking margin."
+  },
+  {
+   "w": "reward",
+   "en": "to give something in return for behaviour",
+   "ar": "يكافئ",
+   "ex": "Discounts reward the wrong behaviour."
+  },
+  {
+   "w": "punish",
+   "en": "to make someone pay for what they did",
+   "ar": "يعاقب",
+   "ex": "They punish the person who bought early."
+  },
+  {
+   "w": "bundle",
+   "en": "several things sold together as one",
+   "ar": "باكدج أو عرض مجمّع",
+   "ex": "Give value in a bundle."
+  },
+  {
+   "w": "warranty",
+   "en": "a promise to repair or replace a product",
+   "ar": "ضمان",
+   "ex": "A longer warranty, a better return policy."
+  },
+  {
+   "w": "habits",
+   "en": "things done regularly without thinking",
+   "ar": "عادات",
+   "ex": "Brands that discount well follow a few habits."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the piece say a discount teaches customers?",
+   "options": [
+    "a) To wait for the next one",
+    "b) To trust the brand more",
+    "c) To buy more at full price"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens to the reference price after a cut?",
+   "options": [
+    "a) It stays where it was",
+    "b) It drops, so the old price starts to look expensive",
+    "c) It rises with demand"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When is a discount the right tool?",
+   "options": [
+    "a) Whenever a monthly target is short",
+    "b) When a competitor cuts first",
+    "c) When you have stock you cannot store or a season you cannot extend"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.76,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 780,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 151.76,
+  "word_count": 425
+ }
+}
