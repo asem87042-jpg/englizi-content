@@ -251,12 +251,26 @@
    "audio": "audio/c1-subscription-economy.mp3",
    "audioSha256": "5d76f185f8163e1ea5557630a0a1960746218462f4a92a1c5686b11aa57aa085",
    "image": "images/c1-subscription-economy.jpg"
+  },
+  {
+   "id": "c1-the-index-effect",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Index Effect",
+   "category": "Deep Dive",
+   "date": "2026-12-21",
+   "words": 502,
+   "durationS": 188.24,
+   "file": "articles/c1-the-index-effect.json",
+   "audio": "audio/c1-the-index-effect.mp3",
+   "audioSha256": "bc7e987e1e44832f57d28f7daec8e203d3547f9c6ef5d14c5b9292776a3e9481",
+   "image": "images/c1-the-index-effect.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-21",
- "version": 19,
+ "version": 20,
  "series": [
   {
    "id": "series-phrasal-verbs",
