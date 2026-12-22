@@ -587,12 +587,26 @@
    "audio": "audio/c1-the-five-star-problem.mp3",
    "audioSha256": "0abd06c8dad9f20357ec2107584504d4e3b8551462c93f72a859773ca7c83a91",
    "image": "images/c1-the-five-star-problem.jpg"
+  },
+  {
+   "id": "a1-der-schluessel-ist-weg",
+   "ver": 1,
+   "level": "A1",
+   "title": "Der Schlüssel ist weg",
+   "category": "Daily Life",
+   "date": "2026-12-22",
+   "words": 128,
+   "durationS": 50.36,
+   "file": "articles/a1-der-schluessel-ist-weg.json",
+   "audio": "audio/a1-der-schluessel-ist-weg.mp3",
+   "audioSha256": "6515a3b2c408d0cc11aaac3a3ec735d9e2e350022cf549ebba87d514bca10f10",
+   "image": "images/a1-der-schluessel-ist-weg.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 43,
+ "version": 44,
  "series": [
   {
    "id": "series-phrasal-verbs",
