@@ -545,12 +545,26 @@
    "audio": "audio/c1-the-meter-under-the-table.mp3",
    "audioSha256": "588b4a6ee87f3a5263489f579b1673786209386a4b768cb99d7cdbe79ea6c8cf",
    "image": "images/c1-the-meter-under-the-table.jpg"
+  },
+  {
+   "id": "c1-the-shelf-that-sells-itself",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Shelf That Sells Itself",
+   "category": "Deep Dive",
+   "date": "2026-12-22",
+   "words": 375,
+   "durationS": 136.44,
+   "file": "articles/c1-the-shelf-that-sells-itself.json",
+   "audio": "audio/c1-the-shelf-that-sells-itself.mp3",
+   "audioSha256": "9df738d4b3286086127c2f192ad7545a53e43b54a95ec20d0c6e4a9b6c85a75f",
+   "image": "images/c1-the-shelf-that-sells-itself.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 40,
+ "version": 41,
  "series": [
   {
    "id": "series-phrasal-verbs",
