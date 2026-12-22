@@ -559,12 +559,26 @@
    "audio": "audio/c1-the-shelf-that-sells-itself.mp3",
    "audioSha256": "9df738d4b3286086127c2f192ad7545a53e43b54a95ec20d0c6e4a9b6c85a75f",
    "image": "images/c1-the-shelf-that-sells-itself.jpg"
+  },
+  {
+   "id": "c1-the-brand-nobody-owns",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Brand Nobody Owns",
+   "category": "Deep Dive",
+   "date": "2026-12-22",
+   "words": 376,
+   "durationS": 137.0,
+   "file": "articles/c1-the-brand-nobody-owns.json",
+   "audio": "audio/c1-the-brand-nobody-owns.mp3",
+   "audioSha256": "b5d878303e4971273201b49bc435dc90a550aa36e5612bb67ebb2a27624a13b6",
+   "image": "images/c1-the-brand-nobody-owns.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 41,
+ "version": 42,
  "series": [
   {
    "id": "series-phrasal-verbs",
