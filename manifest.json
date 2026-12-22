@@ -531,12 +531,26 @@
    "audio": "audio/c1-the-ads-inside-the-answer.mp3",
    "audioSha256": "57834bd1c026942e7a9606d42a3bc1bf266bd14f300e0818771559095cd9acd8",
    "image": "images/c1-the-ads-inside-the-answer.jpg"
+  },
+  {
+   "id": "c1-the-meter-under-the-table",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Meter Under the Table",
+   "category": "Deep Dive",
+   "date": "2026-12-22",
+   "words": 392,
+   "durationS": 151.4,
+   "file": "articles/c1-the-meter-under-the-table.json",
+   "audio": "audio/c1-the-meter-under-the-table.mp3",
+   "audioSha256": "588b4a6ee87f3a5263489f579b1673786209386a4b768cb99d7cdbe79ea6c8cf",
+   "image": "images/c1-the-meter-under-the-table.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 39,
+ "version": 40,
  "series": [
   {
    "id": "series-phrasal-verbs",
