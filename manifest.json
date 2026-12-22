@@ -615,12 +615,26 @@
    "audio": "audio/c1-marketing-capsule-ep6.mp3",
    "audioSha256": "deb10c63fd1de2adf4e187b1a55aa5fae6a47d441492bae4b973d4bb77409e87",
    "image": "images/c1-marketing-capsule-ep6.jpg"
+  },
+  {
+   "id": "a1-berlin-drill",
+   "ver": 1,
+   "level": "A1",
+   "title": "Berlin Trip — A1 Speaking Drill",
+   "category": "German Practice",
+   "date": "2026-12-22",
+   "words": 141,
+   "durationS": 70.6,
+   "file": "articles/a1-berlin-drill.json",
+   "audio": "audio/a1-berlin-drill.mp3",
+   "audioSha256": "5f7359cb37f84d70073a0a3fc3895171354751cc6fdbd0982ec09a71d0838132",
+   "image": "images/a1-berlin-drill.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 45,
+ "version": 46,
  "series": [
   {
    "id": "series-phrasal-verbs",
@@ -639,6 +653,12 @@
    "title": "Deep Dive",
    "category": "Deep Dive",
    "description": "Real-world English at full speed: news, business, marketing and AI — the daily Marketing Capsule and other advanced listening for staying sharp and staying updated. Not lessons; the real thing."
+  },
+  {
+   "id": "series-german-practice",
+   "title": "German Practice",
+   "category": "German Practice",
+   "description": "Asem's own German speaking drills — real A1 scenes to listen to, repeat out loud and master, starting with the Berlin trip."
   }
  ],
  "books": [

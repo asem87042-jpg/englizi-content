@@ -1,0 +1,1100 @@
+{
+ "id": "a1-berlin-drill",
+ "level": "A1",
+ "category": "German Practice",
+ "title": "Berlin Trip — A1 Speaking Drill",
+ "voice": "Muse (German)",
+ "audio": "audio/a1-berlin-drill.mp3",
+ "duration_s": 70.6,
+ "sentences": [
+  {
+   "text": "Hallo, Asem.",
+   "s": 0,
+   "e": 1280,
+   "words": [
+    {
+     "w": "Hallo,",
+     "s": 0,
+     "e": 280
+    },
+    {
+     "w": "Asem.",
+     "s": 280,
+     "e": 1280
+    }
+   ]
+  },
+  {
+   "text": "Wir machen weiter.",
+   "s": 1280,
+   "e": 2000,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 1280,
+     "e": 1360
+    },
+    {
+     "w": "machen",
+     "s": 1360,
+     "e": 1560
+    },
+    {
+     "w": "weiter.",
+     "s": 1560,
+     "e": 2000
+    }
+   ]
+  },
+  {
+   "text": "Eine Reise nach Berlin.",
+   "s": 2440,
+   "e": 3660,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 2440,
+     "e": 2600
+    },
+    {
+     "w": "Reise",
+     "s": 2600,
+     "e": 3060
+    },
+    {
+     "w": "nach",
+     "s": 3060,
+     "e": 3300
+    },
+    {
+     "w": "Berlin.",
+     "s": 3300,
+     "e": 3660
+    }
+   ]
+  },
+  {
+   "text": "Hört zu und spricht dann laut nach.",
+   "s": 4580,
+   "e": 6940,
+   "words": [
+    {
+     "w": "Hört",
+     "s": 4580,
+     "e": 4660
+    },
+    {
+     "w": "zu",
+     "s": 4660,
+     "e": 4940
+    },
+    {
+     "w": "und",
+     "s": 4940,
+     "e": 5640
+    },
+    {
+     "w": "spricht",
+     "s": 5640,
+     "e": 6040
+    },
+    {
+     "w": "dann",
+     "s": 6040,
+     "e": 6320
+    },
+    {
+     "w": "laut",
+     "s": 6320,
+     "e": 6560
+    },
+    {
+     "w": "nach.",
+     "s": 6560,
+     "e": 6940
+    }
+   ]
+  },
+  {
+   "text": "Guten Tag!",
+   "s": 7900,
+   "e": 8340,
+   "words": [
+    {
+     "w": "Guten",
+     "s": 7900,
+     "e": 7980
+    },
+    {
+     "w": "Tag!",
+     "s": 7980,
+     "e": 8340
+    }
+   ]
+  },
+  {
+   "text": "Ich möchte nach Berlin fahren.",
+   "s": 8880,
+   "e": 10740,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 8880,
+     "e": 9060
+    },
+    {
+     "w": "möchte",
+     "s": 9060,
+     "e": 9480
+    },
+    {
+     "w": "nach",
+     "s": 9480,
+     "e": 9860
+    },
+    {
+     "w": "Berlin",
+     "s": 9860,
+     "e": 10300
+    },
+    {
+     "w": "fahren.",
+     "s": 10300,
+     "e": 10740
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 11660,
+   "e": 12060,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 11660,
+     "e": 11800
+    },
+    {
+     "w": "du.",
+     "s": 11800,
+     "e": 12060
+    }
+   ]
+  },
+  {
+   "text": "Guten Tag!",
+   "s": 12880,
+   "e": 13420,
+   "words": [
+    {
+     "w": "Guten",
+     "s": 12880,
+     "e": 12980
+    },
+    {
+     "w": "Tag!",
+     "s": 12980,
+     "e": 13420
+    }
+   ]
+  },
+  {
+   "text": "Ich möchte nach Berlin fahren.",
+   "s": 13860,
+   "e": 15660,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 13860,
+     "e": 14000
+    },
+    {
+     "w": "möchte",
+     "s": 14000,
+     "e": 14360
+    },
+    {
+     "w": "nach",
+     "s": 14360,
+     "e": 14700
+    },
+    {
+     "w": "Berlin",
+     "s": 14700,
+     "e": 15200
+    },
+    {
+     "w": "fahren.",
+     "s": 15200,
+     "e": 15660
+    }
+   ]
+  },
+  {
+   "text": "Wo ist der Bahnhof?",
+   "s": 16460,
+   "e": 17680,
+   "words": [
+    {
+     "w": "Wo",
+     "s": 16460,
+     "e": 16620
+    },
+    {
+     "w": "ist",
+     "s": 16620,
+     "e": 16840
+    },
+    {
+     "w": "der",
+     "s": 16840,
+     "e": 17040
+    },
+    {
+     "w": "Bahnhof?",
+     "s": 17040,
+     "e": 17680
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 18460,
+   "e": 18900,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 18460,
+     "e": 18620
+    },
+    {
+     "w": "du.",
+     "s": 18620,
+     "e": 18900
+    }
+   ]
+  },
+  {
+   "text": "Wo ist der Bahnhof?",
+   "s": 19560,
+   "e": 20740,
+   "words": [
+    {
+     "w": "Wo",
+     "s": 19560,
+     "e": 19700
+    },
+    {
+     "w": "ist",
+     "s": 19700,
+     "e": 19840
+    },
+    {
+     "w": "der",
+     "s": 19840,
+     "e": 20040
+    },
+    {
+     "w": "Bahnhof?",
+     "s": 20040,
+     "e": 20740
+    }
+   ]
+  },
+  {
+   "text": "Der Zug fährt um neun Uhr.",
+   "s": 21400,
+   "e": 23200,
+   "words": [
+    {
+     "w": "Der",
+     "s": 21400,
+     "e": 21540
+    },
+    {
+     "w": "Zug",
+     "s": 21540,
+     "e": 21820
+    },
+    {
+     "w": "fährt",
+     "s": 21820,
+     "e": 22140
+    },
+    {
+     "w": "um",
+     "s": 22140,
+     "e": 22380
+    },
+    {
+     "w": "neun",
+     "s": 22380,
+     "e": 22940
+    },
+    {
+     "w": "Uhr.",
+     "s": 22940,
+     "e": 23200
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 23820,
+   "e": 24260,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 23820,
+     "e": 23980
+    },
+    {
+     "w": "du.",
+     "s": 23980,
+     "e": 24260
+    }
+   ]
+  },
+  {
+   "text": "Der Zug fährt um neun Uhr.",
+   "s": 24940,
+   "e": 26700,
+   "words": [
+    {
+     "w": "Der",
+     "s": 24940,
+     "e": 25040
+    },
+    {
+     "w": "Zug",
+     "s": 25040,
+     "e": 25320
+    },
+    {
+     "w": "fährt",
+     "s": 25320,
+     "e": 25600
+    },
+    {
+     "w": "um",
+     "s": 25600,
+     "e": 25880
+    },
+    {
+     "w": "neun",
+     "s": 25880,
+     "e": 26460
+    },
+    {
+     "w": "Uhr.",
+     "s": 26460,
+     "e": 26700
+    }
+   ]
+  },
+  {
+   "text": "Ich brauche eine Fahrkarte nach Berlin, bitte.",
+   "s": 26700,
+   "e": 30240,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 26700,
+     "e": 27520
+    },
+    {
+     "w": "brauche",
+     "s": 27520,
+     "e": 27820
+    },
+    {
+     "w": "eine",
+     "s": 27820,
+     "e": 28160
+    },
+    {
+     "w": "Fahrkarte",
+     "s": 28160,
+     "e": 28960
+    },
+    {
+     "w": "nach",
+     "s": 28960,
+     "e": 29280
+    },
+    {
+     "w": "Berlin,",
+     "s": 29280,
+     "e": 29720
+    },
+    {
+     "w": "bitte.",
+     "s": 29720,
+     "e": 30240
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 30240,
+   "e": 31180,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 30240,
+     "e": 30880
+    },
+    {
+     "w": "du.",
+     "s": 30880,
+     "e": 31180
+    }
+   ]
+  },
+  {
+   "text": "Ich brauche eine Fahrkarte nach Berlin, bitte.",
+   "s": 31800,
+   "e": 34980,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 31800,
+     "e": 32140
+    },
+    {
+     "w": "brauche",
+     "s": 32140,
+     "e": 32440
+    },
+    {
+     "w": "eine",
+     "s": 32440,
+     "e": 32760
+    },
+    {
+     "w": "Fahrkarte",
+     "s": 32760,
+     "e": 33640
+    },
+    {
+     "w": "nach",
+     "s": 33640,
+     "e": 33860
+    },
+    {
+     "w": "Berlin,",
+     "s": 33860,
+     "e": 34300
+    },
+    {
+     "w": "bitte.",
+     "s": 34300,
+     "e": 34980
+    }
+   ]
+  },
+  {
+   "text": "Was kostet die Fahrkarte?",
+   "s": 34980,
+   "e": 36960,
+   "words": [
+    {
+     "w": "Was",
+     "s": 34980,
+     "e": 35660
+    },
+    {
+     "w": "kostet",
+     "s": 35660,
+     "e": 36160
+    },
+    {
+     "w": "die",
+     "s": 36160,
+     "e": 36320
+    },
+    {
+     "w": "Fahrkarte?",
+     "s": 36320,
+     "e": 36960
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 37600,
+   "e": 38000,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 37600,
+     "e": 37720
+    },
+    {
+     "w": "du.",
+     "s": 37720,
+     "e": 38000
+    }
+   ]
+  },
+  {
+   "text": "Was kostet die Fahrkarte?",
+   "s": 38800,
+   "e": 40300,
+   "words": [
+    {
+     "w": "Was",
+     "s": 38800,
+     "e": 38880
+    },
+    {
+     "w": "kostet",
+     "s": 38880,
+     "e": 39360
+    },
+    {
+     "w": "die",
+     "s": 39360,
+     "e": 39520
+    },
+    {
+     "w": "Fahrkarte?",
+     "s": 39520,
+     "e": 40300
+    }
+   ]
+  },
+  {
+   "text": "Wo ist das Hotel?",
+   "s": 41100,
+   "e": 42220,
+   "words": [
+    {
+     "w": "Wo",
+     "s": 41100,
+     "e": 41260
+    },
+    {
+     "w": "ist",
+     "s": 41260,
+     "e": 41440
+    },
+    {
+     "w": "das",
+     "s": 41440,
+     "e": 41680
+    },
+    {
+     "w": "Hotel?",
+     "s": 41680,
+     "e": 42220
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 42980,
+   "e": 43400,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 42980,
+     "e": 43100
+    },
+    {
+     "w": "du.",
+     "s": 43100,
+     "e": 43400
+    }
+   ]
+  },
+  {
+   "text": "Wo ist das Hotel?",
+   "s": 43960,
+   "e": 45000,
+   "words": [
+    {
+     "w": "Wo",
+     "s": 43960,
+     "e": 44200
+    },
+    {
+     "w": "ist",
+     "s": 44200,
+     "e": 44360
+    },
+    {
+     "w": "das",
+     "s": 44360,
+     "e": 44540
+    },
+    {
+     "w": "Hotel?",
+     "s": 44540,
+     "e": 45000
+    }
+   ]
+  },
+  {
+   "text": "Ich habe eine Reservierung.",
+   "s": 45800,
+   "e": 47400,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 45800,
+     "e": 45960
+    },
+    {
+     "w": "habe",
+     "s": 45960,
+     "e": 46060
+    },
+    {
+     "w": "eine",
+     "s": 46060,
+     "e": 46500
+    },
+    {
+     "w": "Reservierung.",
+     "s": 46500,
+     "e": 47400
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 47920,
+   "e": 48300,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 47920,
+     "e": 48040
+    },
+    {
+     "w": "du.",
+     "s": 48040,
+     "e": 48300
+    }
+   ]
+  },
+  {
+   "text": "Ich habe eine Reservierung.",
+   "s": 48980,
+   "e": 50560,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 48980,
+     "e": 49140
+    },
+    {
+     "w": "habe",
+     "s": 49140,
+     "e": 49260
+    },
+    {
+     "w": "eine",
+     "s": 49260,
+     "e": 49640
+    },
+    {
+     "w": "Reservierung.",
+     "s": 49640,
+     "e": 50560
+    }
+   ]
+  },
+  {
+   "text": "Wann gibt es Frühstück?",
+   "s": 51180,
+   "e": 52620,
+   "words": [
+    {
+     "w": "Wann",
+     "s": 51180,
+     "e": 51460
+    },
+    {
+     "w": "gibt",
+     "s": 51460,
+     "e": 51600
+    },
+    {
+     "w": "es",
+     "s": 51600,
+     "e": 51900
+    },
+    {
+     "w": "Frühstück?",
+     "s": 51900,
+     "e": 52620
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 53200,
+   "e": 53620,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 53200,
+     "e": 53360
+    },
+    {
+     "w": "du.",
+     "s": 53360,
+     "e": 53620
+    }
+   ]
+  },
+  {
+   "text": "Wann gibt es Frühstück?",
+   "s": 54200,
+   "e": 55660,
+   "words": [
+    {
+     "w": "Wann",
+     "s": 54200,
+     "e": 54540
+    },
+    {
+     "w": "gibt",
+     "s": 54540,
+     "e": 54640
+    },
+    {
+     "w": "es",
+     "s": 54640,
+     "e": 54920
+    },
+    {
+     "w": "Frühstück?",
+     "s": 54920,
+     "e": 55660
+    }
+   ]
+  },
+  {
+   "text": "Das Frühstück ist um sieben Uhr.",
+   "s": 56180,
+   "e": 58480,
+   "words": [
+    {
+     "w": "Das",
+     "s": 56180,
+     "e": 56520
+    },
+    {
+     "w": "Frühstück",
+     "s": 56520,
+     "e": 57040
+    },
+    {
+     "w": "ist",
+     "s": 57040,
+     "e": 57220
+    },
+    {
+     "w": "um",
+     "s": 57220,
+     "e": 57580
+    },
+    {
+     "w": "sieben",
+     "s": 57580,
+     "e": 58280
+    },
+    {
+     "w": "Uhr.",
+     "s": 58280,
+     "e": 58480
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 59040,
+   "e": 59440,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 59040,
+     "e": 59140
+    },
+    {
+     "w": "du.",
+     "s": 59140,
+     "e": 59440
+    }
+   ]
+  },
+  {
+   "text": "Das Frühstück ist um sieben Uhr.",
+   "s": 60140,
+   "e": 62120,
+   "words": [
+    {
+     "w": "Das",
+     "s": 60140,
+     "e": 60200
+    },
+    {
+     "w": "Frühstück",
+     "s": 60200,
+     "e": 60740
+    },
+    {
+     "w": "ist",
+     "s": 60740,
+     "e": 60900
+    },
+    {
+     "w": "um",
+     "s": 60900,
+     "e": 61280
+    },
+    {
+     "w": "sieben",
+     "s": 61280,
+     "e": 61860
+    },
+    {
+     "w": "Uhr.",
+     "s": 61860,
+     "e": 62120
+    }
+   ]
+  },
+  {
+   "text": "Vielen Dank!",
+   "s": 62900,
+   "e": 63360,
+   "words": [
+    {
+     "w": "Vielen",
+     "s": 62900,
+     "e": 63060
+    },
+    {
+     "w": "Dank!",
+     "s": 63060,
+     "e": 63360
+    }
+   ]
+  },
+  {
+   "text": "Auf Wiedersehen!",
+   "s": 63360,
+   "e": 64380,
+   "words": [
+    {
+     "w": "Auf",
+     "s": 63360,
+     "e": 63860
+    },
+    {
+     "w": "Wiedersehen!",
+     "s": 63860,
+     "e": 64380
+    }
+   ]
+  },
+  {
+   "text": "Jetzt du.",
+   "s": 65080,
+   "e": 65500,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 65080,
+     "e": 65200
+    },
+    {
+     "w": "du.",
+     "s": 65200,
+     "e": 65500
+    }
+   ]
+  },
+  {
+   "text": "Vielen Dank!",
+   "s": 66160,
+   "e": 66680,
+   "words": [
+    {
+     "w": "Vielen",
+     "s": 66160,
+     "e": 66380
+    },
+    {
+     "w": "Dank!",
+     "s": 66380,
+     "e": 66680
+    }
+   ]
+  },
+  {
+   "text": "Auf Wiedersehen!",
+   "s": 66680,
+   "e": 67780,
+   "words": [
+    {
+     "w": "Auf",
+     "s": 66680,
+     "e": 67160
+    },
+    {
+     "w": "Wiedersehen!",
+     "s": 67160,
+     "e": 67780
+    }
+   ]
+  },
+  {
+   "text": "Sehr gut, Asem.",
+   "s": 68460,
+   "e": 69840,
+   "words": [
+    {
+     "w": "Sehr",
+     "s": 68460,
+     "e": 68680
+    },
+    {
+     "w": "gut,",
+     "s": 68680,
+     "e": 68960
+    },
+    {
+     "w": "Asem.",
+     "s": 68960,
+     "e": 69840
+    }
+   ]
+  },
+  {
+   "text": "Bis später.",
+   "s": 69840,
+   "e": 70320,
+   "words": [
+    {
+     "w": "Bis",
+     "s": 69840,
+     "e": 69920
+    },
+    {
+     "w": "später.",
+     "s": 69920,
+     "e": 70320
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "عايز / أودّ",
+   "en": "would like",
+   "ex": "Ich möchte nach Berlin fahren.",
+   "w": "möchte"
+  },
+  {
+   "ar": "يسافر / يركب",
+   "en": "to travel, to go (by vehicle)",
+   "ex": "Ich möchte nach Berlin fahren.",
+   "w": "fahren"
+  },
+  {
+   "ar": "محطة القطر",
+   "en": "train station",
+   "ex": "Wo ist der Bahnhof?",
+   "w": "der Bahnhof"
+  },
+  {
+   "ar": "القطر",
+   "en": "train",
+   "ex": "Der Zug fährt um neun Uhr.",
+   "w": "der Zug"
+  },
+  {
+   "ar": "التذكرة",
+   "en": "ticket",
+   "ex": "Ich brauche eine Fahrkarte nach Berlin, bitte.",
+   "w": "die Fahrkarte"
+  },
+  {
+   "ar": "يكلّف / تمنه كام",
+   "en": "to cost",
+   "ex": "Was kostet die Fahrkarte?",
+   "w": "kosten"
+  },
+  {
+   "ar": "الفندق",
+   "en": "hotel",
+   "ex": "Wo ist das Hotel?",
+   "w": "das Hotel"
+  },
+  {
+   "ar": "الحجز",
+   "en": "reservation",
+   "ex": "Ich habe eine Reservierung.",
+   "w": "die Reservierung"
+  },
+  {
+   "ar": "الفطار",
+   "en": "breakfast",
+   "ex": "Wann gibt es Frühstück?",
+   "w": "das Frühstück"
+  },
+  {
+   "ar": "الساعة تسعة",
+   "en": "at nine o'clock",
+   "ex": "Der Zug fährt um neun Uhr.",
+   "w": "um neun Uhr"
+  }
+ ],
+ "quiz": [
+  {
+   "answer": 0,
+   "options": [
+    "a) the train station",
+    "b) the ticket price",
+    "c) breakfast time"
+   ],
+   "q": "„Wo ist der Bahnhof?“ asks about…"
+  },
+  {
+   "answer": 1,
+   "options": [
+    "a) I need a ticket",
+    "b) I have a reservation",
+    "c) I want breakfast"
+   ],
+   "q": "„Ich habe eine Reservierung.“ means…"
+  },
+  {
+   "answer": 0,
+   "options": [
+    "a) neun",
+    "b) Frühstück",
+    "c) Berlin"
+   ],
+   "q": "Der Zug fährt um ___ Uhr."
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 97.2,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 0,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 70.6,
+  "word_count": 141
+ }
+}
