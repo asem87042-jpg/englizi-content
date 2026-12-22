@@ -1,0 +1,888 @@
+{
+ "id": "a1-der-schluessel-ist-weg",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Der Schlüssel ist weg",
+ "voice": "male (DE)",
+ "audio": "audio/a1-der-schluessel-ist-weg.mp3",
+ "duration_s": 50.36,
+ "sentences": [
+  {
+   "text": "Der Schlüssel ist weg",
+   "s": 0,
+   "e": 1120,
+   "words": [
+    {
+     "w": "Der",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Schlüssel",
+     "s": 380,
+     "e": 700
+    },
+    {
+     "w": "ist",
+     "s": 700,
+     "e": 920
+    },
+    {
+     "w": "weg",
+     "s": 920,
+     "e": 1120
+    }
+   ]
+  },
+  {
+   "text": "Heute Morgen finde ich meinen Schlüssel nicht.",
+   "s": 1960,
+   "e": 3880,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 1960,
+     "e": 2200
+    },
+    {
+     "w": "Morgen",
+     "s": 2200,
+     "e": 2520
+    },
+    {
+     "w": "finde",
+     "s": 2520,
+     "e": 2820
+    },
+    {
+     "w": "ich",
+     "s": 2820,
+     "e": 3020
+    },
+    {
+     "w": "meinen",
+     "s": 3020,
+     "e": 3200
+    },
+    {
+     "w": "Schlüssel",
+     "s": 3200,
+     "e": 3640
+    },
+    {
+     "w": "nicht.",
+     "s": 3640,
+     "e": 3880
+    }
+   ]
+  },
+  {
+   "text": "Ich habe ihn gestern Abend in meine Tasche gelegt.",
+   "s": 4820,
+   "e": 6940,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 4820,
+     "e": 4960
+    },
+    {
+     "w": "habe",
+     "s": 4960,
+     "e": 5100
+    },
+    {
+     "w": "ihn",
+     "s": 5100,
+     "e": 5160
+    },
+    {
+     "w": "gestern",
+     "s": 5220,
+     "e": 5540
+    },
+    {
+     "w": "Abend",
+     "s": 5540,
+     "e": 5940
+    },
+    {
+     "w": "in",
+     "s": 5940,
+     "e": 6100
+    },
+    {
+     "w": "meine",
+     "s": 6100,
+     "e": 6260
+    },
+    {
+     "w": "Tasche",
+     "s": 6260,
+     "e": 6620
+    },
+    {
+     "w": "gelegt.",
+     "s": 6620,
+     "e": 6940
+    }
+   ]
+  },
+  {
+   "text": "Jetzt ist die Tasche leer.",
+   "s": 7620,
+   "e": 8900,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 7620,
+     "e": 7960
+    },
+    {
+     "w": "ist",
+     "s": 7960,
+     "e": 8220
+    },
+    {
+     "w": "die",
+     "s": 8220,
+     "e": 8360
+    },
+    {
+     "w": "Tasche",
+     "s": 8360,
+     "e": 8680
+    },
+    {
+     "w": "leer.",
+     "s": 8680,
+     "e": 8900
+    }
+   ]
+  },
+  {
+   "text": "Ich suche im Zimmer und unter dem Bett.",
+   "s": 9840,
+   "e": 11840,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 9840,
+     "e": 9980
+    },
+    {
+     "w": "suche",
+     "s": 9980,
+     "e": 10260
+    },
+    {
+     "w": "im",
+     "s": 10260,
+     "e": 10360
+    },
+    {
+     "w": "Zimmer",
+     "s": 10360,
+     "e": 10660
+    },
+    {
+     "w": "und",
+     "s": 10660,
+     "e": 11160
+    },
+    {
+     "w": "unter",
+     "s": 11160,
+     "e": 11560
+    },
+    {
+     "w": "dem",
+     "s": 11560,
+     "e": 11700
+    },
+    {
+     "w": "Bett.",
+     "s": 11700,
+     "e": 11840
+    }
+   ]
+  },
+  {
+   "text": "Ich will nicht lange suchen.",
+   "s": 12800,
+   "e": 13780,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 12800,
+     "e": 12980
+    },
+    {
+     "w": "will",
+     "s": 12980,
+     "e": 13140
+    },
+    {
+     "w": "nicht",
+     "s": 13140,
+     "e": 13280
+    },
+    {
+     "w": "lange",
+     "s": 13280,
+     "e": 13480
+    },
+    {
+     "w": "suchen.",
+     "s": 13480,
+     "e": 13780
+    }
+   ]
+  },
+  {
+   "text": "Meine Nachbarin, Frau Klein, hat einen zweiten Schlüssel.",
+   "s": 14920,
+   "e": 17680,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 14920,
+     "e": 15160
+    },
+    {
+     "w": "Nachbarin,",
+     "s": 15160,
+     "e": 15720
+    },
+    {
+     "w": "Frau",
+     "s": 15860,
+     "e": 15960
+    },
+    {
+     "w": "Klein,",
+     "s": 15960,
+     "e": 16240
+    },
+    {
+     "w": "hat",
+     "s": 16520,
+     "e": 16620
+    },
+    {
+     "w": "einen",
+     "s": 16620,
+     "e": 16860
+    },
+    {
+     "w": "zweiten",
+     "s": 16860,
+     "e": 17180
+    },
+    {
+     "w": "Schlüssel.",
+     "s": 17180,
+     "e": 17680
+    }
+   ]
+  },
+  {
+   "text": "Ich klingele an ihrer Tür.",
+   "s": 18540,
+   "e": 19720,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 18540,
+     "e": 18760
+    },
+    {
+     "w": "klingele",
+     "s": 18760,
+     "e": 19120
+    },
+    {
+     "w": "an",
+     "s": 19120,
+     "e": 19300
+    },
+    {
+     "w": "ihrer",
+     "s": 19300,
+     "e": 19480
+    },
+    {
+     "w": "Tür.",
+     "s": 19480,
+     "e": 19720
+    }
+   ]
+  },
+  {
+   "text": "„Guten Morgen, ich habe ein Problem. Ich kann meine Tür nicht öffnen. Kannst du mir helfen?“",
+   "s": 20560,
+   "e": 25340,
+   "words": [
+    {
+     "w": "„Guten",
+     "s": 20560,
+     "e": 20760
+    },
+    {
+     "w": "Morgen,",
+     "s": 20760,
+     "e": 21040
+    },
+    {
+     "w": "ich",
+     "s": 21340,
+     "e": 21440
+    },
+    {
+     "w": "habe",
+     "s": 21440,
+     "e": 21580
+    },
+    {
+     "w": "ein",
+     "s": 21580,
+     "e": 21720
+    },
+    {
+     "w": "Problem.",
+     "s": 21720,
+     "e": 22020
+    },
+    {
+     "w": "Ich",
+     "s": 22740,
+     "e": 22920
+    },
+    {
+     "w": "kann",
+     "s": 22920,
+     "e": 23100
+    },
+    {
+     "w": "meine",
+     "s": 23100,
+     "e": 23320
+    },
+    {
+     "w": "Tür",
+     "s": 23320,
+     "e": 23580
+    },
+    {
+     "w": "nicht",
+     "s": 23580,
+     "e": 23760
+    },
+    {
+     "w": "öffnen.",
+     "s": 23760,
+     "e": 24080
+    },
+    {
+     "w": "Kannst",
+     "s": 24640,
+     "e": 24940
+    },
+    {
+     "w": "du",
+     "s": 24940,
+     "e": 25000
+    },
+    {
+     "w": "mir",
+     "s": 25000,
+     "e": 25100
+    },
+    {
+     "w": "helfen?“",
+     "s": 25100,
+     "e": 25340
+    }
+   ]
+  },
+  {
+   "text": "„Natürlich. Warte bitte einen Moment.“",
+   "s": 26140,
+   "e": 28040,
+   "words": [
+    {
+     "w": "„Natürlich.",
+     "s": 26140,
+     "e": 26620
+    },
+    {
+     "w": "Warte",
+     "s": 27180,
+     "e": 27400
+    },
+    {
+     "w": "bitte",
+     "s": 27400,
+     "e": 27580
+    },
+    {
+     "w": "einen",
+     "s": 27580,
+     "e": 27800
+    },
+    {
+     "w": "Moment.“",
+     "s": 27800,
+     "e": 28040
+    }
+   ]
+  },
+  {
+   "text": "Sie gibt mir den Schlüssel.",
+   "s": 28720,
+   "e": 29960,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 28720,
+     "e": 29160
+    },
+    {
+     "w": "gibt",
+     "s": 29160,
+     "e": 29340
+    },
+    {
+     "w": "mir",
+     "s": 29340,
+     "e": 29480
+    },
+    {
+     "w": "den",
+     "s": 29480,
+     "e": 29620
+    },
+    {
+     "w": "Schlüssel.",
+     "s": 29620,
+     "e": 29960
+    }
+   ]
+  },
+  {
+   "text": "„Danke, du hast mir sehr geholfen.“",
+   "s": 30820,
+   "e": 32680,
+   "words": [
+    {
+     "w": "„Danke,",
+     "s": 30820,
+     "e": 31260
+    },
+    {
+     "w": "du",
+     "s": 31700,
+     "e": 31760
+    },
+    {
+     "w": "hast",
+     "s": 31760,
+     "e": 31900
+    },
+    {
+     "w": "mir",
+     "s": 31900,
+     "e": 32060
+    },
+    {
+     "w": "sehr",
+     "s": 32060,
+     "e": 32280
+    },
+    {
+     "w": "geholfen.“",
+     "s": 32280,
+     "e": 32680
+    }
+   ]
+  },
+  {
+   "text": "Ich öffne die Tür und gehe in die Küche.",
+   "s": 33620,
+   "e": 35720,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 33620,
+     "e": 33920
+    },
+    {
+     "w": "öffne",
+     "s": 33920,
+     "e": 34180
+    },
+    {
+     "w": "die",
+     "s": 34180,
+     "e": 34320
+    },
+    {
+     "w": "Tür",
+     "s": 34320,
+     "e": 34520
+    },
+    {
+     "w": "und",
+     "s": 34520,
+     "e": 34820
+    },
+    {
+     "w": "gehe",
+     "s": 34820,
+     "e": 35140
+    },
+    {
+     "w": "in",
+     "s": 35140,
+     "e": 35280
+    },
+    {
+     "w": "die",
+     "s": 35280,
+     "e": 35380
+    },
+    {
+     "w": "Küche.",
+     "s": 35380,
+     "e": 35720
+    }
+   ]
+  },
+  {
+   "text": "Auf dem Küchentisch liegt mein Schlüssel.",
+   "s": 36800,
+   "e": 38760,
+   "words": [
+    {
+     "w": "Auf",
+     "s": 36800,
+     "e": 37000
+    },
+    {
+     "w": "dem",
+     "s": 37000,
+     "e": 37180
+    },
+    {
+     "w": "Küchentisch",
+     "s": 37180,
+     "e": 37900
+    },
+    {
+     "w": "liegt",
+     "s": 37900,
+     "e": 38060
+    },
+    {
+     "w": "mein",
+     "s": 38220,
+     "e": 38320
+    },
+    {
+     "w": "Schlüssel.",
+     "s": 38320,
+     "e": 38760
+    }
+   ]
+  },
+  {
+   "text": "Ich habe ihn gestern nicht in die Tasche gelegt.",
+   "s": 39600,
+   "e": 41320,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 39600,
+     "e": 39740
+    },
+    {
+     "w": "habe",
+     "s": 39740,
+     "e": 39860
+    },
+    {
+     "w": "ihn",
+     "s": 39860,
+     "e": 39980
+    },
+    {
+     "w": "gestern",
+     "s": 39980,
+     "e": 40320
+    },
+    {
+     "w": "nicht",
+     "s": 40320,
+     "e": 40480
+    },
+    {
+     "w": "in",
+     "s": 40480,
+     "e": 40620
+    },
+    {
+     "w": "die",
+     "s": 40620,
+     "e": 40720
+    },
+    {
+     "w": "Tasche",
+     "s": 40720,
+     "e": 41020
+    },
+    {
+     "w": "gelegt.",
+     "s": 41020,
+     "e": 41320
+    }
+   ]
+  },
+  {
+   "text": "Ich muss lachen.",
+   "s": 42140,
+   "e": 42800,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 42140,
+     "e": 42340
+    },
+    {
+     "w": "muss",
+     "s": 42340,
+     "e": 42500
+    },
+    {
+     "w": "lachen.",
+     "s": 42500,
+     "e": 42800
+    }
+   ]
+  },
+  {
+   "text": "Am Abend will ich für Frau Klein Tee kochen.",
+   "s": 43800,
+   "e": 45320,
+   "words": [
+    {
+     "w": "Am",
+     "s": 43800,
+     "e": 43960
+    },
+    {
+     "w": "Abend",
+     "s": 43960,
+     "e": 44320
+    },
+    {
+     "w": "will",
+     "s": 44320,
+     "e": 44480
+    },
+    {
+     "w": "ich",
+     "s": 44480,
+     "e": 44600
+    },
+    {
+     "w": "für",
+     "s": 44600,
+     "e": 44740
+    },
+    {
+     "w": "Frau",
+     "s": 44740,
+     "e": 44900
+    },
+    {
+     "w": "Klein",
+     "s": 44900,
+     "e": 45160
+    },
+    {
+     "w": "Tee",
+     "s": 45160,
+     "e": 45240
+    },
+    {
+     "w": "kochen.",
+     "s": 45240,
+     "e": 45320
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Komm, trink mit mir!“",
+   "s": 46500,
+   "e": 48620,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 46500,
+     "e": 46640
+    },
+    {
+     "w": "sage:",
+     "s": 46640,
+     "e": 46860
+    },
+    {
+     "w": "„Komm,",
+     "s": 47360,
+     "e": 47480
+    },
+    {
+     "w": "trink",
+     "s": 48020,
+     "e": 48200
+    },
+    {
+     "w": "mit",
+     "s": 48200,
+     "e": 48420
+    },
+    {
+     "w": "mir!“",
+     "s": 48420,
+     "e": 48620
+    }
+   ]
+  },
+  {
+   "text": "Sie lacht auch.",
+   "s": 49320,
+   "e": 49880,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 49320,
+     "e": 49480
+    },
+    {
+     "w": "lacht",
+     "s": 49480,
+     "e": 49700
+    },
+    {
+     "w": "auch.",
+     "s": 49700,
+     "e": 49880
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Schlüssel",
+   "en": "key",
+   "ar": "مفتاح",
+   "ex": "Heute Morgen finde ich meinen Schlüssel nicht."
+  },
+  {
+   "w": "Tasche",
+   "en": "bag",
+   "ar": "شنطة",
+   "ex": "Ich habe ihn gestern Abend in meine Tasche gelegt."
+  },
+  {
+   "w": "suchen",
+   "en": "to look for, to search",
+   "ar": "يدوّر",
+   "ex": "Ich will nicht lange suchen."
+  },
+  {
+   "w": "Nachbarin",
+   "en": "neighbour (female)",
+   "ar": "الجارة",
+   "ex": "Meine Nachbarin, Frau Klein, hat einen zweiten Schlüssel."
+  },
+  {
+   "w": "Tür",
+   "en": "door",
+   "ar": "باب",
+   "ex": "Ich klingele an ihrer Tür."
+  },
+  {
+   "w": "öffnen",
+   "en": "to open",
+   "ar": "يفتح",
+   "ex": "Ich kann meine Tür nicht öffnen."
+  },
+  {
+   "w": "natürlich",
+   "en": "of course",
+   "ar": "طبعاً",
+   "ex": "„Natürlich. Warte bitte einen Moment.“"
+  },
+  {
+   "w": "Moment",
+   "en": "moment",
+   "ar": "لحظة",
+   "ex": "Warte bitte einen Moment."
+  },
+  {
+   "w": "kochen",
+   "en": "to cook, to make (tea, coffee)",
+   "ar": "يطبخ، يعمل شاي",
+   "ex": "Am Abend will ich für Frau Klein Tee kochen."
+  },
+  {
+   "w": "lachen",
+   "en": "to laugh",
+   "ar": "يضحك",
+   "ex": "Ich muss lachen."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wo findet die Person den Schlüssel?",
+   "options": [
+    "a) Auf dem Küchentisch",
+    "b) Unter dem Bett",
+    "c) In der Tasche"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was gibt Frau Klein der Person?",
+   "options": [
+    "a) Einen Tee",
+    "b) Den zweiten Schlüssel",
+    "c) Eine Tasche"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was macht die Person am Abend?",
+   "options": [
+    "a) Sie klingelt wieder bei Frau Klein",
+    "b) Sie sucht im Zimmer",
+    "c) Sie kocht Tee für Frau Klein"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.44,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 50.36,
+  "word_count": 128
+ }
+}
