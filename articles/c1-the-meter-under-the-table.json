@@ -1,0 +1,2271 @@
+{
+ "id": "c1-the-meter-under-the-table",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Meter Under the Table",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-meter-under-the-table.mp3",
+ "duration_s": 151.4,
+ "sentences": [
+  {
+   "text": "The Meter Under the Table",
+   "s": 0,
+   "e": 1680,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Meter",
+     "s": 380,
+     "e": 680
+    },
+    {
+     "w": "Under",
+     "s": 680,
+     "e": 1160
+    },
+    {
+     "w": "the",
+     "s": 1160,
+     "e": 1340
+    },
+    {
+     "w": "Table",
+     "s": 1340,
+     "e": 1680
+    }
+   ]
+  },
+  {
+   "text": "A subscription is a promise that the price will not move.",
+   "s": 3580,
+   "e": 6560,
+   "words": [
+    {
+     "w": "A",
+     "s": 3580,
+     "e": 3600
+    },
+    {
+     "w": "subscription",
+     "s": 3600,
+     "e": 3960
+    },
+    {
+     "w": "is",
+     "s": 3960,
+     "e": 4360
+    },
+    {
+     "w": "a",
+     "s": 4360,
+     "e": 4540
+    },
+    {
+     "w": "promise",
+     "s": 4540,
+     "e": 4880
+    },
+    {
+     "w": "that",
+     "s": 4880,
+     "e": 5220
+    },
+    {
+     "w": "the",
+     "s": 5220,
+     "e": 5360
+    },
+    {
+     "w": "price",
+     "s": 5360,
+     "e": 5640
+    },
+    {
+     "w": "will",
+     "s": 5640,
+     "e": 5920
+    },
+    {
+     "w": "not",
+     "s": 5920,
+     "e": 6140
+    },
+    {
+     "w": "move.",
+     "s": 6140,
+     "e": 6560
+    }
+   ]
+  },
+  {
+   "text": "That is the whole appeal, and it is why the model spread so far: the customer knows what the month will cost, and the company knows roughly what the year will bring.",
+   "s": 7560,
+   "e": 17600,
+   "words": [
+    {
+     "w": "That",
+     "s": 7560,
+     "e": 7820
+    },
+    {
+     "w": "is",
+     "s": 7820,
+     "e": 7940
+    },
+    {
+     "w": "the",
+     "s": 7940,
+     "e": 8080
+    },
+    {
+     "w": "whole",
+     "s": 8080,
+     "e": 8280
+    },
+    {
+     "w": "appeal,",
+     "s": 8280,
+     "e": 8600
+    },
+    {
+     "w": "and",
+     "s": 9420,
+     "e": 9520
+    },
+    {
+     "w": "it",
+     "s": 9520,
+     "e": 9600
+    },
+    {
+     "w": "is",
+     "s": 9600,
+     "e": 9720
+    },
+    {
+     "w": "why",
+     "s": 9720,
+     "e": 9920
+    },
+    {
+     "w": "the",
+     "s": 9920,
+     "e": 10060
+    },
+    {
+     "w": "model",
+     "s": 10060,
+     "e": 10340
+    },
+    {
+     "w": "spread",
+     "s": 10340,
+     "e": 10550
+    },
+    {
+     "w": "so",
+     "s": 10760,
+     "e": 11120
+    },
+    {
+     "w": "far:",
+     "s": 11120,
+     "e": 11520
+    },
+    {
+     "w": "the",
+     "s": 12520,
+     "e": 12700
+    },
+    {
+     "w": "customer",
+     "s": 12700,
+     "e": 13120
+    },
+    {
+     "w": "knows",
+     "s": 13120,
+     "e": 13380
+    },
+    {
+     "w": "what",
+     "s": 13380,
+     "e": 13620
+    },
+    {
+     "w": "the",
+     "s": 13620,
+     "e": 13760
+    },
+    {
+     "w": "month",
+     "s": 13760,
+     "e": 13920
+    },
+    {
+     "w": "will",
+     "s": 13920,
+     "e": 14100
+    },
+    {
+     "w": "cost,",
+     "s": 14100,
+     "e": 14500
+    },
+    {
+     "w": "and",
+     "s": 15260,
+     "e": 15440
+    },
+    {
+     "w": "the",
+     "s": 15440,
+     "e": 15540
+    },
+    {
+     "w": "company",
+     "s": 15540,
+     "e": 15840
+    },
+    {
+     "w": "knows",
+     "s": 15840,
+     "e": 16200
+    },
+    {
+     "w": "roughly",
+     "s": 16200,
+     "e": 16480
+    },
+    {
+     "w": "what",
+     "s": 16480,
+     "e": 16800
+    },
+    {
+     "w": "the",
+     "s": 16800,
+     "e": 16940
+    },
+    {
+     "w": "year",
+     "s": 16940,
+     "e": 17120
+    },
+    {
+     "w": "will",
+     "s": 17120,
+     "e": 17320
+    },
+    {
+     "w": "bring.",
+     "s": 17320,
+     "e": 17600
+    }
+   ]
+  },
+  {
+   "text": "Now a quieter change is under way, and it points the other way.",
+   "s": 19200,
+   "e": 23020,
+   "words": [
+    {
+     "w": "Now",
+     "s": 19200,
+     "e": 19540
+    },
+    {
+     "w": "a",
+     "s": 19540,
+     "e": 19740
+    },
+    {
+     "w": "quieter",
+     "s": 19740,
+     "e": 20080
+    },
+    {
+     "w": "change",
+     "s": 20080,
+     "e": 20440
+    },
+    {
+     "w": "is",
+     "s": 20440,
+     "e": 20620
+    },
+    {
+     "w": "under",
+     "s": 20620,
+     "e": 20980
+    },
+    {
+     "w": "way,",
+     "s": 20980,
+     "e": 21340
+    },
+    {
+     "w": "and",
+     "s": 21700,
+     "e": 21880
+    },
+    {
+     "w": "it",
+     "s": 21880,
+     "e": 22020
+    },
+    {
+     "w": "points",
+     "s": 22020,
+     "e": 22240
+    },
+    {
+     "w": "the",
+     "s": 22240,
+     "e": 22460
+    },
+    {
+     "w": "other",
+     "s": 22460,
+     "e": 22660
+    },
+    {
+     "w": "way.",
+     "s": 22660,
+     "e": 23020
+    }
+   ]
+  },
+  {
+   "text": "Software companies are putting meters back into their products.",
+   "s": 24520,
+   "e": 27360,
+   "words": [
+    {
+     "w": "Software",
+     "s": 24520,
+     "e": 24740
+    },
+    {
+     "w": "companies",
+     "s": 24740,
+     "e": 25180
+    },
+    {
+     "w": "are",
+     "s": 25180,
+     "e": 25440
+    },
+    {
+     "w": "putting",
+     "s": 25440,
+     "e": 25700
+    },
+    {
+     "w": "meters",
+     "s": 25700,
+     "e": 26080
+    },
+    {
+     "w": "back",
+     "s": 26080,
+     "e": 26520
+    },
+    {
+     "w": "into",
+     "s": 26520,
+     "e": 26820
+    },
+    {
+     "w": "their",
+     "s": 26820,
+     "e": 26980
+    },
+    {
+     "w": "products.",
+     "s": 26980,
+     "e": 27360
+    }
+   ]
+  },
+  {
+   "text": "A seat used to be the unit you bought: one person, one license, one predictable line on the invoice.",
+   "s": 28380,
+   "e": 35440,
+   "words": [
+    {
+     "w": "A",
+     "s": 28380,
+     "e": 28960
+    },
+    {
+     "w": "seat",
+     "s": 28960,
+     "e": 29260
+    },
+    {
+     "w": "used",
+     "s": 29260,
+     "e": 29520
+    },
+    {
+     "w": "to",
+     "s": 29520,
+     "e": 29700
+    },
+    {
+     "w": "be",
+     "s": 29700,
+     "e": 29800
+    },
+    {
+     "w": "the",
+     "s": 29800,
+     "e": 29920
+    },
+    {
+     "w": "unit",
+     "s": 29920,
+     "e": 30160
+    },
+    {
+     "w": "you",
+     "s": 30160,
+     "e": 30340
+    },
+    {
+     "w": "bought:",
+     "s": 30340,
+     "e": 30560
+    },
+    {
+     "w": "one",
+     "s": 31400,
+     "e": 31660
+    },
+    {
+     "w": "person,",
+     "s": 31660,
+     "e": 32080
+    },
+    {
+     "w": "one",
+     "s": 32460,
+     "e": 32740
+    },
+    {
+     "w": "license,",
+     "s": 32740,
+     "e": 33140
+    },
+    {
+     "w": "one",
+     "s": 33620,
+     "e": 33900
+    },
+    {
+     "w": "predictable",
+     "s": 33900,
+     "e": 34320
+    },
+    {
+     "w": "line",
+     "s": 34320,
+     "e": 34760
+    },
+    {
+     "w": "on",
+     "s": 34760,
+     "e": 34960
+    },
+    {
+     "w": "the",
+     "s": 34960,
+     "e": 35100
+    },
+    {
+     "w": "invoice.",
+     "s": 35100,
+     "e": 35440
+    }
+   ]
+  },
+  {
+   "text": "The new unit is work.",
+   "s": 36820,
+   "e": 38200,
+   "words": [
+    {
+     "w": "The",
+     "s": 36820,
+     "e": 36980
+    },
+    {
+     "w": "new",
+     "s": 36980,
+     "e": 37180
+    },
+    {
+     "w": "unit",
+     "s": 37180,
+     "e": 37540
+    },
+    {
+     "w": "is",
+     "s": 37540,
+     "e": 37940
+    },
+    {
+     "w": "work.",
+     "s": 37940,
+     "e": 38200
+    }
+   ]
+  },
+  {
+   "text": "So many messages, so many images, so many minutes of a machine thinking, so many credits, so many tokens.",
+   "s": 39520,
+   "e": 46740,
+   "words": [
+    {
+     "w": "So",
+     "s": 39520,
+     "e": 39760
+    },
+    {
+     "w": "many",
+     "s": 39760,
+     "e": 39920
+    },
+    {
+     "w": "messages,",
+     "s": 39920,
+     "e": 40380
+    },
+    {
+     "w": "so",
+     "s": 40900,
+     "e": 41020
+    },
+    {
+     "w": "many",
+     "s": 41020,
+     "e": 41200
+    },
+    {
+     "w": "images,",
+     "s": 41200,
+     "e": 41620
+    },
+    {
+     "w": "so",
+     "s": 42320,
+     "e": 42440
+    },
+    {
+     "w": "many",
+     "s": 42440,
+     "e": 42600
+    },
+    {
+     "w": "minutes",
+     "s": 42600,
+     "e": 42940
+    },
+    {
+     "w": "of",
+     "s": 42940,
+     "e": 43160
+    },
+    {
+     "w": "a",
+     "s": 43160,
+     "e": 43260
+    },
+    {
+     "w": "machine",
+     "s": 43260,
+     "e": 43580
+    },
+    {
+     "w": "thinking,",
+     "s": 43580,
+     "e": 44020
+    },
+    {
+     "w": "so",
+     "s": 44700,
+     "e": 44880
+    },
+    {
+     "w": "many",
+     "s": 44880,
+     "e": 45060
+    },
+    {
+     "w": "credits,",
+     "s": 45060,
+     "e": 45420
+    },
+    {
+     "w": "so",
+     "s": 46060,
+     "e": 46180
+    },
+    {
+     "w": "many",
+     "s": 46180,
+     "e": 46420
+    },
+    {
+     "w": "tokens.",
+     "s": 46420,
+     "e": 46740
+    }
+   ]
+  },
+  {
+   "text": "The invoice stops being a promise and becomes a reading.",
+   "s": 48020,
+   "e": 51200,
+   "words": [
+    {
+     "w": "The",
+     "s": 48020,
+     "e": 48280
+    },
+    {
+     "w": "invoice",
+     "s": 48280,
+     "e": 48640
+    },
+    {
+     "w": "stops",
+     "s": 48640,
+     "e": 48960
+    },
+    {
+     "w": "being",
+     "s": 48960,
+     "e": 49240
+    },
+    {
+     "w": "a",
+     "s": 49240,
+     "e": 49420
+    },
+    {
+     "w": "promise",
+     "s": 49420,
+     "e": 49760
+    },
+    {
+     "w": "and",
+     "s": 49760,
+     "e": 50420
+    },
+    {
+     "w": "becomes",
+     "s": 50420,
+     "e": 50740
+    },
+    {
+     "w": "a",
+     "s": 50740,
+     "e": 50920
+    },
+    {
+     "w": "reading.",
+     "s": 50920,
+     "e": 51200
+    }
+   ]
+  },
+  {
+   "text": "For the buyer, the appeal is honest.",
+   "s": 52620,
+   "e": 54760,
+   "words": [
+    {
+     "w": "For",
+     "s": 52620,
+     "e": 53100
+    },
+    {
+     "w": "the",
+     "s": 53100,
+     "e": 53220
+    },
+    {
+     "w": "buyer,",
+     "s": 53220,
+     "e": 53520
+    },
+    {
+     "w": "the",
+     "s": 53960,
+     "e": 54080
+    },
+    {
+     "w": "appeal",
+     "s": 54080,
+     "e": 54280
+    },
+    {
+     "w": "is",
+     "s": 54280,
+     "e": 54520
+    },
+    {
+     "w": "honest.",
+     "s": 54520,
+     "e": 54760
+    }
+   ]
+  },
+  {
+   "text": "You pay for what you use, and if you use nothing you pay nothing, which sounds like fairness until the month you use a great deal.",
+   "s": 55600,
+   "e": 62720,
+   "words": [
+    {
+     "w": "You",
+     "s": 55600,
+     "e": 55680
+    },
+    {
+     "w": "pay",
+     "s": 55680,
+     "e": 55860
+    },
+    {
+     "w": "for",
+     "s": 55860,
+     "e": 56020
+    },
+    {
+     "w": "what",
+     "s": 56020,
+     "e": 56160
+    },
+    {
+     "w": "you",
+     "s": 56160,
+     "e": 56300
+    },
+    {
+     "w": "use,",
+     "s": 56300,
+     "e": 56640
+    },
+    {
+     "w": "and",
+     "s": 57120,
+     "e": 57260
+    },
+    {
+     "w": "if",
+     "s": 57260,
+     "e": 57340
+    },
+    {
+     "w": "you",
+     "s": 57340,
+     "e": 57460
+    },
+    {
+     "w": "use",
+     "s": 57460,
+     "e": 57700
+    },
+    {
+     "w": "nothing",
+     "s": 57700,
+     "e": 58040
+    },
+    {
+     "w": "you",
+     "s": 58380,
+     "e": 58460
+    },
+    {
+     "w": "pay",
+     "s": 58460,
+     "e": 58640
+    },
+    {
+     "w": "nothing,",
+     "s": 58640,
+     "e": 58980
+    },
+    {
+     "w": "which",
+     "s": 59520,
+     "e": 59780
+    },
+    {
+     "w": "sounds",
+     "s": 59780,
+     "e": 60120
+    },
+    {
+     "w": "like",
+     "s": 60120,
+     "e": 60340
+    },
+    {
+     "w": "fairness",
+     "s": 60340,
+     "e": 60700
+    },
+    {
+     "w": "until",
+     "s": 60700,
+     "e": 61260
+    },
+    {
+     "w": "the",
+     "s": 61260,
+     "e": 61420
+    },
+    {
+     "w": "month",
+     "s": 61420,
+     "e": 61580
+    },
+    {
+     "w": "you",
+     "s": 61580,
+     "e": 61820
+    },
+    {
+     "w": "use",
+     "s": 61820,
+     "e": 62080
+    },
+    {
+     "w": "a",
+     "s": 62080,
+     "e": 62220
+    },
+    {
+     "w": "great",
+     "s": 62220,
+     "e": 62400
+    },
+    {
+     "w": "deal.",
+     "s": 62400,
+     "e": 62720
+    }
+   ]
+  },
+  {
+   "text": "For the seller, the appeal is better than honest.",
+   "s": 63940,
+   "e": 66520,
+   "words": [
+    {
+     "w": "For",
+     "s": 63940,
+     "e": 64160
+    },
+    {
+     "w": "the",
+     "s": 64160,
+     "e": 64300
+    },
+    {
+     "w": "seller,",
+     "s": 64300,
+     "e": 64540
+    },
+    {
+     "w": "the",
+     "s": 65100,
+     "e": 65120
+    },
+    {
+     "w": "appeal",
+     "s": 65120,
+     "e": 65460
+    },
+    {
+     "w": "is",
+     "s": 65460,
+     "e": 65760
+    },
+    {
+     "w": "better",
+     "s": 65760,
+     "e": 65960
+    },
+    {
+     "w": "than",
+     "s": 65960,
+     "e": 66200
+    },
+    {
+     "w": "honest.",
+     "s": 66200,
+     "e": 66520
+    }
+   ]
+  },
+  {
+   "text": "A meter moves the risk of a bad quarter onto the customer, and it does something subtler too.",
+   "s": 67620,
+   "e": 73120,
+   "words": [
+    {
+     "w": "A",
+     "s": 67620,
+     "e": 67860
+    },
+    {
+     "w": "meter",
+     "s": 67860,
+     "e": 68060
+    },
+    {
+     "w": "moves",
+     "s": 68060,
+     "e": 68540
+    },
+    {
+     "w": "the",
+     "s": 68540,
+     "e": 68760
+    },
+    {
+     "w": "risk",
+     "s": 68760,
+     "e": 69000
+    },
+    {
+     "w": "of",
+     "s": 69000,
+     "e": 69200
+    },
+    {
+     "w": "a",
+     "s": 69200,
+     "e": 69320
+    },
+    {
+     "w": "bad",
+     "s": 69320,
+     "e": 69540
+    },
+    {
+     "w": "quarter",
+     "s": 69540,
+     "e": 69820
+    },
+    {
+     "w": "onto",
+     "s": 69820,
+     "e": 70200
+    },
+    {
+     "w": "the",
+     "s": 70200,
+     "e": 70400
+    },
+    {
+     "w": "customer,",
+     "s": 70400,
+     "e": 70820
+    },
+    {
+     "w": "and",
+     "s": 71380,
+     "e": 71720
+    },
+    {
+     "w": "it",
+     "s": 71720,
+     "e": 71800
+    },
+    {
+     "w": "does",
+     "s": 71800,
+     "e": 71960
+    },
+    {
+     "w": "something",
+     "s": 71960,
+     "e": 72320
+    },
+    {
+     "w": "subtler",
+     "s": 72320,
+     "e": 72760
+    },
+    {
+     "w": "too.",
+     "s": 72760,
+     "e": 73120
+    }
+   ]
+  },
+  {
+   "text": "It makes the product feel cheap to start and expensive to depend on.",
+   "s": 73120,
+   "e": 78040,
+   "words": [
+    {
+     "w": "It",
+     "s": 73120,
+     "e": 74120
+    },
+    {
+     "w": "makes",
+     "s": 74120,
+     "e": 74440
+    },
+    {
+     "w": "the",
+     "s": 74440,
+     "e": 74640
+    },
+    {
+     "w": "product",
+     "s": 74640,
+     "e": 74880
+    },
+    {
+     "w": "feel",
+     "s": 74880,
+     "e": 75180
+    },
+    {
+     "w": "cheap",
+     "s": 75180,
+     "e": 75460
+    },
+    {
+     "w": "to",
+     "s": 75460,
+     "e": 75660
+    },
+    {
+     "w": "start",
+     "s": 75660,
+     "e": 75960
+    },
+    {
+     "w": "and",
+     "s": 75960,
+     "e": 76640
+    },
+    {
+     "w": "expensive",
+     "s": 76640,
+     "e": 76980
+    },
+    {
+     "w": "to",
+     "s": 76980,
+     "e": 77280
+    },
+    {
+     "w": "depend",
+     "s": 77280,
+     "e": 77540
+    },
+    {
+     "w": "on.",
+     "s": 77540,
+     "e": 78040
+    }
+   ]
+  },
+  {
+   "text": "The first month is a small number, and the small number is the advertisement.",
+   "s": 79240,
+   "e": 82860,
+   "words": [
+    {
+     "w": "The",
+     "s": 79240,
+     "e": 79260
+    },
+    {
+     "w": "first",
+     "s": 79260,
+     "e": 79460
+    },
+    {
+     "w": "month",
+     "s": 79460,
+     "e": 79720
+    },
+    {
+     "w": "is",
+     "s": 79720,
+     "e": 79940
+    },
+    {
+     "w": "a",
+     "s": 79940,
+     "e": 80100
+    },
+    {
+     "w": "small",
+     "s": 80100,
+     "e": 80300
+    },
+    {
+     "w": "number,",
+     "s": 80300,
+     "e": 80660
+    },
+    {
+     "w": "and",
+     "s": 81160,
+     "e": 81240
+    },
+    {
+     "w": "the",
+     "s": 81240,
+     "e": 81340
+    },
+    {
+     "w": "small",
+     "s": 81340,
+     "e": 81580
+    },
+    {
+     "w": "number",
+     "s": 81580,
+     "e": 81900
+    },
+    {
+     "w": "is",
+     "s": 81900,
+     "e": 82140
+    },
+    {
+     "w": "the",
+     "s": 82140,
+     "e": 82300
+    },
+    {
+     "w": "advertisement.",
+     "s": 82300,
+     "e": 82860
+    }
+   ]
+  },
+  {
+   "text": "By the time the work is embedded in a team's habits, the meter is running and the comparison has already been made.",
+   "s": 84080,
+   "e": 90320,
+   "words": [
+    {
+     "w": "By",
+     "s": 84080,
+     "e": 84260
+    },
+    {
+     "w": "the",
+     "s": 84260,
+     "e": 84380
+    },
+    {
+     "w": "time",
+     "s": 84380,
+     "e": 84580
+    },
+    {
+     "w": "the",
+     "s": 84580,
+     "e": 84740
+    },
+    {
+     "w": "work",
+     "s": 84740,
+     "e": 84880
+    },
+    {
+     "w": "is",
+     "s": 84880,
+     "e": 85060
+    },
+    {
+     "w": "embedded",
+     "s": 85060,
+     "e": 85380
+    },
+    {
+     "w": "in",
+     "s": 85380,
+     "e": 85640
+    },
+    {
+     "w": "a",
+     "s": 85640,
+     "e": 85740
+    },
+    {
+     "w": "team's",
+     "s": 85740,
+     "e": 86080
+    },
+    {
+     "w": "habits,",
+     "s": 86080,
+     "e": 86380
+    },
+    {
+     "w": "the",
+     "s": 87100,
+     "e": 87160
+    },
+    {
+     "w": "meter",
+     "s": 87160,
+     "e": 87280
+    },
+    {
+     "w": "is",
+     "s": 87280,
+     "e": 87520
+    },
+    {
+     "w": "running",
+     "s": 87520,
+     "e": 87780
+    },
+    {
+     "w": "and",
+     "s": 87780,
+     "e": 88460
+    },
+    {
+     "w": "the",
+     "s": 88460,
+     "e": 88560
+    },
+    {
+     "w": "comparison",
+     "s": 88560,
+     "e": 89000
+    },
+    {
+     "w": "has",
+     "s": 89000,
+     "e": 89320
+    },
+    {
+     "w": "already",
+     "s": 89320,
+     "e": 89740
+    },
+    {
+     "w": "been",
+     "s": 89740,
+     "e": 89960
+    },
+    {
+     "w": "made.",
+     "s": 89960,
+     "e": 90320
+    }
+   ]
+  },
+  {
+   "text": "There is an old lesson from the telephone, the taxi and the electricity bill.",
+   "s": 91340,
+   "e": 95780,
+   "words": [
+    {
+     "w": "There",
+     "s": 91340,
+     "e": 91600
+    },
+    {
+     "w": "is",
+     "s": 91600,
+     "e": 91700
+    },
+    {
+     "w": "an",
+     "s": 91700,
+     "e": 91800
+    },
+    {
+     "w": "old",
+     "s": 91800,
+     "e": 92060
+    },
+    {
+     "w": "lesson",
+     "s": 92060,
+     "e": 92380
+    },
+    {
+     "w": "from",
+     "s": 92380,
+     "e": 92640
+    },
+    {
+     "w": "the",
+     "s": 92640,
+     "e": 92780
+    },
+    {
+     "w": "telephone,",
+     "s": 92780,
+     "e": 93180
+    },
+    {
+     "w": "the",
+     "s": 93760,
+     "e": 93860
+    },
+    {
+     "w": "taxi",
+     "s": 93860,
+     "e": 94220
+    },
+    {
+     "w": "and",
+     "s": 94660,
+     "e": 94900
+    },
+    {
+     "w": "the",
+     "s": 94900,
+     "e": 95000
+    },
+    {
+     "w": "electricity",
+     "s": 95000,
+     "e": 95360
+    },
+    {
+     "w": "bill.",
+     "s": 95360,
+     "e": 95780
+    }
+   ]
+  },
+  {
+   "text": "People do not mind paying for what they use, but they hate being surprised by it.",
+   "s": 96820,
+   "e": 101360,
+   "words": [
+    {
+     "w": "People",
+     "s": 96820,
+     "e": 97140
+    },
+    {
+     "w": "do",
+     "s": 97140,
+     "e": 97320
+    },
+    {
+     "w": "not",
+     "s": 97320,
+     "e": 97480
+    },
+    {
+     "w": "mind",
+     "s": 97480,
+     "e": 97760
+    },
+    {
+     "w": "paying",
+     "s": 97760,
+     "e": 98080
+    },
+    {
+     "w": "for",
+     "s": 98080,
+     "e": 98300
+    },
+    {
+     "w": "what",
+     "s": 98300,
+     "e": 98460
+    },
+    {
+     "w": "they",
+     "s": 98460,
+     "e": 98600
+    },
+    {
+     "w": "use,",
+     "s": 98600,
+     "e": 99020
+    },
+    {
+     "w": "but",
+     "s": 99300,
+     "e": 99700
+    },
+    {
+     "w": "they",
+     "s": 99700,
+     "e": 99860
+    },
+    {
+     "w": "hate",
+     "s": 99860,
+     "e": 100060
+    },
+    {
+     "w": "being",
+     "s": 100060,
+     "e": 100340
+    },
+    {
+     "w": "surprised",
+     "s": 100340,
+     "e": 100780
+    },
+    {
+     "w": "by",
+     "s": 100780,
+     "e": 101140
+    },
+    {
+     "w": "it.",
+     "s": 101140,
+     "e": 101360
+    }
+   ]
+  },
+  {
+   "text": "So the metered products that work do three things the failures skip.",
+   "s": 102160,
+   "e": 105880,
+   "words": [
+    {
+     "w": "So",
+     "s": 102160,
+     "e": 102680
+    },
+    {
+     "w": "the",
+     "s": 102680,
+     "e": 102820
+    },
+    {
+     "w": "metered",
+     "s": 102820,
+     "e": 103100
+    },
+    {
+     "w": "products",
+     "s": 103100,
+     "e": 103480
+    },
+    {
+     "w": "that",
+     "s": 103480,
+     "e": 103740
+    },
+    {
+     "w": "work",
+     "s": 103740,
+     "e": 104000
+    },
+    {
+     "w": "do",
+     "s": 104000,
+     "e": 104260
+    },
+    {
+     "w": "three",
+     "s": 104260,
+     "e": 104580
+    },
+    {
+     "w": "things",
+     "s": 104580,
+     "e": 104940
+    },
+    {
+     "w": "the",
+     "s": 104940,
+     "e": 105120
+    },
+    {
+     "w": "failures",
+     "s": 105120,
+     "e": 105480
+    },
+    {
+     "w": "skip.",
+     "s": 105480,
+     "e": 105880
+    }
+   ]
+  },
+  {
+   "text": "They put a ceiling on the bill, they warn you before you cross it, and they show you the running total before you ask.",
+   "s": 106740,
+   "e": 113840,
+   "words": [
+    {
+     "w": "They",
+     "s": 106740,
+     "e": 107260
+    },
+    {
+     "w": "put",
+     "s": 107260,
+     "e": 107400
+    },
+    {
+     "w": "a",
+     "s": 107400,
+     "e": 107520
+    },
+    {
+     "w": "ceiling",
+     "s": 107520,
+     "e": 107760
+    },
+    {
+     "w": "on",
+     "s": 107760,
+     "e": 107980
+    },
+    {
+     "w": "the",
+     "s": 107980,
+     "e": 108100
+    },
+    {
+     "w": "bill,",
+     "s": 108100,
+     "e": 108320
+    },
+    {
+     "w": "they",
+     "s": 108860,
+     "e": 109360
+    },
+    {
+     "w": "warn",
+     "s": 109360,
+     "e": 109620
+    },
+    {
+     "w": "you",
+     "s": 109620,
+     "e": 109840
+    },
+    {
+     "w": "before",
+     "s": 109840,
+     "e": 110060
+    },
+    {
+     "w": "you",
+     "s": 110060,
+     "e": 110200
+    },
+    {
+     "w": "cross",
+     "s": 110200,
+     "e": 110460
+    },
+    {
+     "w": "it,",
+     "s": 110460,
+     "e": 110840
+    },
+    {
+     "w": "and",
+     "s": 111340,
+     "e": 111660
+    },
+    {
+     "w": "they",
+     "s": 111660,
+     "e": 111780
+    },
+    {
+     "w": "show",
+     "s": 111780,
+     "e": 111980
+    },
+    {
+     "w": "you",
+     "s": 111980,
+     "e": 112160
+    },
+    {
+     "w": "the",
+     "s": 112160,
+     "e": 112320
+    },
+    {
+     "w": "running",
+     "s": 112320,
+     "e": 112540
+    },
+    {
+     "w": "total",
+     "s": 112540,
+     "e": 112840
+    },
+    {
+     "w": "before",
+     "s": 112840,
+     "e": 113260
+    },
+    {
+     "w": "you",
+     "s": 113260,
+     "e": 113480
+    },
+    {
+     "w": "ask.",
+     "s": 113480,
+     "e": 113840
+    }
+   ]
+  },
+  {
+   "text": "The ones that skip those steps discover something expensive.",
+   "s": 114920,
+   "e": 117560,
+   "words": [
+    {
+     "w": "The",
+     "s": 114920,
+     "e": 115140
+    },
+    {
+     "w": "ones",
+     "s": 115140,
+     "e": 115300
+    },
+    {
+     "w": "that",
+     "s": 115300,
+     "e": 115520
+    },
+    {
+     "w": "skip",
+     "s": 115520,
+     "e": 115720
+    },
+    {
+     "w": "those",
+     "s": 115720,
+     "e": 115960
+    },
+    {
+     "w": "steps",
+     "s": 115960,
+     "e": 116260
+    },
+    {
+     "w": "discover",
+     "s": 116260,
+     "e": 116700
+    },
+    {
+     "w": "something",
+     "s": 116700,
+     "e": 117080
+    },
+    {
+     "w": "expensive.",
+     "s": 117080,
+     "e": 117560
+    }
+   ]
+  },
+  {
+   "text": "Customers do not stop using the product when the bill jumps.",
+   "s": 118820,
+   "e": 121480,
+   "words": [
+    {
+     "w": "Customers",
+     "s": 118820,
+     "e": 118940
+    },
+    {
+     "w": "do",
+     "s": 118940,
+     "e": 119240
+    },
+    {
+     "w": "not",
+     "s": 119240,
+     "e": 119380
+    },
+    {
+     "w": "stop",
+     "s": 119380,
+     "e": 119680
+    },
+    {
+     "w": "using",
+     "s": 119680,
+     "e": 120060
+    },
+    {
+     "w": "the",
+     "s": 120060,
+     "e": 120340
+    },
+    {
+     "w": "product",
+     "s": 120340,
+     "e": 120620
+    },
+    {
+     "w": "when",
+     "s": 120620,
+     "e": 120880
+    },
+    {
+     "w": "the",
+     "s": 120880,
+     "e": 120980
+    },
+    {
+     "w": "bill",
+     "s": 120980,
+     "e": 121140
+    },
+    {
+     "w": "jumps.",
+     "s": 121140,
+     "e": 121480
+    }
+   ]
+  },
+  {
+   "text": "They stop trusting it, and they start rationing something they were told to rely on.",
+   "s": 122240,
+   "e": 126980,
+   "words": [
+    {
+     "w": "They",
+     "s": 122240,
+     "e": 122620
+    },
+    {
+     "w": "stop",
+     "s": 122620,
+     "e": 122820
+    },
+    {
+     "w": "trusting",
+     "s": 122820,
+     "e": 123180
+    },
+    {
+     "w": "it,",
+     "s": 123180,
+     "e": 123600
+    },
+    {
+     "w": "and",
+     "s": 124140,
+     "e": 124420
+    },
+    {
+     "w": "they",
+     "s": 124420,
+     "e": 124520
+    },
+    {
+     "w": "start",
+     "s": 124520,
+     "e": 124720
+    },
+    {
+     "w": "rationing",
+     "s": 124720,
+     "e": 125300
+    },
+    {
+     "w": "something",
+     "s": 125300,
+     "e": 125560
+    },
+    {
+     "w": "they",
+     "s": 125560,
+     "e": 125800
+    },
+    {
+     "w": "were",
+     "s": 125800,
+     "e": 125920
+    },
+    {
+     "w": "told",
+     "s": 125920,
+     "e": 126120
+    },
+    {
+     "w": "to",
+     "s": 126120,
+     "e": 126340
+    },
+    {
+     "w": "rely",
+     "s": 126340,
+     "e": 126600
+    },
+    {
+     "w": "on.",
+     "s": 126600,
+     "e": 126980
+    }
+   ]
+  },
+  {
+   "text": "The subscription, for all its dullness, sold certainty.",
+   "s": 127640,
+   "e": 131080,
+   "words": [
+    {
+     "w": "The",
+     "s": 127640,
+     "e": 128260
+    },
+    {
+     "w": "subscription,",
+     "s": 128260,
+     "e": 128620
+    },
+    {
+     "w": "for",
+     "s": 128620,
+     "e": 129080
+    },
+    {
+     "w": "all",
+     "s": 129080,
+     "e": 129200
+    },
+    {
+     "w": "its",
+     "s": 129200,
+     "e": 129360
+    },
+    {
+     "w": "dullness,",
+     "s": 129360,
+     "e": 129920
+    },
+    {
+     "w": "sold",
+     "s": 129920,
+     "e": 130500
+    },
+    {
+     "w": "certainty.",
+     "s": 130500,
+     "e": 131080
+    }
+   ]
+  },
+  {
+   "text": "A meter can sell the same thing, but only if it is honest about the worst month and not just the best one.",
+   "s": 132380,
+   "e": 137900,
+   "words": [
+    {
+     "w": "A",
+     "s": 132380,
+     "e": 132440
+    },
+    {
+     "w": "meter",
+     "s": 132440,
+     "e": 132580
+    },
+    {
+     "w": "can",
+     "s": 132580,
+     "e": 132820
+    },
+    {
+     "w": "sell",
+     "s": 132820,
+     "e": 133020
+    },
+    {
+     "w": "the",
+     "s": 133020,
+     "e": 133160
+    },
+    {
+     "w": "same",
+     "s": 133160,
+     "e": 133420
+    },
+    {
+     "w": "thing,",
+     "s": 133420,
+     "e": 133820
+    },
+    {
+     "w": "but",
+     "s": 134040,
+     "e": 134420
+    },
+    {
+     "w": "only",
+     "s": 134420,
+     "e": 134660
+    },
+    {
+     "w": "if",
+     "s": 134660,
+     "e": 134860
+    },
+    {
+     "w": "it",
+     "s": 134860,
+     "e": 134960
+    },
+    {
+     "w": "is",
+     "s": 134960,
+     "e": 135080
+    },
+    {
+     "w": "honest",
+     "s": 135080,
+     "e": 135420
+    },
+    {
+     "w": "about",
+     "s": 135420,
+     "e": 135700
+    },
+    {
+     "w": "the",
+     "s": 135700,
+     "e": 135860
+    },
+    {
+     "w": "worst",
+     "s": 135860,
+     "e": 136080
+    },
+    {
+     "w": "month",
+     "s": 136080,
+     "e": 136440
+    },
+    {
+     "w": "and",
+     "s": 136440,
+     "e": 136920
+    },
+    {
+     "w": "not",
+     "s": 136920,
+     "e": 137060
+    },
+    {
+     "w": "just",
+     "s": 137060,
+     "e": 137300
+    },
+    {
+     "w": "the",
+     "s": 137300,
+     "e": 137480
+    },
+    {
+     "w": "best",
+     "s": 137480,
+     "e": 137640
+    },
+    {
+     "w": "one.",
+     "s": 137640,
+     "e": 137900
+    }
+   ]
+  },
+  {
+   "text": "Every pricing model is a story about who carries the risk.",
+   "s": 138560,
+   "e": 142820,
+   "words": [
+    {
+     "w": "Every",
+     "s": 138560,
+     "e": 138880
+    },
+    {
+     "w": "pricing",
+     "s": 138880,
+     "e": 139400
+    },
+    {
+     "w": "model",
+     "s": 139400,
+     "e": 139760
+    },
+    {
+     "w": "is",
+     "s": 139760,
+     "e": 140300
+    },
+    {
+     "w": "a",
+     "s": 140300,
+     "e": 140480
+    },
+    {
+     "w": "story",
+     "s": 140480,
+     "e": 140780
+    },
+    {
+     "w": "about",
+     "s": 140780,
+     "e": 141320
+    },
+    {
+     "w": "who",
+     "s": 141320,
+     "e": 141620
+    },
+    {
+     "w": "carries",
+     "s": 141620,
+     "e": 142140
+    },
+    {
+     "w": "the",
+     "s": 142140,
+     "e": 142420
+    },
+    {
+     "w": "risk.",
+     "s": 142420,
+     "e": 142820
+    }
+   ]
+  },
+  {
+   "text": "The subscription moved it to the company.",
+   "s": 143980,
+   "e": 146160,
+   "words": [
+    {
+     "w": "The",
+     "s": 143980,
+     "e": 144120
+    },
+    {
+     "w": "subscription",
+     "s": 144120,
+     "e": 144600
+    },
+    {
+     "w": "moved",
+     "s": 144600,
+     "e": 145300
+    },
+    {
+     "w": "it",
+     "s": 145300,
+     "e": 145500
+    },
+    {
+     "w": "to",
+     "s": 145500,
+     "e": 145680
+    },
+    {
+     "w": "the",
+     "s": 145680,
+     "e": 145800
+    },
+    {
+     "w": "company.",
+     "s": 145800,
+     "e": 146160
+    }
+   ]
+  },
+  {
+   "text": "The meter moves it back, one reading at a time.",
+   "s": 147140,
+   "e": 151020,
+   "words": [
+    {
+     "w": "The",
+     "s": 147140,
+     "e": 147300
+    },
+    {
+     "w": "meter",
+     "s": 147300,
+     "e": 147580
+    },
+    {
+     "w": "moves",
+     "s": 147580,
+     "e": 148180
+    },
+    {
+     "w": "it",
+     "s": 148180,
+     "e": 148380
+    },
+    {
+     "w": "back,",
+     "s": 148380,
+     "e": 148700
+    },
+    {
+     "w": "one",
+     "s": 149400,
+     "e": 149760
+    },
+    {
+     "w": "reading",
+     "s": 149760,
+     "e": 150220
+    },
+    {
+     "w": "at",
+     "s": 150220,
+     "e": 150560
+    },
+    {
+     "w": "a",
+     "s": 150560,
+     "e": 150700
+    },
+    {
+     "w": "time.",
+     "s": 150700,
+     "e": 151020
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "meter",
+   "en": "a device or system that measures how much you use",
+   "ar": "عدّاد",
+   "ex": "Software companies are putting meters back into their products."
+  },
+  {
+   "w": "appeal",
+   "en": "the quality that makes something attractive",
+   "ar": "الجاذبية، اللي بيخلّي الواحد يحبه",
+   "ex": "That is the whole appeal"
+  },
+  {
+   "w": "license",
+   "en": "official permission to use something",
+   "ar": "ترخيص",
+   "ex": "one person, one license, one predictable line on the invoice"
+  },
+  {
+   "w": "invoice",
+   "en": "the bill a company sends you",
+   "ar": "فاتورة",
+   "ex": "The invoice stops being a promise and becomes a reading."
+  },
+  {
+   "w": "subtler",
+   "en": "harder to notice, but still important",
+   "ar": "أخفى وأدق",
+   "ex": "it does something subtler too"
+  },
+  {
+   "w": "embedded",
+   "en": "fixed deep inside something and hard to remove",
+   "ar": "متدفّع جوه الشغل",
+   "ex": "the work is embedded in a team's habits"
+  },
+  {
+   "w": "ceiling",
+   "en": "an upper limit",
+   "ar": "سقف، حد أقصى",
+   "ex": "They put a ceiling on the bill"
+  },
+  {
+   "w": "rationing",
+   "en": "limiting how much you allow yourself to use",
+   "ar": "تقنين، بيقتّر",
+   "ex": "they start rationing something they were told to rely on"
+  },
+  {
+   "w": "certainty",
+   "en": "the state of knowing what will happen",
+   "ar": "يقين، اطمئنان",
+   "ex": "The subscription, for all its dullness, sold certainty."
+  },
+  {
+   "w": "risk",
+   "en": "the chance that something bad will happen",
+   "ar": "خطر",
+   "ex": "A meter moves the risk of a bad quarter onto the customer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the main appeal of a subscription, according to the piece?",
+   "options": [
+    "a) The price does not move",
+    "b) It is always the cheapest option",
+    "c) It includes more features"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does a meter do with the risk of a bad quarter?",
+   "options": [
+    "a) It removes the risk completely",
+    "b) It moves the risk onto the customer",
+    "c) It shares the risk with the platform"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What do the metered products that work do?",
+   "options": [
+    "a) Hide the total until the end of the month",
+    "b) Charge one flat fee for everything",
+    "c) Put a ceiling on the bill and warn you before you cross it"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.74,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1000,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 151.4,
+  "word_count": 392
+ }
+}
