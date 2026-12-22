@@ -1,0 +1,2476 @@
+{
+ "id": "c1-the-ads-inside-the-answer",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Ads Inside the Answer",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-ads-inside-the-answer.mp3",
+ "duration_s": 158.2,
+ "sentences": [
+  {
+   "text": "The Ads Inside the Answer",
+   "s": 0,
+   "e": 2000,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 340
+    },
+    {
+     "w": "Ads",
+     "s": 340,
+     "e": 780
+    },
+    {
+     "w": "Inside",
+     "s": 780,
+     "e": 1380
+    },
+    {
+     "w": "the",
+     "s": 1380,
+     "e": 1600
+    },
+    {
+     "w": "Answer",
+     "s": 1600,
+     "e": 2000
+    }
+   ]
+  },
+  {
+   "text": "For most of the last thirty years, advertising lived at the edge of the page.",
+   "s": 3320,
+   "e": 7680,
+   "words": [
+    {
+     "w": "For",
+     "s": 3320,
+     "e": 3400
+    },
+    {
+     "w": "most",
+     "s": 3400,
+     "e": 3620
+    },
+    {
+     "w": "of",
+     "s": 3620,
+     "e": 3840
+    },
+    {
+     "w": "the",
+     "s": 3840,
+     "e": 3940
+    },
+    {
+     "w": "last",
+     "s": 3940,
+     "e": 4180
+    },
+    {
+     "w": "thirty",
+     "s": 4180,
+     "e": 4340
+    },
+    {
+     "w": "years,",
+     "s": 4500,
+     "e": 4960
+    },
+    {
+     "w": "advertising",
+     "s": 5600,
+     "e": 5980
+    },
+    {
+     "w": "lived",
+     "s": 5980,
+     "e": 6440
+    },
+    {
+     "w": "at",
+     "s": 6440,
+     "e": 6740
+    },
+    {
+     "w": "the",
+     "s": 6740,
+     "e": 6860
+    },
+    {
+     "w": "edge",
+     "s": 6860,
+     "e": 7100
+    },
+    {
+     "w": "of",
+     "s": 7100,
+     "e": 7260
+    },
+    {
+     "w": "the",
+     "s": 7260,
+     "e": 7360
+    },
+    {
+     "w": "page.",
+     "s": 7360,
+     "e": 7680
+    }
+   ]
+  },
+  {
+   "text": "It sat in a banner, in a sidebar, or at the top of a list of links, and its job was to send you somewhere else.",
+   "s": 8580,
+   "e": 15820,
+   "words": [
+    {
+     "w": "It",
+     "s": 8580,
+     "e": 8780
+    },
+    {
+     "w": "sat",
+     "s": 8780,
+     "e": 9040
+    },
+    {
+     "w": "in",
+     "s": 9040,
+     "e": 9240
+    },
+    {
+     "w": "a",
+     "s": 9240,
+     "e": 9340
+    },
+    {
+     "w": "banner,",
+     "s": 9340,
+     "e": 9640
+    },
+    {
+     "w": "in",
+     "s": 10120,
+     "e": 10260
+    },
+    {
+     "w": "a",
+     "s": 10260,
+     "e": 10400
+    },
+    {
+     "w": "sidebar,",
+     "s": 10400,
+     "e": 10740
+    },
+    {
+     "w": "or",
+     "s": 11300,
+     "e": 11600
+    },
+    {
+     "w": "at",
+     "s": 11600,
+     "e": 11720
+    },
+    {
+     "w": "the",
+     "s": 11720,
+     "e": 11860
+    },
+    {
+     "w": "top",
+     "s": 11860,
+     "e": 12040
+    },
+    {
+     "w": "of",
+     "s": 12040,
+     "e": 12200
+    },
+    {
+     "w": "a",
+     "s": 12200,
+     "e": 12320
+    },
+    {
+     "w": "list",
+     "s": 12320,
+     "e": 12480
+    },
+    {
+     "w": "of",
+     "s": 12480,
+     "e": 12660
+    },
+    {
+     "w": "links,",
+     "s": 12660,
+     "e": 12900
+    },
+    {
+     "w": "and",
+     "s": 13500,
+     "e": 13700
+    },
+    {
+     "w": "its",
+     "s": 13700,
+     "e": 13860
+    },
+    {
+     "w": "job",
+     "s": 13860,
+     "e": 14200
+    },
+    {
+     "w": "was",
+     "s": 14200,
+     "e": 14500
+    },
+    {
+     "w": "to",
+     "s": 14500,
+     "e": 14680
+    },
+    {
+     "w": "send",
+     "s": 14680,
+     "e": 14860
+    },
+    {
+     "w": "you",
+     "s": 14860,
+     "e": 15060
+    },
+    {
+     "w": "somewhere",
+     "s": 15060,
+     "e": 15480
+    },
+    {
+     "w": "else.",
+     "s": 15480,
+     "e": 15820
+    }
+   ]
+  },
+  {
+   "text": "The model was simple: the publisher sold your attention, and the advertiser paid for the moment you left.",
+   "s": 16780,
+   "e": 22660,
+   "words": [
+    {
+     "w": "The",
+     "s": 16780,
+     "e": 17040
+    },
+    {
+     "w": "model",
+     "s": 17040,
+     "e": 17240
+    },
+    {
+     "w": "was",
+     "s": 17240,
+     "e": 17420
+    },
+    {
+     "w": "simple:",
+     "s": 17420,
+     "e": 17700
+    },
+    {
+     "w": "the",
+     "s": 18300,
+     "e": 18500
+    },
+    {
+     "w": "publisher",
+     "s": 18500,
+     "e": 18860
+    },
+    {
+     "w": "sold",
+     "s": 18860,
+     "e": 19200
+    },
+    {
+     "w": "your",
+     "s": 19200,
+     "e": 19420
+    },
+    {
+     "w": "attention,",
+     "s": 19420,
+     "e": 19720
+    },
+    {
+     "w": "and",
+     "s": 20380,
+     "e": 20580
+    },
+    {
+     "w": "the",
+     "s": 20580,
+     "e": 20680
+    },
+    {
+     "w": "advertiser",
+     "s": 20680,
+     "e": 21400
+    },
+    {
+     "w": "paid",
+     "s": 21400,
+     "e": 21620
+    },
+    {
+     "w": "for",
+     "s": 21620,
+     "e": 21920
+    },
+    {
+     "w": "the",
+     "s": 21920,
+     "e": 22020
+    },
+    {
+     "w": "moment",
+     "s": 22020,
+     "e": 22220
+    },
+    {
+     "w": "you",
+     "s": 22220,
+     "e": 22440
+    },
+    {
+     "w": "left.",
+     "s": 22440,
+     "e": 22660
+    }
+   ]
+  },
+  {
+   "text": "That model is now being rebuilt from the inside.",
+   "s": 23840,
+   "e": 26480,
+   "words": [
+    {
+     "w": "That",
+     "s": 23840,
+     "e": 24180
+    },
+    {
+     "w": "model",
+     "s": 24180,
+     "e": 24460
+    },
+    {
+     "w": "is",
+     "s": 24460,
+     "e": 24660
+    },
+    {
+     "w": "now",
+     "s": 24660,
+     "e": 24940
+    },
+    {
+     "w": "being",
+     "s": 24940,
+     "e": 25140
+    },
+    {
+     "w": "rebuilt",
+     "s": 25140,
+     "e": 25620
+    },
+    {
+     "w": "from",
+     "s": 25620,
+     "e": 25960
+    },
+    {
+     "w": "the",
+     "s": 25960,
+     "e": 26100
+    },
+    {
+     "w": "inside.",
+     "s": 26100,
+     "e": 26480
+    }
+   ]
+  },
+  {
+   "text": "This month, the advertising business at OpenAI reached a three billion dollar annualized revenue run rate, four months after it announced its first billion.",
+   "s": 27220,
+   "e": 36360,
+   "words": [
+    {
+     "w": "This",
+     "s": 27220,
+     "e": 27820
+    },
+    {
+     "w": "month,",
+     "s": 27820,
+     "e": 28140
+    },
+    {
+     "w": "the",
+     "s": 28480,
+     "e": 28500
+    },
+    {
+     "w": "advertising",
+     "s": 28500,
+     "e": 28980
+    },
+    {
+     "w": "business",
+     "s": 28980,
+     "e": 29400
+    },
+    {
+     "w": "at",
+     "s": 29400,
+     "e": 29580
+    },
+    {
+     "w": "OpenAI",
+     "s": 29580,
+     "e": 30180
+    },
+    {
+     "w": "reached",
+     "s": 30180,
+     "e": 30820
+    },
+    {
+     "w": "a",
+     "s": 30820,
+     "e": 31040
+    },
+    {
+     "w": "three",
+     "s": 31040,
+     "e": 31190
+    },
+    {
+     "w": "billion",
+     "s": 31340,
+     "e": 31680
+    },
+    {
+     "w": "dollar",
+     "s": 31680,
+     "e": 31760
+    },
+    {
+     "w": "annualized",
+     "s": 31760,
+     "e": 32800
+    },
+    {
+     "w": "revenue",
+     "s": 32800,
+     "e": 33120
+    },
+    {
+     "w": "run",
+     "s": 33120,
+     "e": 33400
+    },
+    {
+     "w": "rate,",
+     "s": 33400,
+     "e": 33720
+    },
+    {
+     "w": "four",
+     "s": 34180,
+     "e": 34340
+    },
+    {
+     "w": "months",
+     "s": 34340,
+     "e": 34580
+    },
+    {
+     "w": "after",
+     "s": 34580,
+     "e": 34960
+    },
+    {
+     "w": "it",
+     "s": 34960,
+     "e": 35100
+    },
+    {
+     "w": "announced",
+     "s": 35100,
+     "e": 35460
+    },
+    {
+     "w": "its",
+     "s": 35460,
+     "e": 35680
+    },
+    {
+     "w": "first",
+     "s": 35680,
+     "e": 35960
+    },
+    {
+     "w": "billion.",
+     "s": 35960,
+     "e": 36360
+    }
+   ]
+  },
+  {
+   "text": "The figure came from the company's finance chief at a conference in San Francisco, and the trade press reported it within hours.",
+   "s": 37080,
+   "e": 43880,
+   "words": [
+    {
+     "w": "The",
+     "s": 37080,
+     "e": 37600
+    },
+    {
+     "w": "figure",
+     "s": 37600,
+     "e": 37800
+    },
+    {
+     "w": "came",
+     "s": 37800,
+     "e": 38080
+    },
+    {
+     "w": "from",
+     "s": 38080,
+     "e": 38320
+    },
+    {
+     "w": "the",
+     "s": 38320,
+     "e": 38460
+    },
+    {
+     "w": "company's",
+     "s": 38460,
+     "e": 38880
+    },
+    {
+     "w": "finance",
+     "s": 38880,
+     "e": 39140
+    },
+    {
+     "w": "chief",
+     "s": 39140,
+     "e": 39520
+    },
+    {
+     "w": "at",
+     "s": 39520,
+     "e": 39860
+    },
+    {
+     "w": "a",
+     "s": 39860,
+     "e": 40020
+    },
+    {
+     "w": "conference",
+     "s": 40020,
+     "e": 40320
+    },
+    {
+     "w": "in",
+     "s": 40320,
+     "e": 40560
+    },
+    {
+     "w": "San",
+     "s": 40560,
+     "e": 40740
+    },
+    {
+     "w": "Francisco,",
+     "s": 40740,
+     "e": 41180
+    },
+    {
+     "w": "and",
+     "s": 41840,
+     "e": 42000
+    },
+    {
+     "w": "the",
+     "s": 42000,
+     "e": 42120
+    },
+    {
+     "w": "trade",
+     "s": 42120,
+     "e": 42340
+    },
+    {
+     "w": "press",
+     "s": 42340,
+     "e": 42600
+    },
+    {
+     "w": "reported",
+     "s": 42600,
+     "e": 43000
+    },
+    {
+     "w": "it",
+     "s": 43000,
+     "e": 43240
+    },
+    {
+     "w": "within",
+     "s": 43240,
+     "e": 43500
+    },
+    {
+     "w": "hours.",
+     "s": 43500,
+     "e": 43880
+    }
+   ]
+  },
+  {
+   "text": "Ninety countries, more than a hundred thousand advertisers, and a product that did not exist a year ago.",
+   "s": 44920,
+   "e": 50720,
+   "words": [
+    {
+     "w": "Ninety",
+     "s": 44920,
+     "e": 45220
+    },
+    {
+     "w": "countries,",
+     "s": 45220,
+     "e": 45620
+    },
+    {
+     "w": "more",
+     "s": 46220,
+     "e": 46360
+    },
+    {
+     "w": "than",
+     "s": 46360,
+     "e": 46540
+    },
+    {
+     "w": "a",
+     "s": 46540,
+     "e": 46745
+    },
+    {
+     "w": "hundred",
+     "s": 46745,
+     "e": 46950
+    },
+    {
+     "w": "thousand",
+     "s": 46950,
+     "e": 47155
+    },
+    {
+     "w": "advertisers,",
+     "s": 47360,
+     "e": 47900
+    },
+    {
+     "w": "and",
+     "s": 48500,
+     "e": 48680
+    },
+    {
+     "w": "a",
+     "s": 48680,
+     "e": 48800
+    },
+    {
+     "w": "product",
+     "s": 48800,
+     "e": 49060
+    },
+    {
+     "w": "that",
+     "s": 49060,
+     "e": 49380
+    },
+    {
+     "w": "did",
+     "s": 49380,
+     "e": 49520
+    },
+    {
+     "w": "not",
+     "s": 49520,
+     "e": 49720
+    },
+    {
+     "w": "exist",
+     "s": 49720,
+     "e": 50040
+    },
+    {
+     "w": "a",
+     "s": 50040,
+     "e": 50260
+    },
+    {
+     "w": "year",
+     "s": 50260,
+     "e": 50400
+    },
+    {
+     "w": "ago.",
+     "s": 50400,
+     "e": 50720
+    }
+   ]
+  },
+  {
+   "text": "Then comes the part that matters more than the headline.",
+   "s": 51540,
+   "e": 53920,
+   "words": [
+    {
+     "w": "Then",
+     "s": 51540,
+     "e": 51780
+    },
+    {
+     "w": "comes",
+     "s": 51780,
+     "e": 52020
+    },
+    {
+     "w": "the",
+     "s": 52020,
+     "e": 52320
+    },
+    {
+     "w": "part",
+     "s": 52320,
+     "e": 52400
+    },
+    {
+     "w": "that",
+     "s": 52400,
+     "e": 52600
+    },
+    {
+     "w": "matters",
+     "s": 52600,
+     "e": 52940
+    },
+    {
+     "w": "more",
+     "s": 52940,
+     "e": 53240
+    },
+    {
+     "w": "than",
+     "s": 53240,
+     "e": 53460
+    },
+    {
+     "w": "the",
+     "s": 53460,
+     "e": 53560
+    },
+    {
+     "w": "headline.",
+     "s": 53560,
+     "e": 53920
+    }
+   ]
+  },
+  {
+   "text": "A number like that is annualized from a single day of spending, and the day in question was Cyber Monday, the busiest shopping day of the year.",
+   "s": 54920,
+   "e": 62300,
+   "words": [
+    {
+     "w": "A",
+     "s": 54920,
+     "e": 55000
+    },
+    {
+     "w": "number",
+     "s": 55000,
+     "e": 55160
+    },
+    {
+     "w": "like",
+     "s": 55160,
+     "e": 55420
+    },
+    {
+     "w": "that",
+     "s": 55420,
+     "e": 55680
+    },
+    {
+     "w": "is",
+     "s": 55680,
+     "e": 55820
+    },
+    {
+     "w": "annualized",
+     "s": 55820,
+     "e": 56520
+    },
+    {
+     "w": "from",
+     "s": 56520,
+     "e": 56700
+    },
+    {
+     "w": "a",
+     "s": 56700,
+     "e": 56860
+    },
+    {
+     "w": "single",
+     "s": 56860,
+     "e": 57120
+    },
+    {
+     "w": "day",
+     "s": 57120,
+     "e": 57360
+    },
+    {
+     "w": "of",
+     "s": 57360,
+     "e": 57500
+    },
+    {
+     "w": "spending,",
+     "s": 57500,
+     "e": 57840
+    },
+    {
+     "w": "and",
+     "s": 58360,
+     "e": 58560
+    },
+    {
+     "w": "the",
+     "s": 58560,
+     "e": 58660
+    },
+    {
+     "w": "day",
+     "s": 58660,
+     "e": 58800
+    },
+    {
+     "w": "in",
+     "s": 58800,
+     "e": 58940
+    },
+    {
+     "w": "question",
+     "s": 58940,
+     "e": 59260
+    },
+    {
+     "w": "was",
+     "s": 59260,
+     "e": 59620
+    },
+    {
+     "w": "Cyber",
+     "s": 59620,
+     "e": 59920
+    },
+    {
+     "w": "Monday,",
+     "s": 59920,
+     "e": 60220
+    },
+    {
+     "w": "the",
+     "s": 60740,
+     "e": 60880
+    },
+    {
+     "w": "busiest",
+     "s": 60880,
+     "e": 61240
+    },
+    {
+     "w": "shopping",
+     "s": 61240,
+     "e": 61540
+    },
+    {
+     "w": "day",
+     "s": 61540,
+     "e": 61840
+    },
+    {
+     "w": "of",
+     "s": 61840,
+     "e": 61960
+    },
+    {
+     "w": "the",
+     "s": 61960,
+     "e": 62080
+    },
+    {
+     "w": "year.",
+     "s": 62080,
+     "e": 62300
+    }
+   ]
+  },
+  {
+   "text": "The company's own finance chief said as much, and added that it will take a while for the figure to become a steady run rate.",
+   "s": 63100,
+   "e": 69180,
+   "words": [
+    {
+     "w": "The",
+     "s": 63100,
+     "e": 63340
+    },
+    {
+     "w": "company's",
+     "s": 63340,
+     "e": 63760
+    },
+    {
+     "w": "own",
+     "s": 63760,
+     "e": 63960
+    },
+    {
+     "w": "finance",
+     "s": 63960,
+     "e": 64400
+    },
+    {
+     "w": "chief",
+     "s": 64400,
+     "e": 64660
+    },
+    {
+     "w": "said",
+     "s": 64660,
+     "e": 64920
+    },
+    {
+     "w": "as",
+     "s": 64920,
+     "e": 65060
+    },
+    {
+     "w": "much,",
+     "s": 65060,
+     "e": 65320
+    },
+    {
+     "w": "and",
+     "s": 65720,
+     "e": 65920
+    },
+    {
+     "w": "added",
+     "s": 65920,
+     "e": 66240
+    },
+    {
+     "w": "that",
+     "s": 66240,
+     "e": 66520
+    },
+    {
+     "w": "it",
+     "s": 66520,
+     "e": 66600
+    },
+    {
+     "w": "will",
+     "s": 66600,
+     "e": 66720
+    },
+    {
+     "w": "take",
+     "s": 66720,
+     "e": 66860
+    },
+    {
+     "w": "a",
+     "s": 66860,
+     "e": 67020
+    },
+    {
+     "w": "while",
+     "s": 67020,
+     "e": 67260
+    },
+    {
+     "w": "for",
+     "s": 67260,
+     "e": 67520
+    },
+    {
+     "w": "the",
+     "s": 67520,
+     "e": 67640
+    },
+    {
+     "w": "figure",
+     "s": 67640,
+     "e": 67880
+    },
+    {
+     "w": "to",
+     "s": 67880,
+     "e": 68100
+    },
+    {
+     "w": "become",
+     "s": 68100,
+     "e": 68320
+    },
+    {
+     "w": "a",
+     "s": 68320,
+     "e": 68480
+    },
+    {
+     "w": "steady",
+     "s": 68480,
+     "e": 68720
+    },
+    {
+     "w": "run",
+     "s": 68720,
+     "e": 68980
+    },
+    {
+     "w": "rate.",
+     "s": 68980,
+     "e": 69180
+    }
+   ]
+  },
+  {
+   "text": "So the honest reading is not that a new advertising giant has arrived.",
+   "s": 70080,
+   "e": 73640,
+   "words": [
+    {
+     "w": "So",
+     "s": 70080,
+     "e": 70320
+    },
+    {
+     "w": "the",
+     "s": 70320,
+     "e": 70440
+    },
+    {
+     "w": "honest",
+     "s": 70440,
+     "e": 70700
+    },
+    {
+     "w": "reading",
+     "s": 70700,
+     "e": 71020
+    },
+    {
+     "w": "is",
+     "s": 71020,
+     "e": 71260
+    },
+    {
+     "w": "not",
+     "s": 71260,
+     "e": 71500
+    },
+    {
+     "w": "that",
+     "s": 71500,
+     "e": 71660
+    },
+    {
+     "w": "a",
+     "s": 71660,
+     "e": 71800
+    },
+    {
+     "w": "new",
+     "s": 71800,
+     "e": 71960
+    },
+    {
+     "w": "advertising",
+     "s": 71960,
+     "e": 72540
+    },
+    {
+     "w": "giant",
+     "s": 72540,
+     "e": 73000
+    },
+    {
+     "w": "has",
+     "s": 73000,
+     "e": 73220
+    },
+    {
+     "w": "arrived.",
+     "s": 73220,
+     "e": 73640
+    }
+   ]
+  },
+  {
+   "text": "It is that a very large seasonal spike has proved the plumbing works.",
+   "s": 74220,
+   "e": 78040,
+   "words": [
+    {
+     "w": "It",
+     "s": 74220,
+     "e": 74480
+    },
+    {
+     "w": "is",
+     "s": 74480,
+     "e": 74580
+    },
+    {
+     "w": "that",
+     "s": 74580,
+     "e": 74760
+    },
+    {
+     "w": "a",
+     "s": 74760,
+     "e": 74920
+    },
+    {
+     "w": "very",
+     "s": 74920,
+     "e": 75180
+    },
+    {
+     "w": "large",
+     "s": 75180,
+     "e": 75560
+    },
+    {
+     "w": "seasonal",
+     "s": 75560,
+     "e": 75980
+    },
+    {
+     "w": "spike",
+     "s": 75980,
+     "e": 76400
+    },
+    {
+     "w": "has",
+     "s": 76400,
+     "e": 76800
+    },
+    {
+     "w": "proved",
+     "s": 76800,
+     "e": 77220
+    },
+    {
+     "w": "the",
+     "s": 77220,
+     "e": 77420
+    },
+    {
+     "w": "plumbing",
+     "s": 77420,
+     "e": 77680
+    },
+    {
+     "w": "works.",
+     "s": 77680,
+     "e": 78040
+    }
+   ]
+  },
+  {
+   "text": "The second announcement is the one worth watching.",
+   "s": 78720,
+   "e": 81060,
+   "words": [
+    {
+     "w": "The",
+     "s": 78720,
+     "e": 79020
+    },
+    {
+     "w": "second",
+     "s": 79020,
+     "e": 79320
+    },
+    {
+     "w": "announcement",
+     "s": 79320,
+     "e": 79760
+    },
+    {
+     "w": "is",
+     "s": 79760,
+     "e": 80120
+    },
+    {
+     "w": "the",
+     "s": 80120,
+     "e": 80240
+    },
+    {
+     "w": "one",
+     "s": 80240,
+     "e": 80400
+    },
+    {
+     "w": "worth",
+     "s": 80400,
+     "e": 80620
+    },
+    {
+     "w": "watching.",
+     "s": 80620,
+     "e": 81060
+    }
+   ]
+  },
+  {
+   "text": "Advertisers can now switch on sponsored agent chats, so an ad is no longer a link that takes you away.",
+   "s": 82160,
+   "e": 87840,
+   "words": [
+    {
+     "w": "Advertisers",
+     "s": 82160,
+     "e": 82680
+    },
+    {
+     "w": "can",
+     "s": 82680,
+     "e": 82860
+    },
+    {
+     "w": "now",
+     "s": 82860,
+     "e": 83040
+    },
+    {
+     "w": "switch",
+     "s": 83040,
+     "e": 83280
+    },
+    {
+     "w": "on",
+     "s": 83280,
+     "e": 83580
+    },
+    {
+     "w": "sponsored",
+     "s": 83580,
+     "e": 84100
+    },
+    {
+     "w": "agent",
+     "s": 84100,
+     "e": 84500
+    },
+    {
+     "w": "chats,",
+     "s": 84500,
+     "e": 84920
+    },
+    {
+     "w": "so",
+     "s": 85220,
+     "e": 85540
+    },
+    {
+     "w": "an",
+     "s": 85540,
+     "e": 85700
+    },
+    {
+     "w": "ad",
+     "s": 85700,
+     "e": 85920
+    },
+    {
+     "w": "is",
+     "s": 85920,
+     "e": 86140
+    },
+    {
+     "w": "no",
+     "s": 86140,
+     "e": 86320
+    },
+    {
+     "w": "longer",
+     "s": 86320,
+     "e": 86540
+    },
+    {
+     "w": "a",
+     "s": 86540,
+     "e": 86760
+    },
+    {
+     "w": "link",
+     "s": 86760,
+     "e": 86980
+    },
+    {
+     "w": "that",
+     "s": 86980,
+     "e": 87200
+    },
+    {
+     "w": "takes",
+     "s": 87200,
+     "e": 87360
+    },
+    {
+     "w": "you",
+     "s": 87360,
+     "e": 87540
+    },
+    {
+     "w": "away.",
+     "s": 87540,
+     "e": 87840
+    }
+   ]
+  },
+  {
+   "text": "It is a conversation with the company's own assistant, inside the assistant you were already talking to.",
+   "s": 88580,
+   "e": 93680,
+   "words": [
+    {
+     "w": "It",
+     "s": 88580,
+     "e": 88800
+    },
+    {
+     "w": "is",
+     "s": 88800,
+     "e": 88920
+    },
+    {
+     "w": "a",
+     "s": 88920,
+     "e": 89060
+    },
+    {
+     "w": "conversation",
+     "s": 89060,
+     "e": 89460
+    },
+    {
+     "w": "with",
+     "s": 89460,
+     "e": 89900
+    },
+    {
+     "w": "the",
+     "s": 89900,
+     "e": 90060
+    },
+    {
+     "w": "company's",
+     "s": 90060,
+     "e": 90480
+    },
+    {
+     "w": "own",
+     "s": 90480,
+     "e": 90680
+    },
+    {
+     "w": "assistant,",
+     "s": 90680,
+     "e": 91120
+    },
+    {
+     "w": "inside",
+     "s": 91120,
+     "e": 91880
+    },
+    {
+     "w": "the",
+     "s": 91880,
+     "e": 92100
+    },
+    {
+     "w": "assistant",
+     "s": 92100,
+     "e": 92460
+    },
+    {
+     "w": "you",
+     "s": 92460,
+     "e": 92660
+    },
+    {
+     "w": "were",
+     "s": 92660,
+     "e": 92760
+    },
+    {
+     "w": "already",
+     "s": 92760,
+     "e": 93060
+    },
+    {
+     "w": "talking",
+     "s": 93060,
+     "e": 93360
+    },
+    {
+     "w": "to.",
+     "s": 93360,
+     "e": 93680
+    }
+   ]
+  },
+  {
+   "text": "That closes the loop the old model left open.",
+   "s": 94420,
+   "e": 97000,
+   "words": [
+    {
+     "w": "That",
+     "s": 94420,
+     "e": 94860
+    },
+    {
+     "w": "closes",
+     "s": 94860,
+     "e": 95160
+    },
+    {
+     "w": "the",
+     "s": 95160,
+     "e": 95460
+    },
+    {
+     "w": "loop",
+     "s": 95460,
+     "e": 95680
+    },
+    {
+     "w": "the",
+     "s": 95680,
+     "e": 95960
+    },
+    {
+     "w": "old",
+     "s": 95960,
+     "e": 96160
+    },
+    {
+     "w": "model",
+     "s": 96160,
+     "e": 96460
+    },
+    {
+     "w": "left",
+     "s": 96460,
+     "e": 96660
+    },
+    {
+     "w": "open.",
+     "s": 96660,
+     "e": 97000
+    }
+   ]
+  },
+  {
+   "text": "The click used to be the moment of truth, the point where attention turned into a visit, and a visit into a sale.",
+   "s": 97760,
+   "e": 103860,
+   "words": [
+    {
+     "w": "The",
+     "s": 97760,
+     "e": 97960
+    },
+    {
+     "w": "click",
+     "s": 97960,
+     "e": 98200
+    },
+    {
+     "w": "used",
+     "s": 98200,
+     "e": 98460
+    },
+    {
+     "w": "to",
+     "s": 98460,
+     "e": 98620
+    },
+    {
+     "w": "be",
+     "s": 98620,
+     "e": 98740
+    },
+    {
+     "w": "the",
+     "s": 98740,
+     "e": 98860
+    },
+    {
+     "w": "moment",
+     "s": 98860,
+     "e": 99060
+    },
+    {
+     "w": "of",
+     "s": 99060,
+     "e": 99220
+    },
+    {
+     "w": "truth,",
+     "s": 99220,
+     "e": 99540
+    },
+    {
+     "w": "the",
+     "s": 100040,
+     "e": 100240
+    },
+    {
+     "w": "point",
+     "s": 100240,
+     "e": 100440
+    },
+    {
+     "w": "where",
+     "s": 100440,
+     "e": 100680
+    },
+    {
+     "w": "attention",
+     "s": 100680,
+     "e": 101020
+    },
+    {
+     "w": "turned",
+     "s": 101020,
+     "e": 101480
+    },
+    {
+     "w": "into",
+     "s": 101480,
+     "e": 101780
+    },
+    {
+     "w": "a",
+     "s": 101780,
+     "e": 101940
+    },
+    {
+     "w": "visit,",
+     "s": 101940,
+     "e": 102200
+    },
+    {
+     "w": "and",
+     "s": 102200,
+     "e": 102760
+    },
+    {
+     "w": "a",
+     "s": 102760,
+     "e": 102860
+    },
+    {
+     "w": "visit",
+     "s": 102860,
+     "e": 103120
+    },
+    {
+     "w": "into",
+     "s": 103120,
+     "e": 103460
+    },
+    {
+     "w": "a",
+     "s": 103460,
+     "e": 103620
+    },
+    {
+     "w": "sale.",
+     "s": 103620,
+     "e": 103860
+    }
+   ]
+  },
+  {
+   "text": "If the conversation happens where the ad already is, the click disappears, and with it a whole industry of measurement.",
+   "s": 104760,
+   "e": 111080,
+   "words": [
+    {
+     "w": "If",
+     "s": 104760,
+     "e": 105020
+    },
+    {
+     "w": "the",
+     "s": 105020,
+     "e": 105160
+    },
+    {
+     "w": "conversation",
+     "s": 105160,
+     "e": 105600
+    },
+    {
+     "w": "happens",
+     "s": 105600,
+     "e": 106080
+    },
+    {
+     "w": "where",
+     "s": 106080,
+     "e": 106340
+    },
+    {
+     "w": "the",
+     "s": 106340,
+     "e": 106460
+    },
+    {
+     "w": "ad",
+     "s": 106460,
+     "e": 106740
+    },
+    {
+     "w": "already",
+     "s": 106740,
+     "e": 107020
+    },
+    {
+     "w": "is,",
+     "s": 107020,
+     "e": 107440
+    },
+    {
+     "w": "the",
+     "s": 107440,
+     "e": 107960
+    },
+    {
+     "w": "click",
+     "s": 107960,
+     "e": 108180
+    },
+    {
+     "w": "disappears,",
+     "s": 108180,
+     "e": 108680
+    },
+    {
+     "w": "and",
+     "s": 109200,
+     "e": 109440
+    },
+    {
+     "w": "with",
+     "s": 109440,
+     "e": 109600
+    },
+    {
+     "w": "it",
+     "s": 109600,
+     "e": 109760
+    },
+    {
+     "w": "a",
+     "s": 109760,
+     "e": 109920
+    },
+    {
+     "w": "whole",
+     "s": 109920,
+     "e": 110140
+    },
+    {
+     "w": "industry",
+     "s": 110140,
+     "e": 110520
+    },
+    {
+     "w": "of",
+     "s": 110520,
+     "e": 110740
+    },
+    {
+     "w": "measurement.",
+     "s": 110740,
+     "e": 111080
+    }
+   ]
+  },
+  {
+   "text": "There is a pattern here that anyone selling anything should recognize.",
+   "s": 111980,
+   "e": 115400,
+   "words": [
+    {
+     "w": "There",
+     "s": 111980,
+     "e": 112180
+    },
+    {
+     "w": "is",
+     "s": 112180,
+     "e": 112300
+    },
+    {
+     "w": "a",
+     "s": 112300,
+     "e": 112420
+    },
+    {
+     "w": "pattern",
+     "s": 112420,
+     "e": 112700
+    },
+    {
+     "w": "here",
+     "s": 112700,
+     "e": 113060
+    },
+    {
+     "w": "that",
+     "s": 113060,
+     "e": 113280
+    },
+    {
+     "w": "anyone",
+     "s": 113280,
+     "e": 113640
+    },
+    {
+     "w": "selling",
+     "s": 113640,
+     "e": 114040
+    },
+    {
+     "w": "anything",
+     "s": 114040,
+     "e": 114520
+    },
+    {
+     "w": "should",
+     "s": 114520,
+     "e": 114900
+    },
+    {
+     "w": "recognize.",
+     "s": 114900,
+     "e": 115400
+    }
+   ]
+  },
+  {
+   "text": "Every platform eventually stops sending its users away.",
+   "s": 116220,
+   "e": 119280,
+   "words": [
+    {
+     "w": "Every",
+     "s": 116220,
+     "e": 116560
+    },
+    {
+     "w": "platform",
+     "s": 116560,
+     "e": 117060
+    },
+    {
+     "w": "eventually",
+     "s": 117060,
+     "e": 117640
+    },
+    {
+     "w": "stops",
+     "s": 117640,
+     "e": 117980
+    },
+    {
+     "w": "sending",
+     "s": 117980,
+     "e": 118380
+    },
+    {
+     "w": "its",
+     "s": 118380,
+     "e": 118600
+    },
+    {
+     "w": "users",
+     "s": 118600,
+     "e": 118880
+    },
+    {
+     "w": "away.",
+     "s": 118880,
+     "e": 119280
+    }
+   ]
+  },
+  {
+   "text": "The search engine kept the answer and sold the link.",
+   "s": 120140,
+   "e": 122720,
+   "words": [
+    {
+     "w": "The",
+     "s": 120140,
+     "e": 120340
+    },
+    {
+     "w": "search",
+     "s": 120340,
+     "e": 120520
+    },
+    {
+     "w": "engine",
+     "s": 120520,
+     "e": 120820
+    },
+    {
+     "w": "kept",
+     "s": 120820,
+     "e": 121080
+    },
+    {
+     "w": "the",
+     "s": 121080,
+     "e": 121280
+    },
+    {
+     "w": "answer",
+     "s": 121280,
+     "e": 121580
+    },
+    {
+     "w": "and",
+     "s": 121580,
+     "e": 122080
+    },
+    {
+     "w": "sold",
+     "s": 122080,
+     "e": 122320
+    },
+    {
+     "w": "the",
+     "s": 122320,
+     "e": 122520
+    },
+    {
+     "w": "link.",
+     "s": 122520,
+     "e": 122720
+    }
+   ]
+  },
+  {
+   "text": "The social network kept the feed and sold the interruption.",
+   "s": 123420,
+   "e": 126920,
+   "words": [
+    {
+     "w": "The",
+     "s": 123420,
+     "e": 123600
+    },
+    {
+     "w": "social",
+     "s": 123600,
+     "e": 123960
+    },
+    {
+     "w": "network",
+     "s": 123960,
+     "e": 124440
+    },
+    {
+     "w": "kept",
+     "s": 124440,
+     "e": 124820
+    },
+    {
+     "w": "the",
+     "s": 124820,
+     "e": 125080
+    },
+    {
+     "w": "feed",
+     "s": 125080,
+     "e": 125400
+    },
+    {
+     "w": "and",
+     "s": 125400,
+     "e": 125900
+    },
+    {
+     "w": "sold",
+     "s": 125900,
+     "e": 126200
+    },
+    {
+     "w": "the",
+     "s": 126200,
+     "e": 126420
+    },
+    {
+     "w": "interruption.",
+     "s": 126420,
+     "e": 126920
+    }
+   ]
+  },
+  {
+   "text": "The assistant will keep the conversation and sell the introduction.",
+   "s": 127740,
+   "e": 131740,
+   "words": [
+    {
+     "w": "The",
+     "s": 127740,
+     "e": 128020
+    },
+    {
+     "w": "assistant",
+     "s": 128020,
+     "e": 128480
+    },
+    {
+     "w": "will",
+     "s": 128480,
+     "e": 129020
+    },
+    {
+     "w": "keep",
+     "s": 129020,
+     "e": 129200
+    },
+    {
+     "w": "the",
+     "s": 129200,
+     "e": 129380
+    },
+    {
+     "w": "conversation",
+     "s": 129380,
+     "e": 129920
+    },
+    {
+     "w": "and",
+     "s": 129920,
+     "e": 130740
+    },
+    {
+     "w": "sell",
+     "s": 130740,
+     "e": 131020
+    },
+    {
+     "w": "the",
+     "s": 131020,
+     "e": 131220
+    },
+    {
+     "w": "introduction.",
+     "s": 131220,
+     "e": 131740
+    }
+   ]
+  },
+  {
+   "text": "For advertisers, the practical question is not whether to be there.",
+   "s": 132580,
+   "e": 137140,
+   "words": [
+    {
+     "w": "For",
+     "s": 132580,
+     "e": 133180
+    },
+    {
+     "w": "advertisers,",
+     "s": 133180,
+     "e": 133780
+    },
+    {
+     "w": "the",
+     "s": 134380,
+     "e": 134540
+    },
+    {
+     "w": "practical",
+     "s": 134540,
+     "e": 134960
+    },
+    {
+     "w": "question",
+     "s": 134960,
+     "e": 135380
+    },
+    {
+     "w": "is",
+     "s": 135380,
+     "e": 135820
+    },
+    {
+     "w": "not",
+     "s": 135820,
+     "e": 136080
+    },
+    {
+     "w": "whether",
+     "s": 136080,
+     "e": 136360
+    },
+    {
+     "w": "to",
+     "s": 136360,
+     "e": 136620
+    },
+    {
+     "w": "be",
+     "s": 136620,
+     "e": 136840
+    },
+    {
+     "w": "there.",
+     "s": 136840,
+     "e": 137140
+    }
+   ]
+  },
+  {
+   "text": "It is whether a conversation they do not control, inside a product they do not own, is a channel or a rental.",
+   "s": 137820,
+   "e": 145400,
+   "words": [
+    {
+     "w": "It",
+     "s": 137820,
+     "e": 138000
+    },
+    {
+     "w": "is",
+     "s": 138000,
+     "e": 138120
+    },
+    {
+     "w": "whether",
+     "s": 138120,
+     "e": 138340
+    },
+    {
+     "w": "a",
+     "s": 138340,
+     "e": 138640
+    },
+    {
+     "w": "conversation",
+     "s": 138640,
+     "e": 139160
+    },
+    {
+     "w": "they",
+     "s": 139160,
+     "e": 139700
+    },
+    {
+     "w": "do",
+     "s": 139700,
+     "e": 139860
+    },
+    {
+     "w": "not",
+     "s": 139860,
+     "e": 140040
+    },
+    {
+     "w": "control,",
+     "s": 140040,
+     "e": 140540
+    },
+    {
+     "w": "inside",
+     "s": 141120,
+     "e": 141460
+    },
+    {
+     "w": "a",
+     "s": 141460,
+     "e": 141720
+    },
+    {
+     "w": "product",
+     "s": 141720,
+     "e": 142100
+    },
+    {
+     "w": "they",
+     "s": 142100,
+     "e": 142480
+    },
+    {
+     "w": "do",
+     "s": 142480,
+     "e": 142640
+    },
+    {
+     "w": "not",
+     "s": 142640,
+     "e": 142840
+    },
+    {
+     "w": "own,",
+     "s": 142840,
+     "e": 143220
+    },
+    {
+     "w": "is",
+     "s": 143600,
+     "e": 143940
+    },
+    {
+     "w": "a",
+     "s": 143940,
+     "e": 144100
+    },
+    {
+     "w": "channel",
+     "s": 144100,
+     "e": 144400
+    },
+    {
+     "w": "or",
+     "s": 144400,
+     "e": 144980
+    },
+    {
+     "w": "a",
+     "s": 144980,
+     "e": 145120
+    },
+    {
+     "w": "rental.",
+     "s": 145120,
+     "e": 145400
+    }
+   ]
+  },
+  {
+   "text": "For everyone else, the question is quieter and older.",
+   "s": 146820,
+   "e": 150480,
+   "words": [
+    {
+     "w": "For",
+     "s": 146820,
+     "e": 147020
+    },
+    {
+     "w": "everyone",
+     "s": 147020,
+     "e": 147400
+    },
+    {
+     "w": "else,",
+     "s": 147400,
+     "e": 147680
+    },
+    {
+     "w": "the",
+     "s": 148080,
+     "e": 148220
+    },
+    {
+     "w": "question",
+     "s": 148220,
+     "e": 148500
+    },
+    {
+     "w": "is",
+     "s": 148500,
+     "e": 148880
+    },
+    {
+     "w": "quieter",
+     "s": 148880,
+     "e": 149320
+    },
+    {
+     "w": "and",
+     "s": 149320,
+     "e": 150060
+    },
+    {
+     "w": "older.",
+     "s": 150060,
+     "e": 150480
+    }
+   ]
+  },
+  {
+   "text": "When the answer and the advertisement arrive in the same voice, how do you tell which one you are reading?",
+   "s": 151660,
+   "e": 157720,
+   "words": [
+    {
+     "w": "When",
+     "s": 151660,
+     "e": 151780
+    },
+    {
+     "w": "the",
+     "s": 151780,
+     "e": 151920
+    },
+    {
+     "w": "answer",
+     "s": 151920,
+     "e": 152280
+    },
+    {
+     "w": "and",
+     "s": 152280,
+     "e": 152680
+    },
+    {
+     "w": "the",
+     "s": 152680,
+     "e": 152800
+    },
+    {
+     "w": "advertisement",
+     "s": 152800,
+     "e": 153340
+    },
+    {
+     "w": "arrive",
+     "s": 153340,
+     "e": 153960
+    },
+    {
+     "w": "in",
+     "s": 153960,
+     "e": 154220
+    },
+    {
+     "w": "the",
+     "s": 154220,
+     "e": 154380
+    },
+    {
+     "w": "same",
+     "s": 154380,
+     "e": 154640
+    },
+    {
+     "w": "voice,",
+     "s": 154640,
+     "e": 155120
+    },
+    {
+     "w": "how",
+     "s": 155720,
+     "e": 155840
+    },
+    {
+     "w": "do",
+     "s": 155840,
+     "e": 156040
+    },
+    {
+     "w": "you",
+     "s": 156040,
+     "e": 156160
+    },
+    {
+     "w": "tell",
+     "s": 156160,
+     "e": 156440
+    },
+    {
+     "w": "which",
+     "s": 156440,
+     "e": 156800
+    },
+    {
+     "w": "one",
+     "s": 156800,
+     "e": 157120
+    },
+    {
+     "w": "you",
+     "s": 157120,
+     "e": 157340
+    },
+    {
+     "w": "are",
+     "s": 157340,
+     "e": 157460
+    },
+    {
+     "w": "reading?",
+     "s": 157460,
+     "e": 157720
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "annualized",
+   "en": "calculated as if a short period lasted a whole year",
+   "ar": "محسوبة على أساس سنوي",
+   "ex": "a three billion dollar annualized revenue run rate"
+  },
+  {
+   "w": "spike",
+   "en": "a sudden sharp rise",
+   "ar": "طلعة مفاجئة",
+   "ex": "a very large seasonal spike has proved the plumbing works"
+  },
+  {
+   "w": "plumbing",
+   "en": "the pipes and infrastructure behind something",
+   "ar": "السباكة، يعني الأساس اللي شغال ورا الكلام",
+   "ex": "a very large seasonal spike has proved the plumbing works"
+  },
+  {
+   "w": "loop",
+   "en": "a process that comes back to where it started",
+   "ar": "دايرة مقفولة",
+   "ex": "That closes the loop the old model left open."
+  },
+  {
+   "w": "measurement",
+   "en": "the work of counting and proving what happened",
+   "ar": "قياس",
+   "ex": "with it a whole industry of measurement"
+  },
+  {
+   "w": "interruption",
+   "en": "something that breaks in on what you were doing",
+   "ar": "مقاطعة",
+   "ex": "The social network kept the feed and sold the interruption."
+  },
+  {
+   "w": "publisher",
+   "en": "a company that produces what people read or watch",
+   "ar": "ناشر",
+   "ex": "the publisher sold your attention"
+  },
+  {
+   "w": "advertiser",
+   "en": "a company that pays to promote its products",
+   "ar": "معلن",
+   "ex": "the advertiser paid for the moment you left"
+  },
+  {
+   "w": "rental",
+   "en": "something you pay to use but never own",
+   "ar": "إيجار",
+   "ex": "is a channel or a rental"
+  },
+  {
+   "w": "channel",
+   "en": "a route you use to reach customers",
+   "ar": "قناة",
+   "ex": "is a channel or a rental"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How was the three billion dollar figure calculated?",
+   "options": [
+    "a) By annualizing spending from one peak shopping day",
+    "b) By adding up a full year of advertising revenue",
+    "c) By asking advertisers what they spend"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the piece say sponsored agent chats change?",
+   "options": [
+    "a) The price of an ad",
+    "b) The ad becomes a conversation inside the assistant instead of a link away",
+    "c) The number of countries where ads run"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What pattern does the piece describe?",
+   "options": [
+    "a) Platforms keep selling clicks",
+    "b) Advertising is shrinking every year",
+    "c) Every platform eventually stops sending its users away"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.08,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 158.2,
+  "word_count": 433
+ }
+}
