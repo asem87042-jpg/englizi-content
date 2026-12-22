@@ -573,12 +573,26 @@
    "audio": "audio/c1-the-brand-nobody-owns.mp3",
    "audioSha256": "b5d878303e4971273201b49bc435dc90a550aa36e5612bb67ebb2a27624a13b6",
    "image": "images/c1-the-brand-nobody-owns.jpg"
+  },
+  {
+   "id": "c1-the-five-star-problem",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Five-Star Problem",
+   "category": "Deep Dive",
+   "date": "2026-12-22",
+   "words": 353,
+   "durationS": 139.0,
+   "file": "articles/c1-the-five-star-problem.json",
+   "audio": "audio/c1-the-five-star-problem.mp3",
+   "audioSha256": "0abd06c8dad9f20357ec2107584504d4e3b8551462c93f72a859773ca7c83a91",
+   "image": "images/c1-the-five-star-problem.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 42,
+ "version": 43,
  "series": [
   {
    "id": "series-phrasal-verbs",
