@@ -601,12 +601,26 @@
    "audio": "audio/a1-der-schluessel-ist-weg.mp3",
    "audioSha256": "6515a3b2c408d0cc11aaac3a3ec735d9e2e350022cf549ebba87d514bca10f10",
    "image": "images/a1-der-schluessel-ist-weg.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep6",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 6: That Trending Song Is Not Licensed",
+   "category": "Deep Dive",
+   "date": "2026-12-22",
+   "words": 1660,
+   "durationS": 724,
+   "file": "articles/c1-marketing-capsule-ep6.json",
+   "audio": "audio/c1-marketing-capsule-ep6.mp3",
+   "audioSha256": "deb10c63fd1de2adf4e187b1a55aa5fae6a47d441492bae4b973d4bb77409e87",
+   "image": "images/c1-marketing-capsule-ep6.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-22",
- "version": 44,
+ "version": 45,
  "series": [
   {
    "id": "series-phrasal-verbs",
