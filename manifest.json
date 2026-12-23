@@ -685,12 +685,26 @@
    "audio": "audio/c1-the-second-hand-shelf.mp3",
    "audioSha256": "e91b12519b8ab0dccdf72cd01f33a48e60b76b8bdeff91736eff78485ea1506f",
    "image": "images/c1-the-second-hand-shelf.jpg"
+  },
+  {
+   "id": "c1-the-warranty-you-never-read",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Warranty You Never Read",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 348,
+   "durationS": 129.44,
+   "file": "articles/c1-the-warranty-you-never-read.json",
+   "audio": "audio/c1-the-warranty-you-never-read.mp3",
+   "audioSha256": "6b6d01593b8f90bfc720642dab093f3d7b055fcea190cd9da7bede2ecdaf2b2e",
+   "image": "images/c1-the-warranty-you-never-read.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 50,
+ "version": 51,
  "series": [
   {
    "id": "series-phrasal-verbs",
