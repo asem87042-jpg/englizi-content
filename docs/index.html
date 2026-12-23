@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 Englizi — اتعلم إنجليزي بالقراءة والاستماع</title>
+<meta name="description" content="مقالات إنجليزية متدرجة المستوى بصوت طبيعي وتظليل كلمة كلمة — نفس محتوى تطبيق 5 Englizi.">
+<style>
+:root{
+  --blue:#005daa; --blue-dark:#003a70; --navy:#052631; --red:#d22630;
+  --ink:#1a1a1a; --muted:#5a6b7a; --line:#d9dee3; --bg:#ffffff; --soft:#f4f7fa;
+  --hl:#cfe6f7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.serif{font-family:Georgia,'Times New Roman',serif}
+
+/* ===== Masthead (VOA style) ===== */
+.masthead{border-bottom:3px solid var(--red);background:#fff}
+.masthead-in{max-width:1080px;margin:0 auto;padding:14px 16px 10px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.logo{font-size:34px;font-weight:800;color:var(--blue);letter-spacing:-.5px}
+.logo span{color:var(--red)}
+.tagline{color:var(--muted);font-size:14px}
+.refresh-btn{margin-inline-start:auto;background:none;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;cursor:pointer;color:var(--blue-dark)}
+.refresh-btn:hover{border-color:var(--blue);color:var(--blue)}
+
+/* ===== Level nav ===== */
+.levelnav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.levelnav-in{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.levelnav-in::-webkit-scrollbar{display:none}
+.levelnav a{padding:11px 14px;font-size:15px;font-weight:600;color:var(--navy);white-space:nowrap;border-bottom:3px solid transparent}
+.levelnav a:hover{color:var(--blue)}
+.levelnav a.active{color:var(--blue);border-bottom-color:var(--red)}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 48px}
+
+/* ===== Section headers ===== */
+.sec-head{display:flex;align-items:baseline;gap:10px;margin:34px 0 16px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.sec-head h2{font-family:Georgia,serif;font-size:24px;color:#33566e;font-weight:700}
+.sec-head .more{margin-inline-start:auto;font-size:14px;color:var(--blue);font-weight:600;white-space:nowrap}
+.sec-head .more:hover{text-decoration:underline}
+.sec-sub{color:var(--muted);font-size:14px;margin:-8px 0 14px}
+
+/* ===== Hero ===== */
+.hero{margin-top:22px}
+.hero img{width:100%;max-height:420px;object-fit:cover;border-radius:4px}
+.hero .kicker{color:var(--red);font-weight:700;font-size:13px;letter-spacing:1.5px;margin-top:14px}
+.hero h1{font-family:Georgia,serif;font-size:32px;color:var(--navy);line-height:1.25;margin-top:6px}
+.hero h1:hover{color:var(--blue)}
+.hero .meta{color:var(--muted);font-size:13.5px;margin-top:8px}
+
+/* ===== Cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:4px;background:var(--soft)}
+.card .ph{width:100%;height:150px;border-radius:4px;background:linear-gradient(135deg,var(--blue),var(--navy));display:flex;align-items:center;justify-content:center;color:#fff;font-family:Georgia,serif;font-size:34px}
+.card h3{font-family:Georgia,serif;font-size:18.5px;color:var(--navy);line-height:1.3;margin-top:9px}
+.card:hover h3{color:var(--blue)}
+.card .meta{color:var(--muted);font-size:12.5px;margin-top:5px;display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.6px;padding:2px 8px;border-radius:3px;background:var(--blue);color:#fff}
+.badge.red{background:var(--red)}
+.badge.navy{background:var(--navy)}
+.score-chip{background:#e7f4ea;color:#1d6b34;border:1px solid #bfe3c9}
+
+/* ===== Book banner ===== */
+.book-banner{display:flex;gap:20px;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:18px;margin-top:6px;flex-wrap:wrap}
+.book-banner img{width:150px;height:210px;object-fit:cover;border-radius:4px}
+.book-banner h3{font-family:Georgia,serif;font-size:24px;color:var(--navy)}
+.book-banner p{color:var(--muted);font-size:14.5px;line-height:1.7;margin-top:8px;max-width:560px}
+.book-banner .go{margin-top:14px;display:inline-block;background:var(--blue);color:#fff;padding:9px 20px;border-radius:4px;font-weight:600;font-size:14.5px}
+.book-banner .go:hover{background:var(--blue-dark)}
+
+/* ===== Reader ===== */
+.reader-head{margin-top:26px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.reader-head .lvl{color:var(--red);font-weight:700;font-size:13px;letter-spacing:1.5px}
+.reader-head h1{font-family:Georgia,serif;font-size:31px;color:var(--navy);line-height:1.3;margin-top:6px}
+.reader-head .meta{color:var(--muted);font-size:13.5px;margin-top:8px}
+.reader-img{width:100%;max-height:400px;object-fit:cover;border-radius:4px;margin-top:18px}
+.back-link{display:inline-block;margin-top:18px;color:var(--blue);font-weight:600;font-size:14.5px}
+.back-link:hover{text-decoration:underline}
+
+.player{position:sticky;top:53px;z-index:30;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 18px rgba(5,38,49,.10);padding:12px 14px;margin-top:18px;direction:ltr}
+.player-row{display:flex;align-items:center;gap:12px}
+.play-btn{width:46px;height:46px;border-radius:50%;border:none;background:var(--blue);color:#fff;font-size:19px;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+.play-btn:hover{background:var(--blue-dark)}
+.seek{flex:1;accent-color:var(--blue);height:6px;cursor:pointer}
+.time{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.speed{border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:13.5px;background:#fff;cursor:pointer;color:var(--navy)}
+.follow{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--navy);cursor:pointer;white-space:nowrap}
+.follow input{accent-color:var(--blue);width:16px;height:16px;cursor:pointer}
+
+.article-body{margin-top:26px;direction:ltr;text-align:left}
+.article-body p{font-family:Georgia,serif;font-size:20px;line-height:2.05;color:#14232c;margin-bottom:20px}
+.article-body p.title-line{font-size:24px;font-weight:700}
+.w{border-radius:3px;padding:1px 1px;cursor:pointer;transition:background .12s}
+.w:hover{background:#e8f2fa}
+.w.on{background:var(--hl);box-shadow:0 0 0 1px #a8d2f0}
+
+/* ===== Vocab & Quiz ===== */
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.vcard{border:1px solid var(--line);border-radius:6px;padding:13px 15px;background:#fff}
+.vcard .vw{font-weight:700;font-size:17px;color:var(--navy);direction:ltr;text-align:left}
+.vcard .ven{color:var(--muted);font-size:13.5px;direction:ltr;text-align:left;margin-top:2px}
+.vcard .var{font-size:15.5px;margin-top:7px;color:var(--blue-dark)}
+.vcard .vex{font-size:13.5px;color:var(--muted);direction:ltr;text-align:left;margin-top:7px;font-style:italic;line-height:1.5}
+
+.quiz-q{border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:14px;direction:ltr;text-align:left}
+.quiz-q .qq{font-weight:700;font-size:16.5px;color:var(--navy);margin-bottom:11px}
+.opt{display:block;width:100%;text-align:left;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:10px 13px;margin-bottom:8px;font-size:15px;cursor:pointer}
+.opt:hover{border-color:var(--blue)}
+.opt.correct{background:#e7f4ea;border-color:#57a773;color:#14532d;font-weight:600}
+.opt.wrong{background:#fdecec;border-color:#e08a8a;color:#7f1d1d}
+.opt:disabled{cursor:default;opacity:.92}
+.quiz-score{display:none;background:#eef6fd;border:1px solid #bcd8f2;color:var(--blue-dark);border-radius:6px;padding:13px 16px;font-weight:700;font-size:16px;margin-top:6px}
+
+/* ===== Parts list ===== */
+.part-row{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:13px 16px;margin-bottom:10px;background:#fff}
+.part-row:hover{border-color:var(--blue)}
+.part-num{width:38px;height:38px;flex:none;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.part-row h4{font-family:Georgia,serif;font-size:17px;color:var(--navy)}
+.part-row .meta{color:var(--muted);font-size:12.5px;margin-top:3px}
+
+/* ===== Footer ===== */
+footer{background:var(--navy);color:#cfe0ea;margin-top:56px}
+.foot-in{max-width:1080px;margin:0 auto;padding:30px 16px 36px}
+.foot-in .flogo{font-size:24px;font-weight:800;color:#fff}
+.foot-in .flogo span{color:var(--red)}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-size:14px}
+.foot-links a:hover{color:#fff;text-decoration:underline}
+.foot-in .fine{margin-top:18px;font-size:12.5px;color:#8fb0c2;line-height:1.8}
+
+.state{padding:70px 0;text-align:center;color:var(--muted);font-size:16px}
+.state .retry{margin-top:14px;background:var(--blue);color:#fff;border:none;padding:9px 22px;border-radius:4px;cursor:pointer;font-size:14.5px}
+@media(max-width:640px){
+  .logo{font-size:27px}
+  .hero h1{font-size:25px}
+  .reader-head h1{font-size:25px}
+  .article-body p{font-size:18.5px}
+  .player{top:49px}
+  .time{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-in">
+    <a class="logo" href="#/">5 <span>Englizi</span></a>
+    <div class="tagline">اتعلم إنجليزي بالقراءة والاستماع — مقال كل يوم بمستواك</div>
+    <button class="refresh-btn" id="refreshBtn" title="تحديث المكتبة">⟳ تحديث</button>
+  </div>
+</header>
+
+<nav class="levelnav"><div class="levelnav-in" id="levelNav"></div></nav>
+
+<main class="wrap" id="app"><div class="state">جاري تحميل المكتبة…</div></main>
+
+<footer>
+  <div class="foot-in">
+    <div class="flogo">5 <span>Englizi</span></div>
+    <div class="foot-links" id="footLinks"></div>
+    <div class="fine">نفس محتوى تطبيق 5 Englizi — بيتحدث تلقائيًا مع كل مقال جديد.<br>تابعنا على فيسبوك ويوتيوب: ‎@5amsaenglizi‎</div>
+  </div>
+</footer>
+
+<script>
+const BASE = 'https://raw.githubusercontent.com/asem87042-jpg/englizi-content/main/';
+const LEVELS = [
+  {id:'A1', label:'A1 — مبتدئ'},
+  {id:'A2', label:'A2 — أساسي'},
+  {id:'B1', label:'B1 — متوسط'},
+  {id:'B2', label:'B2 — فوق المتوسط'},
+  {id:'C1', label:'Deep Dive — متقدم'}
+];
+let MANIFEST = null;
+const app = document.getElementById('app');
+const $ = s => document.querySelector(s);
+
+function fmtDur(s){ if(!s && s!==0) return ''; s=Math.round(s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
+function esc(t){ const d=document.createElement('div'); d.textContent=t??''; return d.innerHTML; }
+function allItems(){
+  const items = [...(MANIFEST.articles||[])];
+  (MANIFEST.books||[]).forEach(b => (b.parts||[]).forEach(p => items.push({...p, _book:b.id})));
+  return items;
+}
+function byDateDesc(a,b){ return (b.date||'').localeCompare(a.date||''); }
+
+async function loadManifest(fresh){
+  const url = BASE + 'manifest.json' + (fresh ? '?ts=' + Date.now() : '');
+  const r = await fetch(url);
+  if(!r.ok) throw new Error('manifest ' + r.status);
+  MANIFEST = await r.json();
+  buildNav();
+}
+function buildNav(){
+  const cur = location.hash || '#/';
+  const links = [{h:'#/', t:'الأحدث'}]
+    .concat(LEVELS.map(l => ({h:'#/level/' + l.id, t:l.label})))
+    .concat([{h:'#/books', t:'الكتب'}]);
+  $('#levelNav').innerHTML = links.map(l =>
+    `<a href="${l.h}" class="${cur===l.h?'active':''}">${l.t}</a>`).join('');
+  $('#footLinks').innerHTML = links.map(l => `<a href="${l.h}">${l.t}</a>`).join('');
+}
+
+function cardHTML(a){
+  const img = a.image
+    ? `<img loading="lazy" src="${BASE + a.image}" alt="">`
+    : `<div class="ph">${esc(a.level||'')}</div>`;
+  const best = localStorage.getItem('englizi-best-' + a.id);
+  return `<a class="card" href="#/article/${encodeURIComponent(a.id)}">
+    ${img}
+    <h3>${esc(a.title)}</h3>
+    <div class="meta">
+      <span class="badge ${a.level==='C1'?'red':''}">${esc(a.level||'')}</span>
+      <span>${esc(a.category||'')}</span>
+      <span>⏱ ${fmtDur(a.durationS)}</span>
+      <span>${a.words||''} كلمة</span>
+      ${best ? `<span class="badge score-chip">نتيجتك: ${best}</span>` : ''}
+    </div></a>`;
+}
+function sectionHTML(title, items, moreHash, sub){
+  if(!items.length) return '';
+  return `<div class="sec-head"><h2>${title}</h2>${moreHash?`<a class="more" href="${moreHash}">عرض الكل ←</a>`:''}</div>
+    ${sub?`<div class="sec-sub">${sub}</div>`:''}
+    <div class="grid">${items.map(cardHTML).join('')}</div>`;
+}
+
+function viewHome(){
+  buildNav();
+  const arts = [...(MANIFEST.articles||[])].sort(byDateDesc);
+  const hero = arts[0];
+  let h = '';
+  if(hero){
+    h += `<a class="hero" href="#/article/${encodeURIComponent(hero.id)}">
+      ${hero.image?`<img src="${BASE + hero.image}" alt="">`:''}
+      <div class="kicker">الأحدث — ${esc(hero.level)} · ${esc(hero.category||'')}</div>
+      <h1>${esc(hero.title)}</h1>
+      <div class="meta">⏱ ${fmtDur(hero.durationS)} · ${hero.words||''} كلمة · ${esc(hero.date||'')}</div></a>`;
+  }
+  h += sectionHTML('أحدث المقالات', arts.slice(1,7));
+  LEVELS.forEach(l => {
+    const items = arts.filter(a => a.level === l.id);
+    h += sectionHTML(l.label, items.slice(0,3), '#/level/' + l.id);
+  });
+  (MANIFEST.series||[]).forEach(s => {
+    const items = arts.filter(a => a.category === s.category);
+    h += sectionHTML('سلسلة: ' + esc(s.title), items.slice(0,3), null, esc(s.description||''));
+  });
+  (MANIFEST.books||[]).forEach(b => {
+    h += `<div class="sec-head"><h2>الكتب</h2></div>
+      <a class="book-banner" href="#/book/${encodeURIComponent(b.id)}">
+        ${b.cover?`<img src="${BASE + b.cover}" alt="">`:''}
+        <div><h3>${esc(b.title)}</h3>
+        <p>${esc(b.description||'')}</p>
+        <span class="go">اقرأ الكتاب — ${(b.parts||[]).length} أجزاء</span></div></a>`;
+  });
+  app.innerHTML = h || '<div class="state">المكتبة فاضية دلوقتي.</div>';
+  window.scrollTo(0,0);
+}
+
+function viewLevel(lid){
+  buildNav();
+  const l = LEVELS.find(x => x.id === lid) || {label: lid};
+  const items = (MANIFEST.articles||[]).filter(a => a.level === lid).sort(byDateDesc);
+  app.innerHTML = `<div class="sec-head"><h2>${esc(l.label)}</h2></div>
+    ${items.length ? `<div class="grid">${items.map(cardHTML).join('')}</div>`
+                   : '<div class="state">لسه مفيش مقالات في المستوى ده.</div>'}`;
+  window.scrollTo(0,0);
+}
+
+function viewBooks(){
+  buildNav();
+  let h = '<div class="sec-head"><h2>الكتب</h2></div>';
+  (MANIFEST.books||[]).forEach(b => {
+    h += `<a class="book-banner" href="#/book/${encodeURIComponent(b.id)}">
+      ${b.cover?`<img src="${BASE + b.cover}" alt="">`:''}
+      <div><h3>${esc(b.title)}</h3><p>${esc(b.description||'')}</p>
+      <span class="go">${(b.parts||[]).length} أجزاء — ابدأ القراءة</span></div></a>`;
+  });
+  app.innerHTML = h;
+  window.scrollTo(0,0);
+}
+
+function viewBook(bid){
+  buildNav();
+  const b = (MANIFEST.books||[]).find(x => x.id === bid);
+  if(!b){ app.innerHTML = '<div class="state">الكتاب مش موجود.</div>'; return; }
+  app.innerHTML = `
+    <a class="back-link" href="#/books">→ كل الكتب</a>
+    <div class="reader-head">
+      <div class="lvl">${esc(b.level||'')} · كتاب</div>
+      <h1>${esc(b.title)}</h1>
+      <div class="meta">${esc(b.author||'')} · ${(b.parts||[]).length} أجزاء</div>
+    </div>
+    ${b.cover?`<img class="reader-img" style="max-height:300px;object-fit:contain;background:var(--soft)" src="${BASE + b.cover}" alt="">`:''}
+    <p style="color:var(--muted);line-height:1.9;margin-top:16px;max-width:640px">${esc(b.description||'')}</p>
+    <div style="margin-top:22px">${(b.parts||[]).map((p,i) => `
+      <a class="part-row" href="#/article/${encodeURIComponent(p.id)}">
+        <div class="part-num">${i+1}</div>
+        <div><h4>${esc(p.title)}</h4>
+        <div class="meta">⏱ ${fmtDur(p.durationS)} · ${p.words||''} كلمة</div></div>
+      </a>`).join('')}</div>`;
+  window.scrollTo(0,0);
+}
+/* ================= Reader ================= */
+let audio = null, flatWords = [], curWord = -1, quizState = null;
+
+function stopAudio(){
+  if(audio){ audio.pause(); audio.src=''; audio = null; }
+  flatWords = []; curWord = -1;
+}
+
+async function viewArticle(id){
+  buildNav();
+  stopAudio();
+  const ref = allItems().find(a => a.id === id);
+  if(!ref){ app.innerHTML = '<div class="state">المقال مش موجود.</div>'; return; }
+  app.innerHTML = '<div class="state">جاري تحميل المقال…</div>';
+  let art;
+  try{
+    const r = await fetch(BASE + ref.file);
+    if(!r.ok) throw new Error(r.status);
+    art = await r.json();
+  }catch(e){
+    app.innerHTML = '<div class="state">حصلت مشكلة في تحميل المقال.<br><button class="retry" onclick="location.reload()">حاول تاني</button></div>';
+    return;
+  }
+  const backHash = ref._book ? '#/book/' + encodeURIComponent(ref._book) : '#/level/' + (art.level || ref.level || 'A1');
+  const backTxt = ref._book ? '→ أجزاء الكتاب' : '→ كل مقالات المستوى';
+  const paras = (art.sentences||[]).map((s, si) =>
+    `<p class="${si===0?'title-line':''}">` +
+    (s.words||[]).map(w => `<span class="w" data-s="${w.s}" data-e="${w.e}">${esc(w.w)}</span>`).join(' ') +
+    `</p>`).join('');
+  app.innerHTML = `
+    <a class="back-link" href="${backHash}">${backTxt}</a>
+    <div class="reader-head">
+      <div class="lvl">${esc(art.level||'')} · ${esc(art.category||'')}</div>
+      <h1>${esc(art.title)}</h1>
+      <div class="meta">⏱ ${fmtDur(art.duration_s)} · ${(art.sentences||[]).reduce((n,s)=>n+(s.words||[]).length,0)} كلمة</div>
+    </div>
+    ${ref.image?`<img class="reader-img" src="${BASE + ref.image}" alt="">`:''}
+    <div class="player">
+      <div class="player-row">
+        <button class="play-btn" id="playBtn" title="تشغيل / إيقاف">▶</button>
+        <input class="seek" id="seekBar" type="range" min="0" max="1000" value="0">
+        <span class="time" id="timeLbl">0:00 / ${fmtDur(art.duration_s)}</span>
+        <select class="speed" id="speedSel" title="سرعة الصوت">
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+        </select>
+        <label class="follow"><input type="checkbox" id="followChk" checked> متابعة النص</label>
+      </div>
+    </div>
+    <div class="article-body" id="articleBody">${paras}</div>
+    ${(art.vocab&&art.vocab.length)?`
+      <div class="sec-head"><h2>كلمات المقال</h2></div>
+      <div class="vocab-grid">${art.vocab.map(v => `
+        <div class="vcard">
+          <div class="vw">${esc(v.w)}</div>
+          <div class="ven">${esc(v.en||'')}</div>
+          <div class="var">${esc(v.ar||'')}</div>
+          ${v.ex?`<div class="vex">${esc(v.ex)}</div>`:''}
+        </div>`).join('')}</div>`:''}
+    ${(art.quiz&&art.quiz.length)?`
+      <div class="sec-head"><h2>اختبر فهمك</h2></div>
+      <div id="quizBox">${art.quiz.map((q, qi) => `
+        <div class="quiz-q" data-q="${qi}">
+          <div class="qq">${qi+1}. ${esc(q.q)}</div>
+          ${(q.options||[]).map((o, oi) => `<button class="opt" data-q="${qi}" data-o="${oi}">${esc(o)}</button>`).join('')}
+        </div>`).join('')}
+      </div>
+      <div class="quiz-score" id="quizScore"></div>`:''}
+  `;
+  window.scrollTo(0,0);
+
+  /* ---- audio + karaoke ---- */
+  audio = new Audio(BASE + (art.audio || ref.audio));
+  audio.preload = 'auto';
+  flatWords = Array.from(document.querySelectorAll('#articleBody .w'));
+  const playBtn = $('#playBtn'), seekBar = $('#seekBar'), timeLbl = $('#timeLbl'), followChk = $('#followChk');
+  playBtn.addEventListener('click', () => { if(!audio) return; audio.paused ? audio.play() : audio.pause(); });
+  audio.addEventListener('play', () => playBtn.textContent = '❚❚');
+  audio.addEventListener('pause', () => playBtn.textContent = '▶');
+  audio.addEventListener('ended', () => playBtn.textContent = '▶');
+  seekBar.addEventListener('input', () => { if(audio && audio.duration) audio.currentTime = seekBar.value/1000 * audio.duration; });
+  $('#speedSel').addEventListener('change', e => { if(audio) audio.playbackRate = parseFloat(e.target.value); });
+  flatWords.forEach(sp => sp.addEventListener('click', () => {
+    if(!audio) return;
+    audio.currentTime = parseInt(sp.dataset.s, 10) / 1000;
+    audio.play();
+  }));
+  audio.addEventListener('timeupdate', () => {
+    if(!audio) return;
+    if(audio.duration) seekBar.value = Math.round(audio.currentTime / audio.duration * 1000);
+    timeLbl.textContent = fmtDur(audio.currentTime) + ' / ' + fmtDur(audio.duration || art.duration_s);
+    const now = audio.currentTime * 1000;
+    let lo = 0, hi = flatWords.length - 1, idx = -1;
+    while(lo <= hi){ const mid = (lo + hi) >> 1; if(parseInt(flatWords[mid].dataset.s,10) <= now){ idx = mid; lo = mid + 1; } else hi = mid - 1; }
+    if(idx !== curWord){
+      if(curWord >= 0 && flatWords[curWord]) flatWords[curWord].classList.remove('on');
+      curWord = idx;
+      if(idx >= 0){
+        flatWords[idx].classList.add('on');
+        if(followChk.checked) flatWords[idx].scrollIntoView({block:'center', behavior:'smooth'});
+      }
+    }
+  });
+
+  /* ---- quiz ---- */
+  if(art.quiz && art.quiz.length){
+    quizState = {total: art.quiz.length, answered: 0, correct: 0};
+    document.querySelectorAll('.opt').forEach(btn => btn.addEventListener('click', () => {
+      const qi = +btn.dataset.q, oi = +btn.dataset.o;
+      const q = art.quiz[qi];
+      const box = document.querySelector(`.quiz-q[data-q="${qi}"]`);
+      box.querySelectorAll('.opt').forEach(b => {
+        b.disabled = true;
+        if(+b.dataset.o === q.answer) b.classList.add('correct');
+      });
+      if(oi === q.answer) quizState.correct++;
+      else btn.classList.add('wrong');
+      quizState.answered++;
+      if(quizState.answered === quizState.total){
+        const sc = $('#quizScore');
+        sc.style.display = 'block';
+        sc.textContent = `نتيجتك: ${quizState.correct} من ${quizState.total}` + (quizState.correct === quizState.total ? ' — ممتاز! 🎉' : ' — اسمع المقال تاني وحاول مرة كمان');
+        const key = 'englizi-best-' + id;
+        const prev = localStorage.getItem(key);
+        const val = quizState.correct + '/' + quizState.total;
+        if(!prev || quizState.correct > parseInt(prev, 10)) localStorage.setItem(key, val);
+      }
+    }));
+  }
+}
+
+/* ================= Router ================= */
+function route(){
+  const h = location.hash || '#/';
+  const parts = h.replace(/^#\//, '').split('/');
+  stopAudio();
+  if(!MANIFEST){ return; }
+  if(h === '#/' || h === '#'){ viewHome(); }
+  else if(parts[0] === 'level'){ viewLevel(decodeURIComponent(parts[1]||'')); }
+  else if(parts[0] === 'books'){ viewBooks(); }
+  else if(parts[0] === 'book'){ viewBook(decodeURIComponent(parts[1]||'')); }
+  else if(parts[0] === 'article'){ viewArticle(decodeURIComponent(parts[1]||'')); }
+  else viewHome();
+}
+window.addEventListener('hashchange', route);
+$('#refreshBtn').addEventListener('click', async () => {
+  app.innerHTML = '<div class="state">جاري التحديث…</div>';
+  try{ await loadManifest(true); route(); }
+  catch(e){ app.innerHTML = '<div class="state">التحديث فشل — شيك النت وحاول تاني.</div>'; }
+});
+(async () => {
+  try{ await loadManifest(false); route(); }
+  catch(e){
+    app.innerHTML = '<div class="state">مش قادر أوصل للمكتبة دلوقتي.<br><button class="retry" onclick="location.reload()">حاول تاني</button></div>';
+  }
+})();
+</script>
+</body>
+</html>
