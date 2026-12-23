@@ -1,0 +1,2007 @@
+{
+ "id": "c1-the-loyalty-card-knows",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Loyalty Card Knows",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-loyalty-card-knows.mp3",
+ "duration_s": 123.52,
+ "sentences": [
+  {
+   "text": "The Loyalty Card Knows",
+   "s": 0,
+   "e": 1700,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 480
+    },
+    {
+     "w": "Loyalty",
+     "s": 480,
+     "e": 820
+    },
+    {
+     "w": "Card",
+     "s": 820,
+     "e": 1300
+    },
+    {
+     "w": "Knows",
+     "s": 1300,
+     "e": 1700
+    }
+   ]
+  },
+  {
+   "text": "The card in your wallet that promises points is not really a discount scheme.",
+   "s": 2860,
+   "e": 6840,
+   "words": [
+    {
+     "w": "The",
+     "s": 2860,
+     "e": 2900
+    },
+    {
+     "w": "card",
+     "s": 2900,
+     "e": 3140
+    },
+    {
+     "w": "in",
+     "s": 3140,
+     "e": 3300
+    },
+    {
+     "w": "your",
+     "s": 3300,
+     "e": 3420
+    },
+    {
+     "w": "wallet",
+     "s": 3420,
+     "e": 3740
+    },
+    {
+     "w": "that",
+     "s": 3740,
+     "e": 4020
+    },
+    {
+     "w": "promises",
+     "s": 4020,
+     "e": 4440
+    },
+    {
+     "w": "points",
+     "s": 4440,
+     "e": 4880
+    },
+    {
+     "w": "is",
+     "s": 4880,
+     "e": 5440
+    },
+    {
+     "w": "not",
+     "s": 5440,
+     "e": 5620
+    },
+    {
+     "w": "really",
+     "s": 5620,
+     "e": 5900
+    },
+    {
+     "w": "a",
+     "s": 5900,
+     "e": 6100
+    },
+    {
+     "w": "discount",
+     "s": 6100,
+     "e": 6440
+    },
+    {
+     "w": "scheme.",
+     "s": 6440,
+     "e": 6840
+    }
+   ]
+  },
+  {
+   "text": "It is a measuring device, and you are the thing being measured.",
+   "s": 7480,
+   "e": 10900,
+   "words": [
+    {
+     "w": "It",
+     "s": 7480,
+     "e": 7740
+    },
+    {
+     "w": "is",
+     "s": 7740,
+     "e": 7860
+    },
+    {
+     "w": "a",
+     "s": 7860,
+     "e": 8000
+    },
+    {
+     "w": "measuring",
+     "s": 8000,
+     "e": 8360
+    },
+    {
+     "w": "device,",
+     "s": 8360,
+     "e": 8780
+    },
+    {
+     "w": "and",
+     "s": 9140,
+     "e": 9400
+    },
+    {
+     "w": "you",
+     "s": 9400,
+     "e": 9660
+    },
+    {
+     "w": "are",
+     "s": 9660,
+     "e": 9840
+    },
+    {
+     "w": "the",
+     "s": 9840,
+     "e": 10000
+    },
+    {
+     "w": "thing",
+     "s": 10000,
+     "e": 10220
+    },
+    {
+     "w": "being",
+     "s": 10220,
+     "e": 10480
+    },
+    {
+     "w": "measured.",
+     "s": 10480,
+     "e": 10900
+    }
+   ]
+  },
+  {
+   "text": "A shop that only sees a receipt knows that somebody bought bread and coffee.",
+   "s": 11800,
+   "e": 15840,
+   "words": [
+    {
+     "w": "A",
+     "s": 11800,
+     "e": 12060
+    },
+    {
+     "w": "shop",
+     "s": 12060,
+     "e": 12280
+    },
+    {
+     "w": "that",
+     "s": 12280,
+     "e": 12500
+    },
+    {
+     "w": "only",
+     "s": 12500,
+     "e": 12760
+    },
+    {
+     "w": "sees",
+     "s": 12760,
+     "e": 13040
+    },
+    {
+     "w": "a",
+     "s": 13040,
+     "e": 13180
+    },
+    {
+     "w": "receipt",
+     "s": 13180,
+     "e": 13500
+    },
+    {
+     "w": "knows",
+     "s": 13500,
+     "e": 13840
+    },
+    {
+     "w": "that",
+     "s": 13840,
+     "e": 14160
+    },
+    {
+     "w": "somebody",
+     "s": 14160,
+     "e": 14660
+    },
+    {
+     "w": "bought",
+     "s": 14660,
+     "e": 15020
+    },
+    {
+     "w": "bread",
+     "s": 15020,
+     "e": 15320
+    },
+    {
+     "w": "and",
+     "s": 15320,
+     "e": 15480
+    },
+    {
+     "w": "coffee.",
+     "s": 15480,
+     "e": 15840
+    }
+   ]
+  },
+  {
+   "text": "A shop that sees a card knows which somebody, how often, at what hour, with what else in the basket, and whether they came back after the price went up.",
+   "s": 16620,
+   "e": 26540,
+   "words": [
+    {
+     "w": "A",
+     "s": 16620,
+     "e": 16860
+    },
+    {
+     "w": "shop",
+     "s": 16860,
+     "e": 17040
+    },
+    {
+     "w": "that",
+     "s": 17040,
+     "e": 17220
+    },
+    {
+     "w": "sees",
+     "s": 17220,
+     "e": 17400
+    },
+    {
+     "w": "a",
+     "s": 17400,
+     "e": 17580
+    },
+    {
+     "w": "card",
+     "s": 17580,
+     "e": 17980
+    },
+    {
+     "w": "knows",
+     "s": 17980,
+     "e": 18360
+    },
+    {
+     "w": "which",
+     "s": 18360,
+     "e": 18720
+    },
+    {
+     "w": "somebody,",
+     "s": 18720,
+     "e": 19220
+    },
+    {
+     "w": "how",
+     "s": 19860,
+     "e": 20100
+    },
+    {
+     "w": "often,",
+     "s": 20100,
+     "e": 20580
+    },
+    {
+     "w": "at",
+     "s": 21060,
+     "e": 21240
+    },
+    {
+     "w": "what",
+     "s": 21240,
+     "e": 21480
+    },
+    {
+     "w": "hour,",
+     "s": 21480,
+     "e": 21880
+    },
+    {
+     "w": "with",
+     "s": 22440,
+     "e": 22640
+    },
+    {
+     "w": "what",
+     "s": 22640,
+     "e": 22860
+    },
+    {
+     "w": "else",
+     "s": 22860,
+     "e": 23040
+    },
+    {
+     "w": "in",
+     "s": 23040,
+     "e": 23260
+    },
+    {
+     "w": "the",
+     "s": 23260,
+     "e": 23360
+    },
+    {
+     "w": "basket,",
+     "s": 23360,
+     "e": 23720
+    },
+    {
+     "w": "and",
+     "s": 24320,
+     "e": 24560
+    },
+    {
+     "w": "whether",
+     "s": 24560,
+     "e": 24780
+    },
+    {
+     "w": "they",
+     "s": 24780,
+     "e": 24980
+    },
+    {
+     "w": "came",
+     "s": 24980,
+     "e": 25180
+    },
+    {
+     "w": "back",
+     "s": 25180,
+     "e": 25440
+    },
+    {
+     "w": "after",
+     "s": 25440,
+     "e": 25740
+    },
+    {
+     "w": "the",
+     "s": 25740,
+     "e": 25900
+    },
+    {
+     "w": "price",
+     "s": 25900,
+     "e": 26120
+    },
+    {
+     "w": "went",
+     "s": 26120,
+     "e": 26300
+    },
+    {
+     "w": "up.",
+     "s": 26300,
+     "e": 26540
+    }
+   ]
+  },
+  {
+   "text": "That difference is worth more than the points.",
+   "s": 27340,
+   "e": 29700,
+   "words": [
+    {
+     "w": "That",
+     "s": 27340,
+     "e": 27860
+    },
+    {
+     "w": "difference",
+     "s": 27860,
+     "e": 28260
+    },
+    {
+     "w": "is",
+     "s": 28260,
+     "e": 28540
+    },
+    {
+     "w": "worth",
+     "s": 28540,
+     "e": 28740
+    },
+    {
+     "w": "more",
+     "s": 28740,
+     "e": 29060
+    },
+    {
+     "w": "than",
+     "s": 29060,
+     "e": 29260
+    },
+    {
+     "w": "the",
+     "s": 29260,
+     "e": 29380
+    },
+    {
+     "w": "points.",
+     "s": 29380,
+     "e": 29700
+    }
+   ]
+  },
+  {
+   "text": "The discount is the payment for the data, and the payment is deliberately small.",
+   "s": 30960,
+   "e": 35220,
+   "words": [
+    {
+     "w": "The",
+     "s": 30960,
+     "e": 30980
+    },
+    {
+     "w": "discount",
+     "s": 30980,
+     "e": 31360
+    },
+    {
+     "w": "is",
+     "s": 31360,
+     "e": 31680
+    },
+    {
+     "w": "the",
+     "s": 31680,
+     "e": 31860
+    },
+    {
+     "w": "payment",
+     "s": 31860,
+     "e": 32120
+    },
+    {
+     "w": "for",
+     "s": 32120,
+     "e": 32400
+    },
+    {
+     "w": "the",
+     "s": 32400,
+     "e": 32540
+    },
+    {
+     "w": "data,",
+     "s": 32540,
+     "e": 32820
+    },
+    {
+     "w": "and",
+     "s": 33460,
+     "e": 33660
+    },
+    {
+     "w": "the",
+     "s": 33660,
+     "e": 33780
+    },
+    {
+     "w": "payment",
+     "s": 33780,
+     "e": 34060
+    },
+    {
+     "w": "is",
+     "s": 34060,
+     "e": 34260
+    },
+    {
+     "w": "deliberately",
+     "s": 34260,
+     "e": 34680
+    },
+    {
+     "w": "small.",
+     "s": 34680,
+     "e": 35220
+    }
+   ]
+  },
+  {
+   "text": "It has to be large enough that people join and small enough that nobody thinks about the trade.",
+   "s": 36220,
+   "e": 40760,
+   "words": [
+    {
+     "w": "It",
+     "s": 36220,
+     "e": 36380
+    },
+    {
+     "w": "has",
+     "s": 36380,
+     "e": 36540
+    },
+    {
+     "w": "to",
+     "s": 36540,
+     "e": 36660
+    },
+    {
+     "w": "be",
+     "s": 36660,
+     "e": 36780
+    },
+    {
+     "w": "large",
+     "s": 36780,
+     "e": 37020
+    },
+    {
+     "w": "enough",
+     "s": 37020,
+     "e": 37260
+    },
+    {
+     "w": "that",
+     "s": 37260,
+     "e": 37480
+    },
+    {
+     "w": "people",
+     "s": 37480,
+     "e": 37700
+    },
+    {
+     "w": "join",
+     "s": 37700,
+     "e": 38060
+    },
+    {
+     "w": "and",
+     "s": 38720,
+     "e": 38880
+    },
+    {
+     "w": "small",
+     "s": 38880,
+     "e": 39140
+    },
+    {
+     "w": "enough",
+     "s": 39140,
+     "e": 39400
+    },
+    {
+     "w": "that",
+     "s": 39400,
+     "e": 39580
+    },
+    {
+     "w": "nobody",
+     "s": 39580,
+     "e": 39800
+    },
+    {
+     "w": "thinks",
+     "s": 39800,
+     "e": 40100
+    },
+    {
+     "w": "about",
+     "s": 40100,
+     "e": 40340
+    },
+    {
+     "w": "the",
+     "s": 40340,
+     "e": 40500
+    },
+    {
+     "w": "trade.",
+     "s": 40500,
+     "e": 40760
+    }
+   ]
+  },
+  {
+   "text": "Once the record exists, a great deal becomes possible.",
+   "s": 42120,
+   "e": 45340,
+   "words": [
+    {
+     "w": "Once",
+     "s": 42120,
+     "e": 42340
+    },
+    {
+     "w": "the",
+     "s": 42340,
+     "e": 42520
+    },
+    {
+     "w": "record",
+     "s": 42520,
+     "e": 42740
+    },
+    {
+     "w": "exists,",
+     "s": 42740,
+     "e": 43140
+    },
+    {
+     "w": "a",
+     "s": 43680,
+     "e": 43900
+    },
+    {
+     "w": "great",
+     "s": 43900,
+     "e": 44140
+    },
+    {
+     "w": "deal",
+     "s": 44140,
+     "e": 44400
+    },
+    {
+     "w": "becomes",
+     "s": 44400,
+     "e": 44760
+    },
+    {
+     "w": "possible.",
+     "s": 44760,
+     "e": 45340
+    }
+   ]
+  },
+  {
+   "text": "Prices can be different for different people without anyone being told.",
+   "s": 46720,
+   "e": 49580,
+   "words": [
+    {
+     "w": "Prices",
+     "s": 46720,
+     "e": 46800
+    },
+    {
+     "w": "can",
+     "s": 46800,
+     "e": 47020
+    },
+    {
+     "w": "be",
+     "s": 47020,
+     "e": 47140
+    },
+    {
+     "w": "different",
+     "s": 47140,
+     "e": 47460
+    },
+    {
+     "w": "for",
+     "s": 47460,
+     "e": 47680
+    },
+    {
+     "w": "different",
+     "s": 47680,
+     "e": 47960
+    },
+    {
+     "w": "people",
+     "s": 47960,
+     "e": 48260
+    },
+    {
+     "w": "without",
+     "s": 48260,
+     "e": 48540
+    },
+    {
+     "w": "anyone",
+     "s": 48540,
+     "e": 48920
+    },
+    {
+     "w": "being",
+     "s": 48920,
+     "e": 49180
+    },
+    {
+     "w": "told.",
+     "s": 49180,
+     "e": 49580
+    }
+   ]
+  },
+  {
+   "text": "Offers can be aimed at the customer who is about to leave, and a shop can test a new line on a thousand households before it risks a shelf.",
+   "s": 50900,
+   "e": 58740,
+   "words": [
+    {
+     "w": "Offers",
+     "s": 50900,
+     "e": 51180
+    },
+    {
+     "w": "can",
+     "s": 51180,
+     "e": 51340
+    },
+    {
+     "w": "be",
+     "s": 51340,
+     "e": 51460
+    },
+    {
+     "w": "aimed",
+     "s": 51460,
+     "e": 51660
+    },
+    {
+     "w": "at",
+     "s": 51660,
+     "e": 51800
+    },
+    {
+     "w": "the",
+     "s": 51800,
+     "e": 51920
+    },
+    {
+     "w": "customer",
+     "s": 51920,
+     "e": 52260
+    },
+    {
+     "w": "who",
+     "s": 52260,
+     "e": 52500
+    },
+    {
+     "w": "is",
+     "s": 52500,
+     "e": 52600
+    },
+    {
+     "w": "about",
+     "s": 52600,
+     "e": 52800
+    },
+    {
+     "w": "to",
+     "s": 52800,
+     "e": 53000
+    },
+    {
+     "w": "leave,",
+     "s": 53000,
+     "e": 53280
+    },
+    {
+     "w": "and",
+     "s": 53920,
+     "e": 54400
+    },
+    {
+     "w": "a",
+     "s": 54400,
+     "e": 54520
+    },
+    {
+     "w": "shop",
+     "s": 54520,
+     "e": 54720
+    },
+    {
+     "w": "can",
+     "s": 54720,
+     "e": 54980
+    },
+    {
+     "w": "test",
+     "s": 54980,
+     "e": 55220
+    },
+    {
+     "w": "a",
+     "s": 55220,
+     "e": 55440
+    },
+    {
+     "w": "new",
+     "s": 55440,
+     "e": 55600
+    },
+    {
+     "w": "line",
+     "s": 55600,
+     "e": 55920
+    },
+    {
+     "w": "on",
+     "s": 55920,
+     "e": 56100
+    },
+    {
+     "w": "a",
+     "s": 56100,
+     "e": 56240
+    },
+    {
+     "w": "thousand",
+     "s": 56240,
+     "e": 56520
+    },
+    {
+     "w": "households",
+     "s": 56520,
+     "e": 57020
+    },
+    {
+     "w": "before",
+     "s": 57020,
+     "e": 57760
+    },
+    {
+     "w": "it",
+     "s": 57760,
+     "e": 57980
+    },
+    {
+     "w": "risks",
+     "s": 57980,
+     "e": 58200
+    },
+    {
+     "w": "a",
+     "s": 58200,
+     "e": 58440
+    },
+    {
+     "w": "shelf.",
+     "s": 58440,
+     "e": 58740
+    }
+   ]
+  },
+  {
+   "text": "Most of this is legal, and much of it is useful.",
+   "s": 59960,
+   "e": 62580,
+   "words": [
+    {
+     "w": "Most",
+     "s": 59960,
+     "e": 60060
+    },
+    {
+     "w": "of",
+     "s": 60060,
+     "e": 60260
+    },
+    {
+     "w": "this",
+     "s": 60260,
+     "e": 60380
+    },
+    {
+     "w": "is",
+     "s": 60380,
+     "e": 60560
+    },
+    {
+     "w": "legal,",
+     "s": 60560,
+     "e": 60880
+    },
+    {
+     "w": "and",
+     "s": 60880,
+     "e": 61680
+    },
+    {
+     "w": "much",
+     "s": 61680,
+     "e": 61840
+    },
+    {
+     "w": "of",
+     "s": 61840,
+     "e": 61980
+    },
+    {
+     "w": "it",
+     "s": 61980,
+     "e": 62080
+    },
+    {
+     "w": "is",
+     "s": 62080,
+     "e": 62220
+    },
+    {
+     "w": "useful.",
+     "s": 62220,
+     "e": 62580
+    }
+   ]
+  },
+  {
+   "text": "A supermarket that knows what sells can waste less food, and a customer who gets a coupon for the thing they actually buy is genuinely better off.",
+   "s": 63520,
+   "e": 71820,
+   "words": [
+    {
+     "w": "A",
+     "s": 63520,
+     "e": 63660
+    },
+    {
+     "w": "supermarket",
+     "s": 63660,
+     "e": 64060
+    },
+    {
+     "w": "that",
+     "s": 64060,
+     "e": 64360
+    },
+    {
+     "w": "knows",
+     "s": 64360,
+     "e": 64560
+    },
+    {
+     "w": "what",
+     "s": 64560,
+     "e": 64840
+    },
+    {
+     "w": "sells",
+     "s": 64840,
+     "e": 65020
+    },
+    {
+     "w": "can",
+     "s": 65200,
+     "e": 65420
+    },
+    {
+     "w": "waste",
+     "s": 65420,
+     "e": 65640
+    },
+    {
+     "w": "less",
+     "s": 65640,
+     "e": 65860
+    },
+    {
+     "w": "food,",
+     "s": 65860,
+     "e": 66240
+    },
+    {
+     "w": "and",
+     "s": 66240,
+     "e": 67220
+    },
+    {
+     "w": "a",
+     "s": 67220,
+     "e": 67360
+    },
+    {
+     "w": "customer",
+     "s": 67360,
+     "e": 67640
+    },
+    {
+     "w": "who",
+     "s": 67640,
+     "e": 67880
+    },
+    {
+     "w": "gets",
+     "s": 67880,
+     "e": 68060
+    },
+    {
+     "w": "a",
+     "s": 68060,
+     "e": 68200
+    },
+    {
+     "w": "coupon",
+     "s": 68200,
+     "e": 68480
+    },
+    {
+     "w": "for",
+     "s": 68480,
+     "e": 68700
+    },
+    {
+     "w": "the",
+     "s": 68700,
+     "e": 68860
+    },
+    {
+     "w": "thing",
+     "s": 68860,
+     "e": 69040
+    },
+    {
+     "w": "they",
+     "s": 69040,
+     "e": 69240
+    },
+    {
+     "w": "actually",
+     "s": 69240,
+     "e": 69680
+    },
+    {
+     "w": "buy",
+     "s": 69680,
+     "e": 70080
+    },
+    {
+     "w": "is",
+     "s": 70080,
+     "e": 70700
+    },
+    {
+     "w": "genuinely",
+     "s": 70700,
+     "e": 71120
+    },
+    {
+     "w": "better",
+     "s": 71120,
+     "e": 71460
+    },
+    {
+     "w": "off.",
+     "s": 71460,
+     "e": 71820
+    }
+   ]
+  },
+  {
+   "text": "The uncomfortable part is the shape of the knowledge.",
+   "s": 72840,
+   "e": 75400,
+   "words": [
+    {
+     "w": "The",
+     "s": 72840,
+     "e": 73220
+    },
+    {
+     "w": "uncomfortable",
+     "s": 73220,
+     "e": 73620
+    },
+    {
+     "w": "part",
+     "s": 73620,
+     "e": 74080
+    },
+    {
+     "w": "is",
+     "s": 74080,
+     "e": 74260
+    },
+    {
+     "w": "the",
+     "s": 74260,
+     "e": 74440
+    },
+    {
+     "w": "shape",
+     "s": 74440,
+     "e": 74720
+    },
+    {
+     "w": "of",
+     "s": 74720,
+     "e": 74920
+    },
+    {
+     "w": "the",
+     "s": 74920,
+     "e": 75040
+    },
+    {
+     "w": "knowledge.",
+     "s": 75040,
+     "e": 75400
+    }
+   ]
+  },
+  {
+   "text": "It is not a photograph of you; it is a long, quiet record of your habits, kept by a company whose interests are not identical to yours.",
+   "s": 76080,
+   "e": 84580,
+   "words": [
+    {
+     "w": "It",
+     "s": 76080,
+     "e": 76440
+    },
+    {
+     "w": "is",
+     "s": 76440,
+     "e": 76560
+    },
+    {
+     "w": "not",
+     "s": 76560,
+     "e": 76760
+    },
+    {
+     "w": "a",
+     "s": 76760,
+     "e": 76900
+    },
+    {
+     "w": "photograph",
+     "s": 76900,
+     "e": 77280
+    },
+    {
+     "w": "of",
+     "s": 77280,
+     "e": 77500
+    },
+    {
+     "w": "you;",
+     "s": 77500,
+     "e": 77720
+    },
+    {
+     "w": "it",
+     "s": 78360,
+     "e": 78640
+    },
+    {
+     "w": "is",
+     "s": 78640,
+     "e": 78760
+    },
+    {
+     "w": "a",
+     "s": 78760,
+     "e": 78920
+    },
+    {
+     "w": "long,",
+     "s": 78920,
+     "e": 79260
+    },
+    {
+     "w": "quiet",
+     "s": 79260,
+     "e": 79760
+    },
+    {
+     "w": "record",
+     "s": 79760,
+     "e": 80220
+    },
+    {
+     "w": "of",
+     "s": 80220,
+     "e": 80360
+    },
+    {
+     "w": "your",
+     "s": 80360,
+     "e": 80500
+    },
+    {
+     "w": "habits,",
+     "s": 80500,
+     "e": 80860
+    },
+    {
+     "w": "kept",
+     "s": 81620,
+     "e": 81740
+    },
+    {
+     "w": "by",
+     "s": 81740,
+     "e": 81980
+    },
+    {
+     "w": "a",
+     "s": 81980,
+     "e": 82100
+    },
+    {
+     "w": "company",
+     "s": 82100,
+     "e": 82380
+    },
+    {
+     "w": "whose",
+     "s": 82380,
+     "e": 82640
+    },
+    {
+     "w": "interests",
+     "s": 82640,
+     "e": 83080
+    },
+    {
+     "w": "are",
+     "s": 83080,
+     "e": 83300
+    },
+    {
+     "w": "not",
+     "s": 83300,
+     "e": 83580
+    },
+    {
+     "w": "identical",
+     "s": 83580,
+     "e": 84040
+    },
+    {
+     "w": "to",
+     "s": 84040,
+     "e": 84300
+    },
+    {
+     "w": "yours.",
+     "s": 84300,
+     "e": 84580
+    }
+   ]
+  },
+  {
+   "text": "And it is portable in ways people rarely consider, sold onward, combined with other records, used to decide not just what you are offered but what you are shown.",
+   "s": 85700,
+   "e": 96220,
+   "words": [
+    {
+     "w": "And",
+     "s": 85700,
+     "e": 85820
+    },
+    {
+     "w": "it",
+     "s": 85820,
+     "e": 85940
+    },
+    {
+     "w": "is",
+     "s": 85940,
+     "e": 86080
+    },
+    {
+     "w": "portable",
+     "s": 86080,
+     "e": 86420
+    },
+    {
+     "w": "in",
+     "s": 86420,
+     "e": 86720
+    },
+    {
+     "w": "ways",
+     "s": 86720,
+     "e": 86940
+    },
+    {
+     "w": "people",
+     "s": 86940,
+     "e": 87240
+    },
+    {
+     "w": "rarely",
+     "s": 87240,
+     "e": 87640
+    },
+    {
+     "w": "consider,",
+     "s": 87640,
+     "e": 88220
+    },
+    {
+     "w": "sold",
+     "s": 89420,
+     "e": 89500
+    },
+    {
+     "w": "onward,",
+     "s": 89500,
+     "e": 89900
+    },
+    {
+     "w": "combined",
+     "s": 90640,
+     "e": 90920
+    },
+    {
+     "w": "with",
+     "s": 90920,
+     "e": 91140
+    },
+    {
+     "w": "other",
+     "s": 91140,
+     "e": 91340
+    },
+    {
+     "w": "records,",
+     "s": 91340,
+     "e": 91760
+    },
+    {
+     "w": "used",
+     "s": 92700,
+     "e": 92980
+    },
+    {
+     "w": "to",
+     "s": 92980,
+     "e": 93200
+    },
+    {
+     "w": "decide",
+     "s": 93200,
+     "e": 93560
+    },
+    {
+     "w": "not",
+     "s": 93560,
+     "e": 93780
+    },
+    {
+     "w": "just",
+     "s": 93780,
+     "e": 93960
+    },
+    {
+     "w": "what",
+     "s": 93960,
+     "e": 94180
+    },
+    {
+     "w": "you",
+     "s": 94180,
+     "e": 94320
+    },
+    {
+     "w": "are",
+     "s": 94320,
+     "e": 94440
+    },
+    {
+     "w": "offered",
+     "s": 94440,
+     "e": 94860
+    },
+    {
+     "w": "but",
+     "s": 95260,
+     "e": 95480
+    },
+    {
+     "w": "what",
+     "s": 95480,
+     "e": 95620
+    },
+    {
+     "w": "you",
+     "s": 95620,
+     "e": 95780
+    },
+    {
+     "w": "are",
+     "s": 95780,
+     "e": 95920
+    },
+    {
+     "w": "shown.",
+     "s": 95920,
+     "e": 96220
+    }
+   ]
+  },
+  {
+   "text": "The honest defense of loyalty cards is that they pay people for something they were giving away anyway.",
+   "s": 97540,
+   "e": 102380,
+   "words": [
+    {
+     "w": "The",
+     "s": 97540,
+     "e": 97940
+    },
+    {
+     "w": "honest",
+     "s": 97940,
+     "e": 98180
+    },
+    {
+     "w": "defense",
+     "s": 98180,
+     "e": 98520
+    },
+    {
+     "w": "of",
+     "s": 98520,
+     "e": 98740
+    },
+    {
+     "w": "loyalty",
+     "s": 98740,
+     "e": 98980
+    },
+    {
+     "w": "cards",
+     "s": 98980,
+     "e": 99460
+    },
+    {
+     "w": "is",
+     "s": 99460,
+     "e": 99940
+    },
+    {
+     "w": "that",
+     "s": 99940,
+     "e": 100080
+    },
+    {
+     "w": "they",
+     "s": 100080,
+     "e": 100240
+    },
+    {
+     "w": "pay",
+     "s": 100240,
+     "e": 100420
+    },
+    {
+     "w": "people",
+     "s": 100420,
+     "e": 100700
+    },
+    {
+     "w": "for",
+     "s": 100700,
+     "e": 100860
+    },
+    {
+     "w": "something",
+     "s": 100860,
+     "e": 101160
+    },
+    {
+     "w": "they",
+     "s": 101160,
+     "e": 101340
+    },
+    {
+     "w": "were",
+     "s": 101340,
+     "e": 101460
+    },
+    {
+     "w": "giving",
+     "s": 101460,
+     "e": 101660
+    },
+    {
+     "w": "away",
+     "s": 101660,
+     "e": 101980
+    },
+    {
+     "w": "anyway.",
+     "s": 101980,
+     "e": 102380
+    }
+   ]
+  },
+  {
+   "text": "The honest criticism is that the price of the payment is a permanent file.",
+   "s": 103400,
+   "e": 107260,
+   "words": [
+    {
+     "w": "The",
+     "s": 103400,
+     "e": 103640
+    },
+    {
+     "w": "honest",
+     "s": 103640,
+     "e": 103860
+    },
+    {
+     "w": "criticism",
+     "s": 103860,
+     "e": 104360
+    },
+    {
+     "w": "is",
+     "s": 104360,
+     "e": 105180
+    },
+    {
+     "w": "that",
+     "s": 105180,
+     "e": 105320
+    },
+    {
+     "w": "the",
+     "s": 105320,
+     "e": 105460
+    },
+    {
+     "w": "price",
+     "s": 105460,
+     "e": 105660
+    },
+    {
+     "w": "of",
+     "s": 105660,
+     "e": 105840
+    },
+    {
+     "w": "the",
+     "s": 105840,
+     "e": 105960
+    },
+    {
+     "w": "payment",
+     "s": 105960,
+     "e": 106200
+    },
+    {
+     "w": "is",
+     "s": 106200,
+     "e": 106440
+    },
+    {
+     "w": "a",
+     "s": 106440,
+     "e": 106580
+    },
+    {
+     "w": "permanent",
+     "s": 106580,
+     "e": 106880
+    },
+    {
+     "w": "file.",
+     "s": 106880,
+     "e": 107260
+    }
+   ]
+  },
+  {
+   "text": "Both are true, and the file outlasts the points.",
+   "s": 108100,
+   "e": 111060,
+   "words": [
+    {
+     "w": "Both",
+     "s": 108100,
+     "e": 108440
+    },
+    {
+     "w": "are",
+     "s": 108440,
+     "e": 108640
+    },
+    {
+     "w": "true,",
+     "s": 108640,
+     "e": 108900
+    },
+    {
+     "w": "and",
+     "s": 109700,
+     "e": 109820
+    },
+    {
+     "w": "the",
+     "s": 109820,
+     "e": 109940
+    },
+    {
+     "w": "file",
+     "s": 109940,
+     "e": 110200
+    },
+    {
+     "w": "outlasts",
+     "s": 110200,
+     "e": 110660
+    },
+    {
+     "w": "the",
+     "s": 110660,
+     "e": 110820
+    },
+    {
+     "w": "points.",
+     "s": 110820,
+     "e": 111060
+    }
+   ]
+  },
+  {
+   "text": "So the next time a card is offered at the counter, the useful question is not how many points you will collect.",
+   "s": 112340,
+   "e": 117600,
+   "words": [
+    {
+     "w": "So",
+     "s": 112340,
+     "e": 112640
+    },
+    {
+     "w": "the",
+     "s": 112640,
+     "e": 112760
+    },
+    {
+     "w": "next",
+     "s": 112760,
+     "e": 112980
+    },
+    {
+     "w": "time",
+     "s": 112980,
+     "e": 113220
+    },
+    {
+     "w": "a",
+     "s": 113220,
+     "e": 113380
+    },
+    {
+     "w": "card",
+     "s": 113380,
+     "e": 113580
+    },
+    {
+     "w": "is",
+     "s": 113580,
+     "e": 113720
+    },
+    {
+     "w": "offered",
+     "s": 113720,
+     "e": 113960
+    },
+    {
+     "w": "at",
+     "s": 113960,
+     "e": 114100
+    },
+    {
+     "w": "the",
+     "s": 114100,
+     "e": 114220
+    },
+    {
+     "w": "counter,",
+     "s": 114220,
+     "e": 114480
+    },
+    {
+     "w": "the",
+     "s": 115180,
+     "e": 115260
+    },
+    {
+     "w": "useful",
+     "s": 115260,
+     "e": 115520
+    },
+    {
+     "w": "question",
+     "s": 115520,
+     "e": 115840
+    },
+    {
+     "w": "is",
+     "s": 115840,
+     "e": 116080
+    },
+    {
+     "w": "not",
+     "s": 116080,
+     "e": 116280
+    },
+    {
+     "w": "how",
+     "s": 116280,
+     "e": 116460
+    },
+    {
+     "w": "many",
+     "s": 116460,
+     "e": 116660
+    },
+    {
+     "w": "points",
+     "s": 116660,
+     "e": 116980
+    },
+    {
+     "w": "you",
+     "s": 116980,
+     "e": 117180
+    },
+    {
+     "w": "will",
+     "s": 117180,
+     "e": 117280
+    },
+    {
+     "w": "collect.",
+     "s": 117280,
+     "e": 117600
+    }
+   ]
+  },
+  {
+   "text": "It is what the record will say about you in five years, and who will be allowed to read it.",
+   "s": 118500,
+   "e": 123200,
+   "words": [
+    {
+     "w": "It",
+     "s": 118500,
+     "e": 118680
+    },
+    {
+     "w": "is",
+     "s": 118680,
+     "e": 118800
+    },
+    {
+     "w": "what",
+     "s": 118800,
+     "e": 119000
+    },
+    {
+     "w": "the",
+     "s": 119000,
+     "e": 119140
+    },
+    {
+     "w": "record",
+     "s": 119140,
+     "e": 119400
+    },
+    {
+     "w": "will",
+     "s": 119400,
+     "e": 119600
+    },
+    {
+     "w": "say",
+     "s": 119600,
+     "e": 119820
+    },
+    {
+     "w": "about",
+     "s": 119820,
+     "e": 120040
+    },
+    {
+     "w": "you",
+     "s": 120040,
+     "e": 120220
+    },
+    {
+     "w": "in",
+     "s": 120220,
+     "e": 120340
+    },
+    {
+     "w": "five",
+     "s": 120340,
+     "e": 120600
+    },
+    {
+     "w": "years,",
+     "s": 120600,
+     "e": 120980
+    },
+    {
+     "w": "and",
+     "s": 121600,
+     "e": 121940
+    },
+    {
+     "w": "who",
+     "s": 121940,
+     "e": 122120
+    },
+    {
+     "w": "will",
+     "s": 122120,
+     "e": 122260
+    },
+    {
+     "w": "be",
+     "s": 122260,
+     "e": 122400
+    },
+    {
+     "w": "allowed",
+     "s": 122400,
+     "e": 122660
+    },
+    {
+     "w": "to",
+     "s": 122660,
+     "e": 122840
+    },
+    {
+     "w": "read",
+     "s": 122840,
+     "e": 123040
+    },
+    {
+     "w": "it.",
+     "s": 123040,
+     "e": 123200
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "receipt",
+   "en": "the paper you get after paying",
+   "ar": "إيصال",
+   "ex": "A shop that only sees a receipt knows that somebody bought bread and coffee."
+  },
+  {
+   "w": "deliberately",
+   "en": "on purpose",
+   "ar": "عن قصد",
+   "ex": "the payment is deliberately small"
+  },
+  {
+   "w": "coupon",
+   "en": "a small voucher that gives money off",
+   "ar": "كوبون خصم",
+   "ex": "a customer who gets a coupon for the thing they actually buy"
+  },
+  {
+   "w": "habits",
+   "en": "the things you do regularly without thinking",
+   "ar": "عادات",
+   "ex": "a long, quiet record of your habits"
+  },
+  {
+   "w": "identical",
+   "en": "exactly the same",
+   "ar": "زي بعض بالظبط",
+   "ex": "interests are not identical to yours"
+  },
+  {
+   "w": "portable",
+   "en": "able to be moved or passed to another place",
+   "ar": "قابل للنقل",
+   "ex": "it is portable in ways people rarely consider"
+  },
+  {
+   "w": "defense",
+   "en": "the argument made in support of something",
+   "ar": "دفاع، الحجة اللي بتحمي",
+   "ex": "The honest defense of loyalty cards"
+  },
+  {
+   "w": "criticism",
+   "en": "the argument that something is wrong",
+   "ar": "نقد",
+   "ex": "The honest criticism is that the price of the payment is a permanent file."
+  },
+  {
+   "w": "outlasts",
+   "en": "continues to exist after something else has ended",
+   "ar": "بيفضل بعد ما التاني يخلص",
+   "ex": "the file outlasts the points"
+  },
+  {
+   "w": "device",
+   "en": "a piece of equipment made for a purpose",
+   "ar": "جهاز",
+   "ex": "It is a measuring device"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the piece say a loyalty card really is?",
+   "options": [
+    "a) A measuring device",
+    "b) A discount scheme",
+    "c) A payment card"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why is the discount deliberately small?",
+   "options": [
+    "a) Because points are expensive to run",
+    "b) So people join but never think about the trade",
+    "c) Because the law limits it"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What outlasts the points?",
+   "options": [
+    "a) The receipt",
+    "b) The coupon",
+    "c) The permanent file"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.71,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1200,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 123.52,
+  "word_count": 349
+ }
+}
