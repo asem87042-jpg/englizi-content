@@ -1,0 +1,2153 @@
+{
+ "id": "c1-the-contract-that-is-breaking",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Contract That Is Breaking",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-contract-that-is-breaking.mp3",
+ "duration_s": 132.76,
+ "sentences": [
+  {
+   "text": "The Contract That Is Breaking",
+   "s": 0,
+   "e": 1820,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Contract",
+     "s": 400,
+     "e": 940
+    },
+    {
+     "w": "That",
+     "s": 940,
+     "e": 1300
+    },
+    {
+     "w": "Is",
+     "s": 1300,
+     "e": 1460
+    },
+    {
+     "w": "Breaking",
+     "s": 1460,
+     "e": 1820
+    }
+   ]
+  },
+  {
+   "text": "For twenty five years the deal was simple.",
+   "s": 2960,
+   "e": 5060,
+   "words": [
+    {
+     "w": "For",
+     "s": 2960,
+     "e": 3060
+    },
+    {
+     "w": "twenty",
+     "s": 3060,
+     "e": 3213
+    },
+    {
+     "w": "five",
+     "s": 3213,
+     "e": 3367
+    },
+    {
+     "w": "years",
+     "s": 3520,
+     "e": 3940
+    },
+    {
+     "w": "the",
+     "s": 4180,
+     "e": 4260
+    },
+    {
+     "w": "deal",
+     "s": 4260,
+     "e": 4480
+    },
+    {
+     "w": "was",
+     "s": 4480,
+     "e": 4700
+    },
+    {
+     "w": "simple.",
+     "s": 4700,
+     "e": 5060
+    }
+   ]
+  },
+  {
+   "text": "A bot came to your page, read it, ranked it against everything else, and handed a person ten blue links to click.",
+   "s": 5760,
+   "e": 12360,
+   "words": [
+    {
+     "w": "A",
+     "s": 5760,
+     "e": 5900
+    },
+    {
+     "w": "bot",
+     "s": 5900,
+     "e": 6140
+    },
+    {
+     "w": "came",
+     "s": 6140,
+     "e": 6420
+    },
+    {
+     "w": "to",
+     "s": 6420,
+     "e": 6620
+    },
+    {
+     "w": "your",
+     "s": 6620,
+     "e": 6740
+    },
+    {
+     "w": "page,",
+     "s": 6740,
+     "e": 7080
+    },
+    {
+     "w": "read",
+     "s": 7700,
+     "e": 7780
+    },
+    {
+     "w": "it,",
+     "s": 7780,
+     "e": 8080
+    },
+    {
+     "w": "ranked",
+     "s": 8440,
+     "e": 8640
+    },
+    {
+     "w": "it",
+     "s": 8640,
+     "e": 8840
+    },
+    {
+     "w": "against",
+     "s": 8840,
+     "e": 9080
+    },
+    {
+     "w": "everything",
+     "s": 9080,
+     "e": 9480
+    },
+    {
+     "w": "else,",
+     "s": 9480,
+     "e": 9740
+    },
+    {
+     "w": "and",
+     "s": 10080,
+     "e": 10200
+    },
+    {
+     "w": "handed",
+     "s": 10200,
+     "e": 10520
+    },
+    {
+     "w": "a",
+     "s": 10520,
+     "e": 10680
+    },
+    {
+     "w": "person",
+     "s": 10680,
+     "e": 10940
+    },
+    {
+     "w": "ten",
+     "s": 10940,
+     "e": 11140
+    },
+    {
+     "w": "blue",
+     "s": 11340,
+     "e": 11640
+    },
+    {
+     "w": "links",
+     "s": 11640,
+     "e": 11940
+    },
+    {
+     "w": "to",
+     "s": 11940,
+     "e": 12140
+    },
+    {
+     "w": "click.",
+     "s": 12140,
+     "e": 12360
+    }
+   ]
+  },
+  {
+   "text": "That was the whole business of the open web, and it rested on one promise: if you write something worth reading, the reader will arrive.",
+   "s": 13140,
+   "e": 20340,
+   "words": [
+    {
+     "w": "That",
+     "s": 13140,
+     "e": 13420
+    },
+    {
+     "w": "was",
+     "s": 13420,
+     "e": 13620
+    },
+    {
+     "w": "the",
+     "s": 13620,
+     "e": 13760
+    },
+    {
+     "w": "whole",
+     "s": 13760,
+     "e": 13980
+    },
+    {
+     "w": "business",
+     "s": 13980,
+     "e": 14300
+    },
+    {
+     "w": "of",
+     "s": 14300,
+     "e": 14500
+    },
+    {
+     "w": "the",
+     "s": 14500,
+     "e": 14600
+    },
+    {
+     "w": "open",
+     "s": 14600,
+     "e": 14840
+    },
+    {
+     "w": "web,",
+     "s": 14840,
+     "e": 15080
+    },
+    {
+     "w": "and",
+     "s": 15560,
+     "e": 15660
+    },
+    {
+     "w": "it",
+     "s": 15660,
+     "e": 15760
+    },
+    {
+     "w": "rested",
+     "s": 15760,
+     "e": 16000
+    },
+    {
+     "w": "on",
+     "s": 16000,
+     "e": 16220
+    },
+    {
+     "w": "one",
+     "s": 16220,
+     "e": 16480
+    },
+    {
+     "w": "promise:",
+     "s": 16480,
+     "e": 16860
+    },
+    {
+     "w": "if",
+     "s": 17500,
+     "e": 17580
+    },
+    {
+     "w": "you",
+     "s": 17580,
+     "e": 17700
+    },
+    {
+     "w": "write",
+     "s": 17700,
+     "e": 17920
+    },
+    {
+     "w": "something",
+     "s": 17920,
+     "e": 18280
+    },
+    {
+     "w": "worth",
+     "s": 18280,
+     "e": 18520
+    },
+    {
+     "w": "reading,",
+     "s": 18520,
+     "e": 18900
+    },
+    {
+     "w": "the",
+     "s": 19300,
+     "e": 19420
+    },
+    {
+     "w": "reader",
+     "s": 19420,
+     "e": 19660
+    },
+    {
+     "w": "will",
+     "s": 19660,
+     "e": 19980
+    },
+    {
+     "w": "arrive.",
+     "s": 19980,
+     "e": 20340
+    }
+   ]
+  },
+  {
+   "text": "This week a Google blog post said out loud that the promise is failing, and then Google deleted the post.",
+   "s": 21180,
+   "e": 27000,
+   "words": [
+    {
+     "w": "This",
+     "s": 21180,
+     "e": 21460
+    },
+    {
+     "w": "week",
+     "s": 21460,
+     "e": 21700
+    },
+    {
+     "w": "a",
+     "s": 21900,
+     "e": 21980
+    },
+    {
+     "w": "Google",
+     "s": 21980,
+     "e": 22200
+    },
+    {
+     "w": "blog",
+     "s": 22200,
+     "e": 22500
+    },
+    {
+     "w": "post",
+     "s": 22500,
+     "e": 22800
+    },
+    {
+     "w": "said",
+     "s": 22800,
+     "e": 23060
+    },
+    {
+     "w": "out",
+     "s": 23060,
+     "e": 23340
+    },
+    {
+     "w": "loud",
+     "s": 23340,
+     "e": 23600
+    },
+    {
+     "w": "that",
+     "s": 23600,
+     "e": 23920
+    },
+    {
+     "w": "the",
+     "s": 23920,
+     "e": 24060
+    },
+    {
+     "w": "promise",
+     "s": 24060,
+     "e": 24360
+    },
+    {
+     "w": "is",
+     "s": 24360,
+     "e": 24640
+    },
+    {
+     "w": "failing,",
+     "s": 24640,
+     "e": 25040
+    },
+    {
+     "w": "and",
+     "s": 25440,
+     "e": 25640
+    },
+    {
+     "w": "then",
+     "s": 25640,
+     "e": 25860
+    },
+    {
+     "w": "Google",
+     "s": 25860,
+     "e": 26120
+    },
+    {
+     "w": "deleted",
+     "s": 26120,
+     "e": 26520
+    },
+    {
+     "w": "the",
+     "s": 26520,
+     "e": 26740
+    },
+    {
+     "w": "post.",
+     "s": 26740,
+     "e": 27000
+    }
+   ]
+  },
+  {
+   "text": "The piece was published on the company's cloud blog in the middle of December, written by two Google staff, and it described what happens when the answer replaces the link.",
+   "s": 27000,
+   "e": 36680,
+   "words": [
+    {
+     "w": "The",
+     "s": 27000,
+     "e": 28000
+    },
+    {
+     "w": "piece",
+     "s": 28000,
+     "e": 28220
+    },
+    {
+     "w": "was",
+     "s": 28220,
+     "e": 28420
+    },
+    {
+     "w": "published",
+     "s": 28420,
+     "e": 28760
+    },
+    {
+     "w": "on",
+     "s": 28760,
+     "e": 28980
+    },
+    {
+     "w": "the",
+     "s": 28980,
+     "e": 29100
+    },
+    {
+     "w": "company's",
+     "s": 29100,
+     "e": 29580
+    },
+    {
+     "w": "cloud",
+     "s": 29580,
+     "e": 29840
+    },
+    {
+     "w": "blog",
+     "s": 29840,
+     "e": 30180
+    },
+    {
+     "w": "in",
+     "s": 30180,
+     "e": 30460
+    },
+    {
+     "w": "the",
+     "s": 30460,
+     "e": 30600
+    },
+    {
+     "w": "middle",
+     "s": 30600,
+     "e": 30720
+    },
+    {
+     "w": "of",
+     "s": 30720,
+     "e": 30880
+    },
+    {
+     "w": "December,",
+     "s": 30880,
+     "e": 31240
+    },
+    {
+     "w": "written",
+     "s": 31780,
+     "e": 31900
+    },
+    {
+     "w": "by",
+     "s": 31900,
+     "e": 32180
+    },
+    {
+     "w": "two",
+     "s": 32180,
+     "e": 32440
+    },
+    {
+     "w": "Google",
+     "s": 32440,
+     "e": 32740
+    },
+    {
+     "w": "staff,",
+     "s": 32740,
+     "e": 33080
+    },
+    {
+     "w": "and",
+     "s": 33600,
+     "e": 33780
+    },
+    {
+     "w": "it",
+     "s": 33780,
+     "e": 33880
+    },
+    {
+     "w": "described",
+     "s": 33880,
+     "e": 34220
+    },
+    {
+     "w": "what",
+     "s": 34220,
+     "e": 34480
+    },
+    {
+     "w": "happens",
+     "s": 34480,
+     "e": 34880
+    },
+    {
+     "w": "when",
+     "s": 34880,
+     "e": 35100
+    },
+    {
+     "w": "the",
+     "s": 35100,
+     "e": 35260
+    },
+    {
+     "w": "answer",
+     "s": 35260,
+     "e": 35660
+    },
+    {
+     "w": "replaces",
+     "s": 35660,
+     "e": 36200
+    },
+    {
+     "w": "the",
+     "s": 36200,
+     "e": 36480
+    },
+    {
+     "w": "link.",
+     "s": 36480,
+     "e": 36680
+    }
+   ]
+  },
+  {
+   "text": "An answer engine does not crawl to build an index.",
+   "s": 37560,
+   "e": 40000,
+   "words": [
+    {
+     "w": "An",
+     "s": 37560,
+     "e": 37640
+    },
+    {
+     "w": "answer",
+     "s": 37640,
+     "e": 38040
+    },
+    {
+     "w": "engine",
+     "s": 38040,
+     "e": 38360
+    },
+    {
+     "w": "does",
+     "s": 38360,
+     "e": 38600
+    },
+    {
+     "w": "not",
+     "s": 38600,
+     "e": 38820
+    },
+    {
+     "w": "crawl",
+     "s": 38820,
+     "e": 39160
+    },
+    {
+     "w": "to",
+     "s": 39160,
+     "e": 39360
+    },
+    {
+     "w": "build",
+     "s": 39360,
+     "e": 39560
+    },
+    {
+     "w": "an",
+     "s": 39560,
+     "e": 39680
+    },
+    {
+     "w": "index.",
+     "s": 39680,
+     "e": 40000
+    }
+   ]
+  },
+  {
+   "text": "It reads the page, summarizes it, and hands the reader one answer.",
+   "s": 40580,
+   "e": 44440,
+   "words": [
+    {
+     "w": "It",
+     "s": 40580,
+     "e": 40720
+    },
+    {
+     "w": "reads",
+     "s": 40720,
+     "e": 41020
+    },
+    {
+     "w": "the",
+     "s": 41020,
+     "e": 41200
+    },
+    {
+     "w": "page,",
+     "s": 41200,
+     "e": 41560
+    },
+    {
+     "w": "summarizes",
+     "s": 42000,
+     "e": 42300
+    },
+    {
+     "w": "it,",
+     "s": 42300,
+     "e": 42620
+    },
+    {
+     "w": "and",
+     "s": 42900,
+     "e": 43020
+    },
+    {
+     "w": "hands",
+     "s": 43020,
+     "e": 43340
+    },
+    {
+     "w": "the",
+     "s": 43340,
+     "e": 43520
+    },
+    {
+     "w": "reader",
+     "s": 43520,
+     "e": 43720
+    },
+    {
+     "w": "one",
+     "s": 43720,
+     "e": 44000
+    },
+    {
+     "w": "answer.",
+     "s": 44000,
+     "e": 44440
+    }
+   ]
+  },
+  {
+   "text": "Far fewer people click through to the source, and there is no penalty to notice, because you are simply absent.",
+   "s": 45360,
+   "e": 50860,
+   "words": [
+    {
+     "w": "Far",
+     "s": 45360,
+     "e": 45580
+    },
+    {
+     "w": "fewer",
+     "s": 45580,
+     "e": 45860
+    },
+    {
+     "w": "people",
+     "s": 45860,
+     "e": 46240
+    },
+    {
+     "w": "click",
+     "s": 46240,
+     "e": 46520
+    },
+    {
+     "w": "through",
+     "s": 46520,
+     "e": 46780
+    },
+    {
+     "w": "to",
+     "s": 46780,
+     "e": 46940
+    },
+    {
+     "w": "the",
+     "s": 46940,
+     "e": 47060
+    },
+    {
+     "w": "source,",
+     "s": 47060,
+     "e": 47360
+    },
+    {
+     "w": "and",
+     "s": 47360,
+     "e": 47840
+    },
+    {
+     "w": "there",
+     "s": 47840,
+     "e": 47960
+    },
+    {
+     "w": "is",
+     "s": 47960,
+     "e": 48080
+    },
+    {
+     "w": "no",
+     "s": 48080,
+     "e": 48260
+    },
+    {
+     "w": "penalty",
+     "s": 48260,
+     "e": 48640
+    },
+    {
+     "w": "to",
+     "s": 48640,
+     "e": 48960
+    },
+    {
+     "w": "notice,",
+     "s": 48960,
+     "e": 49280
+    },
+    {
+     "w": "because",
+     "s": 49280,
+     "e": 49820
+    },
+    {
+     "w": "you",
+     "s": 49820,
+     "e": 50060
+    },
+    {
+     "w": "are",
+     "s": 50060,
+     "e": 50180
+    },
+    {
+     "w": "simply",
+     "s": 50180,
+     "e": 50480
+    },
+    {
+     "w": "absent.",
+     "s": 50480,
+     "e": 50860
+    }
+   ]
+  },
+  {
+   "text": "The post went further than the company normally does.",
+   "s": 51640,
+   "e": 54340,
+   "words": [
+    {
+     "w": "The",
+     "s": 51640,
+     "e": 51920
+    },
+    {
+     "w": "post",
+     "s": 51920,
+     "e": 52180
+    },
+    {
+     "w": "went",
+     "s": 52180,
+     "e": 52420
+    },
+    {
+     "w": "further",
+     "s": 52420,
+     "e": 52780
+    },
+    {
+     "w": "than",
+     "s": 52780,
+     "e": 53120
+    },
+    {
+     "w": "the",
+     "s": 53120,
+     "e": 53280
+    },
+    {
+     "w": "company",
+     "s": 53280,
+     "e": 53560
+    },
+    {
+     "w": "normally",
+     "s": 53560,
+     "e": 53920
+    },
+    {
+     "w": "does.",
+     "s": 53920,
+     "e": 54340
+    }
+   ]
+  },
+  {
+   "text": "It described a contract between websites and crawlers that is breaking, in the plain voice of people who build the plumbing rather than the marketing.",
+   "s": 54780,
+   "e": 62220,
+   "words": [
+    {
+     "w": "It",
+     "s": 54780,
+     "e": 55020
+    },
+    {
+     "w": "described",
+     "s": 55020,
+     "e": 55380
+    },
+    {
+     "w": "a",
+     "s": 55380,
+     "e": 55580
+    },
+    {
+     "w": "contract",
+     "s": 55580,
+     "e": 56020
+    },
+    {
+     "w": "between",
+     "s": 56020,
+     "e": 56460
+    },
+    {
+     "w": "websites",
+     "s": 56460,
+     "e": 56940
+    },
+    {
+     "w": "and",
+     "s": 56940,
+     "e": 57260
+    },
+    {
+     "w": "crawlers",
+     "s": 57260,
+     "e": 57700
+    },
+    {
+     "w": "that",
+     "s": 57700,
+     "e": 57860
+    },
+    {
+     "w": "is",
+     "s": 57860,
+     "e": 58000
+    },
+    {
+     "w": "breaking,",
+     "s": 58000,
+     "e": 58320
+    },
+    {
+     "w": "in",
+     "s": 58320,
+     "e": 58880
+    },
+    {
+     "w": "the",
+     "s": 58880,
+     "e": 59020
+    },
+    {
+     "w": "plain",
+     "s": 59020,
+     "e": 59300
+    },
+    {
+     "w": "voice",
+     "s": 59300,
+     "e": 59540
+    },
+    {
+     "w": "of",
+     "s": 59540,
+     "e": 59760
+    },
+    {
+     "w": "people",
+     "s": 59760,
+     "e": 60040
+    },
+    {
+     "w": "who",
+     "s": 60040,
+     "e": 60300
+    },
+    {
+     "w": "build",
+     "s": 60300,
+     "e": 60540
+    },
+    {
+     "w": "the",
+     "s": 60540,
+     "e": 60700
+    },
+    {
+     "w": "plumbing",
+     "s": 60700,
+     "e": 61040
+    },
+    {
+     "w": "rather",
+     "s": 61040,
+     "e": 61500
+    },
+    {
+     "w": "than",
+     "s": 61500,
+     "e": 61760
+    },
+    {
+     "w": "the",
+     "s": 61760,
+     "e": 61880
+    },
+    {
+     "w": "marketing.",
+     "s": 61880,
+     "e": 62220
+    }
+   ]
+  },
+  {
+   "text": "Within days the post was gone.",
+   "s": 63040,
+   "e": 64560,
+   "words": [
+    {
+     "w": "Within",
+     "s": 63040,
+     "e": 63260
+    },
+    {
+     "w": "days",
+     "s": 63260,
+     "e": 63620
+    },
+    {
+     "w": "the",
+     "s": 63800,
+     "e": 63880
+    },
+    {
+     "w": "post",
+     "s": 63880,
+     "e": 64080
+    },
+    {
+     "w": "was",
+     "s": 64080,
+     "e": 64280
+    },
+    {
+     "w": "gone.",
+     "s": 64280,
+     "e": 64560
+    }
+   ]
+  },
+  {
+   "text": "A spokesperson said it had been framed too broadly and did not reflect search guidance, and another statement called it an editorial lapse.",
+   "s": 65280,
+   "e": 73000,
+   "words": [
+    {
+     "w": "A",
+     "s": 65280,
+     "e": 65380
+    },
+    {
+     "w": "spokesperson",
+     "s": 65380,
+     "e": 65740
+    },
+    {
+     "w": "said",
+     "s": 65740,
+     "e": 66240
+    },
+    {
+     "w": "it",
+     "s": 66240,
+     "e": 66380
+    },
+    {
+     "w": "had",
+     "s": 66380,
+     "e": 66540
+    },
+    {
+     "w": "been",
+     "s": 66540,
+     "e": 66700
+    },
+    {
+     "w": "framed",
+     "s": 66700,
+     "e": 67100
+    },
+    {
+     "w": "too",
+     "s": 67100,
+     "e": 67440
+    },
+    {
+     "w": "broadly",
+     "s": 67440,
+     "e": 67820
+    },
+    {
+     "w": "and",
+     "s": 67820,
+     "e": 68340
+    },
+    {
+     "w": "did",
+     "s": 68340,
+     "e": 68460
+    },
+    {
+     "w": "not",
+     "s": 68460,
+     "e": 68620
+    },
+    {
+     "w": "reflect",
+     "s": 68620,
+     "e": 69020
+    },
+    {
+     "w": "search",
+     "s": 69020,
+     "e": 69340
+    },
+    {
+     "w": "guidance,",
+     "s": 69340,
+     "e": 69820
+    },
+    {
+     "w": "and",
+     "s": 70360,
+     "e": 70560
+    },
+    {
+     "w": "another",
+     "s": 70560,
+     "e": 70860
+    },
+    {
+     "w": "statement",
+     "s": 70860,
+     "e": 71180
+    },
+    {
+     "w": "called",
+     "s": 71180,
+     "e": 71500
+    },
+    {
+     "w": "it",
+     "s": 71500,
+     "e": 71740
+    },
+    {
+     "w": "an",
+     "s": 71740,
+     "e": 72040
+    },
+    {
+     "w": "editorial",
+     "s": 72040,
+     "e": 72540
+    },
+    {
+     "w": "lapse.",
+     "s": 72540,
+     "e": 73000
+    }
+   ]
+  },
+  {
+   "text": "Both things can be true at once.",
+   "s": 73900,
+   "e": 75400,
+   "words": [
+    {
+     "w": "Both",
+     "s": 73900,
+     "e": 74100
+    },
+    {
+     "w": "things",
+     "s": 74100,
+     "e": 74420
+    },
+    {
+     "w": "can",
+     "s": 74420,
+     "e": 74640
+    },
+    {
+     "w": "be",
+     "s": 74640,
+     "e": 74760
+    },
+    {
+     "w": "true",
+     "s": 74760,
+     "e": 74980
+    },
+    {
+     "w": "at",
+     "s": 74980,
+     "e": 75100
+    },
+    {
+     "w": "once.",
+     "s": 75100,
+     "e": 75400
+    }
+   ]
+  },
+  {
+   "text": "A cloud team writes honestly about how machines now read the web, and a search business, which has spent years telling publishers that traffic is stable, cannot leave that sentence standing.",
+   "s": 76120,
+   "e": 86020,
+   "words": [
+    {
+     "w": "A",
+     "s": 76120,
+     "e": 76300
+    },
+    {
+     "w": "cloud",
+     "s": 76300,
+     "e": 76560
+    },
+    {
+     "w": "team",
+     "s": 76560,
+     "e": 76860
+    },
+    {
+     "w": "writes",
+     "s": 76860,
+     "e": 77180
+    },
+    {
+     "w": "honestly",
+     "s": 77180,
+     "e": 77620
+    },
+    {
+     "w": "about",
+     "s": 77620,
+     "e": 77900
+    },
+    {
+     "w": "how",
+     "s": 77900,
+     "e": 78140
+    },
+    {
+     "w": "machines",
+     "s": 78140,
+     "e": 78500
+    },
+    {
+     "w": "now",
+     "s": 78500,
+     "e": 78900
+    },
+    {
+     "w": "read",
+     "s": 78900,
+     "e": 79160
+    },
+    {
+     "w": "the",
+     "s": 79160,
+     "e": 79340
+    },
+    {
+     "w": "web,",
+     "s": 79340,
+     "e": 79560
+    },
+    {
+     "w": "and",
+     "s": 79920,
+     "e": 80100
+    },
+    {
+     "w": "a",
+     "s": 80100,
+     "e": 80240
+    },
+    {
+     "w": "search",
+     "s": 80240,
+     "e": 80500
+    },
+    {
+     "w": "business,",
+     "s": 80500,
+     "e": 80920
+    },
+    {
+     "w": "which",
+     "s": 81180,
+     "e": 81400
+    },
+    {
+     "w": "has",
+     "s": 81400,
+     "e": 81540
+    },
+    {
+     "w": "spent",
+     "s": 81540,
+     "e": 81720
+    },
+    {
+     "w": "years",
+     "s": 81720,
+     "e": 82020
+    },
+    {
+     "w": "telling",
+     "s": 82020,
+     "e": 82420
+    },
+    {
+     "w": "publishers",
+     "s": 82420,
+     "e": 82860
+    },
+    {
+     "w": "that",
+     "s": 82860,
+     "e": 83120
+    },
+    {
+     "w": "traffic",
+     "s": 83120,
+     "e": 83480
+    },
+    {
+     "w": "is",
+     "s": 83480,
+     "e": 83680
+    },
+    {
+     "w": "stable,",
+     "s": 83680,
+     "e": 84000
+    },
+    {
+     "w": "cannot",
+     "s": 84000,
+     "e": 84580
+    },
+    {
+     "w": "leave",
+     "s": 84580,
+     "e": 85000
+    },
+    {
+     "w": "that",
+     "s": 85000,
+     "e": 85220
+    },
+    {
+     "w": "sentence",
+     "s": 85220,
+     "e": 85520
+    },
+    {
+     "w": "standing.",
+     "s": 85520,
+     "e": 86020
+    }
+   ]
+  },
+  {
+   "text": "The interesting question is not whether Google was embarrassed.",
+   "s": 86800,
+   "e": 89340,
+   "words": [
+    {
+     "w": "The",
+     "s": 86800,
+     "e": 86900
+    },
+    {
+     "w": "interesting",
+     "s": 86900,
+     "e": 87240
+    },
+    {
+     "w": "question",
+     "s": 87240,
+     "e": 87600
+    },
+    {
+     "w": "is",
+     "s": 87600,
+     "e": 87960
+    },
+    {
+     "w": "not",
+     "s": 87960,
+     "e": 88140
+    },
+    {
+     "w": "whether",
+     "s": 88140,
+     "e": 88420
+    },
+    {
+     "w": "Google",
+     "s": 88420,
+     "e": 88620
+    },
+    {
+     "w": "was",
+     "s": 88620,
+     "e": 88920
+    },
+    {
+     "w": "embarrassed.",
+     "s": 88920,
+     "e": 89340
+    }
+   ]
+  },
+  {
+   "text": "It is why the honest version had to come from a division that does not sell advertising.",
+   "s": 89980,
+   "e": 94040,
+   "words": [
+    {
+     "w": "It",
+     "s": 89980,
+     "e": 90060
+    },
+    {
+     "w": "is",
+     "s": 90060,
+     "e": 90180
+    },
+    {
+     "w": "why",
+     "s": 90180,
+     "e": 90500
+    },
+    {
+     "w": "the",
+     "s": 90500,
+     "e": 90660
+    },
+    {
+     "w": "honest",
+     "s": 90660,
+     "e": 90960
+    },
+    {
+     "w": "version",
+     "s": 90960,
+     "e": 91360
+    },
+    {
+     "w": "had",
+     "s": 91360,
+     "e": 91640
+    },
+    {
+     "w": "to",
+     "s": 91640,
+     "e": 91780
+    },
+    {
+     "w": "come",
+     "s": 91780,
+     "e": 91940
+    },
+    {
+     "w": "from",
+     "s": 91940,
+     "e": 92120
+    },
+    {
+     "w": "a",
+     "s": 92120,
+     "e": 92240
+    },
+    {
+     "w": "division",
+     "s": 92240,
+     "e": 92600
+    },
+    {
+     "w": "that",
+     "s": 92600,
+     "e": 92900
+    },
+    {
+     "w": "does",
+     "s": 92900,
+     "e": 93040
+    },
+    {
+     "w": "not",
+     "s": 93040,
+     "e": 93220
+    },
+    {
+     "w": "sell",
+     "s": 93220,
+     "e": 93480
+    },
+    {
+     "w": "advertising.",
+     "s": 93480,
+     "e": 94040
+    }
+   ]
+  },
+  {
+   "text": "Every company has a place where the truth is written down: an engineering note, a support page, a slide for a conference.",
+   "s": 95060,
+   "e": 101720,
+   "words": [
+    {
+     "w": "Every",
+     "s": 95060,
+     "e": 95220
+    },
+    {
+     "w": "company",
+     "s": 95220,
+     "e": 95460
+    },
+    {
+     "w": "has",
+     "s": 95460,
+     "e": 95780
+    },
+    {
+     "w": "a",
+     "s": 95780,
+     "e": 95960
+    },
+    {
+     "w": "place",
+     "s": 95960,
+     "e": 96100
+    },
+    {
+     "w": "where",
+     "s": 96100,
+     "e": 96360
+    },
+    {
+     "w": "the",
+     "s": 96360,
+     "e": 96480
+    },
+    {
+     "w": "truth",
+     "s": 96480,
+     "e": 96680
+    },
+    {
+     "w": "is",
+     "s": 96680,
+     "e": 96900
+    },
+    {
+     "w": "written",
+     "s": 96900,
+     "e": 97120
+    },
+    {
+     "w": "down:",
+     "s": 97120,
+     "e": 97480
+    },
+    {
+     "w": "an",
+     "s": 98160,
+     "e": 98280
+    },
+    {
+     "w": "engineering",
+     "s": 98280,
+     "e": 98700
+    },
+    {
+     "w": "note,",
+     "s": 98700,
+     "e": 99060
+    },
+    {
+     "w": "a",
+     "s": 99380,
+     "e": 99540
+    },
+    {
+     "w": "support",
+     "s": 99540,
+     "e": 99840
+    },
+    {
+     "w": "page,",
+     "s": 99840,
+     "e": 100240
+    },
+    {
+     "w": "a",
+     "s": 100600,
+     "e": 100740
+    },
+    {
+     "w": "slide",
+     "s": 100740,
+     "e": 100980
+    },
+    {
+     "w": "for",
+     "s": 100980,
+     "e": 101260
+    },
+    {
+     "w": "a",
+     "s": 101260,
+     "e": 101380
+    },
+    {
+     "w": "conference.",
+     "s": 101380,
+     "e": 101720
+    }
+   ]
+  },
+  {
+   "text": "The public story is assembled somewhere else, by people whose job is to keep it consistent.",
+   "s": 102440,
+   "e": 106740,
+   "words": [
+    {
+     "w": "The",
+     "s": 102440,
+     "e": 102600
+    },
+    {
+     "w": "public",
+     "s": 102600,
+     "e": 102860
+    },
+    {
+     "w": "story",
+     "s": 102860,
+     "e": 103140
+    },
+    {
+     "w": "is",
+     "s": 103140,
+     "e": 103360
+    },
+    {
+     "w": "assembled",
+     "s": 103360,
+     "e": 103700
+    },
+    {
+     "w": "somewhere",
+     "s": 103700,
+     "e": 104100
+    },
+    {
+     "w": "else,",
+     "s": 104100,
+     "e": 104420
+    },
+    {
+     "w": "by",
+     "s": 104740,
+     "e": 104960
+    },
+    {
+     "w": "people",
+     "s": 104960,
+     "e": 105240
+    },
+    {
+     "w": "whose",
+     "s": 105240,
+     "e": 105440
+    },
+    {
+     "w": "job",
+     "s": 105440,
+     "e": 105700
+    },
+    {
+     "w": "is",
+     "s": 105700,
+     "e": 105860
+    },
+    {
+     "w": "to",
+     "s": 105860,
+     "e": 106020
+    },
+    {
+     "w": "keep",
+     "s": 106020,
+     "e": 106200
+    },
+    {
+     "w": "it",
+     "s": 106200,
+     "e": 106360
+    },
+    {
+     "w": "consistent.",
+     "s": 106360,
+     "e": 106740
+    }
+   ]
+  },
+  {
+   "text": "When the two versions meet, the smaller one usually disappears, and the disappearance is the news.",
+   "s": 106740,
+   "e": 112920,
+   "words": [
+    {
+     "w": "When",
+     "s": 106740,
+     "e": 107700
+    },
+    {
+     "w": "the",
+     "s": 107700,
+     "e": 107840
+    },
+    {
+     "w": "two",
+     "s": 107840,
+     "e": 108040
+    },
+    {
+     "w": "versions",
+     "s": 108040,
+     "e": 108380
+    },
+    {
+     "w": "meet,",
+     "s": 108380,
+     "e": 108720
+    },
+    {
+     "w": "the",
+     "s": 109160,
+     "e": 109180
+    },
+    {
+     "w": "smaller",
+     "s": 109180,
+     "e": 109500
+    },
+    {
+     "w": "one",
+     "s": 109500,
+     "e": 109700
+    },
+    {
+     "w": "usually",
+     "s": 109700,
+     "e": 110100
+    },
+    {
+     "w": "disappears,",
+     "s": 110100,
+     "e": 110600
+    },
+    {
+     "w": "and",
+     "s": 110940,
+     "e": 111460
+    },
+    {
+     "w": "the",
+     "s": 111460,
+     "e": 111560
+    },
+    {
+     "w": "disappearance",
+     "s": 111560,
+     "e": 112040
+    },
+    {
+     "w": "is",
+     "s": 112040,
+     "e": 112480
+    },
+    {
+     "w": "the",
+     "s": 112480,
+     "e": 112640
+    },
+    {
+     "w": "news.",
+     "s": 112640,
+     "e": 112920
+    }
+   ]
+  },
+  {
+   "text": "Publishers now face a choice they did not ask for.",
+   "s": 114180,
+   "e": 116620,
+   "words": [
+    {
+     "w": "Publishers",
+     "s": 114180,
+     "e": 114260
+    },
+    {
+     "w": "now",
+     "s": 114260,
+     "e": 114520
+    },
+    {
+     "w": "face",
+     "s": 114520,
+     "e": 114740
+    },
+    {
+     "w": "a",
+     "s": 114740,
+     "e": 114940
+    },
+    {
+     "w": "choice",
+     "s": 114940,
+     "e": 115180
+    },
+    {
+     "w": "they",
+     "s": 115180,
+     "e": 115480
+    },
+    {
+     "w": "did",
+     "s": 115480,
+     "e": 115620
+    },
+    {
+     "w": "not",
+     "s": 115620,
+     "e": 115780
+    },
+    {
+     "w": "ask",
+     "s": 115780,
+     "e": 116060
+    },
+    {
+     "w": "for.",
+     "s": 116060,
+     "e": 116620
+    }
+   ]
+  },
+  {
+   "text": "Be read by the machine and lose the visit, or be invisible and lose everything.",
+   "s": 117360,
+   "e": 123880,
+   "words": [
+    {
+     "w": "Be",
+     "s": 117360,
+     "e": 117440
+    },
+    {
+     "w": "read",
+     "s": 117440,
+     "e": 118000
+    },
+    {
+     "w": "by",
+     "s": 118000,
+     "e": 118380
+    },
+    {
+     "w": "the",
+     "s": 118380,
+     "e": 118520
+    },
+    {
+     "w": "machine",
+     "s": 118520,
+     "e": 118940
+    },
+    {
+     "w": "and",
+     "s": 118940,
+     "e": 119540
+    },
+    {
+     "w": "lose",
+     "s": 119540,
+     "e": 119780
+    },
+    {
+     "w": "the",
+     "s": 119780,
+     "e": 120060
+    },
+    {
+     "w": "visit,",
+     "s": 120060,
+     "e": 120420
+    },
+    {
+     "w": "or",
+     "s": 121040,
+     "e": 121480
+    },
+    {
+     "w": "be",
+     "s": 121480,
+     "e": 121800
+    },
+    {
+     "w": "invisible",
+     "s": 121800,
+     "e": 122280
+    },
+    {
+     "w": "and",
+     "s": 122280,
+     "e": 122920
+    },
+    {
+     "w": "lose",
+     "s": 122920,
+     "e": 123240
+    },
+    {
+     "w": "everything.",
+     "s": 123240,
+     "e": 123880
+    }
+   ]
+  },
+  {
+   "text": "The old contract paid for good writing with attention.",
+   "s": 125420,
+   "e": 129060,
+   "words": [
+    {
+     "w": "The",
+     "s": 125420,
+     "e": 125520
+    },
+    {
+     "w": "old",
+     "s": 125520,
+     "e": 125840
+    },
+    {
+     "w": "contract",
+     "s": 125840,
+     "e": 126500
+    },
+    {
+     "w": "paid",
+     "s": 126500,
+     "e": 126980
+    },
+    {
+     "w": "for",
+     "s": 126980,
+     "e": 127300
+    },
+    {
+     "w": "good",
+     "s": 127300,
+     "e": 127600
+    },
+    {
+     "w": "writing",
+     "s": 127600,
+     "e": 128040
+    },
+    {
+     "w": "with",
+     "s": 128040,
+     "e": 128480
+    },
+    {
+     "w": "attention.",
+     "s": 128480,
+     "e": 129060
+    }
+   ]
+  },
+  {
+   "text": "Nobody has written the new one yet.",
+   "s": 130280,
+   "e": 132320,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 130280,
+     "e": 130580
+    },
+    {
+     "w": "has",
+     "s": 130580,
+     "e": 131100
+    },
+    {
+     "w": "written",
+     "s": 131100,
+     "e": 131380
+    },
+    {
+     "w": "the",
+     "s": 131380,
+     "e": 131640
+    },
+    {
+     "w": "new",
+     "s": 131640,
+     "e": 131840
+    },
+    {
+     "w": "one",
+     "s": 131840,
+     "e": 132080
+    },
+    {
+     "w": "yet.",
+     "s": 132080,
+     "e": 132320
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "crawler",
+   "en": "a program that reads pages automatically to build an index",
+   "ar": "برنامج بيلف على المواقع ويقراها",
+   "ex": "a contract between websites and crawlers that is breaking"
+  },
+  {
+   "w": "index",
+   "en": "an organised list of pages a search engine can search",
+   "ar": "فهرس",
+   "ex": "An answer engine does not crawl to build an index."
+  },
+  {
+   "w": "summarizes",
+   "en": "gives the short version of something longer",
+   "ar": "بيلخّص",
+   "ex": "It reads the page, summarizes it, and hands the reader one answer."
+  },
+  {
+   "w": "penalty",
+   "en": "a punishment or an extra cost",
+   "ar": "عقوبة أو غرامة",
+   "ex": "there is no penalty to notice"
+  },
+  {
+   "w": "plumbing",
+   "en": "the pipes and infrastructure behind something",
+   "ar": "السباكة، يعني الأساس اللي شغال ورا الكلام",
+   "ex": "people who build the plumbing rather than the marketing"
+  },
+  {
+   "w": "spokesperson",
+   "en": "the person who speaks officially for a company",
+   "ar": "المتحدث الرسمي",
+   "ex": "A spokesperson said it had been framed too broadly"
+  },
+  {
+   "w": "lapse",
+   "en": "a small failure or mistake, often a careless one",
+   "ar": "هفوة أو غلطة",
+   "ex": "another statement called it an editorial lapse"
+  },
+  {
+   "w": "division",
+   "en": "one part of a large company",
+   "ar": "قطاع أو قسم في الشركة",
+   "ex": "a division that does not sell advertising"
+  },
+  {
+   "w": "consistent",
+   "en": "saying the same thing every time",
+   "ar": "ثابت ومتسق",
+   "ex": "people whose job is to keep it consistent"
+  },
+  {
+   "w": "invisible",
+   "en": "impossible to see",
+   "ar": "مش باين، مخفي",
+   "ex": "be invisible and lose everything"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the deleted Google post say?",
+   "options": [
+    "a) That AI answer engines mean far fewer people click through to the source",
+    "b) That Google would stop crawling websites",
+    "c) That search traffic had doubled"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How did Google respond to the post?",
+   "options": [
+    "a) By apologising to publishers for the crawling rules",
+    "b) By removing it and calling it an editorial lapse",
+    "c) By publishing it again with corrections"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece call the interesting question?",
+   "options": [
+    "a) Whether Google was embarrassed",
+    "b) Who wrote the post",
+    "c) Why the honest version came from a division that does not sell advertising"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 132.76,
+  "word_count": 374
+ }
+}
