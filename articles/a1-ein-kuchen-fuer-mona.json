@@ -1,0 +1,804 @@
+{
+ "id": "a1-ein-kuchen-fuer-mona",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Ein Kuchen für Mona",
+ "voice": "male (DE)",
+ "audio": "audio/a1-ein-kuchen-fuer-mona.mp3",
+ "duration_s": 50.8,
+ "sentences": [
+  {
+   "text": "Ein Kuchen für Mona",
+   "s": 0,
+   "e": 1480,
+   "words": [
+    {
+     "w": "Ein",
+     "s": 0,
+     "e": 320
+    },
+    {
+     "w": "Kuchen",
+     "s": 320,
+     "e": 860
+    },
+    {
+     "w": "für",
+     "s": 860,
+     "e": 1140
+    },
+    {
+     "w": "Mona",
+     "s": 1140,
+     "e": 1480
+    }
+   ]
+  },
+  {
+   "text": "Heute ist Mona krank.",
+   "s": 2440,
+   "e": 4260,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 2440,
+     "e": 2820
+    },
+    {
+     "w": "ist",
+     "s": 2820,
+     "e": 3340
+    },
+    {
+     "w": "Mona",
+     "s": 3340,
+     "e": 3740
+    },
+    {
+     "w": "krank.",
+     "s": 3740,
+     "e": 4260
+    }
+   ]
+  },
+  {
+   "text": "Sie hat Geburtstag, aber sie ist allein zu Hause.",
+   "s": 4980,
+   "e": 8100,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 4980,
+     "e": 5160
+    },
+    {
+     "w": "hat",
+     "s": 5160,
+     "e": 5300
+    },
+    {
+     "w": "Geburtstag,",
+     "s": 5300,
+     "e": 6000
+    },
+    {
+     "w": "aber",
+     "s": 6560,
+     "e": 6840
+    },
+    {
+     "w": "sie",
+     "s": 6840,
+     "e": 7020
+    },
+    {
+     "w": "ist",
+     "s": 7020,
+     "e": 7200
+    },
+    {
+     "w": "allein",
+     "s": 7200,
+     "e": 7560
+    },
+    {
+     "w": "zu",
+     "s": 7560,
+     "e": 7800
+    },
+    {
+     "w": "Hause.",
+     "s": 7800,
+     "e": 8100
+    }
+   ]
+  },
+  {
+   "text": "Ich will einen Kuchen für sie backen.",
+   "s": 9260,
+   "e": 11100,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 9260,
+     "e": 9380
+    },
+    {
+     "w": "will",
+     "s": 9380,
+     "e": 9520
+    },
+    {
+     "w": "einen",
+     "s": 9520,
+     "e": 9780
+    },
+    {
+     "w": "Kuchen",
+     "s": 9780,
+     "e": 10320
+    },
+    {
+     "w": "für",
+     "s": 10320,
+     "e": 10580
+    },
+    {
+     "w": "sie",
+     "s": 10580,
+     "e": 10740
+    },
+    {
+     "w": "backen.",
+     "s": 10740,
+     "e": 11100
+    }
+   ]
+  },
+  {
+   "text": "Ich habe keine Eier, deshalb gehe ich in den Laden.",
+   "s": 11940,
+   "e": 14560,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 11940,
+     "e": 12120
+    },
+    {
+     "w": "habe",
+     "s": 12120,
+     "e": 12280
+    },
+    {
+     "w": "keine",
+     "s": 12280,
+     "e": 12540
+    },
+    {
+     "w": "Eier,",
+     "s": 12540,
+     "e": 12960
+    },
+    {
+     "w": "deshalb",
+     "s": 13320,
+     "e": 13560
+    },
+    {
+     "w": "gehe",
+     "s": 13560,
+     "e": 13800
+    },
+    {
+     "w": "ich",
+     "s": 13800,
+     "e": 13960
+    },
+    {
+     "w": "in",
+     "s": 13960,
+     "e": 14120
+    },
+    {
+     "w": "den",
+     "s": 14120,
+     "e": 14240
+    },
+    {
+     "w": "Laden.",
+     "s": 14240,
+     "e": 14560
+    }
+   ]
+  },
+  {
+   "text": "Der Laden ist klein und der Verkäufer ist freundlich.",
+   "s": 15420,
+   "e": 18220,
+   "words": [
+    {
+     "w": "Der",
+     "s": 15420,
+     "e": 15560
+    },
+    {
+     "w": "Laden",
+     "s": 15560,
+     "e": 15800
+    },
+    {
+     "w": "ist",
+     "s": 15800,
+     "e": 16020
+    },
+    {
+     "w": "klein",
+     "s": 16020,
+     "e": 16440
+    },
+    {
+     "w": "und",
+     "s": 16440,
+     "e": 16860
+    },
+    {
+     "w": "der",
+     "s": 16860,
+     "e": 17000
+    },
+    {
+     "w": "Verkäufer",
+     "s": 17000,
+     "e": 17460
+    },
+    {
+     "w": "ist",
+     "s": 17460,
+     "e": 17680
+    },
+    {
+     "w": "freundlich.",
+     "s": 17680,
+     "e": 18220
+    }
+   ]
+  },
+  {
+   "text": "„Ich brauche Mehl, Zucker und drei Eier“, sage ich.",
+   "s": 19220,
+   "e": 22260,
+   "words": [
+    {
+     "w": "„Ich",
+     "s": 19220,
+     "e": 19380
+    },
+    {
+     "w": "brauche",
+     "s": 19380,
+     "e": 19760
+    },
+    {
+     "w": "Mehl,",
+     "s": 19760,
+     "e": 20220
+    },
+    {
+     "w": "Zucker",
+     "s": 20420,
+     "e": 20580
+    },
+    {
+     "w": "und",
+     "s": 20580,
+     "e": 20860
+    },
+    {
+     "w": "drei",
+     "s": 20860,
+     "e": 21200
+    },
+    {
+     "w": "Eier“,",
+     "s": 21200,
+     "e": 21640
+    },
+    {
+     "w": "sage",
+     "s": 21740,
+     "e": 21940
+    },
+    {
+     "w": "ich.",
+     "s": 21940,
+     "e": 22260
+    }
+   ]
+  },
+  {
+   "text": "„Hier bitte. Kannst du backen?“",
+   "s": 23060,
+   "e": 24880,
+   "words": [
+    {
+     "w": "„Hier",
+     "s": 23060,
+     "e": 23280
+    },
+    {
+     "w": "bitte.",
+     "s": 23280,
+     "e": 23540
+    },
+    {
+     "w": "Kannst",
+     "s": 24160,
+     "e": 24320
+    },
+    {
+     "w": "du",
+     "s": 24320,
+     "e": 24540
+    },
+    {
+     "w": "backen?“",
+     "s": 24540,
+     "e": 24880
+    }
+   ]
+  },
+  {
+   "text": "„Ein bisschen. Ich habe es von meiner Mutter gelernt.“",
+   "s": 25680,
+   "e": 28320,
+   "words": [
+    {
+     "w": "„Ein",
+     "s": 25680,
+     "e": 25880
+    },
+    {
+     "w": "bisschen.",
+     "s": 25880,
+     "e": 26100
+    },
+    {
+     "w": "Ich",
+     "s": 26720,
+     "e": 26940
+    },
+    {
+     "w": "habe",
+     "s": 26940,
+     "e": 27140
+    },
+    {
+     "w": "es",
+     "s": 27140,
+     "e": 27280
+    },
+    {
+     "w": "von",
+     "s": 27280,
+     "e": 27420
+    },
+    {
+     "w": "meiner",
+     "s": 27420,
+     "e": 27640
+    },
+    {
+     "w": "Mutter",
+     "s": 27640,
+     "e": 27880
+    },
+    {
+     "w": "gelernt.“",
+     "s": 27880,
+     "e": 28320
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause muss ich die Äpfel schneiden.",
+   "s": 28980,
+   "e": 31240,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 28980,
+     "e": 29620
+    },
+    {
+     "w": "Hause",
+     "s": 29620,
+     "e": 29920
+    },
+    {
+     "w": "muss",
+     "s": 29920,
+     "e": 30140
+    },
+    {
+     "w": "ich",
+     "s": 30140,
+     "e": 30280
+    },
+    {
+     "w": "die",
+     "s": 30280,
+     "e": 30420
+    },
+    {
+     "w": "Äpfel",
+     "s": 30420,
+     "e": 30800
+    },
+    {
+     "w": "schneiden.",
+     "s": 30800,
+     "e": 31240
+    }
+   ]
+  },
+  {
+   "text": "„Kannst du mir helfen?“, frage ich meinen Bruder.",
+   "s": 32000,
+   "e": 34180,
+   "words": [
+    {
+     "w": "„Kannst",
+     "s": 32000,
+     "e": 32300
+    },
+    {
+     "w": "du",
+     "s": 32300,
+     "e": 32380
+    },
+    {
+     "w": "mir",
+     "s": 32380,
+     "e": 32480
+    },
+    {
+     "w": "helfen?“,",
+     "s": 32480,
+     "e": 32860
+    },
+    {
+     "w": "frage",
+     "s": 33220,
+     "e": 33420
+    },
+    {
+     "w": "ich",
+     "s": 33420,
+     "e": 33620
+    },
+    {
+     "w": "meinen",
+     "s": 33620,
+     "e": 33800
+    },
+    {
+     "w": "Bruder.",
+     "s": 33800,
+     "e": 34180
+    }
+   ]
+  },
+  {
+   "text": "„Ja. Gib mir das Messer.“",
+   "s": 35100,
+   "e": 36200,
+   "words": [
+    {
+     "w": "„Ja.",
+     "s": 35100,
+     "e": 35240
+    },
+    {
+     "w": "Gib",
+     "s": 35560,
+     "e": 35580
+    },
+    {
+     "w": "mir",
+     "s": 35580,
+     "e": 35740
+    },
+    {
+     "w": "das",
+     "s": 35740,
+     "e": 35880
+    },
+    {
+     "w": "Messer.“",
+     "s": 35880,
+     "e": 36200
+    }
+   ]
+  },
+  {
+   "text": "Wir backen zusammen und warten.",
+   "s": 37140,
+   "e": 38780,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 37140,
+     "e": 37440
+    },
+    {
+     "w": "backen",
+     "s": 37440,
+     "e": 37820
+    },
+    {
+     "w": "zusammen",
+     "s": 37820,
+     "e": 38120
+    },
+    {
+     "w": "und",
+     "s": 38120,
+     "e": 38440
+    },
+    {
+     "w": "warten.",
+     "s": 38440,
+     "e": 38780
+    }
+   ]
+  },
+  {
+   "text": "Am Abend besuche ich Mona.",
+   "s": 39700,
+   "e": 41100,
+   "words": [
+    {
+     "w": "Am",
+     "s": 39700,
+     "e": 39840
+    },
+    {
+     "w": "Abend",
+     "s": 39840,
+     "e": 40220
+    },
+    {
+     "w": "besuche",
+     "s": 40220,
+     "e": 40600
+    },
+    {
+     "w": "ich",
+     "s": 40600,
+     "e": 40820
+    },
+    {
+     "w": "Mona.",
+     "s": 40820,
+     "e": 41100
+    }
+   ]
+  },
+  {
+   "text": "„Herzlichen Glückwunsch! Hier ist ein Kuchen.“",
+   "s": 42160,
+   "e": 44540,
+   "words": [
+    {
+     "w": "„Herzlichen",
+     "s": 42160,
+     "e": 42700
+    },
+    {
+     "w": "Glückwunsch!",
+     "s": 42700,
+     "e": 43300
+    },
+    {
+     "w": "Hier",
+     "s": 43680,
+     "e": 43840
+    },
+    {
+     "w": "ist",
+     "s": 43840,
+     "e": 44000
+    },
+    {
+     "w": "ein",
+     "s": 44000,
+     "e": 44140
+    },
+    {
+     "w": "Kuchen.“",
+     "s": 44140,
+     "e": 44540
+    }
+   ]
+  },
+  {
+   "text": "Mona lacht und sagt: „Danke! Komm rein!“",
+   "s": 45300,
+   "e": 48120,
+   "words": [
+    {
+     "w": "Mona",
+     "s": 45300,
+     "e": 45680
+    },
+    {
+     "w": "lacht",
+     "s": 45680,
+     "e": 46060
+    },
+    {
+     "w": "und",
+     "s": 46060,
+     "e": 46240
+    },
+    {
+     "w": "sagt:",
+     "s": 46240,
+     "e": 46480
+    },
+    {
+     "w": "„Danke!",
+     "s": 46940,
+     "e": 47200
+    },
+    {
+     "w": "Komm",
+     "s": 47700,
+     "e": 47840
+    },
+    {
+     "w": "rein!“",
+     "s": 47840,
+     "e": 48120
+    }
+   ]
+  },
+  {
+   "text": "Wir essen den ganzen Kuchen.",
+   "s": 48880,
+   "e": 50340,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 48880,
+     "e": 48980
+    },
+    {
+     "w": "essen",
+     "s": 48980,
+     "e": 49260
+    },
+    {
+     "w": "den",
+     "s": 49260,
+     "e": 49440
+    },
+    {
+     "w": "ganzen",
+     "s": 49440,
+     "e": 49840
+    },
+    {
+     "w": "Kuchen.",
+     "s": 49840,
+     "e": 50340
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "krank",
+   "en": "sick, ill",
+   "ar": "عيان",
+   "ex": "Heute ist Mona krank."
+  },
+  {
+   "w": "backen",
+   "en": "to bake",
+   "ar": "يخبز",
+   "ex": "Ich will einen Kuchen für sie backen."
+  },
+  {
+   "w": "Laden",
+   "en": "shop",
+   "ar": "دكان",
+   "ex": "deshalb gehe ich in den Laden"
+  },
+  {
+   "w": "Verkäufer",
+   "en": "shop assistant, seller",
+   "ar": "البيّاع",
+   "ex": "der Verkäufer ist freundlich"
+  },
+  {
+   "w": "Mehl",
+   "en": "flour",
+   "ar": "دقيق",
+   "ex": "Ich brauche Mehl, Zucker und drei Eier"
+  },
+  {
+   "w": "Zucker",
+   "en": "sugar",
+   "ar": "سكر",
+   "ex": "Ich brauche Mehl, Zucker und drei Eier"
+  },
+  {
+   "w": "schneiden",
+   "en": "to cut",
+   "ar": "يقطع",
+   "ex": "Zu Hause muss ich die Äpfel schneiden."
+  },
+  {
+   "w": "Messer",
+   "en": "knife",
+   "ar": "سكينة",
+   "ex": "„Ja. Gib mir das Messer.“"
+  },
+  {
+   "w": "zusammen",
+   "en": "together",
+   "ar": "مع بعض",
+   "ex": "Wir backen zusammen und warten."
+  },
+  {
+   "w": "ganz",
+   "en": "whole, all of it",
+   "ar": "كله",
+   "ex": "Wir essen den ganzen Kuchen."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Warum backt die Person einen Kuchen?",
+   "options": [
+    "a) Mona hat Geburtstag",
+    "b) Mona kommt zu Besuch",
+    "c) Die Mutter hat Geburtstag"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wer hilft beim Backen?",
+   "options": [
+    "a) Die Mutter",
+    "b) Der Bruder",
+    "c) Der Verkäufer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was sagt Mona am Abend?",
+   "options": [
+    "a) „Ich gehe in den Laden.“",
+    "b) „Ich bin müde.“",
+    "c) „Komm rein!“"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 50.8,
+  "word_count": 114
+ }
+}
