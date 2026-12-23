@@ -699,12 +699,26 @@
    "audio": "audio/c1-the-warranty-you-never-read.mp3",
    "audioSha256": "6b6d01593b8f90bfc720642dab093f3d7b055fcea190cd9da7bede2ecdaf2b2e",
    "image": "images/c1-the-warranty-you-never-read.jpg"
+  },
+  {
+   "id": "a1-ein-kuchen-fuer-mona",
+   "ver": 1,
+   "level": "A1",
+   "title": "Ein Kuchen für Mona",
+   "category": "Daily Life",
+   "date": "2026-12-23",
+   "words": 114,
+   "durationS": 50.8,
+   "file": "articles/a1-ein-kuchen-fuer-mona.json",
+   "audio": "audio/a1-ein-kuchen-fuer-mona.mp3",
+   "audioSha256": "b5c0b3610c0737af2498c09d83d123dbf82c3a162960ce53960f73a11c3be2f4",
+   "image": "images/a1-ein-kuchen-fuer-mona.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 51,
+ "version": 52,
  "series": [
   {
    "id": "series-phrasal-verbs",
