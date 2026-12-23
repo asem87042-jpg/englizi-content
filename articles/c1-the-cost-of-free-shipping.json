@@ -1,0 +1,1872 @@
+{
+ "id": "c1-the-cost-of-free-shipping",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Cost of Free Shipping",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-cost-of-free-shipping.mp3",
+ "duration_s": 116.48,
+ "sentences": [
+  {
+   "text": "The Cost of Free Shipping",
+   "s": 0,
+   "e": 1580,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Cost",
+     "s": 400,
+     "e": 660
+    },
+    {
+     "w": "of",
+     "s": 660,
+     "e": 1000
+    },
+    {
+     "w": "Free",
+     "s": 1000,
+     "e": 1240
+    },
+    {
+     "w": "Shipping",
+     "s": 1240,
+     "e": 1580
+    }
+   ]
+  },
+  {
+   "text": "Nothing in a shop is free, and the phrase free shipping is the clearest example of how a price can be true and still mislead.",
+   "s": 2600,
+   "e": 10760,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 2600,
+     "e": 2720
+    },
+    {
+     "w": "in",
+     "s": 2720,
+     "e": 3140
+    },
+    {
+     "w": "a",
+     "s": 3140,
+     "e": 3280
+    },
+    {
+     "w": "shop",
+     "s": 3280,
+     "e": 3520
+    },
+    {
+     "w": "is",
+     "s": 3520,
+     "e": 3880
+    },
+    {
+     "w": "free,",
+     "s": 3880,
+     "e": 4240
+    },
+    {
+     "w": "and",
+     "s": 4740,
+     "e": 4940
+    },
+    {
+     "w": "the",
+     "s": 4940,
+     "e": 5060
+    },
+    {
+     "w": "phrase",
+     "s": 5060,
+     "e": 5340
+    },
+    {
+     "w": "free",
+     "s": 5340,
+     "e": 5880
+    },
+    {
+     "w": "shipping",
+     "s": 5880,
+     "e": 6260
+    },
+    {
+     "w": "is",
+     "s": 6260,
+     "e": 6840
+    },
+    {
+     "w": "the",
+     "s": 6840,
+     "e": 7020
+    },
+    {
+     "w": "clearest",
+     "s": 7020,
+     "e": 7420
+    },
+    {
+     "w": "example",
+     "s": 7420,
+     "e": 7840
+    },
+    {
+     "w": "of",
+     "s": 7840,
+     "e": 8220
+    },
+    {
+     "w": "how",
+     "s": 8220,
+     "e": 8380
+    },
+    {
+     "w": "a",
+     "s": 8380,
+     "e": 8540
+    },
+    {
+     "w": "price",
+     "s": 8540,
+     "e": 8760
+    },
+    {
+     "w": "can",
+     "s": 8760,
+     "e": 9020
+    },
+    {
+     "w": "be",
+     "s": 9020,
+     "e": 9180
+    },
+    {
+     "w": "true",
+     "s": 9180,
+     "e": 9540
+    },
+    {
+     "w": "and",
+     "s": 9540,
+     "e": 9980
+    },
+    {
+     "w": "still",
+     "s": 9980,
+     "e": 10340
+    },
+    {
+     "w": "mislead.",
+     "s": 10340,
+     "e": 10760
+    }
+   ]
+  },
+  {
+   "text": "The parcel costs money to move.",
+   "s": 11720,
+   "e": 13540,
+   "words": [
+    {
+     "w": "The",
+     "s": 11720,
+     "e": 11920
+    },
+    {
+     "w": "parcel",
+     "s": 11920,
+     "e": 12220
+    },
+    {
+     "w": "costs",
+     "s": 12220,
+     "e": 12680
+    },
+    {
+     "w": "money",
+     "s": 12680,
+     "e": 13020
+    },
+    {
+     "w": "to",
+     "s": 13020,
+     "e": 13280
+    },
+    {
+     "w": "move.",
+     "s": 13280,
+     "e": 13540
+    }
+   ]
+  },
+  {
+   "text": "Somebody pays the driver, the fuel, the sorting and the returns, and the only question is where that cost appears on the bill.",
+   "s": 14260,
+   "e": 22040,
+   "words": [
+    {
+     "w": "Somebody",
+     "s": 14260,
+     "e": 14540
+    },
+    {
+     "w": "pays",
+     "s": 14540,
+     "e": 14820
+    },
+    {
+     "w": "the",
+     "s": 14820,
+     "e": 15020
+    },
+    {
+     "w": "driver,",
+     "s": 15020,
+     "e": 15400
+    },
+    {
+     "w": "the",
+     "s": 15900,
+     "e": 15940
+    },
+    {
+     "w": "fuel,",
+     "s": 15940,
+     "e": 16260
+    },
+    {
+     "w": "the",
+     "s": 16800,
+     "e": 16840
+    },
+    {
+     "w": "sorting",
+     "s": 16840,
+     "e": 17160
+    },
+    {
+     "w": "and",
+     "s": 17460,
+     "e": 17560
+    },
+    {
+     "w": "the",
+     "s": 17560,
+     "e": 17660
+    },
+    {
+     "w": "returns,",
+     "s": 17660,
+     "e": 17980
+    },
+    {
+     "w": "and",
+     "s": 18800,
+     "e": 18920
+    },
+    {
+     "w": "the",
+     "s": 18920,
+     "e": 19000
+    },
+    {
+     "w": "only",
+     "s": 19000,
+     "e": 19240
+    },
+    {
+     "w": "question",
+     "s": 19240,
+     "e": 19600
+    },
+    {
+     "w": "is",
+     "s": 19600,
+     "e": 20040
+    },
+    {
+     "w": "where",
+     "s": 20040,
+     "e": 20340
+    },
+    {
+     "w": "that",
+     "s": 20340,
+     "e": 20660
+    },
+    {
+     "w": "cost",
+     "s": 20660,
+     "e": 20960
+    },
+    {
+     "w": "appears",
+     "s": 20960,
+     "e": 21400
+    },
+    {
+     "w": "on",
+     "s": 21400,
+     "e": 21760
+    },
+    {
+     "w": "the",
+     "s": 21760,
+     "e": 21880
+    },
+    {
+     "w": "bill.",
+     "s": 21880,
+     "e": 22040
+    }
+   ]
+  },
+  {
+   "text": "When a shop offers free delivery, it has made a decision about which customer should carry it.",
+   "s": 23220,
+   "e": 28320,
+   "words": [
+    {
+     "w": "When",
+     "s": 23220,
+     "e": 23480
+    },
+    {
+     "w": "a",
+     "s": 23480,
+     "e": 23580
+    },
+    {
+     "w": "shop",
+     "s": 23580,
+     "e": 23740
+    },
+    {
+     "w": "offers",
+     "s": 23740,
+     "e": 24200
+    },
+    {
+     "w": "free",
+     "s": 24200,
+     "e": 24540
+    },
+    {
+     "w": "delivery,",
+     "s": 24540,
+     "e": 24900
+    },
+    {
+     "w": "it",
+     "s": 25360,
+     "e": 25560
+    },
+    {
+     "w": "has",
+     "s": 25560,
+     "e": 25600
+    },
+    {
+     "w": "made",
+     "s": 25640,
+     "e": 25820
+    },
+    {
+     "w": "a",
+     "s": 25820,
+     "e": 25980
+    },
+    {
+     "w": "decision",
+     "s": 25980,
+     "e": 26280
+    },
+    {
+     "w": "about",
+     "s": 26280,
+     "e": 26660
+    },
+    {
+     "w": "which",
+     "s": 26660,
+     "e": 27060
+    },
+    {
+     "w": "customer",
+     "s": 27060,
+     "e": 27460
+    },
+    {
+     "w": "should",
+     "s": 27460,
+     "e": 27740
+    },
+    {
+     "w": "carry",
+     "s": 27740,
+     "e": 27960
+    },
+    {
+     "w": "it.",
+     "s": 27960,
+     "e": 28320
+    }
+   ]
+  },
+  {
+   "text": "Usually the answer is the one who spends more.",
+   "s": 28320,
+   "e": 31160,
+   "words": [
+    {
+     "w": "Usually",
+     "s": 28320,
+     "e": 29260
+    },
+    {
+     "w": "the",
+     "s": 29260,
+     "e": 29500
+    },
+    {
+     "w": "answer",
+     "s": 29500,
+     "e": 29780
+    },
+    {
+     "w": "is",
+     "s": 29780,
+     "e": 30100
+    },
+    {
+     "w": "the",
+     "s": 30100,
+     "e": 30240
+    },
+    {
+     "w": "one",
+     "s": 30240,
+     "e": 30440
+    },
+    {
+     "w": "who",
+     "s": 30440,
+     "e": 30600
+    },
+    {
+     "w": "spends",
+     "s": 30600,
+     "e": 30820
+    },
+    {
+     "w": "more.",
+     "s": 30820,
+     "e": 31160
+    }
+   ]
+  },
+  {
+   "text": "That is why free delivery arrives with a threshold, and why the threshold is always set a little above the average basket.",
+   "s": 32280,
+   "e": 38960,
+   "words": [
+    {
+     "w": "That",
+     "s": 32280,
+     "e": 32500
+    },
+    {
+     "w": "is",
+     "s": 32500,
+     "e": 32600
+    },
+    {
+     "w": "why",
+     "s": 32600,
+     "e": 32800
+    },
+    {
+     "w": "free",
+     "s": 32800,
+     "e": 33060
+    },
+    {
+     "w": "delivery",
+     "s": 33060,
+     "e": 33400
+    },
+    {
+     "w": "arrives",
+     "s": 33400,
+     "e": 33940
+    },
+    {
+     "w": "with",
+     "s": 33940,
+     "e": 34200
+    },
+    {
+     "w": "a",
+     "s": 34200,
+     "e": 34360
+    },
+    {
+     "w": "threshold,",
+     "s": 34360,
+     "e": 34740
+    },
+    {
+     "w": "and",
+     "s": 35220,
+     "e": 35500
+    },
+    {
+     "w": "why",
+     "s": 35500,
+     "e": 35680
+    },
+    {
+     "w": "the",
+     "s": 35680,
+     "e": 35820
+    },
+    {
+     "w": "threshold",
+     "s": 35820,
+     "e": 36240
+    },
+    {
+     "w": "is",
+     "s": 36240,
+     "e": 36520
+    },
+    {
+     "w": "always",
+     "s": 36520,
+     "e": 36820
+    },
+    {
+     "w": "set",
+     "s": 36820,
+     "e": 37120
+    },
+    {
+     "w": "a",
+     "s": 37120,
+     "e": 37360
+    },
+    {
+     "w": "little",
+     "s": 37360,
+     "e": 37540
+    },
+    {
+     "w": "above",
+     "s": 37540,
+     "e": 38060
+    },
+    {
+     "w": "the",
+     "s": 38060,
+     "e": 38320
+    },
+    {
+     "w": "average",
+     "s": 38320,
+     "e": 38600
+    },
+    {
+     "w": "basket.",
+     "s": 38600,
+     "e": 38960
+    }
+   ]
+  },
+  {
+   "text": "The trick is old and it works.",
+   "s": 39860,
+   "e": 41840,
+   "words": [
+    {
+     "w": "The",
+     "s": 39860,
+     "e": 40260
+    },
+    {
+     "w": "trick",
+     "s": 40260,
+     "e": 40420
+    },
+    {
+     "w": "is",
+     "s": 40420,
+     "e": 40600
+    },
+    {
+     "w": "old",
+     "s": 40600,
+     "e": 40940
+    },
+    {
+     "w": "and",
+     "s": 41220,
+     "e": 41420
+    },
+    {
+     "w": "it",
+     "s": 41420,
+     "e": 41580
+    },
+    {
+     "w": "works.",
+     "s": 41580,
+     "e": 41840
+    }
+   ]
+  },
+  {
+   "text": "A customer who is close to the line will add something to cross it, and the something is usually more profitable than the delivery was expensive.",
+   "s": 42700,
+   "e": 50060,
+   "words": [
+    {
+     "w": "A",
+     "s": 42700,
+     "e": 42880
+    },
+    {
+     "w": "customer",
+     "s": 42880,
+     "e": 43140
+    },
+    {
+     "w": "who",
+     "s": 43140,
+     "e": 43360
+    },
+    {
+     "w": "is",
+     "s": 43360,
+     "e": 43480
+    },
+    {
+     "w": "close",
+     "s": 43480,
+     "e": 43700
+    },
+    {
+     "w": "to",
+     "s": 43700,
+     "e": 43900
+    },
+    {
+     "w": "the",
+     "s": 43900,
+     "e": 44000
+    },
+    {
+     "w": "line",
+     "s": 44000,
+     "e": 44260
+    },
+    {
+     "w": "will",
+     "s": 44260,
+     "e": 44700
+    },
+    {
+     "w": "add",
+     "s": 44700,
+     "e": 44980
+    },
+    {
+     "w": "something",
+     "s": 44980,
+     "e": 45280
+    },
+    {
+     "w": "to",
+     "s": 45280,
+     "e": 45500
+    },
+    {
+     "w": "cross",
+     "s": 45500,
+     "e": 45720
+    },
+    {
+     "w": "it,",
+     "s": 45720,
+     "e": 46000
+    },
+    {
+     "w": "and",
+     "s": 46400,
+     "e": 46600
+    },
+    {
+     "w": "the",
+     "s": 46600,
+     "e": 46720
+    },
+    {
+     "w": "something",
+     "s": 46720,
+     "e": 46920
+    },
+    {
+     "w": "is",
+     "s": 46920,
+     "e": 47180
+    },
+    {
+     "w": "usually",
+     "s": 47180,
+     "e": 47560
+    },
+    {
+     "w": "more",
+     "s": 47560,
+     "e": 47840
+    },
+    {
+     "w": "profitable",
+     "s": 47840,
+     "e": 48280
+    },
+    {
+     "w": "than",
+     "s": 48280,
+     "e": 48720
+    },
+    {
+     "w": "the",
+     "s": 48720,
+     "e": 48860
+    },
+    {
+     "w": "delivery",
+     "s": 48860,
+     "e": 49260
+    },
+    {
+     "w": "was",
+     "s": 49260,
+     "e": 49580
+    },
+    {
+     "w": "expensive.",
+     "s": 49580,
+     "e": 50060
+    }
+   ]
+  },
+  {
+   "text": "So the shop gives away a service and sells an extra item, and both sides leave believing they won.",
+   "s": 51060,
+   "e": 57240,
+   "words": [
+    {
+     "w": "So",
+     "s": 51060,
+     "e": 51380
+    },
+    {
+     "w": "the",
+     "s": 51380,
+     "e": 51640
+    },
+    {
+     "w": "shop",
+     "s": 51640,
+     "e": 51860
+    },
+    {
+     "w": "gives",
+     "s": 51860,
+     "e": 52220
+    },
+    {
+     "w": "away",
+     "s": 52220,
+     "e": 52480
+    },
+    {
+     "w": "a",
+     "s": 52480,
+     "e": 52720
+    },
+    {
+     "w": "service",
+     "s": 52720,
+     "e": 53000
+    },
+    {
+     "w": "and",
+     "s": 53000,
+     "e": 53520
+    },
+    {
+     "w": "sells",
+     "s": 53520,
+     "e": 53820
+    },
+    {
+     "w": "an",
+     "s": 53820,
+     "e": 54000
+    },
+    {
+     "w": "extra",
+     "s": 54000,
+     "e": 54280
+    },
+    {
+     "w": "item,",
+     "s": 54280,
+     "e": 54540
+    },
+    {
+     "w": "and",
+     "s": 54540,
+     "e": 55420
+    },
+    {
+     "w": "both",
+     "s": 55420,
+     "e": 55580
+    },
+    {
+     "w": "sides",
+     "s": 55580,
+     "e": 55900
+    },
+    {
+     "w": "leave",
+     "s": 55900,
+     "e": 56300
+    },
+    {
+     "w": "believing",
+     "s": 56300,
+     "e": 56740
+    },
+    {
+     "w": "they",
+     "s": 56740,
+     "e": 57020
+    },
+    {
+     "w": "won.",
+     "s": 57020,
+     "e": 57240
+    }
+   ]
+  },
+  {
+   "text": "There is a second effect, and it is less comfortable.",
+   "s": 58860,
+   "e": 61680,
+   "words": [
+    {
+     "w": "There",
+     "s": 58860,
+     "e": 58960
+    },
+    {
+     "w": "is",
+     "s": 58960,
+     "e": 59120
+    },
+    {
+     "w": "a",
+     "s": 59120,
+     "e": 59320
+    },
+    {
+     "w": "second",
+     "s": 59320,
+     "e": 59580
+    },
+    {
+     "w": "effect,",
+     "s": 59580,
+     "e": 59940
+    },
+    {
+     "w": "and",
+     "s": 59940,
+     "e": 60640
+    },
+    {
+     "w": "it",
+     "s": 60640,
+     "e": 60900
+    },
+    {
+     "w": "is",
+     "s": 60900,
+     "e": 61020
+    },
+    {
+     "w": "less",
+     "s": 61020,
+     "e": 61220
+    },
+    {
+     "w": "comfortable.",
+     "s": 61220,
+     "e": 61680
+    }
+   ]
+  },
+  {
+   "text": "Free delivery hides the true cost of a small order, so small orders keep happening.",
+   "s": 62760,
+   "e": 67140,
+   "words": [
+    {
+     "w": "Free",
+     "s": 62760,
+     "e": 62840
+    },
+    {
+     "w": "delivery",
+     "s": 62840,
+     "e": 63140
+    },
+    {
+     "w": "hides",
+     "s": 63140,
+     "e": 63580
+    },
+    {
+     "w": "the",
+     "s": 63580,
+     "e": 63860
+    },
+    {
+     "w": "true",
+     "s": 63860,
+     "e": 64100
+    },
+    {
+     "w": "cost",
+     "s": 64100,
+     "e": 64420
+    },
+    {
+     "w": "of",
+     "s": 64420,
+     "e": 64620
+    },
+    {
+     "w": "a",
+     "s": 64620,
+     "e": 64740
+    },
+    {
+     "w": "small",
+     "s": 64740,
+     "e": 65000
+    },
+    {
+     "w": "order,",
+     "s": 65000,
+     "e": 65320
+    },
+    {
+     "w": "so",
+     "s": 65760,
+     "e": 65980
+    },
+    {
+     "w": "small",
+     "s": 65980,
+     "e": 66260
+    },
+    {
+     "w": "orders",
+     "s": 66260,
+     "e": 66560
+    },
+    {
+     "w": "keep",
+     "s": 66560,
+     "e": 66760
+    },
+    {
+     "w": "happening.",
+     "s": 66760,
+     "e": 67140
+    }
+   ]
+  },
+  {
+   "text": "A single low value parcel crossing a country is a loss for somebody, and the loss is paid by the customers who order a great deal.",
+   "s": 67980,
+   "e": 74820,
+   "words": [
+    {
+     "w": "A",
+     "s": 67980,
+     "e": 68180
+    },
+    {
+     "w": "single",
+     "s": 68180,
+     "e": 68480
+    },
+    {
+     "w": "low",
+     "s": 68480,
+     "e": 68760
+    },
+    {
+     "w": "value",
+     "s": 68760,
+     "e": 69040
+    },
+    {
+     "w": "parcel",
+     "s": 69040,
+     "e": 69420
+    },
+    {
+     "w": "crossing",
+     "s": 69420,
+     "e": 69800
+    },
+    {
+     "w": "a",
+     "s": 69800,
+     "e": 69980
+    },
+    {
+     "w": "country",
+     "s": 69980,
+     "e": 70300
+    },
+    {
+     "w": "is",
+     "s": 70300,
+     "e": 70620
+    },
+    {
+     "w": "a",
+     "s": 70620,
+     "e": 70760
+    },
+    {
+     "w": "loss",
+     "s": 70760,
+     "e": 71000
+    },
+    {
+     "w": "for",
+     "s": 71000,
+     "e": 71220
+    },
+    {
+     "w": "somebody,",
+     "s": 71220,
+     "e": 71660
+    },
+    {
+     "w": "and",
+     "s": 71660,
+     "e": 72320
+    },
+    {
+     "w": "the",
+     "s": 72320,
+     "e": 72400
+    },
+    {
+     "w": "loss",
+     "s": 72400,
+     "e": 72580
+    },
+    {
+     "w": "is",
+     "s": 72580,
+     "e": 72740
+    },
+    {
+     "w": "paid",
+     "s": 72740,
+     "e": 72980
+    },
+    {
+     "w": "by",
+     "s": 72980,
+     "e": 73240
+    },
+    {
+     "w": "the",
+     "s": 73240,
+     "e": 73380
+    },
+    {
+     "w": "customers",
+     "s": 73380,
+     "e": 73700
+    },
+    {
+     "w": "who",
+     "s": 73700,
+     "e": 73920
+    },
+    {
+     "w": "order",
+     "s": 73920,
+     "e": 74160
+    },
+    {
+     "w": "a",
+     "s": 74160,
+     "e": 74380
+    },
+    {
+     "w": "great",
+     "s": 74380,
+     "e": 74540
+    },
+    {
+     "w": "deal.",
+     "s": 74540,
+     "e": 74820
+    }
+   ]
+  },
+  {
+   "text": "In other words the careful shopper subsidizes the impatient one, and nobody sees the transfer because it never appears as a line.",
+   "s": 75860,
+   "e": 83480,
+   "words": [
+    {
+     "w": "In",
+     "s": 75860,
+     "e": 76060
+    },
+    {
+     "w": "other",
+     "s": 76060,
+     "e": 76220
+    },
+    {
+     "w": "words",
+     "s": 76220,
+     "e": 76500
+    },
+    {
+     "w": "the",
+     "s": 76760,
+     "e": 76940
+    },
+    {
+     "w": "careful",
+     "s": 76940,
+     "e": 77320
+    },
+    {
+     "w": "shopper",
+     "s": 77320,
+     "e": 77740
+    },
+    {
+     "w": "subsidizes",
+     "s": 77740,
+     "e": 78640
+    },
+    {
+     "w": "the",
+     "s": 78640,
+     "e": 78860
+    },
+    {
+     "w": "impatient",
+     "s": 78860,
+     "e": 79240
+    },
+    {
+     "w": "one,",
+     "s": 79240,
+     "e": 79580
+    },
+    {
+     "w": "and",
+     "s": 79580,
+     "e": 79860
+    },
+    {
+     "w": "nobody",
+     "s": 80380,
+     "e": 80580
+    },
+    {
+     "w": "sees",
+     "s": 80580,
+     "e": 80860
+    },
+    {
+     "w": "the",
+     "s": 80860,
+     "e": 81060
+    },
+    {
+     "w": "transfer",
+     "s": 81060,
+     "e": 81480
+    },
+    {
+     "w": "because",
+     "s": 81480,
+     "e": 82020
+    },
+    {
+     "w": "it",
+     "s": 82020,
+     "e": 82160
+    },
+    {
+     "w": "never",
+     "s": 82160,
+     "e": 82420
+    },
+    {
+     "w": "appears",
+     "s": 82420,
+     "e": 82840
+    },
+    {
+     "w": "as",
+     "s": 82840,
+     "e": 83120
+    },
+    {
+     "w": "a",
+     "s": 83120,
+     "e": 83260
+    },
+    {
+     "w": "line.",
+     "s": 83260,
+     "e": 83480
+    }
+   ]
+  },
+  {
+   "text": "The alternative is honest and unpopular.",
+   "s": 84920,
+   "e": 87000,
+   "words": [
+    {
+     "w": "The",
+     "s": 84920,
+     "e": 85000
+    },
+    {
+     "w": "alternative",
+     "s": 85000,
+     "e": 85200
+    },
+    {
+     "w": "is",
+     "s": 85200,
+     "e": 85620
+    },
+    {
+     "w": "honest",
+     "s": 85620,
+     "e": 86020
+    },
+    {
+     "w": "and",
+     "s": 86020,
+     "e": 86520
+    },
+    {
+     "w": "unpopular.",
+     "s": 86520,
+     "e": 87000
+    }
+   ]
+  },
+  {
+   "text": "Charge what the parcel costs, and watch the basket shrink.",
+   "s": 88220,
+   "e": 90760,
+   "words": [
+    {
+     "w": "Charge",
+     "s": 88220,
+     "e": 88240
+    },
+    {
+     "w": "what",
+     "s": 88240,
+     "e": 88440
+    },
+    {
+     "w": "the",
+     "s": 88440,
+     "e": 88580
+    },
+    {
+     "w": "parcel",
+     "s": 88580,
+     "e": 88820
+    },
+    {
+     "w": "costs,",
+     "s": 88820,
+     "e": 89220
+    },
+    {
+     "w": "and",
+     "s": 89220,
+     "e": 89740
+    },
+    {
+     "w": "watch",
+     "s": 89740,
+     "e": 89980
+    },
+    {
+     "w": "the",
+     "s": 89980,
+     "e": 90180
+    },
+    {
+     "w": "basket",
+     "s": 90180,
+     "e": 90440
+    },
+    {
+     "w": "shrink.",
+     "s": 90440,
+     "e": 90760
+    }
+   ]
+  },
+  {
+   "text": "Every retailer that has tried it has learned the same lesson: customers say they want transparency and behave as if they want free.",
+   "s": 91700,
+   "e": 98860,
+   "words": [
+    {
+     "w": "Every",
+     "s": 91700,
+     "e": 91920
+    },
+    {
+     "w": "retailer",
+     "s": 91920,
+     "e": 92300
+    },
+    {
+     "w": "that",
+     "s": 92300,
+     "e": 92560
+    },
+    {
+     "w": "has",
+     "s": 92560,
+     "e": 92700
+    },
+    {
+     "w": "tried",
+     "s": 92700,
+     "e": 92960
+    },
+    {
+     "w": "it",
+     "s": 92960,
+     "e": 93160
+    },
+    {
+     "w": "has",
+     "s": 93160,
+     "e": 93400
+    },
+    {
+     "w": "learned",
+     "s": 93400,
+     "e": 93620
+    },
+    {
+     "w": "the",
+     "s": 93620,
+     "e": 93800
+    },
+    {
+     "w": "same",
+     "s": 93800,
+     "e": 93980
+    },
+    {
+     "w": "lesson:",
+     "s": 93980,
+     "e": 94340
+    },
+    {
+     "w": "customers",
+     "s": 95500,
+     "e": 95580
+    },
+    {
+     "w": "say",
+     "s": 95580,
+     "e": 95840
+    },
+    {
+     "w": "they",
+     "s": 95840,
+     "e": 96040
+    },
+    {
+     "w": "want",
+     "s": 96040,
+     "e": 96220
+    },
+    {
+     "w": "transparency",
+     "s": 96220,
+     "e": 96760
+    },
+    {
+     "w": "and",
+     "s": 96760,
+     "e": 97360
+    },
+    {
+     "w": "behave",
+     "s": 97360,
+     "e": 97700
+    },
+    {
+     "w": "as",
+     "s": 97700,
+     "e": 98120
+    },
+    {
+     "w": "if",
+     "s": 98120,
+     "e": 98260
+    },
+    {
+     "w": "they",
+     "s": 98260,
+     "e": 98380
+    },
+    {
+     "w": "want",
+     "s": 98380,
+     "e": 98580
+    },
+    {
+     "w": "free.",
+     "s": 98580,
+     "e": 98860
+    }
+   ]
+  },
+  {
+   "text": "None of this is a scandal.",
+   "s": 99900,
+   "e": 101000,
+   "words": [
+    {
+     "w": "None",
+     "s": 99900,
+     "e": 99980
+    },
+    {
+     "w": "of",
+     "s": 99980,
+     "e": 100120
+    },
+    {
+     "w": "this",
+     "s": 100120,
+     "e": 100280
+    },
+    {
+     "w": "is",
+     "s": 100280,
+     "e": 100500
+    },
+    {
+     "w": "a",
+     "s": 100500,
+     "e": 100660
+    },
+    {
+     "w": "scandal.",
+     "s": 100660,
+     "e": 101000
+    }
+   ]
+  },
+  {
+   "text": "It is a reminder that a price is a sentence with a subject hidden inside it.",
+   "s": 101800,
+   "e": 106240,
+   "words": [
+    {
+     "w": "It",
+     "s": 101800,
+     "e": 101980
+    },
+    {
+     "w": "is",
+     "s": 101980,
+     "e": 102100
+    },
+    {
+     "w": "a",
+     "s": 102100,
+     "e": 102220
+    },
+    {
+     "w": "reminder",
+     "s": 102220,
+     "e": 102520
+    },
+    {
+     "w": "that",
+     "s": 102520,
+     "e": 102880
+    },
+    {
+     "w": "a",
+     "s": 102880,
+     "e": 103000
+    },
+    {
+     "w": "price",
+     "s": 103000,
+     "e": 103260
+    },
+    {
+     "w": "is",
+     "s": 103260,
+     "e": 103540
+    },
+    {
+     "w": "a",
+     "s": 103540,
+     "e": 103720
+    },
+    {
+     "w": "sentence",
+     "s": 103720,
+     "e": 104020
+    },
+    {
+     "w": "with",
+     "s": 104020,
+     "e": 104360
+    },
+    {
+     "w": "a",
+     "s": 104360,
+     "e": 104480
+    },
+    {
+     "w": "subject",
+     "s": 104480,
+     "e": 104920
+    },
+    {
+     "w": "hidden",
+     "s": 104920,
+     "e": 105300
+    },
+    {
+     "w": "inside",
+     "s": 105300,
+     "e": 105740
+    },
+    {
+     "w": "it.",
+     "s": 105740,
+     "e": 106240
+    }
+   ]
+  },
+  {
+   "text": "When a company says delivery is free, the useful question is not whether it is telling the truth.",
+   "s": 106240,
+   "e": 111780,
+   "words": [
+    {
+     "w": "When",
+     "s": 106240,
+     "e": 106940
+    },
+    {
+     "w": "a",
+     "s": 106940,
+     "e": 107040
+    },
+    {
+     "w": "company",
+     "s": 107040,
+     "e": 107220
+    },
+    {
+     "w": "says",
+     "s": 107220,
+     "e": 107580
+    },
+    {
+     "w": "delivery",
+     "s": 107580,
+     "e": 108020
+    },
+    {
+     "w": "is",
+     "s": 108020,
+     "e": 108380
+    },
+    {
+     "w": "free,",
+     "s": 108380,
+     "e": 108700
+    },
+    {
+     "w": "the",
+     "s": 109400,
+     "e": 109420
+    },
+    {
+     "w": "useful",
+     "s": 109420,
+     "e": 109680
+    },
+    {
+     "w": "question",
+     "s": 109680,
+     "e": 110000
+    },
+    {
+     "w": "is",
+     "s": 110000,
+     "e": 110300
+    },
+    {
+     "w": "not",
+     "s": 110300,
+     "e": 110520
+    },
+    {
+     "w": "whether",
+     "s": 110520,
+     "e": 110740
+    },
+    {
+     "w": "it",
+     "s": 110740,
+     "e": 110940
+    },
+    {
+     "w": "is",
+     "s": 110940,
+     "e": 111080
+    },
+    {
+     "w": "telling",
+     "s": 111080,
+     "e": 111300
+    },
+    {
+     "w": "the",
+     "s": 111300,
+     "e": 111500
+    },
+    {
+     "w": "truth.",
+     "s": 111500,
+     "e": 111780
+    }
+   ]
+  },
+  {
+   "text": "It is who exactly is paying, and whether that person agreed.",
+   "s": 112520,
+   "e": 116040,
+   "words": [
+    {
+     "w": "It",
+     "s": 112520,
+     "e": 112600
+    },
+    {
+     "w": "is",
+     "s": 112600,
+     "e": 112760
+    },
+    {
+     "w": "who",
+     "s": 112760,
+     "e": 113260
+    },
+    {
+     "w": "exactly",
+     "s": 113260,
+     "e": 113620
+    },
+    {
+     "w": "is",
+     "s": 113620,
+     "e": 113920
+    },
+    {
+     "w": "paying,",
+     "s": 113920,
+     "e": 114160
+    },
+    {
+     "w": "and",
+     "s": 114760,
+     "e": 115040
+    },
+    {
+     "w": "whether",
+     "s": 115040,
+     "e": 115220
+    },
+    {
+     "w": "that",
+     "s": 115220,
+     "e": 115440
+    },
+    {
+     "w": "person",
+     "s": 115440,
+     "e": 115660
+    },
+    {
+     "w": "agreed.",
+     "s": 115660,
+     "e": 116040
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "mislead",
+   "en": "make someone believe something that is not quite true",
+   "ar": "يضلّل",
+   "ex": "how a price can be true and still mislead"
+  },
+  {
+   "w": "parcel",
+   "en": "a package sent by post",
+   "ar": "باكو أو طرد",
+   "ex": "The parcel costs money to move."
+  },
+  {
+   "w": "sorting",
+   "en": "the work of separating and arranging items",
+   "ar": "الفرز",
+   "ex": "the fuel, the sorting and the returns"
+  },
+  {
+   "w": "threshold",
+   "en": "the point where something starts to apply",
+   "ar": "الحد اللي بعده يحصل حاجة",
+   "ex": "free delivery arrives with a threshold"
+  },
+  {
+   "w": "basket",
+   "en": "everything a customer is buying in one order",
+   "ar": "سلة المشتريات",
+   "ex": "the threshold is always set a little above the average basket"
+  },
+  {
+   "w": "profitable",
+   "en": "making more money than it costs",
+   "ar": "مربح",
+   "ex": "the something is usually more profitable than the delivery was expensive"
+  },
+  {
+   "w": "subsidizes",
+   "en": "pays part of the cost of something for someone else",
+   "ar": "بيدفع جزء من التكلفة بدل حد",
+   "ex": "the careful shopper subsidizes the impatient one"
+  },
+  {
+   "w": "impatient",
+   "en": "unwilling to wait",
+   "ar": "مش عنده صبر",
+   "ex": "the careful shopper subsidizes the impatient one"
+  },
+  {
+   "w": "transparency",
+   "en": "openness about what is really happening or being charged",
+   "ar": "شفافية",
+   "ex": "customers say they want transparency"
+  },
+  {
+   "w": "scandal",
+   "en": "something so wrong that it causes public shock",
+   "ar": "فضيحة",
+   "ex": "None of this is a scandal."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where is a free delivery threshold usually set?",
+   "options": [
+    "a) A little above the average basket",
+    "b) Exactly at the delivery cost",
+    "c) Only for new customers"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Who pays for a small, low value order?",
+   "options": [
+    "a) The delivery company",
+    "b) The customers who order a great deal",
+    "c) Nobody, it is absorbed"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What happens when a retailer charges the true cost of delivery?",
+   "options": [
+    "a) Customers thank them for the honesty",
+    "b) The average basket grows",
+    "c) The basket shrinks"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.69,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1160,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 116.48,
+  "word_count": 322
+ }
+}
