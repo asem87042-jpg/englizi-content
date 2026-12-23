@@ -713,12 +713,26 @@
    "audio": "audio/a1-ein-kuchen-fuer-mona.mp3",
    "audioSha256": "b5c0b3610c0737af2498c09d83d123dbf82c3a162960ce53960f73a11c3be2f4",
    "image": "images/a1-ein-kuchen-fuer-mona.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep7",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 7: The Ad Moves Inside the Answer",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 1545,
+   "durationS": 662,
+   "file": "articles/c1-marketing-capsule-ep7.json",
+   "audio": "audio/c1-marketing-capsule-ep7.mp3",
+   "audioSha256": "c65baf434d27c0edbc80ca91feef7c81b6a22b41b6b6d31fc2776c02fd70ccb0",
+   "image": "images/c1-marketing-capsule-ep7.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 52,
+ "version": 53,
  "series": [
   {
    "id": "series-phrasal-verbs",
