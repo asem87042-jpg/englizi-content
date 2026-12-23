@@ -727,12 +727,26 @@
    "audio": "audio/c1-marketing-capsule-ep7.mp3",
    "audioSha256": "c65baf434d27c0edbc80ca91feef7c81b6a22b41b6b6d31fc2776c02fd70ccb0",
    "image": "images/c1-marketing-capsule-ep7.jpg"
+  },
+  {
+   "id": "c1-podcast-contract",
+   "ver": 1,
+   "level": "C1",
+   "title": "Deep Dive Podcast — The Contract That Is Breaking",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 1574,
+   "durationS": 616.4,
+   "file": "articles/c1-podcast-contract.json",
+   "audio": "audio/c1-podcast-contract.mp3",
+   "audioSha256": "de848b4fb5a21ae91821c3e2c698576120bf5c8e9cab68d422ecad545fda99bb",
+   "image": "images/c1-podcast-contract.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 53,
+ "version": 54,
  "series": [
   {
    "id": "series-phrasal-verbs",
