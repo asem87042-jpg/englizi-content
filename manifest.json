@@ -629,12 +629,26 @@
    "audio": "audio/a1-berlin-drill.mp3",
    "audioSha256": "5f7359cb37f84d70073a0a3fc3895171354751cc6fdbd0982ec09a71d0838132",
    "image": "images/a1-berlin-drill.jpg"
+  },
+  {
+   "id": "c1-the-contract-that-is-breaking",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Contract That Is Breaking",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 374,
+   "durationS": 132.76,
+   "file": "articles/c1-the-contract-that-is-breaking.json",
+   "audio": "audio/c1-the-contract-that-is-breaking.mp3",
+   "audioSha256": "891d22b73cb3fd9fcde88829e2a09bd0a95e70dd3d4c5f549d49ef05cfd7b36f",
+   "image": "images/c1-the-contract-that-is-breaking.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-22",
- "version": 46,
+ "updatedAt": "2026-12-23",
+ "version": 47,
  "series": [
   {
    "id": "series-phrasal-verbs",
