@@ -1,0 +1,1832 @@
+{
+ "id": "c1-the-second-hand-shelf",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Second-Hand Shelf",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-second-hand-shelf.mp3",
+ "duration_s": 119.0,
+ "sentences": [
+  {
+   "text": "The Second-Hand Shelf",
+   "s": 0,
+   "e": 1900,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 760
+    },
+    {
+     "w": "Second-Hand",
+     "s": 760,
+     "e": 1130
+    },
+    {
+     "w": "Shelf",
+     "s": 1500,
+     "e": 1900
+    }
+   ]
+  },
+  {
+   "text": "For most of the last century, a brand's biggest competitor was another brand.",
+   "s": 3800,
+   "e": 8240,
+   "words": [
+    {
+     "w": "For",
+     "s": 3800,
+     "e": 3880
+    },
+    {
+     "w": "most",
+     "s": 3880,
+     "e": 4060
+    },
+    {
+     "w": "of",
+     "s": 4060,
+     "e": 4280
+    },
+    {
+     "w": "the",
+     "s": 4280,
+     "e": 4380
+    },
+    {
+     "w": "last",
+     "s": 4380,
+     "e": 4640
+    },
+    {
+     "w": "century,",
+     "s": 4640,
+     "e": 5160
+    },
+    {
+     "w": "a",
+     "s": 5780,
+     "e": 5880
+    },
+    {
+     "w": "brand's",
+     "s": 5880,
+     "e": 6300
+    },
+    {
+     "w": "biggest",
+     "s": 6300,
+     "e": 6560
+    },
+    {
+     "w": "competitor",
+     "s": 6560,
+     "e": 7180
+    },
+    {
+     "w": "was",
+     "s": 7180,
+     "e": 7540
+    },
+    {
+     "w": "another",
+     "s": 7540,
+     "e": 7820
+    },
+    {
+     "w": "brand.",
+     "s": 7820,
+     "e": 8240
+    }
+   ]
+  },
+  {
+   "text": "Now it is often its own past.",
+   "s": 9220,
+   "e": 11000,
+   "words": [
+    {
+     "w": "Now",
+     "s": 9220,
+     "e": 9460
+    },
+    {
+     "w": "it",
+     "s": 9460,
+     "e": 9740
+    },
+    {
+     "w": "is",
+     "s": 9740,
+     "e": 9860
+    },
+    {
+     "w": "often",
+     "s": 9860,
+     "e": 10120
+    },
+    {
+     "w": "its",
+     "s": 10120,
+     "e": 10300
+    },
+    {
+     "w": "own",
+     "s": 10300,
+     "e": 10560
+    },
+    {
+     "w": "past.",
+     "s": 10560,
+     "e": 11000
+    }
+   ]
+  },
+  {
+   "text": "Every coat, phone and chair that survives its first owner becomes stock for somebody else, and the platform that lists it takes a cut without ever buying anything.",
+   "s": 12240,
+   "e": 22560,
+   "words": [
+    {
+     "w": "Every",
+     "s": 12240,
+     "e": 12460
+    },
+    {
+     "w": "coat,",
+     "s": 12460,
+     "e": 12800
+    },
+    {
+     "w": "phone",
+     "s": 13520,
+     "e": 13580
+    },
+    {
+     "w": "and",
+     "s": 13580,
+     "e": 13900
+    },
+    {
+     "w": "chair",
+     "s": 13900,
+     "e": 14320
+    },
+    {
+     "w": "that",
+     "s": 14320,
+     "e": 14620
+    },
+    {
+     "w": "survives",
+     "s": 14620,
+     "e": 15040
+    },
+    {
+     "w": "its",
+     "s": 15040,
+     "e": 15340
+    },
+    {
+     "w": "first",
+     "s": 15340,
+     "e": 15580
+    },
+    {
+     "w": "owner",
+     "s": 15580,
+     "e": 15980
+    },
+    {
+     "w": "becomes",
+     "s": 15980,
+     "e": 16680
+    },
+    {
+     "w": "stock",
+     "s": 16680,
+     "e": 17120
+    },
+    {
+     "w": "for",
+     "s": 17120,
+     "e": 17380
+    },
+    {
+     "w": "somebody",
+     "s": 17380,
+     "e": 17680
+    },
+    {
+     "w": "else,",
+     "s": 17680,
+     "e": 18020
+    },
+    {
+     "w": "and",
+     "s": 18180,
+     "e": 18860
+    },
+    {
+     "w": "the",
+     "s": 18860,
+     "e": 18960
+    },
+    {
+     "w": "platform",
+     "s": 18960,
+     "e": 19340
+    },
+    {
+     "w": "that",
+     "s": 19340,
+     "e": 19560
+    },
+    {
+     "w": "lists",
+     "s": 19560,
+     "e": 19800
+    },
+    {
+     "w": "it",
+     "s": 19800,
+     "e": 20200
+    },
+    {
+     "w": "takes",
+     "s": 20200,
+     "e": 20600
+    },
+    {
+     "w": "a",
+     "s": 20600,
+     "e": 20820
+    },
+    {
+     "w": "cut",
+     "s": 20820,
+     "e": 21040
+    },
+    {
+     "w": "without",
+     "s": 21040,
+     "e": 21460
+    },
+    {
+     "w": "ever",
+     "s": 21460,
+     "e": 21760
+    },
+    {
+     "w": "buying",
+     "s": 21760,
+     "e": 22060
+    },
+    {
+     "w": "anything.",
+     "s": 22060,
+     "e": 22560
+    }
+   ]
+  },
+  {
+   "text": "Resale used to be a corner of the market, tolerated and slightly embarrassing.",
+   "s": 24020,
+   "e": 28080,
+   "words": [
+    {
+     "w": "Resale",
+     "s": 24020,
+     "e": 24340
+    },
+    {
+     "w": "used",
+     "s": 24340,
+     "e": 24580
+    },
+    {
+     "w": "to",
+     "s": 24580,
+     "e": 24760
+    },
+    {
+     "w": "be",
+     "s": 24760,
+     "e": 24860
+    },
+    {
+     "w": "a",
+     "s": 24860,
+     "e": 25000
+    },
+    {
+     "w": "corner",
+     "s": 25000,
+     "e": 25220
+    },
+    {
+     "w": "of",
+     "s": 25220,
+     "e": 25420
+    },
+    {
+     "w": "the",
+     "s": 25420,
+     "e": 25520
+    },
+    {
+     "w": "market,",
+     "s": 25520,
+     "e": 25880
+    },
+    {
+     "w": "tolerated",
+     "s": 26320,
+     "e": 26800
+    },
+    {
+     "w": "and",
+     "s": 26800,
+     "e": 27220
+    },
+    {
+     "w": "slightly",
+     "s": 27220,
+     "e": 27480
+    },
+    {
+     "w": "embarrassing.",
+     "s": 27480,
+     "e": 28080
+    }
+   ]
+  },
+  {
+   "text": "It is now a growth business, because three things changed at once.",
+   "s": 28080,
+   "e": 32660,
+   "words": [
+    {
+     "w": "It",
+     "s": 28080,
+     "e": 29080
+    },
+    {
+     "w": "is",
+     "s": 29080,
+     "e": 29200
+    },
+    {
+     "w": "now",
+     "s": 29200,
+     "e": 29420
+    },
+    {
+     "w": "a",
+     "s": 29420,
+     "e": 29620
+    },
+    {
+     "w": "growth",
+     "s": 29620,
+     "e": 29820
+    },
+    {
+     "w": "business,",
+     "s": 29820,
+     "e": 30280
+    },
+    {
+     "w": "because",
+     "s": 30860,
+     "e": 31060
+    },
+    {
+     "w": "three",
+     "s": 31060,
+     "e": 31320
+    },
+    {
+     "w": "things",
+     "s": 31320,
+     "e": 31580
+    },
+    {
+     "w": "changed",
+     "s": 31580,
+     "e": 31980
+    },
+    {
+     "w": "at",
+     "s": 31980,
+     "e": 32180
+    },
+    {
+     "w": "once.",
+     "s": 32180,
+     "e": 32660
+    }
+   ]
+  },
+  {
+   "text": "Prices rose, so a used item became worth the effort of selling.",
+   "s": 33780,
+   "e": 37360,
+   "words": [
+    {
+     "w": "Prices",
+     "s": 33780,
+     "e": 33860
+    },
+    {
+     "w": "rose,",
+     "s": 33860,
+     "e": 34220
+    },
+    {
+     "w": "so",
+     "s": 34820,
+     "e": 35000
+    },
+    {
+     "w": "a",
+     "s": 35000,
+     "e": 35140
+    },
+    {
+     "w": "used",
+     "s": 35140,
+     "e": 35400
+    },
+    {
+     "w": "item",
+     "s": 35400,
+     "e": 35720
+    },
+    {
+     "w": "became",
+     "s": 35720,
+     "e": 36120
+    },
+    {
+     "w": "worth",
+     "s": 36120,
+     "e": 36380
+    },
+    {
+     "w": "the",
+     "s": 36380,
+     "e": 36600
+    },
+    {
+     "w": "effort",
+     "s": 36600,
+     "e": 36800
+    },
+    {
+     "w": "of",
+     "s": 36800,
+     "e": 36980
+    },
+    {
+     "w": "selling.",
+     "s": 36980,
+     "e": 37360
+    }
+   ]
+  },
+  {
+   "text": "Software made listing something take a minute instead of a weekend.",
+   "s": 38860,
+   "e": 41560,
+   "words": [
+    {
+     "w": "Software",
+     "s": 38860,
+     "e": 38940
+    },
+    {
+     "w": "made",
+     "s": 38940,
+     "e": 39180
+    },
+    {
+     "w": "listing",
+     "s": 39180,
+     "e": 39500
+    },
+    {
+     "w": "something",
+     "s": 39500,
+     "e": 39940
+    },
+    {
+     "w": "take",
+     "s": 39940,
+     "e": 40180
+    },
+    {
+     "w": "a",
+     "s": 40180,
+     "e": 40380
+    },
+    {
+     "w": "minute",
+     "s": 40380,
+     "e": 40600
+    },
+    {
+     "w": "instead",
+     "s": 40600,
+     "e": 41020
+    },
+    {
+     "w": "of",
+     "s": 41020,
+     "e": 41160
+    },
+    {
+     "w": "a",
+     "s": 41160,
+     "e": 41260
+    },
+    {
+     "w": "weekend.",
+     "s": 41260,
+     "e": 41560
+    }
+   ]
+  },
+  {
+   "text": "And a generation of buyers decided that second hand was not a compromise but a position.",
+   "s": 42380,
+   "e": 47420,
+   "words": [
+    {
+     "w": "And",
+     "s": 42380,
+     "e": 42720
+    },
+    {
+     "w": "a",
+     "s": 42720,
+     "e": 42840
+    },
+    {
+     "w": "generation",
+     "s": 42840,
+     "e": 43200
+    },
+    {
+     "w": "of",
+     "s": 43200,
+     "e": 43460
+    },
+    {
+     "w": "buyers",
+     "s": 43460,
+     "e": 43760
+    },
+    {
+     "w": "decided",
+     "s": 43760,
+     "e": 44280
+    },
+    {
+     "w": "that",
+     "s": 44280,
+     "e": 44500
+    },
+    {
+     "w": "second",
+     "s": 44500,
+     "e": 44727
+    },
+    {
+     "w": "hand",
+     "s": 44727,
+     "e": 44953
+    },
+    {
+     "w": "was",
+     "s": 45180,
+     "e": 45560
+    },
+    {
+     "w": "not",
+     "s": 45560,
+     "e": 45760
+    },
+    {
+     "w": "a",
+     "s": 45760,
+     "e": 45960
+    },
+    {
+     "w": "compromise",
+     "s": 45960,
+     "e": 46400
+    },
+    {
+     "w": "but",
+     "s": 46760,
+     "e": 46920
+    },
+    {
+     "w": "a",
+     "s": 46920,
+     "e": 47020
+    },
+    {
+     "w": "position.",
+     "s": 47020,
+     "e": 47420
+    }
+   ]
+  },
+  {
+   "text": "For the brands, the calculation is genuinely difficult.",
+   "s": 48720,
+   "e": 51740,
+   "words": [
+    {
+     "w": "For",
+     "s": 48720,
+     "e": 48960
+    },
+    {
+     "w": "the",
+     "s": 48960,
+     "e": 49060
+    },
+    {
+     "w": "brands,",
+     "s": 49060,
+     "e": 49460
+    },
+    {
+     "w": "the",
+     "s": 49640,
+     "e": 49800
+    },
+    {
+     "w": "calculation",
+     "s": 49800,
+     "e": 50260
+    },
+    {
+     "w": "is",
+     "s": 50260,
+     "e": 50660
+    },
+    {
+     "w": "genuinely",
+     "s": 50660,
+     "e": 51160
+    },
+    {
+     "w": "difficult.",
+     "s": 51160,
+     "e": 51740
+    }
+   ]
+  },
+  {
+   "text": "A healthy resale price tells customers that the thing holds its value, which supports the new price.",
+   "s": 51740,
+   "e": 58140,
+   "words": [
+    {
+     "w": "A",
+     "s": 51740,
+     "e": 52800
+    },
+    {
+     "w": "healthy",
+     "s": 52800,
+     "e": 53120
+    },
+    {
+     "w": "resale",
+     "s": 53120,
+     "e": 53600
+    },
+    {
+     "w": "price",
+     "s": 53600,
+     "e": 53940
+    },
+    {
+     "w": "tells",
+     "s": 53940,
+     "e": 54280
+    },
+    {
+     "w": "customers",
+     "s": 54280,
+     "e": 54760
+    },
+    {
+     "w": "that",
+     "s": 54760,
+     "e": 55060
+    },
+    {
+     "w": "the",
+     "s": 55060,
+     "e": 55200
+    },
+    {
+     "w": "thing",
+     "s": 55200,
+     "e": 55360
+    },
+    {
+     "w": "holds",
+     "s": 55360,
+     "e": 55660
+    },
+    {
+     "w": "its",
+     "s": 55660,
+     "e": 55900
+    },
+    {
+     "w": "value,",
+     "s": 55900,
+     "e": 56260
+    },
+    {
+     "w": "which",
+     "s": 56880,
+     "e": 57000
+    },
+    {
+     "w": "supports",
+     "s": 57000,
+     "e": 57380
+    },
+    {
+     "w": "the",
+     "s": 57380,
+     "e": 57660
+    },
+    {
+     "w": "new",
+     "s": 57660,
+     "e": 57840
+    },
+    {
+     "w": "price.",
+     "s": 57840,
+     "e": 58140
+    }
+   ]
+  },
+  {
+   "text": "Too healthy a resale market tells them to buy the old one instead.",
+   "s": 59240,
+   "e": 62640,
+   "words": [
+    {
+     "w": "Too",
+     "s": 59240,
+     "e": 59340
+    },
+    {
+     "w": "healthy",
+     "s": 59340,
+     "e": 59660
+    },
+    {
+     "w": "a",
+     "s": 59660,
+     "e": 59820
+    },
+    {
+     "w": "resale",
+     "s": 59820,
+     "e": 60180
+    },
+    {
+     "w": "market",
+     "s": 60180,
+     "e": 60520
+    },
+    {
+     "w": "tells",
+     "s": 60520,
+     "e": 60980
+    },
+    {
+     "w": "them",
+     "s": 60980,
+     "e": 61220
+    },
+    {
+     "w": "to",
+     "s": 61220,
+     "e": 61460
+    },
+    {
+     "w": "buy",
+     "s": 61460,
+     "e": 61640
+    },
+    {
+     "w": "the",
+     "s": 61640,
+     "e": 61780
+    },
+    {
+     "w": "old",
+     "s": 61780,
+     "e": 61980
+    },
+    {
+     "w": "one",
+     "s": 61980,
+     "e": 62240
+    },
+    {
+     "w": "instead.",
+     "s": 62240,
+     "e": 62640
+    }
+   ]
+  },
+  {
+   "text": "So the same company will celebrate resale in an investor call and quietly try to control it in the market.",
+   "s": 63660,
+   "e": 69400,
+   "words": [
+    {
+     "w": "So",
+     "s": 63660,
+     "e": 63820
+    },
+    {
+     "w": "the",
+     "s": 63820,
+     "e": 63960
+    },
+    {
+     "w": "same",
+     "s": 63960,
+     "e": 64200
+    },
+    {
+     "w": "company",
+     "s": 64200,
+     "e": 64540
+    },
+    {
+     "w": "will",
+     "s": 64540,
+     "e": 64800
+    },
+    {
+     "w": "celebrate",
+     "s": 64800,
+     "e": 65260
+    },
+    {
+     "w": "resale",
+     "s": 65260,
+     "e": 65800
+    },
+    {
+     "w": "in",
+     "s": 65800,
+     "e": 66000
+    },
+    {
+     "w": "an",
+     "s": 66000,
+     "e": 66140
+    },
+    {
+     "w": "investor",
+     "s": 66140,
+     "e": 66500
+    },
+    {
+     "w": "call",
+     "s": 66500,
+     "e": 66840
+    },
+    {
+     "w": "and",
+     "s": 66840,
+     "e": 67380
+    },
+    {
+     "w": "quietly",
+     "s": 67380,
+     "e": 67760
+    },
+    {
+     "w": "try",
+     "s": 67760,
+     "e": 68120
+    },
+    {
+     "w": "to",
+     "s": 68120,
+     "e": 68260
+    },
+    {
+     "w": "control",
+     "s": 68260,
+     "e": 68620
+    },
+    {
+     "w": "it",
+     "s": 68620,
+     "e": 68820
+    },
+    {
+     "w": "in",
+     "s": 68820,
+     "e": 69000
+    },
+    {
+     "w": "the",
+     "s": 69000,
+     "e": 69100
+    },
+    {
+     "w": "market.",
+     "s": 69100,
+     "e": 69400
+    }
+   ]
+  },
+  {
+   "text": "The platforms have no such conflict.",
+   "s": 70520,
+   "e": 72320,
+   "words": [
+    {
+     "w": "The",
+     "s": 70520,
+     "e": 70600
+    },
+    {
+     "w": "platforms",
+     "s": 70600,
+     "e": 71080
+    },
+    {
+     "w": "have",
+     "s": 71080,
+     "e": 71420
+    },
+    {
+     "w": "no",
+     "s": 71420,
+     "e": 71640
+    },
+    {
+     "w": "such",
+     "s": 71640,
+     "e": 71860
+    },
+    {
+     "w": "conflict.",
+     "s": 71860,
+     "e": 72320
+    }
+   ]
+  },
+  {
+   "text": "They earn whether the item is new or old, and their real product is trust: a photograph, a rating, a return policy, a promise that the parcel will arrive.",
+   "s": 73020,
+   "e": 82940,
+   "words": [
+    {
+     "w": "They",
+     "s": 73020,
+     "e": 73220
+    },
+    {
+     "w": "earn",
+     "s": 73220,
+     "e": 73500
+    },
+    {
+     "w": "whether",
+     "s": 73500,
+     "e": 73740
+    },
+    {
+     "w": "the",
+     "s": 73740,
+     "e": 73980
+    },
+    {
+     "w": "item",
+     "s": 73980,
+     "e": 74200
+    },
+    {
+     "w": "is",
+     "s": 74200,
+     "e": 74380
+    },
+    {
+     "w": "new",
+     "s": 74380,
+     "e": 74640
+    },
+    {
+     "w": "or",
+     "s": 74640,
+     "e": 74920
+    },
+    {
+     "w": "old,",
+     "s": 74920,
+     "e": 75220
+    },
+    {
+     "w": "and",
+     "s": 75720,
+     "e": 75880
+    },
+    {
+     "w": "their",
+     "s": 75880,
+     "e": 76020
+    },
+    {
+     "w": "real",
+     "s": 76020,
+     "e": 76280
+    },
+    {
+     "w": "product",
+     "s": 76280,
+     "e": 76620
+    },
+    {
+     "w": "is",
+     "s": 76620,
+     "e": 76960
+    },
+    {
+     "w": "trust:",
+     "s": 76960,
+     "e": 77280
+    },
+    {
+     "w": "a",
+     "s": 77280,
+     "e": 78180
+    },
+    {
+     "w": "photograph,",
+     "s": 78180,
+     "e": 78460
+    },
+    {
+     "w": "a",
+     "s": 79040,
+     "e": 79160
+    },
+    {
+     "w": "rating,",
+     "s": 79160,
+     "e": 79440
+    },
+    {
+     "w": "a",
+     "s": 79780,
+     "e": 79840
+    },
+    {
+     "w": "return",
+     "s": 79840,
+     "e": 80140
+    },
+    {
+     "w": "policy,",
+     "s": 80140,
+     "e": 80600
+    },
+    {
+     "w": "a",
+     "s": 81060,
+     "e": 81300
+    },
+    {
+     "w": "promise",
+     "s": 81300,
+     "e": 81580
+    },
+    {
+     "w": "that",
+     "s": 81580,
+     "e": 81800
+    },
+    {
+     "w": "the",
+     "s": 81800,
+     "e": 81940
+    },
+    {
+     "w": "parcel",
+     "s": 81940,
+     "e": 82280
+    },
+    {
+     "w": "will",
+     "s": 82280,
+     "e": 82540
+    },
+    {
+     "w": "arrive.",
+     "s": 82540,
+     "e": 82940
+    }
+   ]
+  },
+  {
+   "text": "That is expensive to build and cheap to copy, which is why the winners are the ones with the most listings rather than the best idea.",
+   "s": 83940,
+   "e": 90860,
+   "words": [
+    {
+     "w": "That",
+     "s": 83940,
+     "e": 84200
+    },
+    {
+     "w": "is",
+     "s": 84200,
+     "e": 84340
+    },
+    {
+     "w": "expensive",
+     "s": 84340,
+     "e": 84700
+    },
+    {
+     "w": "to",
+     "s": 84700,
+     "e": 85000
+    },
+    {
+     "w": "build",
+     "s": 85000,
+     "e": 85240
+    },
+    {
+     "w": "and",
+     "s": 85240,
+     "e": 85640
+    },
+    {
+     "w": "cheap",
+     "s": 85640,
+     "e": 85860
+    },
+    {
+     "w": "to",
+     "s": 85860,
+     "e": 86080
+    },
+    {
+     "w": "copy,",
+     "s": 86080,
+     "e": 86400
+    },
+    {
+     "w": "which",
+     "s": 86960,
+     "e": 87200
+    },
+    {
+     "w": "is",
+     "s": 87200,
+     "e": 87340
+    },
+    {
+     "w": "why",
+     "s": 87340,
+     "e": 87520
+    },
+    {
+     "w": "the",
+     "s": 87520,
+     "e": 87660
+    },
+    {
+     "w": "winners",
+     "s": 87660,
+     "e": 87900
+    },
+    {
+     "w": "are",
+     "s": 87900,
+     "e": 88160
+    },
+    {
+     "w": "the",
+     "s": 88160,
+     "e": 88280
+    },
+    {
+     "w": "ones",
+     "s": 88280,
+     "e": 88480
+    },
+    {
+     "w": "with",
+     "s": 88480,
+     "e": 88660
+    },
+    {
+     "w": "the",
+     "s": 88660,
+     "e": 88780
+    },
+    {
+     "w": "most",
+     "s": 88780,
+     "e": 88960
+    },
+    {
+     "w": "listings",
+     "s": 88960,
+     "e": 89400
+    },
+    {
+     "w": "rather",
+     "s": 89400,
+     "e": 89960
+    },
+    {
+     "w": "than",
+     "s": 89960,
+     "e": 90200
+    },
+    {
+     "w": "the",
+     "s": 90200,
+     "e": 90300
+    },
+    {
+     "w": "best",
+     "s": 90300,
+     "e": 90500
+    },
+    {
+     "w": "idea.",
+     "s": 90500,
+     "e": 90860
+    }
+   ]
+  },
+  {
+   "text": "There is a quieter consequence for the shelf itself.",
+   "s": 91880,
+   "e": 94300,
+   "words": [
+    {
+     "w": "There",
+     "s": 91880,
+     "e": 92060
+    },
+    {
+     "w": "is",
+     "s": 92060,
+     "e": 92180
+    },
+    {
+     "w": "a",
+     "s": 92180,
+     "e": 92320
+    },
+    {
+     "w": "quieter",
+     "s": 92320,
+     "e": 92640
+    },
+    {
+     "w": "consequence",
+     "s": 92640,
+     "e": 93200
+    },
+    {
+     "w": "for",
+     "s": 93200,
+     "e": 93500
+    },
+    {
+     "w": "the",
+     "s": 93500,
+     "e": 93680
+    },
+    {
+     "w": "shelf",
+     "s": 93680,
+     "e": 93900
+    },
+    {
+     "w": "itself.",
+     "s": 93900,
+     "e": 94300
+    }
+   ]
+  },
+  {
+   "text": "When a good used version exists, the new version has to justify the gap, and the easiest way to justify a gap is to make the old one feel out of date.",
+   "s": 95420,
+   "e": 104200,
+   "words": [
+    {
+     "w": "When",
+     "s": 95420,
+     "e": 95580
+    },
+    {
+     "w": "a",
+     "s": 95580,
+     "e": 95700
+    },
+    {
+     "w": "good",
+     "s": 95700,
+     "e": 95880
+    },
+    {
+     "w": "used",
+     "s": 95880,
+     "e": 96200
+    },
+    {
+     "w": "version",
+     "s": 96200,
+     "e": 96560
+    },
+    {
+     "w": "exists,",
+     "s": 96560,
+     "e": 97020
+    },
+    {
+     "w": "the",
+     "s": 97560,
+     "e": 97800
+    },
+    {
+     "w": "new",
+     "s": 97800,
+     "e": 97980
+    },
+    {
+     "w": "version",
+     "s": 97980,
+     "e": 98320
+    },
+    {
+     "w": "has",
+     "s": 98320,
+     "e": 98560
+    },
+    {
+     "w": "to",
+     "s": 98560,
+     "e": 98740
+    },
+    {
+     "w": "justify",
+     "s": 98740,
+     "e": 99160
+    },
+    {
+     "w": "the",
+     "s": 99160,
+     "e": 99360
+    },
+    {
+     "w": "gap,",
+     "s": 99360,
+     "e": 99600
+    },
+    {
+     "w": "and",
+     "s": 100100,
+     "e": 100380
+    },
+    {
+     "w": "the",
+     "s": 100380,
+     "e": 100500
+    },
+    {
+     "w": "easiest",
+     "s": 100500,
+     "e": 100820
+    },
+    {
+     "w": "way",
+     "s": 100820,
+     "e": 101100
+    },
+    {
+     "w": "to",
+     "s": 101100,
+     "e": 101280
+    },
+    {
+     "w": "justify",
+     "s": 101280,
+     "e": 101640
+    },
+    {
+     "w": "a",
+     "s": 101640,
+     "e": 101880
+    },
+    {
+     "w": "gap",
+     "s": 101880,
+     "e": 102100
+    },
+    {
+     "w": "is",
+     "s": 102100,
+     "e": 102440
+    },
+    {
+     "w": "to",
+     "s": 102440,
+     "e": 102580
+    },
+    {
+     "w": "make",
+     "s": 102580,
+     "e": 102700
+    },
+    {
+     "w": "the",
+     "s": 102700,
+     "e": 102840
+    },
+    {
+     "w": "old",
+     "s": 102840,
+     "e": 103080
+    },
+    {
+     "w": "one",
+     "s": 103080,
+     "e": 103280
+    },
+    {
+     "w": "feel",
+     "s": 103280,
+     "e": 103600
+    },
+    {
+     "w": "out",
+     "s": 103600,
+     "e": 103840
+    },
+    {
+     "w": "of",
+     "s": 103840,
+     "e": 103980
+    },
+    {
+     "w": "date.",
+     "s": 103980,
+     "e": 104200
+    }
+   ]
+  },
+  {
+   "text": "That is a strange incentive to hand a manufacturer.",
+   "s": 105140,
+   "e": 107680,
+   "words": [
+    {
+     "w": "That",
+     "s": 105140,
+     "e": 105360
+    },
+    {
+     "w": "is",
+     "s": 105360,
+     "e": 105560
+    },
+    {
+     "w": "a",
+     "s": 105560,
+     "e": 105720
+    },
+    {
+     "w": "strange",
+     "s": 105720,
+     "e": 106000
+    },
+    {
+     "w": "incentive",
+     "s": 106000,
+     "e": 106440
+    },
+    {
+     "w": "to",
+     "s": 106440,
+     "e": 106780
+    },
+    {
+     "w": "hand",
+     "s": 106780,
+     "e": 107020
+    },
+    {
+     "w": "a",
+     "s": 107020,
+     "e": 107180
+    },
+    {
+     "w": "manufacturer.",
+     "s": 107180,
+     "e": 107680
+    }
+   ]
+  },
+  {
+   "text": "The second hand shelf did not appear because people became more careful.",
+   "s": 108880,
+   "e": 112060,
+   "words": [
+    {
+     "w": "The",
+     "s": 108880,
+     "e": 109020
+    },
+    {
+     "w": "second",
+     "s": 109020,
+     "e": 109260
+    },
+    {
+     "w": "hand",
+     "s": 109260,
+     "e": 109480
+    },
+    {
+     "w": "shelf",
+     "s": 109480,
+     "e": 109760
+    },
+    {
+     "w": "did",
+     "s": 109760,
+     "e": 109960
+    },
+    {
+     "w": "not",
+     "s": 109960,
+     "e": 110140
+    },
+    {
+     "w": "appear",
+     "s": 110140,
+     "e": 110480
+    },
+    {
+     "w": "because",
+     "s": 110480,
+     "e": 110820
+    },
+    {
+     "w": "people",
+     "s": 110820,
+     "e": 111100
+    },
+    {
+     "w": "became",
+     "s": 111100,
+     "e": 111440
+    },
+    {
+     "w": "more",
+     "s": 111440,
+     "e": 111700
+    },
+    {
+     "w": "careful.",
+     "s": 111700,
+     "e": 112060
+    }
+   ]
+  },
+  {
+   "text": "It appeared because the arithmetic finally worked, and the arithmetic is now part of how everything is priced.",
+   "s": 112900,
+   "e": 118560,
+   "words": [
+    {
+     "w": "It",
+     "s": 112900,
+     "e": 112980
+    },
+    {
+     "w": "appeared",
+     "s": 112980,
+     "e": 113280
+    },
+    {
+     "w": "because",
+     "s": 113280,
+     "e": 113680
+    },
+    {
+     "w": "the",
+     "s": 113680,
+     "e": 113820
+    },
+    {
+     "w": "arithmetic",
+     "s": 113820,
+     "e": 114220
+    },
+    {
+     "w": "finally",
+     "s": 114220,
+     "e": 114640
+    },
+    {
+     "w": "worked,",
+     "s": 114640,
+     "e": 115080
+    },
+    {
+     "w": "and",
+     "s": 115080,
+     "e": 115980
+    },
+    {
+     "w": "the",
+     "s": 115980,
+     "e": 116080
+    },
+    {
+     "w": "arithmetic",
+     "s": 116080,
+     "e": 116440
+    },
+    {
+     "w": "is",
+     "s": 116440,
+     "e": 116900
+    },
+    {
+     "w": "now",
+     "s": 116900,
+     "e": 117080
+    },
+    {
+     "w": "part",
+     "s": 117080,
+     "e": 117360
+    },
+    {
+     "w": "of",
+     "s": 117360,
+     "e": 117580
+    },
+    {
+     "w": "how",
+     "s": 117580,
+     "e": 117740
+    },
+    {
+     "w": "everything",
+     "s": 117740,
+     "e": 118060
+    },
+    {
+     "w": "is",
+     "s": 118060,
+     "e": 118320
+    },
+    {
+     "w": "priced.",
+     "s": 118320,
+     "e": 118560
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "resale",
+   "en": "selling something again after buying it",
+   "ar": "إعادة البيع",
+   "ex": "A healthy resale price tells customers that the thing holds its value"
+  },
+  {
+   "w": "listing",
+   "en": "an item offered for sale on a platform",
+   "ar": "إعلان عن حاجة للبيع",
+   "ex": "Software made listing something take a minute"
+  },
+  {
+   "w": "compromise",
+   "en": "a lower standard accepted because of the situation",
+   "ar": "تنازل",
+   "ex": "second hand was not a compromise but a position"
+  },
+  {
+   "w": "investor",
+   "en": "someone who puts money into a company",
+   "ar": "مستثمر",
+   "ex": "celebrate resale in an investor call"
+  },
+  {
+   "w": "rating",
+   "en": "a score given by other users",
+   "ar": "تقييم",
+   "ex": "a photograph, a rating, a return policy"
+  },
+  {
+   "w": "consequence",
+   "en": "a result that follows from something",
+   "ar": "نتيجة أو تبعية",
+   "ex": "There is a quieter consequence for the shelf itself."
+  },
+  {
+   "w": "justify",
+   "en": "give a good reason for something",
+   "ar": "يبرّر",
+   "ex": "the new version has to justify the gap"
+  },
+  {
+   "w": "incentive",
+   "en": "a reason that pushes someone to act a certain way",
+   "ar": "حافز",
+   "ex": "a strange incentive to hand a manufacturer"
+  },
+  {
+   "w": "manufacturer",
+   "en": "a company that makes goods",
+   "ar": "مصنّع",
+   "ex": "a strange incentive to hand a manufacturer"
+  },
+  {
+   "w": "arithmetic",
+   "en": "the calculation behind the numbers",
+   "ar": "الحسابات",
+   "ex": "the arithmetic finally worked"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What changed to make resale a growth business?",
+   "options": [
+    "a) Prices rose, listing got easy, and buyers stopped treating it as a compromise",
+    "b) Brands began selling used goods themselves",
+    "c) Governments required it"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the brands' difficulty?",
+   "options": [
+    "a) Resale platforms refuse to list their products",
+    "b) A healthy resale price supports the new price, but too healthy a market sells the old one instead",
+    "c) Used items are always more profitable than new ones"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What do the resale platforms really sell?",
+   "options": [
+    "a) The lowest price",
+    "b) New stock",
+    "c) Trust"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 119.0,
+  "word_count": 314
+ }
+}
