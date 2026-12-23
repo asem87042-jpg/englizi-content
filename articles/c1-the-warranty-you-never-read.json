@@ -1,0 +1,2002 @@
+{
+ "id": "c1-the-warranty-you-never-read",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Warranty You Never Read",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-warranty-you-never-read.mp3",
+ "duration_s": 129.44,
+ "sentences": [
+  {
+   "text": "The Warranty You Never Read",
+   "s": 0,
+   "e": 2140,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 340
+    },
+    {
+     "w": "Warranty",
+     "s": 340,
+     "e": 780
+    },
+    {
+     "w": "You",
+     "s": 780,
+     "e": 1240
+    },
+    {
+     "w": "Never",
+     "s": 1240,
+     "e": 1540
+    },
+    {
+     "w": "Read",
+     "s": 1540,
+     "e": 2140
+    }
+   ]
+  },
+  {
+   "text": "At the counter, just before the card is taken, somebody offers you a warranty.",
+   "s": 3080,
+   "e": 7420,
+   "words": [
+    {
+     "w": "At",
+     "s": 3080,
+     "e": 3120
+    },
+    {
+     "w": "the",
+     "s": 3120,
+     "e": 3260
+    },
+    {
+     "w": "counter,",
+     "s": 3260,
+     "e": 3640
+    },
+    {
+     "w": "just",
+     "s": 4000,
+     "e": 4180
+    },
+    {
+     "w": "before",
+     "s": 4180,
+     "e": 4560
+    },
+    {
+     "w": "the",
+     "s": 4560,
+     "e": 4740
+    },
+    {
+     "w": "card",
+     "s": 4740,
+     "e": 4940
+    },
+    {
+     "w": "is",
+     "s": 4940,
+     "e": 5120
+    },
+    {
+     "w": "taken,",
+     "s": 5120,
+     "e": 5440
+    },
+    {
+     "w": "somebody",
+     "s": 6080,
+     "e": 6280
+    },
+    {
+     "w": "offers",
+     "s": 6280,
+     "e": 6680
+    },
+    {
+     "w": "you",
+     "s": 6680,
+     "e": 6900
+    },
+    {
+     "w": "a",
+     "s": 6900,
+     "e": 7040
+    },
+    {
+     "w": "warranty.",
+     "s": 7040,
+     "e": 7420
+    }
+   ]
+  },
+  {
+   "text": "It costs a fraction of the thing you are buying, it covers almost everything, and it is refused by most people and bought by enough of them to be extremely profitable.",
+   "s": 8440,
+   "e": 19020,
+   "words": [
+    {
+     "w": "It",
+     "s": 8440,
+     "e": 8580
+    },
+    {
+     "w": "costs",
+     "s": 8580,
+     "e": 8840
+    },
+    {
+     "w": "a",
+     "s": 8840,
+     "e": 9120
+    },
+    {
+     "w": "fraction",
+     "s": 9120,
+     "e": 9520
+    },
+    {
+     "w": "of",
+     "s": 9520,
+     "e": 9880
+    },
+    {
+     "w": "the",
+     "s": 9880,
+     "e": 10040
+    },
+    {
+     "w": "thing",
+     "s": 10040,
+     "e": 10200
+    },
+    {
+     "w": "you",
+     "s": 10200,
+     "e": 10340
+    },
+    {
+     "w": "are",
+     "s": 10340,
+     "e": 10460
+    },
+    {
+     "w": "buying,",
+     "s": 10460,
+     "e": 10760
+    },
+    {
+     "w": "it",
+     "s": 11320,
+     "e": 11500
+    },
+    {
+     "w": "covers",
+     "s": 11500,
+     "e": 11860
+    },
+    {
+     "w": "almost",
+     "s": 11860,
+     "e": 12260
+    },
+    {
+     "w": "everything,",
+     "s": 12260,
+     "e": 12780
+    },
+    {
+     "w": "and",
+     "s": 13420,
+     "e": 13580
+    },
+    {
+     "w": "it",
+     "s": 13580,
+     "e": 13800
+    },
+    {
+     "w": "is",
+     "s": 13800,
+     "e": 13920
+    },
+    {
+     "w": "refused",
+     "s": 13920,
+     "e": 14380
+    },
+    {
+     "w": "by",
+     "s": 14380,
+     "e": 14740
+    },
+    {
+     "w": "most",
+     "s": 14740,
+     "e": 14980
+    },
+    {
+     "w": "people",
+     "s": 14980,
+     "e": 15380
+    },
+    {
+     "w": "and",
+     "s": 15920,
+     "e": 16140
+    },
+    {
+     "w": "bought",
+     "s": 16140,
+     "e": 16360
+    },
+    {
+     "w": "by",
+     "s": 16360,
+     "e": 16660
+    },
+    {
+     "w": "enough",
+     "s": 16660,
+     "e": 16920
+    },
+    {
+     "w": "of",
+     "s": 16920,
+     "e": 17140
+    },
+    {
+     "w": "them",
+     "s": 17140,
+     "e": 17340
+    },
+    {
+     "w": "to",
+     "s": 17340,
+     "e": 17740
+    },
+    {
+     "w": "be",
+     "s": 17740,
+     "e": 17920
+    },
+    {
+     "w": "extremely",
+     "s": 17920,
+     "e": 18540
+    },
+    {
+     "w": "profitable.",
+     "s": 18540,
+     "e": 19020
+    }
+   ]
+  },
+  {
+   "text": "The economics are not mysterious.",
+   "s": 20020,
+   "e": 21700,
+   "words": [
+    {
+     "w": "The",
+     "s": 20020,
+     "e": 20140
+    },
+    {
+     "w": "economics",
+     "s": 20140,
+     "e": 20620
+    },
+    {
+     "w": "are",
+     "s": 20620,
+     "e": 21000
+    },
+    {
+     "w": "not",
+     "s": 21000,
+     "e": 21180
+    },
+    {
+     "w": "mysterious.",
+     "s": 21180,
+     "e": 21700
+    }
+   ]
+  },
+  {
+   "text": "An insurer needs two things: a loss it can estimate and a customer who cannot.",
+   "s": 22640,
+   "e": 27980,
+   "words": [
+    {
+     "w": "An",
+     "s": 22640,
+     "e": 22860
+    },
+    {
+     "w": "insurer",
+     "s": 22860,
+     "e": 23220
+    },
+    {
+     "w": "needs",
+     "s": 23220,
+     "e": 23640
+    },
+    {
+     "w": "two",
+     "s": 23640,
+     "e": 23920
+    },
+    {
+     "w": "things:",
+     "s": 23920,
+     "e": 24320
+    },
+    {
+     "w": "a",
+     "s": 24880,
+     "e": 25080
+    },
+    {
+     "w": "loss",
+     "s": 25080,
+     "e": 25360
+    },
+    {
+     "w": "it",
+     "s": 25360,
+     "e": 25600
+    },
+    {
+     "w": "can",
+     "s": 25600,
+     "e": 25760
+    },
+    {
+     "w": "estimate",
+     "s": 25760,
+     "e": 26180
+    },
+    {
+     "w": "and",
+     "s": 26620,
+     "e": 26820
+    },
+    {
+     "w": "a",
+     "s": 26820,
+     "e": 26940
+    },
+    {
+     "w": "customer",
+     "s": 26940,
+     "e": 27260
+    },
+    {
+     "w": "who",
+     "s": 27260,
+     "e": 27660
+    },
+    {
+     "w": "cannot.",
+     "s": 27660,
+     "e": 27980
+    }
+   ]
+  },
+  {
+   "text": "A new phone or a washing machine is easy to estimate, because the manufacturer already knows how often that model fails in its first three years.",
+   "s": 28740,
+   "e": 37900,
+   "words": [
+    {
+     "w": "A",
+     "s": 28740,
+     "e": 29340
+    },
+    {
+     "w": "new",
+     "s": 29340,
+     "e": 29520
+    },
+    {
+     "w": "phone",
+     "s": 29520,
+     "e": 29860
+    },
+    {
+     "w": "or",
+     "s": 29860,
+     "e": 30300
+    },
+    {
+     "w": "a",
+     "s": 30300,
+     "e": 30460
+    },
+    {
+     "w": "washing",
+     "s": 30460,
+     "e": 30760
+    },
+    {
+     "w": "machine",
+     "s": 30760,
+     "e": 31180
+    },
+    {
+     "w": "is",
+     "s": 31180,
+     "e": 31500
+    },
+    {
+     "w": "easy",
+     "s": 31500,
+     "e": 31860
+    },
+    {
+     "w": "to",
+     "s": 31860,
+     "e": 32020
+    },
+    {
+     "w": "estimate,",
+     "s": 32020,
+     "e": 32420
+    },
+    {
+     "w": "because",
+     "s": 32900,
+     "e": 33220
+    },
+    {
+     "w": "the",
+     "s": 33220,
+     "e": 33420
+    },
+    {
+     "w": "manufacturer",
+     "s": 33420,
+     "e": 34040
+    },
+    {
+     "w": "already",
+     "s": 34040,
+     "e": 34600
+    },
+    {
+     "w": "knows",
+     "s": 34600,
+     "e": 34940
+    },
+    {
+     "w": "how",
+     "s": 34940,
+     "e": 35300
+    },
+    {
+     "w": "often",
+     "s": 35300,
+     "e": 35620
+    },
+    {
+     "w": "that",
+     "s": 35620,
+     "e": 35880
+    },
+    {
+     "w": "model",
+     "s": 35880,
+     "e": 36180
+    },
+    {
+     "w": "fails",
+     "s": 36180,
+     "e": 36540
+    },
+    {
+     "w": "in",
+     "s": 36540,
+     "e": 36920
+    },
+    {
+     "w": "its",
+     "s": 36920,
+     "e": 37080
+    },
+    {
+     "w": "first",
+     "s": 37080,
+     "e": 37260
+    },
+    {
+     "w": "three",
+     "s": 37260,
+     "e": 37560
+    },
+    {
+     "w": "years.",
+     "s": 37560,
+     "e": 37900
+    }
+   ]
+  },
+  {
+   "text": "The customer, standing at a counter with a queue behind them, knows nothing at all.",
+   "s": 39020,
+   "e": 43580,
+   "words": [
+    {
+     "w": "The",
+     "s": 39020,
+     "e": 39160
+    },
+    {
+     "w": "customer,",
+     "s": 39160,
+     "e": 39560
+    },
+    {
+     "w": "standing",
+     "s": 40020,
+     "e": 40340
+    },
+    {
+     "w": "at",
+     "s": 40340,
+     "e": 40560
+    },
+    {
+     "w": "a",
+     "s": 40560,
+     "e": 40680
+    },
+    {
+     "w": "counter",
+     "s": 40680,
+     "e": 40940
+    },
+    {
+     "w": "with",
+     "s": 40940,
+     "e": 41220
+    },
+    {
+     "w": "a",
+     "s": 41220,
+     "e": 41380
+    },
+    {
+     "w": "queue",
+     "s": 41380,
+     "e": 41560
+    },
+    {
+     "w": "behind",
+     "s": 41560,
+     "e": 41920
+    },
+    {
+     "w": "them,",
+     "s": 41920,
+     "e": 42200
+    },
+    {
+     "w": "knows",
+     "s": 42440,
+     "e": 42720
+    },
+    {
+     "w": "nothing",
+     "s": 42720,
+     "e": 43160
+    },
+    {
+     "w": "at",
+     "s": 43160,
+     "e": 43320
+    },
+    {
+     "w": "all.",
+     "s": 43320,
+     "e": 43580
+    }
+   ]
+  },
+  {
+   "text": "That gap is the business.",
+   "s": 44480,
+   "e": 46060,
+   "words": [
+    {
+     "w": "That",
+     "s": 44480,
+     "e": 44700
+    },
+    {
+     "w": "gap",
+     "s": 44700,
+     "e": 45000
+    },
+    {
+     "w": "is",
+     "s": 45000,
+     "e": 45500
+    },
+    {
+     "w": "the",
+     "s": 45500,
+     "e": 45700
+    },
+    {
+     "w": "business.",
+     "s": 45700,
+     "e": 46060
+    }
+   ]
+  },
+  {
+   "text": "It is not fraud, and it is not even unusual: every policy is sold to somebody who knows less than the seller.",
+   "s": 46900,
+   "e": 53640,
+   "words": [
+    {
+     "w": "It",
+     "s": 46900,
+     "e": 47100
+    },
+    {
+     "w": "is",
+     "s": 47100,
+     "e": 47220
+    },
+    {
+     "w": "not",
+     "s": 47220,
+     "e": 47420
+    },
+    {
+     "w": "fraud,",
+     "s": 47420,
+     "e": 47780
+    },
+    {
+     "w": "and",
+     "s": 48240,
+     "e": 48380
+    },
+    {
+     "w": "it",
+     "s": 48380,
+     "e": 48540
+    },
+    {
+     "w": "is",
+     "s": 48540,
+     "e": 48660
+    },
+    {
+     "w": "not",
+     "s": 48660,
+     "e": 48860
+    },
+    {
+     "w": "even",
+     "s": 48860,
+     "e": 49060
+    },
+    {
+     "w": "unusual:",
+     "s": 49060,
+     "e": 49560
+    },
+    {
+     "w": "every",
+     "s": 50460,
+     "e": 50740
+    },
+    {
+     "w": "policy",
+     "s": 50740,
+     "e": 51100
+    },
+    {
+     "w": "is",
+     "s": 51100,
+     "e": 51440
+    },
+    {
+     "w": "sold",
+     "s": 51440,
+     "e": 51660
+    },
+    {
+     "w": "to",
+     "s": 51660,
+     "e": 51860
+    },
+    {
+     "w": "somebody",
+     "s": 51860,
+     "e": 52180
+    },
+    {
+     "w": "who",
+     "s": 52180,
+     "e": 52500
+    },
+    {
+     "w": "knows",
+     "s": 52500,
+     "e": 52720
+    },
+    {
+     "w": "less",
+     "s": 52720,
+     "e": 53020
+    },
+    {
+     "w": "than",
+     "s": 53020,
+     "e": 53320
+    },
+    {
+     "w": "the",
+     "s": 53320,
+     "e": 53460
+    },
+    {
+     "w": "seller.",
+     "s": 53460,
+     "e": 53640
+    }
+   ]
+  },
+  {
+   "text": "What makes the extended warranty interesting is how little it has to do with the product.",
+   "s": 53640,
+   "e": 59160,
+   "words": [
+    {
+     "w": "What",
+     "s": 53640,
+     "e": 54640
+    },
+    {
+     "w": "makes",
+     "s": 54640,
+     "e": 54900
+    },
+    {
+     "w": "the",
+     "s": 54900,
+     "e": 55140
+    },
+    {
+     "w": "extended",
+     "s": 55140,
+     "e": 55600
+    },
+    {
+     "w": "warranty",
+     "s": 55600,
+     "e": 56160
+    },
+    {
+     "w": "interesting",
+     "s": 56160,
+     "e": 56620
+    },
+    {
+     "w": "is",
+     "s": 56620,
+     "e": 57220
+    },
+    {
+     "w": "how",
+     "s": 57220,
+     "e": 57440
+    },
+    {
+     "w": "little",
+     "s": 57440,
+     "e": 57700
+    },
+    {
+     "w": "it",
+     "s": 57700,
+     "e": 57960
+    },
+    {
+     "w": "has",
+     "s": 57960,
+     "e": 58160
+    },
+    {
+     "w": "to",
+     "s": 58160,
+     "e": 58320
+    },
+    {
+     "w": "do",
+     "s": 58320,
+     "e": 58480
+    },
+    {
+     "w": "with",
+     "s": 58480,
+     "e": 58660
+    },
+    {
+     "w": "the",
+     "s": 58660,
+     "e": 58780
+    },
+    {
+     "w": "product.",
+     "s": 58780,
+     "e": 59160
+    }
+   ]
+  },
+  {
+   "text": "The cover is usually narrower than the customer imagines, the exclusions live in a document nobody opens, and the claim is handled by a company that has no relationship with the shop.",
+   "s": 60040,
+   "e": 70720,
+   "words": [
+    {
+     "w": "The",
+     "s": 60040,
+     "e": 60060
+    },
+    {
+     "w": "cover",
+     "s": 60060,
+     "e": 60320
+    },
+    {
+     "w": "is",
+     "s": 60320,
+     "e": 60740
+    },
+    {
+     "w": "usually",
+     "s": 60740,
+     "e": 61080
+    },
+    {
+     "w": "narrower",
+     "s": 61080,
+     "e": 61500
+    },
+    {
+     "w": "than",
+     "s": 61500,
+     "e": 61860
+    },
+    {
+     "w": "the",
+     "s": 61860,
+     "e": 62000
+    },
+    {
+     "w": "customer",
+     "s": 62000,
+     "e": 62380
+    },
+    {
+     "w": "imagines,",
+     "s": 62380,
+     "e": 62980
+    },
+    {
+     "w": "the",
+     "s": 63500,
+     "e": 63580
+    },
+    {
+     "w": "exclusions",
+     "s": 63580,
+     "e": 64320
+    },
+    {
+     "w": "live",
+     "s": 64320,
+     "e": 64600
+    },
+    {
+     "w": "in",
+     "s": 64600,
+     "e": 64800
+    },
+    {
+     "w": "a",
+     "s": 64800,
+     "e": 64940
+    },
+    {
+     "w": "document",
+     "s": 64940,
+     "e": 65320
+    },
+    {
+     "w": "nobody",
+     "s": 65320,
+     "e": 65760
+    },
+    {
+     "w": "opens,",
+     "s": 65760,
+     "e": 66180
+    },
+    {
+     "w": "and",
+     "s": 66740,
+     "e": 66980
+    },
+    {
+     "w": "the",
+     "s": 66980,
+     "e": 67120
+    },
+    {
+     "w": "claim",
+     "s": 67120,
+     "e": 67440
+    },
+    {
+     "w": "is",
+     "s": 67440,
+     "e": 67700
+    },
+    {
+     "w": "handled",
+     "s": 67700,
+     "e": 68000
+    },
+    {
+     "w": "by",
+     "s": 68000,
+     "e": 68220
+    },
+    {
+     "w": "a",
+     "s": 68220,
+     "e": 68420
+    },
+    {
+     "w": "company",
+     "s": 68420,
+     "e": 68680
+    },
+    {
+     "w": "that",
+     "s": 68680,
+     "e": 68980
+    },
+    {
+     "w": "has",
+     "s": 68980,
+     "e": 69160
+    },
+    {
+     "w": "no",
+     "s": 69160,
+     "e": 69440
+    },
+    {
+     "w": "relationship",
+     "s": 69440,
+     "e": 69900
+    },
+    {
+     "w": "with",
+     "s": 69900,
+     "e": 70360
+    },
+    {
+     "w": "the",
+     "s": 70360,
+     "e": 70500
+    },
+    {
+     "w": "shop.",
+     "s": 70500,
+     "e": 70720
+    }
+   ]
+  },
+  {
+   "text": "None of that matters at the moment of sale, because the sale is not about the document.",
+   "s": 71600,
+   "e": 76100,
+   "words": [
+    {
+     "w": "None",
+     "s": 71600,
+     "e": 71700
+    },
+    {
+     "w": "of",
+     "s": 71700,
+     "e": 71840
+    },
+    {
+     "w": "that",
+     "s": 71840,
+     "e": 72000
+    },
+    {
+     "w": "matters",
+     "s": 72000,
+     "e": 72340
+    },
+    {
+     "w": "at",
+     "s": 72340,
+     "e": 72560
+    },
+    {
+     "w": "the",
+     "s": 72560,
+     "e": 72680
+    },
+    {
+     "w": "moment",
+     "s": 72680,
+     "e": 72880
+    },
+    {
+     "w": "of",
+     "s": 72880,
+     "e": 73080
+    },
+    {
+     "w": "sale,",
+     "s": 73080,
+     "e": 73360
+    },
+    {
+     "w": "because",
+     "s": 73800,
+     "e": 74120
+    },
+    {
+     "w": "the",
+     "s": 74120,
+     "e": 74340
+    },
+    {
+     "w": "sale",
+     "s": 74340,
+     "e": 74620
+    },
+    {
+     "w": "is",
+     "s": 74620,
+     "e": 74860
+    },
+    {
+     "w": "not",
+     "s": 74860,
+     "e": 75160
+    },
+    {
+     "w": "about",
+     "s": 75160,
+     "e": 75480
+    },
+    {
+     "w": "the",
+     "s": 75480,
+     "e": 75700
+    },
+    {
+     "w": "document.",
+     "s": 75700,
+     "e": 76100
+    }
+   ]
+  },
+  {
+   "text": "It is about the feeling of having protected something new.",
+   "s": 76800,
+   "e": 79900,
+   "words": [
+    {
+     "w": "It",
+     "s": 76800,
+     "e": 77020
+    },
+    {
+     "w": "is",
+     "s": 77020,
+     "e": 77120
+    },
+    {
+     "w": "about",
+     "s": 77120,
+     "e": 77360
+    },
+    {
+     "w": "the",
+     "s": 77360,
+     "e": 77540
+    },
+    {
+     "w": "feeling",
+     "s": 77540,
+     "e": 77900
+    },
+    {
+     "w": "of",
+     "s": 77900,
+     "e": 78220
+    },
+    {
+     "w": "having",
+     "s": 78220,
+     "e": 78520
+    },
+    {
+     "w": "protected",
+     "s": 78520,
+     "e": 79140
+    },
+    {
+     "w": "something",
+     "s": 79140,
+     "e": 79500
+    },
+    {
+     "w": "new.",
+     "s": 79500,
+     "e": 79900
+    }
+   ]
+  },
+  {
+   "text": "The shop likes the warranty for a reason that has nothing to do with risk.",
+   "s": 80920,
+   "e": 84600,
+   "words": [
+    {
+     "w": "The",
+     "s": 80920,
+     "e": 81000
+    },
+    {
+     "w": "shop",
+     "s": 81000,
+     "e": 81180
+    },
+    {
+     "w": "likes",
+     "s": 81180,
+     "e": 81540
+    },
+    {
+     "w": "the",
+     "s": 81540,
+     "e": 81780
+    },
+    {
+     "w": "warranty",
+     "s": 81780,
+     "e": 82160
+    },
+    {
+     "w": "for",
+     "s": 82160,
+     "e": 82480
+    },
+    {
+     "w": "a",
+     "s": 82480,
+     "e": 82640
+    },
+    {
+     "w": "reason",
+     "s": 82640,
+     "e": 82880
+    },
+    {
+     "w": "that",
+     "s": 82880,
+     "e": 83140
+    },
+    {
+     "w": "has",
+     "s": 83140,
+     "e": 83320
+    },
+    {
+     "w": "nothing",
+     "s": 83320,
+     "e": 83640
+    },
+    {
+     "w": "to",
+     "s": 83640,
+     "e": 83920
+    },
+    {
+     "w": "do",
+     "s": 83920,
+     "e": 84100
+    },
+    {
+     "w": "with",
+     "s": 84100,
+     "e": 84300
+    },
+    {
+     "w": "risk.",
+     "s": 84300,
+     "e": 84600
+    }
+   ]
+  },
+  {
+   "text": "The margin on the warranty is often larger than the margin on the product.",
+   "s": 85440,
+   "e": 89240,
+   "words": [
+    {
+     "w": "The",
+     "s": 85440,
+     "e": 85580
+    },
+    {
+     "w": "margin",
+     "s": 85580,
+     "e": 85940
+    },
+    {
+     "w": "on",
+     "s": 85940,
+     "e": 86160
+    },
+    {
+     "w": "the",
+     "s": 86160,
+     "e": 86300
+    },
+    {
+     "w": "warranty",
+     "s": 86300,
+     "e": 86740
+    },
+    {
+     "w": "is",
+     "s": 86740,
+     "e": 87180
+    },
+    {
+     "w": "often",
+     "s": 87180,
+     "e": 87420
+    },
+    {
+     "w": "larger",
+     "s": 87420,
+     "e": 87740
+    },
+    {
+     "w": "than",
+     "s": 87740,
+     "e": 88100
+    },
+    {
+     "w": "the",
+     "s": 88100,
+     "e": 88220
+    },
+    {
+     "w": "margin",
+     "s": 88220,
+     "e": 88540
+    },
+    {
+     "w": "on",
+     "s": 88540,
+     "e": 88780
+    },
+    {
+     "w": "the",
+     "s": 88780,
+     "e": 88880
+    },
+    {
+     "w": "product.",
+     "s": 88880,
+     "e": 89240
+    }
+   ]
+  },
+  {
+   "text": "That is why the offer arrives at the last second, when the decision has already been made and the customer is least willing to think.",
+   "s": 90020,
+   "e": 97340,
+   "words": [
+    {
+     "w": "That",
+     "s": 90020,
+     "e": 90280
+    },
+    {
+     "w": "is",
+     "s": 90280,
+     "e": 90420
+    },
+    {
+     "w": "why",
+     "s": 90420,
+     "e": 90660
+    },
+    {
+     "w": "the",
+     "s": 90660,
+     "e": 90840
+    },
+    {
+     "w": "offer",
+     "s": 90840,
+     "e": 91100
+    },
+    {
+     "w": "arrives",
+     "s": 91100,
+     "e": 91540
+    },
+    {
+     "w": "at",
+     "s": 91540,
+     "e": 91780
+    },
+    {
+     "w": "the",
+     "s": 91780,
+     "e": 91940
+    },
+    {
+     "w": "last",
+     "s": 91940,
+     "e": 92200
+    },
+    {
+     "w": "second,",
+     "s": 92200,
+     "e": 92640
+    },
+    {
+     "w": "when",
+     "s": 93020,
+     "e": 93240
+    },
+    {
+     "w": "the",
+     "s": 93240,
+     "e": 93380
+    },
+    {
+     "w": "decision",
+     "s": 93380,
+     "e": 93680
+    },
+    {
+     "w": "has",
+     "s": 93680,
+     "e": 93980
+    },
+    {
+     "w": "already",
+     "s": 93980,
+     "e": 94400
+    },
+    {
+     "w": "been",
+     "s": 94400,
+     "e": 94640
+    },
+    {
+     "w": "made",
+     "s": 94640,
+     "e": 94980
+    },
+    {
+     "w": "and",
+     "s": 94980,
+     "e": 95400
+    },
+    {
+     "w": "the",
+     "s": 95400,
+     "e": 95520
+    },
+    {
+     "w": "customer",
+     "s": 95520,
+     "e": 95880
+    },
+    {
+     "w": "is",
+     "s": 95880,
+     "e": 96200
+    },
+    {
+     "w": "least",
+     "s": 96200,
+     "e": 96520
+    },
+    {
+     "w": "willing",
+     "s": 96520,
+     "e": 96840
+    },
+    {
+     "w": "to",
+     "s": 96840,
+     "e": 97120
+    },
+    {
+     "w": "think.",
+     "s": 97120,
+     "e": 97340
+    }
+   ]
+  },
+  {
+   "text": "There is a fair version of this trade, and it exists.",
+   "s": 98100,
+   "e": 101300,
+   "words": [
+    {
+     "w": "There",
+     "s": 98100,
+     "e": 98340
+    },
+    {
+     "w": "is",
+     "s": 98340,
+     "e": 98520
+    },
+    {
+     "w": "a",
+     "s": 98520,
+     "e": 98720
+    },
+    {
+     "w": "fair",
+     "s": 98720,
+     "e": 98960
+    },
+    {
+     "w": "version",
+     "s": 98960,
+     "e": 99320
+    },
+    {
+     "w": "of",
+     "s": 99320,
+     "e": 99520
+    },
+    {
+     "w": "this",
+     "s": 99520,
+     "e": 99680
+    },
+    {
+     "w": "trade,",
+     "s": 99680,
+     "e": 99960
+    },
+    {
+     "w": "and",
+     "s": 100460,
+     "e": 100680
+    },
+    {
+     "w": "it",
+     "s": 100680,
+     "e": 100860
+    },
+    {
+     "w": "exists.",
+     "s": 100860,
+     "e": 101300
+    }
+   ]
+  },
+  {
+   "text": "Offer the cover, explain what it leaves out, price it honestly, and let the customer decide with time to read.",
+   "s": 102460,
+   "e": 109620,
+   "words": [
+    {
+     "w": "Offer",
+     "s": 102460,
+     "e": 102580
+    },
+    {
+     "w": "the",
+     "s": 102580,
+     "e": 102760
+    },
+    {
+     "w": "cover,",
+     "s": 102760,
+     "e": 103040
+    },
+    {
+     "w": "explain",
+     "s": 103700,
+     "e": 104120
+    },
+    {
+     "w": "what",
+     "s": 104120,
+     "e": 104420
+    },
+    {
+     "w": "it",
+     "s": 104420,
+     "e": 104520
+    },
+    {
+     "w": "leaves",
+     "s": 104520,
+     "e": 104760
+    },
+    {
+     "w": "out,",
+     "s": 104760,
+     "e": 105100
+    },
+    {
+     "w": "price",
+     "s": 105100,
+     "e": 105960
+    },
+    {
+     "w": "it",
+     "s": 105960,
+     "e": 106160
+    },
+    {
+     "w": "honestly,",
+     "s": 106160,
+     "e": 106580
+    },
+    {
+     "w": "and",
+     "s": 106580,
+     "e": 107380
+    },
+    {
+     "w": "let",
+     "s": 107380,
+     "e": 107540
+    },
+    {
+     "w": "the",
+     "s": 107540,
+     "e": 107700
+    },
+    {
+     "w": "customer",
+     "s": 107700,
+     "e": 108040
+    },
+    {
+     "w": "decide",
+     "s": 108040,
+     "e": 108520
+    },
+    {
+     "w": "with",
+     "s": 108520,
+     "e": 108900
+    },
+    {
+     "w": "time",
+     "s": 108900,
+     "e": 109180
+    },
+    {
+     "w": "to",
+     "s": 109180,
+     "e": 109400
+    },
+    {
+     "w": "read.",
+     "s": 109400,
+     "e": 109620
+    }
+   ]
+  },
+  {
+   "text": "The version most people meet is different: a small extra charge, a large margin, and a document that only matters on the worst day.",
+   "s": 110620,
+   "e": 118960,
+   "words": [
+    {
+     "w": "The",
+     "s": 110620,
+     "e": 110640
+    },
+    {
+     "w": "version",
+     "s": 110640,
+     "e": 110900
+    },
+    {
+     "w": "most",
+     "s": 110900,
+     "e": 111180
+    },
+    {
+     "w": "people",
+     "s": 111180,
+     "e": 111480
+    },
+    {
+     "w": "meet",
+     "s": 111480,
+     "e": 111780
+    },
+    {
+     "w": "is",
+     "s": 111780,
+     "e": 112000
+    },
+    {
+     "w": "different:",
+     "s": 112000,
+     "e": 112340
+    },
+    {
+     "w": "a",
+     "s": 113000,
+     "e": 113180
+    },
+    {
+     "w": "small",
+     "s": 113180,
+     "e": 113520
+    },
+    {
+     "w": "extra",
+     "s": 113520,
+     "e": 113940
+    },
+    {
+     "w": "charge,",
+     "s": 113940,
+     "e": 114420
+    },
+    {
+     "w": "a",
+     "s": 114880,
+     "e": 115000
+    },
+    {
+     "w": "large",
+     "s": 115000,
+     "e": 115280
+    },
+    {
+     "w": "margin,",
+     "s": 115280,
+     "e": 115700
+    },
+    {
+     "w": "and",
+     "s": 116220,
+     "e": 116400
+    },
+    {
+     "w": "a",
+     "s": 116400,
+     "e": 116540
+    },
+    {
+     "w": "document",
+     "s": 116540,
+     "e": 116940
+    },
+    {
+     "w": "that",
+     "s": 116940,
+     "e": 117280
+    },
+    {
+     "w": "only",
+     "s": 117280,
+     "e": 117580
+    },
+    {
+     "w": "matters",
+     "s": 117580,
+     "e": 117960
+    },
+    {
+     "w": "on",
+     "s": 117960,
+     "e": 118280
+    },
+    {
+     "w": "the",
+     "s": 118280,
+     "e": 118400
+    },
+    {
+     "w": "worst",
+     "s": 118400,
+     "e": 118620
+    },
+    {
+     "w": "day.",
+     "s": 118620,
+     "e": 118960
+    }
+   ]
+  },
+  {
+   "text": "A warranty is a promise about the future.",
+   "s": 119740,
+   "e": 121940,
+   "words": [
+    {
+     "w": "A",
+     "s": 119740,
+     "e": 119820
+    },
+    {
+     "w": "warranty",
+     "s": 119820,
+     "e": 120140
+    },
+    {
+     "w": "is",
+     "s": 120140,
+     "e": 120600
+    },
+    {
+     "w": "a",
+     "s": 120600,
+     "e": 120740
+    },
+    {
+     "w": "promise",
+     "s": 120740,
+     "e": 121060
+    },
+    {
+     "w": "about",
+     "s": 121060,
+     "e": 121440
+    },
+    {
+     "w": "the",
+     "s": 121440,
+     "e": 121620
+    },
+    {
+     "w": "future.",
+     "s": 121620,
+     "e": 121940
+    }
+   ]
+  },
+  {
+   "text": "The useful question is who is better at estimating that future, you or the person selling the promise.",
+   "s": 122740,
+   "e": 128960,
+   "words": [
+    {
+     "w": "The",
+     "s": 122740,
+     "e": 122900
+    },
+    {
+     "w": "useful",
+     "s": 122900,
+     "e": 123200
+    },
+    {
+     "w": "question",
+     "s": 123200,
+     "e": 123520
+    },
+    {
+     "w": "is",
+     "s": 123520,
+     "e": 124120
+    },
+    {
+     "w": "who",
+     "s": 124120,
+     "e": 124300
+    },
+    {
+     "w": "is",
+     "s": 124300,
+     "e": 124440
+    },
+    {
+     "w": "better",
+     "s": 124440,
+     "e": 124700
+    },
+    {
+     "w": "at",
+     "s": 124700,
+     "e": 124980
+    },
+    {
+     "w": "estimating",
+     "s": 124980,
+     "e": 125440
+    },
+    {
+     "w": "that",
+     "s": 125440,
+     "e": 125760
+    },
+    {
+     "w": "future,",
+     "s": 125760,
+     "e": 126120
+    },
+    {
+     "w": "you",
+     "s": 126740,
+     "e": 127000
+    },
+    {
+     "w": "or",
+     "s": 127000,
+     "e": 127700
+    },
+    {
+     "w": "the",
+     "s": 127700,
+     "e": 127840
+    },
+    {
+     "w": "person",
+     "s": 127840,
+     "e": 128120
+    },
+    {
+     "w": "selling",
+     "s": 128120,
+     "e": 128540
+    },
+    {
+     "w": "the",
+     "s": 128540,
+     "e": 128740
+    },
+    {
+     "w": "promise.",
+     "s": 128740,
+     "e": 128960
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "warranty",
+   "en": "a promise to repair or replace something if it fails",
+   "ar": "ضمان",
+   "ex": "somebody offers you a warranty"
+  },
+  {
+   "w": "insurer",
+   "en": "a company that sells protection against loss",
+   "ar": "شركة تأمين",
+   "ex": "An insurer needs two things"
+  },
+  {
+   "w": "estimate",
+   "en": "make a careful guess about an amount or a risk",
+   "ar": "يقدّر",
+   "ex": "a loss it can estimate"
+  },
+  {
+   "w": "fraud",
+   "en": "the crime of getting money by deceiving people",
+   "ar": "نصب",
+   "ex": "It is not fraud"
+  },
+  {
+   "w": "exclusions",
+   "en": "the things a policy says it will not cover",
+   "ar": "الحاجات المستثناة",
+   "ex": "the exclusions live in a document nobody opens"
+  },
+  {
+   "w": "claim",
+   "en": "a request for money from an insurer",
+   "ar": "مطالبة",
+   "ex": "the claim is handled by a company"
+  },
+  {
+   "w": "margin",
+   "en": "the difference between cost and selling price",
+   "ar": "هامش الربح",
+   "ex": "The margin on the warranty is often larger"
+  },
+  {
+   "w": "profitable",
+   "en": "making more money than it costs",
+   "ar": "مربح",
+   "ex": "bought by enough of them to be extremely profitable"
+  },
+  {
+   "w": "document",
+   "en": "an official written record",
+   "ar": "مستند أو ورقة رسمية",
+   "ex": "a document that only matters on the worst day"
+  },
+  {
+   "w": "promise",
+   "en": "a statement that you will certainly do something",
+   "ar": "وعد",
+   "ex": "A warranty is a promise about the future."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is an extended warranty profitable?",
+   "options": [
+    "a) The seller can estimate the risk and the customer cannot",
+    "b) It costs nothing to provide",
+    "c) Manufacturers pay for it"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the shop like selling warranties?",
+   "options": [
+    "a) They reduce returns",
+    "b) The margin is often larger than the margin on the product",
+    "c) The law requires the offer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What would the fair version look like?",
+   "options": [
+    "a) A longer document",
+    "b) A higher price",
+    "c) Explaining what it leaves out and pricing it honestly"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 900,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 129.44,
+  "word_count": 348
+ }
+}
