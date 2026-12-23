@@ -643,12 +643,26 @@
    "audio": "audio/c1-the-contract-that-is-breaking.mp3",
    "audioSha256": "891d22b73cb3fd9fcde88829e2a09bd0a95e70dd3d4c5f549d49ef05cfd7b36f",
    "image": "images/c1-the-contract-that-is-breaking.jpg"
+  },
+  {
+   "id": "c1-the-cost-of-free-shipping",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Cost of Free Shipping",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 322,
+   "durationS": 116.48,
+   "file": "articles/c1-the-cost-of-free-shipping.json",
+   "audio": "audio/c1-the-cost-of-free-shipping.mp3",
+   "audioSha256": "cd6489f5ad543f19ab435412045e9631a54d70aaf2952c6e2078d5c52421bd03",
+   "image": "images/c1-the-cost-of-free-shipping.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 47,
+ "version": 48,
  "series": [
   {
    "id": "series-phrasal-verbs",
