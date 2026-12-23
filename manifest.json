@@ -671,12 +671,26 @@
    "audio": "audio/c1-the-loyalty-card-knows.mp3",
    "audioSha256": "729f526b5f65d9eb5cb229f7253700df9b3253bb7dd5ce56f859ad1cdf0fb726",
    "image": "images/c1-the-loyalty-card-knows.jpg"
+  },
+  {
+   "id": "c1-the-second-hand-shelf",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Second-Hand Shelf",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 314,
+   "durationS": 119.0,
+   "file": "articles/c1-the-second-hand-shelf.json",
+   "audio": "audio/c1-the-second-hand-shelf.mp3",
+   "audioSha256": "e91b12519b8ab0dccdf72cd01f33a48e60b76b8bdeff91736eff78485ea1506f",
+   "image": "images/c1-the-second-hand-shelf.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 49,
+ "version": 50,
  "series": [
   {
    "id": "series-phrasal-verbs",
