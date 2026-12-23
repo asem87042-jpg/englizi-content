@@ -313,11 +313,15 @@ function viewBook(bid){
 }
 /* ================= Reader ================= */
 let audio = null, flatWords = [], curWord = -1, quizState = null;
+let saveCurrentPos = null;
 
 function stopAudio(){
+  if(saveCurrentPos) saveCurrentPos();
+  saveCurrentPos = null;
   if(audio){ audio.pause(); audio.src=''; audio = null; }
   flatWords = []; curWord = -1;
 }
+window.addEventListener('beforeunload', () => { if(saveCurrentPos) saveCurrentPos(); });
 
 async function viewArticle(id){
   buildNav();
@@ -403,14 +407,18 @@ async function viewArticle(id){
   }));
   /* ---- resume: save + restore reading position ---- */
   const pkey = 'englizi-progress-' + id;
+  const thisAudio = audio;
   let savedPos = null;
   try{ savedPos = JSON.parse(localStorage.getItem(pkey) || 'null'); }catch(e){}
   let lastSave = 0;
   function savePos(){
-    if(!audio || !audio.duration) return;
-    if(audio.currentTime > 5 && audio.currentTime < audio.duration - 8)
-      localStorage.setItem(pkey, JSON.stringify({t: Math.floor(audio.currentTime), ts: Date.now()}));
+    if(audio !== thisAudio || !thisAudio.duration) return;
+    if(thisAudio.currentTime > 5 && thisAudio.currentTime < thisAudio.duration - 8)
+      localStorage.setItem(pkey, JSON.stringify({t: Math.floor(thisAudio.currentTime), ts: Date.now()}));
+    else if(thisAudio.currentTime <= 5)
+      localStorage.removeItem(pkey);
   }
+  saveCurrentPos = savePos;
   audio.addEventListener('loadedmetadata', () => {
     if(savedPos && savedPos.t > 5 && audio.duration && savedPos.t < audio.duration - 8){
       audio.currentTime = savedPos.t;
@@ -425,7 +433,6 @@ async function viewArticle(id){
   });
   audio.addEventListener('pause', savePos);
   audio.addEventListener('ended', () => localStorage.removeItem(pkey));
-  window.addEventListener('beforeunload', savePos);
 
   function updateHL(){
     if(!audio) return;
