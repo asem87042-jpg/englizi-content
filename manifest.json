@@ -657,12 +657,26 @@
    "audio": "audio/c1-the-cost-of-free-shipping.mp3",
    "audioSha256": "cd6489f5ad543f19ab435412045e9631a54d70aaf2952c6e2078d5c52421bd03",
    "image": "images/c1-the-cost-of-free-shipping.jpg"
+  },
+  {
+   "id": "c1-the-loyalty-card-knows",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Loyalty Card Knows",
+   "category": "Deep Dive",
+   "date": "2026-12-23",
+   "words": 349,
+   "durationS": 123.52,
+   "file": "articles/c1-the-loyalty-card-knows.json",
+   "audio": "audio/c1-the-loyalty-card-knows.mp3",
+   "audioSha256": "729f526b5f65d9eb5cb229f7253700df9b3253bb7dd5ce56f859ad1cdf0fb726",
+   "image": "images/c1-the-loyalty-card-knows.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-23",
- "version": 48,
+ "version": 49,
  "series": [
   {
    "id": "series-phrasal-verbs",
