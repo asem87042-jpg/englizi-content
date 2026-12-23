@@ -89,6 +89,10 @@ img{display:block;max-width:100%}
 .speed{border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:13.5px;background:#fff;cursor:pointer;color:var(--navy)}
 .follow{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--navy);cursor:pointer;white-space:nowrap}
 .follow input{accent-color:var(--blue);width:16px;height:16px;cursor:pointer}
+.resume-bar{display:none;background:#eef6fd;border:1px solid #bcd8f2;color:var(--blue-dark);border-radius:6px;padding:10px 14px;margin-top:14px;font-size:14.5px;align-items:center;gap:12px;flex-wrap:wrap}
+.resume-bar.show{display:flex}
+.resume-bar button{background:#fff;border:1px solid var(--blue);color:var(--blue);border-radius:5px;padding:5px 13px;cursor:pointer;font-size:13.5px;font-weight:600}
+.resume-bar button:hover{background:var(--blue);color:#fff}
 
 .article-body{margin-top:26px;direction:ltr;text-align:left}
 .article-body p{font-family:Georgia,serif;font-size:20px;line-height:2.05;color:#14232c;margin-bottom:20px}
@@ -208,6 +212,9 @@ function cardHTML(a){
     ? `<img loading="lazy" src="${BASE + a.image}" alt="">`
     : `<div class="ph">${esc(a.level||'')}</div>`;
   const best = localStorage.getItem('englizi-best-' + a.id);
+  let prog = null;
+  try{ prog = JSON.parse(localStorage.getItem('englizi-progress-' + a.id) || 'null'); }catch(e){}
+  const pct = (prog && a.durationS) ? Math.round(prog.t / a.durationS * 100) : 0;
   return `<a class="card" href="#/article/${encodeURIComponent(a.id)}">
     ${img}
     <h3>${esc(a.title)}</h3>
@@ -217,6 +224,7 @@ function cardHTML(a){
       <span>⏱ ${fmtDur(a.durationS)}</span>
       <span>${a.words||''} كلمة</span>
       ${best ? `<span class="badge score-chip">نتيجتك: ${best}</span>` : ''}
+      ${pct>3 && pct<97 ? `<span class="badge" style="background:#eef6fd;color:var(--blue-dark);border:1px solid #bcd8f2">وصلت ${pct}٪ — كمّل من هنا</span>` : ''}
     </div></a>`;
 }
 function sectionHTML(title, items, moreHash, sub){
@@ -340,6 +348,7 @@ async function viewArticle(id){
       <div class="meta">⏱ ${fmtDur(art.duration_s)} · ${(art.sentences||[]).reduce((n,s)=>n+(s.words||[]).length,0)} كلمة</div>
     </div>
     ${ref.image?`<img class="reader-img" src="${BASE + ref.image}" alt="">`:''}
+    <div class="resume-bar" id="resumeBar"><span id="resumeTxt"></span><button id="restartBtn" type="button">ابدأ من الأول</button></div>
     <div class="player">
       <div class="player-row">
         <button class="play-btn" id="playBtn" title="تشغيل / إيقاف">▶</button>
@@ -392,10 +401,34 @@ async function viewArticle(id){
     audio.currentTime = parseInt(sp.dataset.s, 10) / 1000;
     audio.play();
   }));
-  audio.addEventListener('timeupdate', () => {
+  /* ---- resume: save + restore reading position ---- */
+  const pkey = 'englizi-progress-' + id;
+  let savedPos = null;
+  try{ savedPos = JSON.parse(localStorage.getItem(pkey) || 'null'); }catch(e){}
+  let lastSave = 0;
+  function savePos(){
+    if(!audio || !audio.duration) return;
+    if(audio.currentTime > 5 && audio.currentTime < audio.duration - 8)
+      localStorage.setItem(pkey, JSON.stringify({t: Math.floor(audio.currentTime), ts: Date.now()}));
+  }
+  audio.addEventListener('loadedmetadata', () => {
+    if(savedPos && savedPos.t > 5 && audio.duration && savedPos.t < audio.duration - 8){
+      audio.currentTime = savedPos.t;
+      $('#resumeTxt').textContent = 'كمّل من حيث وقفت — ' + fmtDur(savedPos.t);
+      $('#resumeBar').classList.add('show');
+    }
+  });
+  $('#restartBtn').addEventListener('click', () => {
+    if(audio) audio.currentTime = 0;
+    localStorage.removeItem(pkey);
+    $('#resumeBar').classList.remove('show');
+  });
+  audio.addEventListener('pause', savePos);
+  audio.addEventListener('ended', () => localStorage.removeItem(pkey));
+  window.addEventListener('beforeunload', savePos);
+
+  function updateHL(){
     if(!audio) return;
-    if(audio.duration) seekBar.value = Math.round(audio.currentTime / audio.duration * 1000);
-    timeLbl.textContent = fmtDur(audio.currentTime) + ' / ' + fmtDur(audio.duration || art.duration_s);
     const now = audio.currentTime * 1000;
     let lo = 0, hi = flatWords.length - 1, idx = -1;
     while(lo <= hi){ const mid = (lo + hi) >> 1; if(parseInt(flatWords[mid].dataset.s,10) <= now){ idx = mid; lo = mid + 1; } else hi = mid - 1; }
@@ -407,7 +440,16 @@ async function viewArticle(id){
         if(followChk.checked) flatWords[idx].scrollIntoView({block:'center', behavior:'smooth'});
       }
     }
+  }
+  audio.addEventListener('timeupdate', () => {
+    if(!audio) return;
+    if(audio.duration) seekBar.value = Math.round(audio.currentTime / audio.duration * 1000);
+    timeLbl.textContent = fmtDur(audio.currentTime) + ' / ' + fmtDur(audio.duration || art.duration_s);
+    updateHL();
+    const n = Date.now();
+    if(n - lastSave > 2000){ lastSave = n; savePos(); }
   });
+  audio.addEventListener('seeked', updateHL);
 
   /* ---- quiz ---- */
   if(art.quiz && art.quiz.length){
