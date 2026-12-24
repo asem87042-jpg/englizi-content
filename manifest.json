@@ -783,12 +783,26 @@
    "audio": "audio/c1-the-company-that-sells-nothing.mp3",
    "audioSha256": "b83d881a0cd1e17f6b5901e211d375b134c0c2cfdb3a5e1819cab1b29d70b54a",
    "image": "images/c1-the-company-that-sells-nothing.jpg"
+  },
+  {
+   "id": "c1-the-intern-that-never-sleeps",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Intern That Never Sleeps",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 345,
+   "durationS": 126.0,
+   "file": "articles/c1-the-intern-that-never-sleeps.json",
+   "audio": "audio/c1-the-intern-that-never-sleeps.mp3",
+   "audioSha256": "1c14efba6830348f93181f97e3fc53a56df01446ba24ca354e9003fb92c11577",
+   "image": "images/c1-the-intern-that-never-sleeps.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 57,
+ "version": 58,
  "series": [
   {
    "id": "series-phrasal-verbs",
