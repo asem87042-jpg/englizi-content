@@ -811,12 +811,26 @@
    "audio": "audio/c1-the-office-that-is-empty.mp3",
    "audioSha256": "1e8f9195efe8744ccd8f45f131b314d9021ed5f917cadf78f1ad0e1ce30d32eb",
    "image": "images/c1-the-office-that-is-empty.jpg"
+  },
+  {
+   "id": "a1-beim-arzt",
+   "ver": 1,
+   "level": "A1",
+   "title": "Beim Arzt",
+   "category": "Daily Life",
+   "date": "2026-12-24",
+   "words": 100,
+   "durationS": 48.32,
+   "file": "articles/a1-beim-arzt.json",
+   "audio": "audio/a1-beim-arzt.mp3",
+   "audioSha256": "c25de5bed9f63a3250f73f8aa3ca2cf7e9200ffe8cb88bc0fa2e37ff64a23b75",
+   "image": "images/a1-beim-arzt.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 59,
+ "version": 60,
  "series": [
   {
    "id": "series-phrasal-verbs",
