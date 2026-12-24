@@ -1,0 +1,1987 @@
+{
+ "id": "c1-the-intern-that-never-sleeps",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Intern That Never Sleeps",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-intern-that-never-sleeps.mp3",
+ "duration_s": 126.0,
+ "sentences": [
+  {
+   "text": "The Intern That Never Sleeps",
+   "s": 0,
+   "e": 2160,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Intern",
+     "s": 460,
+     "e": 960
+    },
+    {
+     "w": "That",
+     "s": 960,
+     "e": 1360
+    },
+    {
+     "w": "Never",
+     "s": 1360,
+     "e": 1700
+    },
+    {
+     "w": "Sleeps",
+     "s": 1700,
+     "e": 2160
+    }
+   ]
+  },
+  {
+   "text": "Every profession has a ladder, and the first rung is usually boring.",
+   "s": 3980,
+   "e": 8080,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3980,
+     "e": 4000
+    },
+    {
+     "w": "profession",
+     "s": 4000,
+     "e": 4540
+    },
+    {
+     "w": "has",
+     "s": 4540,
+     "e": 4920
+    },
+    {
+     "w": "a",
+     "s": 4920,
+     "e": 5080
+    },
+    {
+     "w": "ladder,",
+     "s": 5080,
+     "e": 5380
+    },
+    {
+     "w": "and",
+     "s": 5860,
+     "e": 6040
+    },
+    {
+     "w": "the",
+     "s": 6040,
+     "e": 6160
+    },
+    {
+     "w": "first",
+     "s": 6160,
+     "e": 6420
+    },
+    {
+     "w": "rung",
+     "s": 6420,
+     "e": 6940
+    },
+    {
+     "w": "is",
+     "s": 6940,
+     "e": 7160
+    },
+    {
+     "w": "usually",
+     "s": 7160,
+     "e": 7580
+    },
+    {
+     "w": "boring.",
+     "s": 7580,
+     "e": 8080
+    }
+   ]
+  },
+  {
+   "text": "A junior lawyer reads contracts, a junior analyst builds spreadsheets, a junior designer resizes images, and a junior journalist rewrites press releases.",
+   "s": 9000,
+   "e": 19140,
+   "words": [
+    {
+     "w": "A",
+     "s": 9000,
+     "e": 9160
+    },
+    {
+     "w": "junior",
+     "s": 9160,
+     "e": 9340
+    },
+    {
+     "w": "lawyer",
+     "s": 9340,
+     "e": 9700
+    },
+    {
+     "w": "reads",
+     "s": 9700,
+     "e": 10120
+    },
+    {
+     "w": "contracts,",
+     "s": 10120,
+     "e": 10700
+    },
+    {
+     "w": "a",
+     "s": 11300,
+     "e": 11380
+    },
+    {
+     "w": "junior",
+     "s": 11380,
+     "e": 11640
+    },
+    {
+     "w": "analyst",
+     "s": 11640,
+     "e": 12200
+    },
+    {
+     "w": "builds",
+     "s": 12200,
+     "e": 12600
+    },
+    {
+     "w": "spreadsheets,",
+     "s": 12600,
+     "e": 13160
+    },
+    {
+     "w": "a",
+     "s": 13800,
+     "e": 14000
+    },
+    {
+     "w": "junior",
+     "s": 14000,
+     "e": 14280
+    },
+    {
+     "w": "designer",
+     "s": 14280,
+     "e": 14860
+    },
+    {
+     "w": "resizes",
+     "s": 14860,
+     "e": 15460
+    },
+    {
+     "w": "images,",
+     "s": 15460,
+     "e": 15880
+    },
+    {
+     "w": "and",
+     "s": 16460,
+     "e": 16660
+    },
+    {
+     "w": "a",
+     "s": 16660,
+     "e": 16820
+    },
+    {
+     "w": "junior",
+     "s": 16820,
+     "e": 17160
+    },
+    {
+     "w": "journalist",
+     "s": 17160,
+     "e": 17740
+    },
+    {
+     "w": "rewrites",
+     "s": 17740,
+     "e": 18460
+    },
+    {
+     "w": "press",
+     "s": 18460,
+     "e": 18700
+    },
+    {
+     "w": "releases.",
+     "s": 18700,
+     "e": 19140
+    }
+   ]
+  },
+  {
+   "text": "The work is dull because it is practice, and the practice is how judgment is built.",
+   "s": 19960,
+   "e": 24740,
+   "words": [
+    {
+     "w": "The",
+     "s": 19960,
+     "e": 20200
+    },
+    {
+     "w": "work",
+     "s": 20200,
+     "e": 20420
+    },
+    {
+     "w": "is",
+     "s": 20420,
+     "e": 20600
+    },
+    {
+     "w": "dull",
+     "s": 20600,
+     "e": 20920
+    },
+    {
+     "w": "because",
+     "s": 20920,
+     "e": 21300
+    },
+    {
+     "w": "it",
+     "s": 21300,
+     "e": 21580
+    },
+    {
+     "w": "is",
+     "s": 21580,
+     "e": 21700
+    },
+    {
+     "w": "practice,",
+     "s": 21700,
+     "e": 22180
+    },
+    {
+     "w": "and",
+     "s": 22600,
+     "e": 22960
+    },
+    {
+     "w": "the",
+     "s": 22960,
+     "e": 23060
+    },
+    {
+     "w": "practice",
+     "s": 23060,
+     "e": 23480
+    },
+    {
+     "w": "is",
+     "s": 23480,
+     "e": 23680
+    },
+    {
+     "w": "how",
+     "s": 23680,
+     "e": 23840
+    },
+    {
+     "w": "judgment",
+     "s": 23840,
+     "e": 24160
+    },
+    {
+     "w": "is",
+     "s": 24160,
+     "e": 24480
+    },
+    {
+     "w": "built.",
+     "s": 24480,
+     "e": 24740
+    }
+   ]
+  },
+  {
+   "text": "Nobody pretends the first year is efficient.",
+   "s": 25740,
+   "e": 28140,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 25740,
+     "e": 26180
+    },
+    {
+     "w": "pretends",
+     "s": 26180,
+     "e": 26760
+    },
+    {
+     "w": "the",
+     "s": 26760,
+     "e": 27020
+    },
+    {
+     "w": "first",
+     "s": 27020,
+     "e": 27240
+    },
+    {
+     "w": "year",
+     "s": 27240,
+     "e": 27520
+    },
+    {
+     "w": "is",
+     "s": 27520,
+     "e": 27700
+    },
+    {
+     "w": "efficient.",
+     "s": 27700,
+     "e": 28140
+    }
+   ]
+  },
+  {
+   "text": "It is an apprenticeship with a salary attached, and the cost of it has always been carried by the employer as an investment in the future.",
+   "s": 28140,
+   "e": 36520,
+   "words": [
+    {
+     "w": "It",
+     "s": 28140,
+     "e": 29020
+    },
+    {
+     "w": "is",
+     "s": 29020,
+     "e": 29200
+    },
+    {
+     "w": "an",
+     "s": 29200,
+     "e": 29400
+    },
+    {
+     "w": "apprenticeship",
+     "s": 29400,
+     "e": 30180
+    },
+    {
+     "w": "with",
+     "s": 30180,
+     "e": 30440
+    },
+    {
+     "w": "a",
+     "s": 30440,
+     "e": 30560
+    },
+    {
+     "w": "salary",
+     "s": 30560,
+     "e": 30900
+    },
+    {
+     "w": "attached,",
+     "s": 30900,
+     "e": 31340
+    },
+    {
+     "w": "and",
+     "s": 31920,
+     "e": 32140
+    },
+    {
+     "w": "the",
+     "s": 32140,
+     "e": 32260
+    },
+    {
+     "w": "cost",
+     "s": 32260,
+     "e": 32540
+    },
+    {
+     "w": "of",
+     "s": 32540,
+     "e": 32700
+    },
+    {
+     "w": "it",
+     "s": 32700,
+     "e": 32800
+    },
+    {
+     "w": "has",
+     "s": 32800,
+     "e": 32920
+    },
+    {
+     "w": "always",
+     "s": 32920,
+     "e": 33160
+    },
+    {
+     "w": "been",
+     "s": 33160,
+     "e": 33380
+    },
+    {
+     "w": "carried",
+     "s": 33380,
+     "e": 33760
+    },
+    {
+     "w": "by",
+     "s": 33760,
+     "e": 34000
+    },
+    {
+     "w": "the",
+     "s": 34000,
+     "e": 34120
+    },
+    {
+     "w": "employer",
+     "s": 34120,
+     "e": 34620
+    },
+    {
+     "w": "as",
+     "s": 34620,
+     "e": 35180
+    },
+    {
+     "w": "an",
+     "s": 35180,
+     "e": 35340
+    },
+    {
+     "w": "investment",
+     "s": 35340,
+     "e": 35780
+    },
+    {
+     "w": "in",
+     "s": 35780,
+     "e": 36080
+    },
+    {
+     "w": "the",
+     "s": 36080,
+     "e": 36200
+    },
+    {
+     "w": "future.",
+     "s": 36200,
+     "e": 36520
+    }
+   ]
+  },
+  {
+   "text": "That arrangement now has a competitor that does not need a salary, does not ask questions and never leaves for a better job.",
+   "s": 37700,
+   "e": 44900,
+   "words": [
+    {
+     "w": "That",
+     "s": 37700,
+     "e": 38080
+    },
+    {
+     "w": "arrangement",
+     "s": 38080,
+     "e": 38460
+    },
+    {
+     "w": "now",
+     "s": 38460,
+     "e": 38840
+    },
+    {
+     "w": "has",
+     "s": 38840,
+     "e": 39080
+    },
+    {
+     "w": "a",
+     "s": 39080,
+     "e": 39240
+    },
+    {
+     "w": "competitor",
+     "s": 39240,
+     "e": 39660
+    },
+    {
+     "w": "that",
+     "s": 39660,
+     "e": 40240
+    },
+    {
+     "w": "does",
+     "s": 40240,
+     "e": 40420
+    },
+    {
+     "w": "not",
+     "s": 40420,
+     "e": 40640
+    },
+    {
+     "w": "need",
+     "s": 40640,
+     "e": 40800
+    },
+    {
+     "w": "a",
+     "s": 40800,
+     "e": 40940
+    },
+    {
+     "w": "salary,",
+     "s": 40940,
+     "e": 41360
+    },
+    {
+     "w": "does",
+     "s": 41620,
+     "e": 41820
+    },
+    {
+     "w": "not",
+     "s": 41820,
+     "e": 42060
+    },
+    {
+     "w": "ask",
+     "s": 42060,
+     "e": 42260
+    },
+    {
+     "w": "questions",
+     "s": 42260,
+     "e": 42780
+    },
+    {
+     "w": "and",
+     "s": 43220,
+     "e": 43420
+    },
+    {
+     "w": "never",
+     "s": 43420,
+     "e": 43660
+    },
+    {
+     "w": "leaves",
+     "s": 43660,
+     "e": 43980
+    },
+    {
+     "w": "for",
+     "s": 43980,
+     "e": 44260
+    },
+    {
+     "w": "a",
+     "s": 44260,
+     "e": 44380
+    },
+    {
+     "w": "better",
+     "s": 44380,
+     "e": 44520
+    },
+    {
+     "w": "job.",
+     "s": 44520,
+     "e": 44900
+    }
+   ]
+  },
+  {
+   "text": "The tasks at the bottom of the ladder are exactly the tasks that a language model performs acceptably on the first attempt.",
+   "s": 45720,
+   "e": 52380,
+   "words": [
+    {
+     "w": "The",
+     "s": 45720,
+     "e": 45980
+    },
+    {
+     "w": "tasks",
+     "s": 45980,
+     "e": 46320
+    },
+    {
+     "w": "at",
+     "s": 46320,
+     "e": 46600
+    },
+    {
+     "w": "the",
+     "s": 46600,
+     "e": 46760
+    },
+    {
+     "w": "bottom",
+     "s": 46760,
+     "e": 46940
+    },
+    {
+     "w": "of",
+     "s": 46940,
+     "e": 47160
+    },
+    {
+     "w": "the",
+     "s": 47160,
+     "e": 47280
+    },
+    {
+     "w": "ladder",
+     "s": 47280,
+     "e": 47560
+    },
+    {
+     "w": "are",
+     "s": 47560,
+     "e": 47920
+    },
+    {
+     "w": "exactly",
+     "s": 47920,
+     "e": 48360
+    },
+    {
+     "w": "the",
+     "s": 48360,
+     "e": 48640
+    },
+    {
+     "w": "tasks",
+     "s": 48640,
+     "e": 49040
+    },
+    {
+     "w": "that",
+     "s": 49040,
+     "e": 49340
+    },
+    {
+     "w": "a",
+     "s": 49340,
+     "e": 49480
+    },
+    {
+     "w": "language",
+     "s": 49480,
+     "e": 49700
+    },
+    {
+     "w": "model",
+     "s": 49700,
+     "e": 50040
+    },
+    {
+     "w": "performs",
+     "s": 50040,
+     "e": 50540
+    },
+    {
+     "w": "acceptably",
+     "s": 50540,
+     "e": 51380
+    },
+    {
+     "w": "on",
+     "s": 51380,
+     "e": 51580
+    },
+    {
+     "w": "the",
+     "s": 51580,
+     "e": 51720
+    },
+    {
+     "w": "first",
+     "s": 51720,
+     "e": 51940
+    },
+    {
+     "w": "attempt.",
+     "s": 51940,
+     "e": 52380
+    }
+   ]
+  },
+  {
+   "text": "So the obvious move is to stop hiring juniors and let the machine do the first year's work.",
+   "s": 52960,
+   "e": 58140,
+   "words": [
+    {
+     "w": "So",
+     "s": 52960,
+     "e": 53440
+    },
+    {
+     "w": "the",
+     "s": 53540,
+     "e": 53680
+    },
+    {
+     "w": "obvious",
+     "s": 53680,
+     "e": 53940
+    },
+    {
+     "w": "move",
+     "s": 53940,
+     "e": 54280
+    },
+    {
+     "w": "is",
+     "s": 54280,
+     "e": 54500
+    },
+    {
+     "w": "to",
+     "s": 54500,
+     "e": 54700
+    },
+    {
+     "w": "stop",
+     "s": 54700,
+     "e": 54960
+    },
+    {
+     "w": "hiring",
+     "s": 54960,
+     "e": 55360
+    },
+    {
+     "w": "juniors",
+     "s": 55360,
+     "e": 55840
+    },
+    {
+     "w": "and",
+     "s": 55840,
+     "e": 56360
+    },
+    {
+     "w": "let",
+     "s": 56360,
+     "e": 56500
+    },
+    {
+     "w": "the",
+     "s": 56500,
+     "e": 56640
+    },
+    {
+     "w": "machine",
+     "s": 56640,
+     "e": 56980
+    },
+    {
+     "w": "do",
+     "s": 56980,
+     "e": 57240
+    },
+    {
+     "w": "the",
+     "s": 57240,
+     "e": 57380
+    },
+    {
+     "w": "first",
+     "s": 57380,
+     "e": 57580
+    },
+    {
+     "w": "year's",
+     "s": 57580,
+     "e": 57920
+    },
+    {
+     "w": "work.",
+     "s": 57920,
+     "e": 58140
+    }
+   ]
+  },
+  {
+   "text": "It looks like a saving, and for a year or two it is one.",
+   "s": 59180,
+   "e": 62440,
+   "words": [
+    {
+     "w": "It",
+     "s": 59180,
+     "e": 59400
+    },
+    {
+     "w": "looks",
+     "s": 59400,
+     "e": 59620
+    },
+    {
+     "w": "like",
+     "s": 59620,
+     "e": 59820
+    },
+    {
+     "w": "a",
+     "s": 59820,
+     "e": 59980
+    },
+    {
+     "w": "saving,",
+     "s": 59980,
+     "e": 60280
+    },
+    {
+     "w": "and",
+     "s": 60680,
+     "e": 60940
+    },
+    {
+     "w": "for",
+     "s": 60940,
+     "e": 61180
+    },
+    {
+     "w": "a",
+     "s": 61180,
+     "e": 61340
+    },
+    {
+     "w": "year",
+     "s": 61340,
+     "e": 61520
+    },
+    {
+     "w": "or",
+     "s": 61520,
+     "e": 61640
+    },
+    {
+     "w": "two",
+     "s": 61640,
+     "e": 61860
+    },
+    {
+     "w": "it",
+     "s": 61860,
+     "e": 62020
+    },
+    {
+     "w": "is",
+     "s": 62020,
+     "e": 62180
+    },
+    {
+     "w": "one.",
+     "s": 62180,
+     "e": 62440
+    }
+   ]
+  },
+  {
+   "text": "The bill arrives later, and it arrives in a form that is hard to measure.",
+   "s": 63160,
+   "e": 67220,
+   "words": [
+    {
+     "w": "The",
+     "s": 63160,
+     "e": 63340
+    },
+    {
+     "w": "bill",
+     "s": 63340,
+     "e": 63560
+    },
+    {
+     "w": "arrives",
+     "s": 63560,
+     "e": 63940
+    },
+    {
+     "w": "later,",
+     "s": 63940,
+     "e": 64340
+    },
+    {
+     "w": "and",
+     "s": 64920,
+     "e": 65040
+    },
+    {
+     "w": "it",
+     "s": 65040,
+     "e": 65140
+    },
+    {
+     "w": "arrives",
+     "s": 65140,
+     "e": 65460
+    },
+    {
+     "w": "in",
+     "s": 65460,
+     "e": 65640
+    },
+    {
+     "w": "a",
+     "s": 65640,
+     "e": 65780
+    },
+    {
+     "w": "form",
+     "s": 65780,
+     "e": 66080
+    },
+    {
+     "w": "that",
+     "s": 66080,
+     "e": 66320
+    },
+    {
+     "w": "is",
+     "s": 66320,
+     "e": 66440
+    },
+    {
+     "w": "hard",
+     "s": 66440,
+     "e": 66700
+    },
+    {
+     "w": "to",
+     "s": 66700,
+     "e": 66920
+    },
+    {
+     "w": "measure.",
+     "s": 66920,
+     "e": 67220
+    }
+   ]
+  },
+  {
+   "text": "If nobody does the boring work, nobody learns the thing the boring work teaches.",
+   "s": 68480,
+   "e": 73020,
+   "words": [
+    {
+     "w": "If",
+     "s": 68480,
+     "e": 68660
+    },
+    {
+     "w": "nobody",
+     "s": 68660,
+     "e": 68940
+    },
+    {
+     "w": "does",
+     "s": 68940,
+     "e": 69300
+    },
+    {
+     "w": "the",
+     "s": 69300,
+     "e": 69520
+    },
+    {
+     "w": "boring",
+     "s": 69520,
+     "e": 69780
+    },
+    {
+     "w": "work,",
+     "s": 69780,
+     "e": 70220
+    },
+    {
+     "w": "nobody",
+     "s": 70760,
+     "e": 71000
+    },
+    {
+     "w": "learns",
+     "s": 71000,
+     "e": 71380
+    },
+    {
+     "w": "the",
+     "s": 71380,
+     "e": 71680
+    },
+    {
+     "w": "thing",
+     "s": 71680,
+     "e": 71920
+    },
+    {
+     "w": "the",
+     "s": 71920,
+     "e": 72140
+    },
+    {
+     "w": "boring",
+     "s": 72140,
+     "e": 72400
+    },
+    {
+     "w": "work",
+     "s": 72400,
+     "e": 72640
+    },
+    {
+     "w": "teaches.",
+     "s": 72640,
+     "e": 73020
+    }
+   ]
+  },
+  {
+   "text": "Ten years from now the profession needs people who can spot the mistake the model made, and that ability comes from having made the mistake yourself, many times, on someone else's time.",
+   "s": 74140,
+   "e": 84060,
+   "words": [
+    {
+     "w": "Ten",
+     "s": 74140,
+     "e": 74340
+    },
+    {
+     "w": "years",
+     "s": 74340,
+     "e": 74600
+    },
+    {
+     "w": "from",
+     "s": 74600,
+     "e": 74840
+    },
+    {
+     "w": "now",
+     "s": 74840,
+     "e": 75120
+    },
+    {
+     "w": "the",
+     "s": 75360,
+     "e": 75500
+    },
+    {
+     "w": "profession",
+     "s": 75500,
+     "e": 75840
+    },
+    {
+     "w": "needs",
+     "s": 75840,
+     "e": 76180
+    },
+    {
+     "w": "people",
+     "s": 76180,
+     "e": 76520
+    },
+    {
+     "w": "who",
+     "s": 76520,
+     "e": 76700
+    },
+    {
+     "w": "can",
+     "s": 76700,
+     "e": 76840
+    },
+    {
+     "w": "spot",
+     "s": 76840,
+     "e": 77140
+    },
+    {
+     "w": "the",
+     "s": 77140,
+     "e": 77320
+    },
+    {
+     "w": "mistake",
+     "s": 77320,
+     "e": 77600
+    },
+    {
+     "w": "the",
+     "s": 77600,
+     "e": 77780
+    },
+    {
+     "w": "model",
+     "s": 77780,
+     "e": 77980
+    },
+    {
+     "w": "made,",
+     "s": 77980,
+     "e": 78320
+    },
+    {
+     "w": "and",
+     "s": 78320,
+     "e": 79060
+    },
+    {
+     "w": "that",
+     "s": 79060,
+     "e": 79220
+    },
+    {
+     "w": "ability",
+     "s": 79220,
+     "e": 79460
+    },
+    {
+     "w": "comes",
+     "s": 79460,
+     "e": 79900
+    },
+    {
+     "w": "from",
+     "s": 79900,
+     "e": 80120
+    },
+    {
+     "w": "having",
+     "s": 80120,
+     "e": 80360
+    },
+    {
+     "w": "made",
+     "s": 80360,
+     "e": 80640
+    },
+    {
+     "w": "the",
+     "s": 80640,
+     "e": 80780
+    },
+    {
+     "w": "mistake",
+     "s": 80780,
+     "e": 81060
+    },
+    {
+     "w": "yourself,",
+     "s": 81060,
+     "e": 81560
+    },
+    {
+     "w": "many",
+     "s": 81560,
+     "e": 82120
+    },
+    {
+     "w": "times,",
+     "s": 82120,
+     "e": 82600
+    },
+    {
+     "w": "on",
+     "s": 82600,
+     "e": 83060
+    },
+    {
+     "w": "someone",
+     "s": 83060,
+     "e": 83420
+    },
+    {
+     "w": "else's",
+     "s": 83420,
+     "e": 83760
+    },
+    {
+     "w": "time.",
+     "s": 83760,
+     "e": 84060
+    }
+   ]
+  },
+  {
+   "text": "This is not an argument for preserving dull jobs.",
+   "s": 85100,
+   "e": 88200,
+   "words": [
+    {
+     "w": "This",
+     "s": 85100,
+     "e": 85420
+    },
+    {
+     "w": "is",
+     "s": 85420,
+     "e": 85580
+    },
+    {
+     "w": "not",
+     "s": 85580,
+     "e": 85740
+    },
+    {
+     "w": "an",
+     "s": 85740,
+     "e": 85920
+    },
+    {
+     "w": "argument",
+     "s": 85920,
+     "e": 86280
+    },
+    {
+     "w": "for",
+     "s": 86280,
+     "e": 86680
+    },
+    {
+     "w": "preserving",
+     "s": 86680,
+     "e": 87260
+    },
+    {
+     "w": "dull",
+     "s": 87260,
+     "e": 87640
+    },
+    {
+     "w": "jobs.",
+     "s": 87640,
+     "e": 88200
+    }
+   ]
+  },
+  {
+   "text": "It is an argument for noticing what the dull jobs were secretly for.",
+   "s": 88720,
+   "e": 92380,
+   "words": [
+    {
+     "w": "It",
+     "s": 88720,
+     "e": 89020
+    },
+    {
+     "w": "is",
+     "s": 89020,
+     "e": 89140
+    },
+    {
+     "w": "an",
+     "s": 89140,
+     "e": 89280
+    },
+    {
+     "w": "argument",
+     "s": 89280,
+     "e": 89640
+    },
+    {
+     "w": "for",
+     "s": 89640,
+     "e": 89940
+    },
+    {
+     "w": "noticing",
+     "s": 89940,
+     "e": 90280
+    },
+    {
+     "w": "what",
+     "s": 90280,
+     "e": 90560
+    },
+    {
+     "w": "the",
+     "s": 90560,
+     "e": 90700
+    },
+    {
+     "w": "dull",
+     "s": 90700,
+     "e": 90920
+    },
+    {
+     "w": "jobs",
+     "s": 90920,
+     "e": 91260
+    },
+    {
+     "w": "were",
+     "s": 91260,
+     "e": 91540
+    },
+    {
+     "w": "secretly",
+     "s": 91540,
+     "e": 91980
+    },
+    {
+     "w": "for.",
+     "s": 91980,
+     "e": 92380
+    }
+   ]
+  },
+  {
+   "text": "Some firms will get this right, and they will look inefficient for a while, because they will keep hiring people to do work a machine could do.",
+   "s": 93540,
+   "e": 101040,
+   "words": [
+    {
+     "w": "Some",
+     "s": 93540,
+     "e": 93840
+    },
+    {
+     "w": "firms",
+     "s": 93840,
+     "e": 94100
+    },
+    {
+     "w": "will",
+     "s": 94100,
+     "e": 94360
+    },
+    {
+     "w": "get",
+     "s": 94360,
+     "e": 94480
+    },
+    {
+     "w": "this",
+     "s": 94480,
+     "e": 94680
+    },
+    {
+     "w": "right,",
+     "s": 94680,
+     "e": 94940
+    },
+    {
+     "w": "and",
+     "s": 94940,
+     "e": 95700
+    },
+    {
+     "w": "they",
+     "s": 95700,
+     "e": 95820
+    },
+    {
+     "w": "will",
+     "s": 95820,
+     "e": 95960
+    },
+    {
+     "w": "look",
+     "s": 95960,
+     "e": 96100
+    },
+    {
+     "w": "inefficient",
+     "s": 96100,
+     "e": 96580
+    },
+    {
+     "w": "for",
+     "s": 96580,
+     "e": 96900
+    },
+    {
+     "w": "a",
+     "s": 96900,
+     "e": 97020
+    },
+    {
+     "w": "while,",
+     "s": 97020,
+     "e": 97260
+    },
+    {
+     "w": "because",
+     "s": 97260,
+     "e": 98080
+    },
+    {
+     "w": "they",
+     "s": 98080,
+     "e": 98240
+    },
+    {
+     "w": "will",
+     "s": 98240,
+     "e": 98380
+    },
+    {
+     "w": "keep",
+     "s": 98380,
+     "e": 98560
+    },
+    {
+     "w": "hiring",
+     "s": 98560,
+     "e": 98940
+    },
+    {
+     "w": "people",
+     "s": 98940,
+     "e": 99280
+    },
+    {
+     "w": "to",
+     "s": 99280,
+     "e": 99520
+    },
+    {
+     "w": "do",
+     "s": 99520,
+     "e": 99680
+    },
+    {
+     "w": "work",
+     "s": 99680,
+     "e": 99940
+    },
+    {
+     "w": "a",
+     "s": 99940,
+     "e": 100140
+    },
+    {
+     "w": "machine",
+     "s": 100140,
+     "e": 100480
+    },
+    {
+     "w": "could",
+     "s": 100480,
+     "e": 100740
+    },
+    {
+     "w": "do.",
+     "s": 100740,
+     "e": 101040
+    }
+   ]
+  },
+  {
+   "text": "They are not buying the work.",
+   "s": 101720,
+   "e": 103280,
+   "words": [
+    {
+     "w": "They",
+     "s": 101720,
+     "e": 102180
+    },
+    {
+     "w": "are",
+     "s": 102180,
+     "e": 102280
+    },
+    {
+     "w": "not",
+     "s": 102280,
+     "e": 102440
+    },
+    {
+     "w": "buying",
+     "s": 102440,
+     "e": 102780
+    },
+    {
+     "w": "the",
+     "s": 102780,
+     "e": 102980
+    },
+    {
+     "w": "work.",
+     "s": 102980,
+     "e": 103280
+    }
+   ]
+  },
+  {
+   "text": "They are buying the judgment that the work produces, and paying for it early, when it is cheap.",
+   "s": 103280,
+   "e": 108640,
+   "words": [
+    {
+     "w": "They",
+     "s": 103280,
+     "e": 104020
+    },
+    {
+     "w": "are",
+     "s": 104020,
+     "e": 104100
+    },
+    {
+     "w": "buying",
+     "s": 104100,
+     "e": 104340
+    },
+    {
+     "w": "the",
+     "s": 104340,
+     "e": 104520
+    },
+    {
+     "w": "judgment",
+     "s": 104520,
+     "e": 104840
+    },
+    {
+     "w": "that",
+     "s": 104840,
+     "e": 105160
+    },
+    {
+     "w": "the",
+     "s": 105160,
+     "e": 105280
+    },
+    {
+     "w": "work",
+     "s": 105280,
+     "e": 105440
+    },
+    {
+     "w": "produces,",
+     "s": 105440,
+     "e": 105920
+    },
+    {
+     "w": "and",
+     "s": 105920,
+     "e": 106800
+    },
+    {
+     "w": "paying",
+     "s": 106800,
+     "e": 107000
+    },
+    {
+     "w": "for",
+     "s": 107000,
+     "e": 107240
+    },
+    {
+     "w": "it",
+     "s": 107240,
+     "e": 107360
+    },
+    {
+     "w": "early,",
+     "s": 107360,
+     "e": 107640
+    },
+    {
+     "w": "when",
+     "s": 107820,
+     "e": 108200
+    },
+    {
+     "w": "it",
+     "s": 108200,
+     "e": 108300
+    },
+    {
+     "w": "is",
+     "s": 108300,
+     "e": 108440
+    },
+    {
+     "w": "cheap.",
+     "s": 108440,
+     "e": 108640
+    }
+   ]
+  },
+  {
+   "text": "The alternative is a profession with excellent tools and nobody who knows when the tools are wrong.",
+   "s": 109820,
+   "e": 114800,
+   "words": [
+    {
+     "w": "The",
+     "s": 109820,
+     "e": 109940
+    },
+    {
+     "w": "alternative",
+     "s": 109940,
+     "e": 110260
+    },
+    {
+     "w": "is",
+     "s": 110260,
+     "e": 110700
+    },
+    {
+     "w": "a",
+     "s": 110700,
+     "e": 110820
+    },
+    {
+     "w": "profession",
+     "s": 110820,
+     "e": 111160
+    },
+    {
+     "w": "with",
+     "s": 111160,
+     "e": 111500
+    },
+    {
+     "w": "excellent",
+     "s": 111500,
+     "e": 111940
+    },
+    {
+     "w": "tools",
+     "s": 111940,
+     "e": 112400
+    },
+    {
+     "w": "and",
+     "s": 112400,
+     "e": 113000
+    },
+    {
+     "w": "nobody",
+     "s": 113000,
+     "e": 113320
+    },
+    {
+     "w": "who",
+     "s": 113320,
+     "e": 113580
+    },
+    {
+     "w": "knows",
+     "s": 113580,
+     "e": 113800
+    },
+    {
+     "w": "when",
+     "s": 113800,
+     "e": 114040
+    },
+    {
+     "w": "the",
+     "s": 114040,
+     "e": 114180
+    },
+    {
+     "w": "tools",
+     "s": 114180,
+     "e": 114380
+    },
+    {
+     "w": "are",
+     "s": 114380,
+     "e": 114520
+    },
+    {
+     "w": "wrong.",
+     "s": 114520,
+     "e": 114800
+    }
+   ]
+  },
+  {
+   "text": "A machine can learn from everything that has already been written.",
+   "s": 115880,
+   "e": 118720,
+   "words": [
+    {
+     "w": "A",
+     "s": 115880,
+     "e": 116060
+    },
+    {
+     "w": "machine",
+     "s": 116060,
+     "e": 116320
+    },
+    {
+     "w": "can",
+     "s": 116320,
+     "e": 116560
+    },
+    {
+     "w": "learn",
+     "s": 116560,
+     "e": 116780
+    },
+    {
+     "w": "from",
+     "s": 116780,
+     "e": 116960
+    },
+    {
+     "w": "everything",
+     "s": 116960,
+     "e": 117360
+    },
+    {
+     "w": "that",
+     "s": 117360,
+     "e": 117660
+    },
+    {
+     "w": "has",
+     "s": 117660,
+     "e": 117780
+    },
+    {
+     "w": "already",
+     "s": 117780,
+     "e": 118120
+    },
+    {
+     "w": "been",
+     "s": 118120,
+     "e": 118320
+    },
+    {
+     "w": "written.",
+     "s": 118320,
+     "e": 118720
+    }
+   ]
+  },
+  {
+   "text": "It cannot learn from a career, because a career is the slow accumulation of mistakes that somebody survived.",
+   "s": 119420,
+   "e": 125520,
+   "words": [
+    {
+     "w": "It",
+     "s": 119420,
+     "e": 119620
+    },
+    {
+     "w": "cannot",
+     "s": 119620,
+     "e": 119920
+    },
+    {
+     "w": "learn",
+     "s": 119920,
+     "e": 120200
+    },
+    {
+     "w": "from",
+     "s": 120200,
+     "e": 120400
+    },
+    {
+     "w": "a",
+     "s": 120400,
+     "e": 120540
+    },
+    {
+     "w": "career,",
+     "s": 120540,
+     "e": 120880
+    },
+    {
+     "w": "because",
+     "s": 121300,
+     "e": 121660
+    },
+    {
+     "w": "a",
+     "s": 121660,
+     "e": 121820
+    },
+    {
+     "w": "career",
+     "s": 121820,
+     "e": 122120
+    },
+    {
+     "w": "is",
+     "s": 122120,
+     "e": 122400
+    },
+    {
+     "w": "the",
+     "s": 122400,
+     "e": 122600
+    },
+    {
+     "w": "slow",
+     "s": 122600,
+     "e": 122860
+    },
+    {
+     "w": "accumulation",
+     "s": 122860,
+     "e": 123320
+    },
+    {
+     "w": "of",
+     "s": 123320,
+     "e": 123680
+    },
+    {
+     "w": "mistakes",
+     "s": 123680,
+     "e": 124040
+    },
+    {
+     "w": "that",
+     "s": 124040,
+     "e": 124600
+    },
+    {
+     "w": "somebody",
+     "s": 124600,
+     "e": 125000
+    },
+    {
+     "w": "survived.",
+     "s": 125000,
+     "e": 125520
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "rung",
+   "en": "one step of a ladder",
+   "ar": "درجة في السلم",
+   "ex": "the first rung is usually boring"
+  },
+  {
+   "w": "dull",
+   "en": "boring and without interest",
+   "ar": "ممل",
+   "ex": "The work is dull because it is practice"
+  },
+  {
+   "w": "apprenticeship",
+   "en": "a period of learning a trade by working at it",
+   "ar": "تلمذة، تدريب على الصنعة",
+   "ex": "It is an apprenticeship with a salary attached"
+  },
+  {
+   "w": "salary",
+   "en": "a fixed amount paid for a job, usually monthly",
+   "ar": "راتب",
+   "ex": "does not need a salary"
+  },
+  {
+   "w": "spot",
+   "en": "notice or see something",
+   "ar": "يلاحظ",
+   "ex": "people who can spot the mistake the model made"
+  },
+  {
+   "w": "preserving",
+   "en": "keeping something as it is",
+   "ar": "الحفاظ على",
+   "ex": "an argument for preserving dull jobs"
+  },
+  {
+   "w": "inefficient",
+   "en": "working without wasting effort",
+   "ar": "مش فعّال، فيه هدر",
+   "ex": "they will look inefficient for a while"
+  },
+  {
+   "w": "judgment",
+   "en": "the ability to decide well, or a decision itself",
+   "ar": "حكم وتقدير",
+   "ex": "the judgment that the work produces"
+  },
+  {
+   "w": "accumulation",
+   "en": "a slow build-up over time",
+   "ar": "تراكم",
+   "ex": "the slow accumulation of mistakes"
+  },
+  {
+   "w": "career",
+   "en": "the whole course of someone's working life",
+   "ar": "مسار مهني",
+   "ex": "It cannot learn from a career"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does the piece say the first rung is boring?",
+   "options": [
+    "a) Because it is practice, and practice builds judgment",
+    "b) Because employers are careless",
+    "c) Because juniors are cheap"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the hidden cost of not hiring juniors?",
+   "options": [
+    "a) Higher salaries later",
+    "b) Nobody learns to spot the mistakes the model makes",
+    "c) The tools get worse each year"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say a machine cannot learn from?",
+   "options": [
+    "a) Written text",
+    "b) Worked examples",
+    "c) A career"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 640,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 126.0,
+  "word_count": 345
+ }
+}
