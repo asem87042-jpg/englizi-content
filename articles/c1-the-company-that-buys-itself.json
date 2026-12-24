@@ -1,0 +1,2218 @@
+{
+ "id": "c1-the-company-that-buys-itself",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Company That Buys Itself",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-company-that-buys-itself.mp3",
+ "duration_s": 133.4,
+ "sentences": [
+  {
+   "text": "The Company That Buys Itself",
+   "s": 0,
+   "e": 2020,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 500
+    },
+    {
+     "w": "Company",
+     "s": 500,
+     "e": 800
+    },
+    {
+     "w": "That",
+     "s": 800,
+     "e": 1120
+    },
+    {
+     "w": "Buys",
+     "s": 1120,
+     "e": 1420
+    },
+    {
+     "w": "Itself",
+     "s": 1420,
+     "e": 2020
+    }
+   ]
+  },
+  {
+   "text": "A company can do three things with the money it earns.",
+   "s": 3380,
+   "e": 6140,
+   "words": [
+    {
+     "w": "A",
+     "s": 3380,
+     "e": 3420
+    },
+    {
+     "w": "company",
+     "s": 3420,
+     "e": 3700
+    },
+    {
+     "w": "can",
+     "s": 3700,
+     "e": 4000
+    },
+    {
+     "w": "do",
+     "s": 4000,
+     "e": 4180
+    },
+    {
+     "w": "three",
+     "s": 4180,
+     "e": 4480
+    },
+    {
+     "w": "things",
+     "s": 4480,
+     "e": 4900
+    },
+    {
+     "w": "with",
+     "s": 4900,
+     "e": 5200
+    },
+    {
+     "w": "the",
+     "s": 5200,
+     "e": 5380
+    },
+    {
+     "w": "money",
+     "s": 5380,
+     "e": 5540
+    },
+    {
+     "w": "it",
+     "s": 5540,
+     "e": 5720
+    },
+    {
+     "w": "earns.",
+     "s": 5720,
+     "e": 6140
+    }
+   ]
+  },
+  {
+   "text": "It can invest it, it can pay it out to the people who own it, or it can buy its own shares.",
+   "s": 6820,
+   "e": 12500,
+   "words": [
+    {
+     "w": "It",
+     "s": 6820,
+     "e": 7020
+    },
+    {
+     "w": "can",
+     "s": 7020,
+     "e": 7180
+    },
+    {
+     "w": "invest",
+     "s": 7180,
+     "e": 7540
+    },
+    {
+     "w": "it,",
+     "s": 7540,
+     "e": 7820
+    },
+    {
+     "w": "it",
+     "s": 8320,
+     "e": 8440
+    },
+    {
+     "w": "can",
+     "s": 8440,
+     "e": 8620
+    },
+    {
+     "w": "pay",
+     "s": 8620,
+     "e": 8820
+    },
+    {
+     "w": "it",
+     "s": 8820,
+     "e": 8960
+    },
+    {
+     "w": "out",
+     "s": 8960,
+     "e": 9140
+    },
+    {
+     "w": "to",
+     "s": 9140,
+     "e": 9360
+    },
+    {
+     "w": "the",
+     "s": 9360,
+     "e": 9480
+    },
+    {
+     "w": "people",
+     "s": 9480,
+     "e": 9680
+    },
+    {
+     "w": "who",
+     "s": 9680,
+     "e": 9860
+    },
+    {
+     "w": "own",
+     "s": 9860,
+     "e": 10060
+    },
+    {
+     "w": "it,",
+     "s": 10060,
+     "e": 10540
+    },
+    {
+     "w": "or",
+     "s": 10720,
+     "e": 11020
+    },
+    {
+     "w": "it",
+     "s": 11020,
+     "e": 11220
+    },
+    {
+     "w": "can",
+     "s": 11220,
+     "e": 11420
+    },
+    {
+     "w": "buy",
+     "s": 11420,
+     "e": 11720
+    },
+    {
+     "w": "its",
+     "s": 11720,
+     "e": 11940
+    },
+    {
+     "w": "own",
+     "s": 11940,
+     "e": 12160
+    },
+    {
+     "w": "shares.",
+     "s": 12160,
+     "e": 12500
+    }
+   ]
+  },
+  {
+   "text": "The third option is the strangest of the three, and it has quietly become one of the largest forces in the stock market.",
+   "s": 13640,
+   "e": 19920,
+   "words": [
+    {
+     "w": "The",
+     "s": 13640,
+     "e": 13800
+    },
+    {
+     "w": "third",
+     "s": 13800,
+     "e": 14040
+    },
+    {
+     "w": "option",
+     "s": 14040,
+     "e": 14420
+    },
+    {
+     "w": "is",
+     "s": 14420,
+     "e": 14660
+    },
+    {
+     "w": "the",
+     "s": 14660,
+     "e": 14800
+    },
+    {
+     "w": "strangest",
+     "s": 14800,
+     "e": 15340
+    },
+    {
+     "w": "of",
+     "s": 15340,
+     "e": 15520
+    },
+    {
+     "w": "the",
+     "s": 15520,
+     "e": 15660
+    },
+    {
+     "w": "three,",
+     "s": 15660,
+     "e": 15920
+    },
+    {
+     "w": "and",
+     "s": 16340,
+     "e": 16540
+    },
+    {
+     "w": "it",
+     "s": 16540,
+     "e": 16640
+    },
+    {
+     "w": "has",
+     "s": 16640,
+     "e": 16800
+    },
+    {
+     "w": "quietly",
+     "s": 16800,
+     "e": 17180
+    },
+    {
+     "w": "become",
+     "s": 17180,
+     "e": 17640
+    },
+    {
+     "w": "one",
+     "s": 17640,
+     "e": 17880
+    },
+    {
+     "w": "of",
+     "s": 17880,
+     "e": 18000
+    },
+    {
+     "w": "the",
+     "s": 18000,
+     "e": 18120
+    },
+    {
+     "w": "largest",
+     "s": 18120,
+     "e": 18480
+    },
+    {
+     "w": "forces",
+     "s": 18480,
+     "e": 18940
+    },
+    {
+     "w": "in",
+     "s": 18940,
+     "e": 19240
+    },
+    {
+     "w": "the",
+     "s": 19240,
+     "e": 19340
+    },
+    {
+     "w": "stock",
+     "s": 19340,
+     "e": 19580
+    },
+    {
+     "w": "market.",
+     "s": 19580,
+     "e": 19920
+    }
+   ]
+  },
+  {
+   "text": "When a company buys its own shares, it is buying a claim on its own future profits and cancelling it.",
+   "s": 20880,
+   "e": 27000,
+   "words": [
+    {
+     "w": "When",
+     "s": 20880,
+     "e": 21020
+    },
+    {
+     "w": "a",
+     "s": 21020,
+     "e": 21140
+    },
+    {
+     "w": "company",
+     "s": 21140,
+     "e": 21360
+    },
+    {
+     "w": "buys",
+     "s": 21360,
+     "e": 21720
+    },
+    {
+     "w": "its",
+     "s": 21720,
+     "e": 21960
+    },
+    {
+     "w": "own",
+     "s": 21960,
+     "e": 22200
+    },
+    {
+     "w": "shares,",
+     "s": 22200,
+     "e": 22620
+    },
+    {
+     "w": "it",
+     "s": 23100,
+     "e": 23260
+    },
+    {
+     "w": "is",
+     "s": 23260,
+     "e": 23400
+    },
+    {
+     "w": "buying",
+     "s": 23400,
+     "e": 23740
+    },
+    {
+     "w": "a",
+     "s": 23740,
+     "e": 23960
+    },
+    {
+     "w": "claim",
+     "s": 23960,
+     "e": 24280
+    },
+    {
+     "w": "on",
+     "s": 24280,
+     "e": 24560
+    },
+    {
+     "w": "its",
+     "s": 24560,
+     "e": 24700
+    },
+    {
+     "w": "own",
+     "s": 24700,
+     "e": 24960
+    },
+    {
+     "w": "future",
+     "s": 24960,
+     "e": 25320
+    },
+    {
+     "w": "profits",
+     "s": 25320,
+     "e": 25760
+    },
+    {
+     "w": "and",
+     "s": 25760,
+     "e": 26280
+    },
+    {
+     "w": "cancelling",
+     "s": 26280,
+     "e": 26510
+    },
+    {
+     "w": "it.",
+     "s": 26740,
+     "e": 27000
+    }
+   ]
+  },
+  {
+   "text": "Nothing about the business changes.",
+   "s": 27000,
+   "e": 29380,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 27000,
+     "e": 27980
+    },
+    {
+     "w": "about",
+     "s": 27980,
+     "e": 28360
+    },
+    {
+     "w": "the",
+     "s": 28360,
+     "e": 28520
+    },
+    {
+     "w": "business",
+     "s": 28520,
+     "e": 28860
+    },
+    {
+     "w": "changes.",
+     "s": 28860,
+     "e": 29380
+    }
+   ]
+  },
+  {
+   "text": "No factory is built, no product is launched, no customer is served.",
+   "s": 30180,
+   "e": 34540,
+   "words": [
+    {
+     "w": "No",
+     "s": 30180,
+     "e": 30280
+    },
+    {
+     "w": "factory",
+     "s": 30280,
+     "e": 30660
+    },
+    {
+     "w": "is",
+     "s": 30660,
+     "e": 30880
+    },
+    {
+     "w": "built,",
+     "s": 30880,
+     "e": 31160
+    },
+    {
+     "w": "no",
+     "s": 31740,
+     "e": 31880
+    },
+    {
+     "w": "product",
+     "s": 31880,
+     "e": 32240
+    },
+    {
+     "w": "is",
+     "s": 32240,
+     "e": 32440
+    },
+    {
+     "w": "launched,",
+     "s": 32440,
+     "e": 32840
+    },
+    {
+     "w": "no",
+     "s": 33440,
+     "e": 33540
+    },
+    {
+     "w": "customer",
+     "s": 33540,
+     "e": 33900
+    },
+    {
+     "w": "is",
+     "s": 33900,
+     "e": 34180
+    },
+    {
+     "w": "served.",
+     "s": 34180,
+     "e": 34540
+    }
+   ]
+  },
+  {
+   "text": "But the number of shares falls, so every remaining share now owns a slightly larger slice of the same pie.",
+   "s": 35300,
+   "e": 41780,
+   "words": [
+    {
+     "w": "But",
+     "s": 35300,
+     "e": 35480
+    },
+    {
+     "w": "the",
+     "s": 35480,
+     "e": 35600
+    },
+    {
+     "w": "number",
+     "s": 35600,
+     "e": 35800
+    },
+    {
+     "w": "of",
+     "s": 35800,
+     "e": 36060
+    },
+    {
+     "w": "shares",
+     "s": 36060,
+     "e": 36320
+    },
+    {
+     "w": "falls,",
+     "s": 36320,
+     "e": 36780
+    },
+    {
+     "w": "so",
+     "s": 37480,
+     "e": 37580
+    },
+    {
+     "w": "every",
+     "s": 37580,
+     "e": 37840
+    },
+    {
+     "w": "remaining",
+     "s": 37840,
+     "e": 38360
+    },
+    {
+     "w": "share",
+     "s": 38360,
+     "e": 38780
+    },
+    {
+     "w": "now",
+     "s": 38780,
+     "e": 39140
+    },
+    {
+     "w": "owns",
+     "s": 39140,
+     "e": 39480
+    },
+    {
+     "w": "a",
+     "s": 39480,
+     "e": 39700
+    },
+    {
+     "w": "slightly",
+     "s": 39700,
+     "e": 39980
+    },
+    {
+     "w": "larger",
+     "s": 39980,
+     "e": 40520
+    },
+    {
+     "w": "slice",
+     "s": 40520,
+     "e": 40860
+    },
+    {
+     "w": "of",
+     "s": 40860,
+     "e": 41140
+    },
+    {
+     "w": "the",
+     "s": 41140,
+     "e": 41280
+    },
+    {
+     "w": "same",
+     "s": 41280,
+     "e": 41500
+    },
+    {
+     "w": "pie.",
+     "s": 41500,
+     "e": 41780
+    }
+   ]
+  },
+  {
+   "text": "If the pie does not shrink, the slices get bigger, and the share price is supposed to follow.",
+   "s": 42540,
+   "e": 47560,
+   "words": [
+    {
+     "w": "If",
+     "s": 42540,
+     "e": 42800
+    },
+    {
+     "w": "the",
+     "s": 42800,
+     "e": 42940
+    },
+    {
+     "w": "pie",
+     "s": 42940,
+     "e": 43160
+    },
+    {
+     "w": "does",
+     "s": 43160,
+     "e": 43320
+    },
+    {
+     "w": "not",
+     "s": 43320,
+     "e": 43540
+    },
+    {
+     "w": "shrink,",
+     "s": 43540,
+     "e": 43820
+    },
+    {
+     "w": "the",
+     "s": 44240,
+     "e": 44340
+    },
+    {
+     "w": "slices",
+     "s": 44340,
+     "e": 44580
+    },
+    {
+     "w": "get",
+     "s": 44580,
+     "e": 44860
+    },
+    {
+     "w": "bigger,",
+     "s": 44860,
+     "e": 45160
+    },
+    {
+     "w": "and",
+     "s": 45540,
+     "e": 45800
+    },
+    {
+     "w": "the",
+     "s": 45800,
+     "e": 45940
+    },
+    {
+     "w": "share",
+     "s": 45940,
+     "e": 46160
+    },
+    {
+     "w": "price",
+     "s": 46160,
+     "e": 46420
+    },
+    {
+     "w": "is",
+     "s": 46420,
+     "e": 46660
+    },
+    {
+     "w": "supposed",
+     "s": 46660,
+     "e": 47020
+    },
+    {
+     "w": "to",
+     "s": 47020,
+     "e": 47260
+    },
+    {
+     "w": "follow.",
+     "s": 47260,
+     "e": 47560
+    }
+   ]
+  },
+  {
+   "text": "This is why buybacks are so attractive to managers.",
+   "s": 48360,
+   "e": 50880,
+   "words": [
+    {
+     "w": "This",
+     "s": 48360,
+     "e": 48600
+    },
+    {
+     "w": "is",
+     "s": 48600,
+     "e": 48720
+    },
+    {
+     "w": "why",
+     "s": 48720,
+     "e": 48940
+    },
+    {
+     "w": "buybacks",
+     "s": 48940,
+     "e": 49380
+    },
+    {
+     "w": "are",
+     "s": 49380,
+     "e": 49640
+    },
+    {
+     "w": "so",
+     "s": 49640,
+     "e": 49820
+    },
+    {
+     "w": "attractive",
+     "s": 49820,
+     "e": 50220
+    },
+    {
+     "w": "to",
+     "s": 50220,
+     "e": 50500
+    },
+    {
+     "w": "managers.",
+     "s": 50500,
+     "e": 50880
+    }
+   ]
+  },
+  {
+   "text": "They raise a number that managers are paid on, they do it without promising anything, and they can stop at any time.",
+   "s": 51520,
+   "e": 57960,
+   "words": [
+    {
+     "w": "They",
+     "s": 51520,
+     "e": 51720
+    },
+    {
+     "w": "raise",
+     "s": 51720,
+     "e": 51980
+    },
+    {
+     "w": "a",
+     "s": 51980,
+     "e": 52160
+    },
+    {
+     "w": "number",
+     "s": 52160,
+     "e": 52340
+    },
+    {
+     "w": "that",
+     "s": 52340,
+     "e": 52580
+    },
+    {
+     "w": "managers",
+     "s": 52580,
+     "e": 52960
+    },
+    {
+     "w": "are",
+     "s": 52960,
+     "e": 53160
+    },
+    {
+     "w": "paid",
+     "s": 53160,
+     "e": 53340
+    },
+    {
+     "w": "on,",
+     "s": 53340,
+     "e": 53660
+    },
+    {
+     "w": "they",
+     "s": 53980,
+     "e": 54260
+    },
+    {
+     "w": "do",
+     "s": 54260,
+     "e": 54440
+    },
+    {
+     "w": "it",
+     "s": 54440,
+     "e": 54580
+    },
+    {
+     "w": "without",
+     "s": 54580,
+     "e": 54840
+    },
+    {
+     "w": "promising",
+     "s": 54840,
+     "e": 55300
+    },
+    {
+     "w": "anything,",
+     "s": 55300,
+     "e": 55800
+    },
+    {
+     "w": "and",
+     "s": 55800,
+     "e": 56580
+    },
+    {
+     "w": "they",
+     "s": 56580,
+     "e": 56660
+    },
+    {
+     "w": "can",
+     "s": 56660,
+     "e": 56800
+    },
+    {
+     "w": "stop",
+     "s": 56800,
+     "e": 57140
+    },
+    {
+     "w": "at",
+     "s": 57140,
+     "e": 57340
+    },
+    {
+     "w": "any",
+     "s": 57340,
+     "e": 57620
+    },
+    {
+     "w": "time.",
+     "s": 57620,
+     "e": 57960
+    }
+   ]
+  },
+  {
+   "text": "They are also a confession, if you read them carefully.",
+   "s": 58800,
+   "e": 61180,
+   "words": [
+    {
+     "w": "They",
+     "s": 58800,
+     "e": 58880
+    },
+    {
+     "w": "are",
+     "s": 58880,
+     "e": 58920
+    },
+    {
+     "w": "also",
+     "s": 58920,
+     "e": 59240
+    },
+    {
+     "w": "a",
+     "s": 59240,
+     "e": 59400
+    },
+    {
+     "w": "confession,",
+     "s": 59400,
+     "e": 59820
+    },
+    {
+     "w": "if",
+     "s": 59820,
+     "e": 60280
+    },
+    {
+     "w": "you",
+     "s": 60280,
+     "e": 60420
+    },
+    {
+     "w": "read",
+     "s": 60420,
+     "e": 60580
+    },
+    {
+     "w": "them",
+     "s": 60580,
+     "e": 60740
+    },
+    {
+     "w": "carefully.",
+     "s": 60740,
+     "e": 61180
+    }
+   ]
+  },
+  {
+   "text": "A buyback says the company has more cash than it has good ideas, and the most profitable thing it can do with the money is buy a piece of what it already owns.",
+   "s": 62160,
+   "e": 70520,
+   "words": [
+    {
+     "w": "A",
+     "s": 62160,
+     "e": 62180
+    },
+    {
+     "w": "buyback",
+     "s": 62180,
+     "e": 62580
+    },
+    {
+     "w": "says",
+     "s": 62580,
+     "e": 62800
+    },
+    {
+     "w": "the",
+     "s": 62800,
+     "e": 62980
+    },
+    {
+     "w": "company",
+     "s": 62980,
+     "e": 63280
+    },
+    {
+     "w": "has",
+     "s": 63280,
+     "e": 63520
+    },
+    {
+     "w": "more",
+     "s": 63520,
+     "e": 63800
+    },
+    {
+     "w": "cash",
+     "s": 63800,
+     "e": 64180
+    },
+    {
+     "w": "than",
+     "s": 64180,
+     "e": 64460
+    },
+    {
+     "w": "it",
+     "s": 64460,
+     "e": 64580
+    },
+    {
+     "w": "has",
+     "s": 64580,
+     "e": 64800
+    },
+    {
+     "w": "good",
+     "s": 64800,
+     "e": 64960
+    },
+    {
+     "w": "ideas,",
+     "s": 64960,
+     "e": 65340
+    },
+    {
+     "w": "and",
+     "s": 66060,
+     "e": 66180
+    },
+    {
+     "w": "the",
+     "s": 66180,
+     "e": 66280
+    },
+    {
+     "w": "most",
+     "s": 66280,
+     "e": 66440
+    },
+    {
+     "w": "profitable",
+     "s": 66440,
+     "e": 66880
+    },
+    {
+     "w": "thing",
+     "s": 66880,
+     "e": 67220
+    },
+    {
+     "w": "it",
+     "s": 67220,
+     "e": 67400
+    },
+    {
+     "w": "can",
+     "s": 67400,
+     "e": 67560
+    },
+    {
+     "w": "do",
+     "s": 67560,
+     "e": 67740
+    },
+    {
+     "w": "with",
+     "s": 67740,
+     "e": 67880
+    },
+    {
+     "w": "the",
+     "s": 67880,
+     "e": 68020
+    },
+    {
+     "w": "money",
+     "s": 68020,
+     "e": 68240
+    },
+    {
+     "w": "is",
+     "s": 68240,
+     "e": 68620
+    },
+    {
+     "w": "buy",
+     "s": 68620,
+     "e": 68860
+    },
+    {
+     "w": "a",
+     "s": 68860,
+     "e": 69040
+    },
+    {
+     "w": "piece",
+     "s": 69040,
+     "e": 69280
+    },
+    {
+     "w": "of",
+     "s": 69280,
+     "e": 69480
+    },
+    {
+     "w": "what",
+     "s": 69480,
+     "e": 69600
+    },
+    {
+     "w": "it",
+     "s": 69600,
+     "e": 69720
+    },
+    {
+     "w": "already",
+     "s": 69720,
+     "e": 70080
+    },
+    {
+     "w": "owns.",
+     "s": 70080,
+     "e": 70520
+    }
+   ]
+  },
+  {
+   "text": "Sometimes that is exactly true, and the buyback is the honest answer.",
+   "s": 71620,
+   "e": 75260,
+   "words": [
+    {
+     "w": "Sometimes",
+     "s": 71620,
+     "e": 71980
+    },
+    {
+     "w": "that",
+     "s": 71980,
+     "e": 72280
+    },
+    {
+     "w": "is",
+     "s": 72280,
+     "e": 72420
+    },
+    {
+     "w": "exactly",
+     "s": 72420,
+     "e": 72780
+    },
+    {
+     "w": "true,",
+     "s": 72780,
+     "e": 73180
+    },
+    {
+     "w": "and",
+     "s": 73640,
+     "e": 73800
+    },
+    {
+     "w": "the",
+     "s": 73800,
+     "e": 73900
+    },
+    {
+     "w": "buyback",
+     "s": 73900,
+     "e": 74240
+    },
+    {
+     "w": "is",
+     "s": 74240,
+     "e": 74460
+    },
+    {
+     "w": "the",
+     "s": 74460,
+     "e": 74620
+    },
+    {
+     "w": "honest",
+     "s": 74620,
+     "e": 74880
+    },
+    {
+     "w": "answer.",
+     "s": 74880,
+     "e": 75260
+    }
+   ]
+  },
+  {
+   "text": "Sometimes it is a way of avoiding a difficult conversation about why the growth has stopped.",
+   "s": 76060,
+   "e": 80660,
+   "words": [
+    {
+     "w": "Sometimes",
+     "s": 76060,
+     "e": 76480
+    },
+    {
+     "w": "it",
+     "s": 76480,
+     "e": 76800
+    },
+    {
+     "w": "is",
+     "s": 76800,
+     "e": 76900
+    },
+    {
+     "w": "a",
+     "s": 76900,
+     "e": 77020
+    },
+    {
+     "w": "way",
+     "s": 77020,
+     "e": 77180
+    },
+    {
+     "w": "of",
+     "s": 77180,
+     "e": 77320
+    },
+    {
+     "w": "avoiding",
+     "s": 77320,
+     "e": 77680
+    },
+    {
+     "w": "a",
+     "s": 77680,
+     "e": 77940
+    },
+    {
+     "w": "difficult",
+     "s": 77940,
+     "e": 78300
+    },
+    {
+     "w": "conversation",
+     "s": 78300,
+     "e": 78840
+    },
+    {
+     "w": "about",
+     "s": 78840,
+     "e": 79320
+    },
+    {
+     "w": "why",
+     "s": 79320,
+     "e": 79660
+    },
+    {
+     "w": "the",
+     "s": 79660,
+     "e": 79820
+    },
+    {
+     "w": "growth",
+     "s": 79820,
+     "e": 80100
+    },
+    {
+     "w": "has",
+     "s": 80100,
+     "e": 80320
+    },
+    {
+     "w": "stopped.",
+     "s": 80320,
+     "e": 80660
+    }
+   ]
+  },
+  {
+   "text": "There is a second effect that is less discussed.",
+   "s": 81540,
+   "e": 83800,
+   "words": [
+    {
+     "w": "There",
+     "s": 81540,
+     "e": 81720
+    },
+    {
+     "w": "is",
+     "s": 81720,
+     "e": 81840
+    },
+    {
+     "w": "a",
+     "s": 81840,
+     "e": 82000
+    },
+    {
+     "w": "second",
+     "s": 82000,
+     "e": 82240
+    },
+    {
+     "w": "effect",
+     "s": 82240,
+     "e": 82580
+    },
+    {
+     "w": "that",
+     "s": 82580,
+     "e": 82920
+    },
+    {
+     "w": "is",
+     "s": 82920,
+     "e": 83040
+    },
+    {
+     "w": "less",
+     "s": 83040,
+     "e": 83280
+    },
+    {
+     "w": "discussed.",
+     "s": 83280,
+     "e": 83800
+    }
+   ]
+  },
+  {
+   "text": "A company that spends its cash on its own shares has less cash when the year turns bad, which is why buybacks cluster in good years and disappear in bad ones.",
+   "s": 83800,
+   "e": 93880,
+   "words": [
+    {
+     "w": "A",
+     "s": 83800,
+     "e": 84640
+    },
+    {
+     "w": "company",
+     "s": 84640,
+     "e": 84940
+    },
+    {
+     "w": "that",
+     "s": 84940,
+     "e": 85200
+    },
+    {
+     "w": "spends",
+     "s": 85200,
+     "e": 85540
+    },
+    {
+     "w": "its",
+     "s": 85540,
+     "e": 85800
+    },
+    {
+     "w": "cash",
+     "s": 85800,
+     "e": 86060
+    },
+    {
+     "w": "on",
+     "s": 86060,
+     "e": 86300
+    },
+    {
+     "w": "its",
+     "s": 86300,
+     "e": 86440
+    },
+    {
+     "w": "own",
+     "s": 86440,
+     "e": 86720
+    },
+    {
+     "w": "shares",
+     "s": 86720,
+     "e": 87160
+    },
+    {
+     "w": "has",
+     "s": 87160,
+     "e": 87600
+    },
+    {
+     "w": "less",
+     "s": 87600,
+     "e": 87860
+    },
+    {
+     "w": "cash",
+     "s": 87860,
+     "e": 88280
+    },
+    {
+     "w": "when",
+     "s": 88280,
+     "e": 88460
+    },
+    {
+     "w": "the",
+     "s": 88460,
+     "e": 88600
+    },
+    {
+     "w": "year",
+     "s": 88600,
+     "e": 88800
+    },
+    {
+     "w": "turns",
+     "s": 88800,
+     "e": 89120
+    },
+    {
+     "w": "bad,",
+     "s": 89120,
+     "e": 89480
+    },
+    {
+     "w": "which",
+     "s": 90060,
+     "e": 90180
+    },
+    {
+     "w": "is",
+     "s": 90180,
+     "e": 90320
+    },
+    {
+     "w": "why",
+     "s": 90320,
+     "e": 90540
+    },
+    {
+     "w": "buybacks",
+     "s": 90540,
+     "e": 90960
+    },
+    {
+     "w": "cluster",
+     "s": 90960,
+     "e": 91400
+    },
+    {
+     "w": "in",
+     "s": 91400,
+     "e": 91720
+    },
+    {
+     "w": "good",
+     "s": 91720,
+     "e": 91880
+    },
+    {
+     "w": "years",
+     "s": 91880,
+     "e": 92200
+    },
+    {
+     "w": "and",
+     "s": 92200,
+     "e": 92640
+    },
+    {
+     "w": "disappear",
+     "s": 92640,
+     "e": 93120
+    },
+    {
+     "w": "in",
+     "s": 93120,
+     "e": 93340
+    },
+    {
+     "w": "bad",
+     "s": 93340,
+     "e": 93560
+    },
+    {
+     "w": "ones.",
+     "s": 93560,
+     "e": 93880
+    }
+   ]
+  },
+  {
+   "text": "The purchase is cheapest when confidence is highest, which is precisely the wrong moment to be buying anything.",
+   "s": 94700,
+   "e": 100400,
+   "words": [
+    {
+     "w": "The",
+     "s": 94700,
+     "e": 94780
+    },
+    {
+     "w": "purchase",
+     "s": 94780,
+     "e": 95040
+    },
+    {
+     "w": "is",
+     "s": 95040,
+     "e": 95300
+    },
+    {
+     "w": "cheapest",
+     "s": 95300,
+     "e": 95640
+    },
+    {
+     "w": "when",
+     "s": 95640,
+     "e": 95960
+    },
+    {
+     "w": "confidence",
+     "s": 95960,
+     "e": 96380
+    },
+    {
+     "w": "is",
+     "s": 96380,
+     "e": 96620
+    },
+    {
+     "w": "highest,",
+     "s": 96620,
+     "e": 96980
+    },
+    {
+     "w": "which",
+     "s": 97560,
+     "e": 97700
+    },
+    {
+     "w": "is",
+     "s": 97700,
+     "e": 97860
+    },
+    {
+     "w": "precisely",
+     "s": 97860,
+     "e": 98260
+    },
+    {
+     "w": "the",
+     "s": 98260,
+     "e": 98580
+    },
+    {
+     "w": "wrong",
+     "s": 98580,
+     "e": 98860
+    },
+    {
+     "w": "moment",
+     "s": 98860,
+     "e": 99220
+    },
+    {
+     "w": "to",
+     "s": 99220,
+     "e": 99540
+    },
+    {
+     "w": "be",
+     "s": 99540,
+     "e": 99680
+    },
+    {
+     "w": "buying",
+     "s": 99680,
+     "e": 99920
+    },
+    {
+     "w": "anything.",
+     "s": 99920,
+     "e": 100400
+    }
+   ]
+  },
+  {
+   "text": "And because executives are often paid in shares, a buyback is a decision about their own compensation that happens to look like a decision about capital.",
+   "s": 101240,
+   "e": 109640,
+   "words": [
+    {
+     "w": "And",
+     "s": 101240,
+     "e": 101340
+    },
+    {
+     "w": "because",
+     "s": 101340,
+     "e": 101620
+    },
+    {
+     "w": "executives",
+     "s": 101620,
+     "e": 102140
+    },
+    {
+     "w": "are",
+     "s": 102140,
+     "e": 102420
+    },
+    {
+     "w": "often",
+     "s": 102420,
+     "e": 102680
+    },
+    {
+     "w": "paid",
+     "s": 102680,
+     "e": 102980
+    },
+    {
+     "w": "in",
+     "s": 102980,
+     "e": 103220
+    },
+    {
+     "w": "shares,",
+     "s": 103220,
+     "e": 103520
+    },
+    {
+     "w": "a",
+     "s": 104140,
+     "e": 104200
+    },
+    {
+     "w": "buyback",
+     "s": 104200,
+     "e": 104580
+    },
+    {
+     "w": "is",
+     "s": 104580,
+     "e": 104820
+    },
+    {
+     "w": "a",
+     "s": 104820,
+     "e": 104960
+    },
+    {
+     "w": "decision",
+     "s": 104960,
+     "e": 105320
+    },
+    {
+     "w": "about",
+     "s": 105320,
+     "e": 105600
+    },
+    {
+     "w": "their",
+     "s": 105600,
+     "e": 105780
+    },
+    {
+     "w": "own",
+     "s": 105780,
+     "e": 106040
+    },
+    {
+     "w": "compensation",
+     "s": 106040,
+     "e": 106680
+    },
+    {
+     "w": "that",
+     "s": 106680,
+     "e": 107400
+    },
+    {
+     "w": "happens",
+     "s": 107400,
+     "e": 107740
+    },
+    {
+     "w": "to",
+     "s": 107740,
+     "e": 108000
+    },
+    {
+     "w": "look",
+     "s": 108000,
+     "e": 108240
+    },
+    {
+     "w": "like",
+     "s": 108240,
+     "e": 108480
+    },
+    {
+     "w": "a",
+     "s": 108480,
+     "e": 108620
+    },
+    {
+     "w": "decision",
+     "s": 108620,
+     "e": 108960
+    },
+    {
+     "w": "about",
+     "s": 108960,
+     "e": 109240
+    },
+    {
+     "w": "capital.",
+     "s": 109240,
+     "e": 109640
+    }
+   ]
+  },
+  {
+   "text": "None of this makes buybacks wrong.",
+   "s": 110660,
+   "e": 112300,
+   "words": [
+    {
+     "w": "None",
+     "s": 110660,
+     "e": 110880
+    },
+    {
+     "w": "of",
+     "s": 110880,
+     "e": 111020
+    },
+    {
+     "w": "this",
+     "s": 111020,
+     "e": 111200
+    },
+    {
+     "w": "makes",
+     "s": 111200,
+     "e": 111440
+    },
+    {
+     "w": "buybacks",
+     "s": 111440,
+     "e": 111940
+    },
+    {
+     "w": "wrong.",
+     "s": 111940,
+     "e": 112300
+    }
+   ]
+  },
+  {
+   "text": "A company with no better use for the money should give it back, and buying shares is one way to do that.",
+   "s": 112300,
+   "e": 118440,
+   "words": [
+    {
+     "w": "A",
+     "s": 112300,
+     "e": 113180
+    },
+    {
+     "w": "company",
+     "s": 113180,
+     "e": 113400
+    },
+    {
+     "w": "with",
+     "s": 113400,
+     "e": 113700
+    },
+    {
+     "w": "no",
+     "s": 113700,
+     "e": 113940
+    },
+    {
+     "w": "better",
+     "s": 113940,
+     "e": 114180
+    },
+    {
+     "w": "use",
+     "s": 114180,
+     "e": 114440
+    },
+    {
+     "w": "for",
+     "s": 114440,
+     "e": 114640
+    },
+    {
+     "w": "the",
+     "s": 114640,
+     "e": 114760
+    },
+    {
+     "w": "money",
+     "s": 114760,
+     "e": 115000
+    },
+    {
+     "w": "should",
+     "s": 115000,
+     "e": 115380
+    },
+    {
+     "w": "give",
+     "s": 115380,
+     "e": 115580
+    },
+    {
+     "w": "it",
+     "s": 115580,
+     "e": 115720
+    },
+    {
+     "w": "back,",
+     "s": 115720,
+     "e": 116080
+    },
+    {
+     "w": "and",
+     "s": 116220,
+     "e": 116740
+    },
+    {
+     "w": "buying",
+     "s": 116740,
+     "e": 117000
+    },
+    {
+     "w": "shares",
+     "s": 117000,
+     "e": 117300
+    },
+    {
+     "w": "is",
+     "s": 117300,
+     "e": 117540
+    },
+    {
+     "w": "one",
+     "s": 117540,
+     "e": 117760
+    },
+    {
+     "w": "way",
+     "s": 117760,
+     "e": 117920
+    },
+    {
+     "w": "to",
+     "s": 117920,
+     "e": 118080
+    },
+    {
+     "w": "do",
+     "s": 118080,
+     "e": 118200
+    },
+    {
+     "w": "that.",
+     "s": 118200,
+     "e": 118440
+    }
+   ]
+  },
+  {
+   "text": "What makes them interesting is how much they reveal.",
+   "s": 119240,
+   "e": 121440,
+   "words": [
+    {
+     "w": "What",
+     "s": 119240,
+     "e": 119360
+    },
+    {
+     "w": "makes",
+     "s": 119360,
+     "e": 119540
+    },
+    {
+     "w": "them",
+     "s": 119540,
+     "e": 119740
+    },
+    {
+     "w": "interesting",
+     "s": 119740,
+     "e": 120220
+    },
+    {
+     "w": "is",
+     "s": 120220,
+     "e": 120540
+    },
+    {
+     "w": "how",
+     "s": 120540,
+     "e": 120740
+    },
+    {
+     "w": "much",
+     "s": 120740,
+     "e": 120920
+    },
+    {
+     "w": "they",
+     "s": 120920,
+     "e": 121120
+    },
+    {
+     "w": "reveal.",
+     "s": 121120,
+     "e": 121440
+    }
+   ]
+  },
+  {
+   "text": "A dividend is a promise you keep every quarter.",
+   "s": 122340,
+   "e": 124540,
+   "words": [
+    {
+     "w": "A",
+     "s": 122340,
+     "e": 122420
+    },
+    {
+     "w": "dividend",
+     "s": 122420,
+     "e": 122700
+    },
+    {
+     "w": "is",
+     "s": 122700,
+     "e": 123060
+    },
+    {
+     "w": "a",
+     "s": 123060,
+     "e": 123260
+    },
+    {
+     "w": "promise",
+     "s": 123260,
+     "e": 123440
+    },
+    {
+     "w": "you",
+     "s": 123440,
+     "e": 123680
+    },
+    {
+     "w": "keep",
+     "s": 123680,
+     "e": 123900
+    },
+    {
+     "w": "every",
+     "s": 123900,
+     "e": 124240
+    },
+    {
+     "w": "quarter.",
+     "s": 124240,
+     "e": 124540
+    }
+   ]
+  },
+  {
+   "text": "A buyback is a judgment about the future, made by people who will be judged on the next number.",
+   "s": 125660,
+   "e": 132960,
+   "words": [
+    {
+     "w": "A",
+     "s": 125660,
+     "e": 125960
+    },
+    {
+     "w": "buyback",
+     "s": 125960,
+     "e": 126500
+    },
+    {
+     "w": "is",
+     "s": 126500,
+     "e": 126920
+    },
+    {
+     "w": "a",
+     "s": 126920,
+     "e": 127140
+    },
+    {
+     "w": "judgment",
+     "s": 127140,
+     "e": 127420
+    },
+    {
+     "w": "about",
+     "s": 127420,
+     "e": 128000
+    },
+    {
+     "w": "the",
+     "s": 128000,
+     "e": 128260
+    },
+    {
+     "w": "future,",
+     "s": 128260,
+     "e": 128700
+    },
+    {
+     "w": "made",
+     "s": 129020,
+     "e": 129700
+    },
+    {
+     "w": "by",
+     "s": 129700,
+     "e": 129960
+    },
+    {
+     "w": "people",
+     "s": 129960,
+     "e": 130440
+    },
+    {
+     "w": "who",
+     "s": 130440,
+     "e": 130860
+    },
+    {
+     "w": "will",
+     "s": 130860,
+     "e": 131000
+    },
+    {
+     "w": "be",
+     "s": 131000,
+     "e": 131160
+    },
+    {
+     "w": "judged",
+     "s": 131160,
+     "e": 131520
+    },
+    {
+     "w": "on",
+     "s": 131520,
+     "e": 132020
+    },
+    {
+     "w": "the",
+     "s": 132020,
+     "e": 132180
+    },
+    {
+     "w": "next",
+     "s": 132180,
+     "e": 132500
+    },
+    {
+     "w": "number.",
+     "s": 132500,
+     "e": 132960
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "claim",
+   "en": "a legal right to something",
+   "ar": "حق ومطالبة",
+   "ex": "it is buying a claim on its own future profits"
+  },
+  {
+   "w": "cancelling",
+   "en": "ending something so it no longer counts",
+   "ar": "بيلغي",
+   "ex": "a claim on its own future profits and cancelling it"
+  },
+  {
+   "w": "slice",
+   "en": "a share or portion of something larger",
+   "ar": "حصة أو نصيب",
+   "ex": "every remaining share now owns a slightly larger slice of the same pie"
+  },
+  {
+   "w": "confession",
+   "en": "an admission of something you would rather not say",
+   "ar": "اعتراف",
+   "ex": "They are also a confession"
+  },
+  {
+   "w": "compensation",
+   "en": "the money and rewards paid for a job",
+   "ar": "تعويضات وأجر",
+   "ex": "a decision about their own compensation"
+  },
+  {
+   "w": "dividend",
+   "en": "money paid to shareholders out of profits",
+   "ar": "توزيعات الأرباح",
+   "ex": "A dividend is a promise you keep every quarter."
+  },
+  {
+   "w": "capital",
+   "en": "money used to run or grow a business",
+   "ar": "رأس المال",
+   "ex": "a decision about capital"
+  },
+  {
+   "w": "cluster",
+   "en": "happen close together in time",
+   "ar": "بيتجمّعوا في نفس الفترة",
+   "ex": "buybacks cluster in good years"
+  },
+  {
+   "w": "executives",
+   "en": "the senior managers of a company",
+   "ar": "المديرين التنفيذيين",
+   "ex": "because executives are often paid in shares"
+  },
+  {
+   "w": "judgment",
+   "en": "the ability to decide well, or a decision itself",
+   "ar": "حكم وتقدير",
+   "ex": "A buyback is a judgment about the future"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What happens when a company buys its own shares?",
+   "options": [
+    "a) The remaining shares own a larger slice of the same profits",
+    "b) The business gets bigger",
+    "c) The company pays less tax"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why do buybacks cluster in good years?",
+   "options": [
+    "a) Because regulators prefer them then",
+    "b) Because a company has more cash when things go well and less when they turn bad",
+    "c) Because interest rates are lower"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say a buyback really is?",
+   "options": [
+    "a) A promise kept every quarter",
+    "b) A way to avoid paying dividends",
+    "c) A judgment about the future by people judged on the next number"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.74,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 133.4,
+  "word_count": 387
+ }
+}
