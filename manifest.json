@@ -769,12 +769,26 @@
    "audio": "audio/c1-the-company-that-buys-itself.mp3",
    "audioSha256": "8fa2447fda0f8553fe80649a80c30ef27814b5c53b7c8a490ff463bafb77eb15",
    "image": "images/c1-the-company-that-buys-itself.jpg"
+  },
+  {
+   "id": "c1-the-company-that-sells-nothing",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Company That Sells Nothing",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 355,
+   "durationS": 130.16,
+   "file": "articles/c1-the-company-that-sells-nothing.json",
+   "audio": "audio/c1-the-company-that-sells-nothing.mp3",
+   "audioSha256": "b83d881a0cd1e17f6b5901e211d375b134c0c2cfdb3a5e1819cab1b29d70b54a",
+   "image": "images/c1-the-company-that-sells-nothing.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 56,
+ "version": 57,
  "series": [
   {
    "id": "series-phrasal-verbs",
