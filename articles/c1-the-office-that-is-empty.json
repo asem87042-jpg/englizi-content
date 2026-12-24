@@ -1,0 +1,1885 @@
+{
+ "id": "c1-the-office-that-is-empty",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Office That Is Empty",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-office-that-is-empty.mp3",
+ "duration_s": 124.92,
+ "sentences": [
+  {
+   "text": "The Office That Is Empty",
+   "s": 0,
+   "e": 1860,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 560
+    },
+    {
+     "w": "Office",
+     "s": 560,
+     "e": 940
+    },
+    {
+     "w": "That",
+     "s": 940,
+     "e": 1260
+    },
+    {
+     "w": "Is",
+     "s": 1260,
+     "e": 1400
+    },
+    {
+     "w": "Empty",
+     "s": 1400,
+     "e": 1860
+    }
+   ]
+  },
+  {
+   "text": "A lease is a promise about the future written by two people who cannot see it.",
+   "s": 3580,
+   "e": 8340,
+   "words": [
+    {
+     "w": "A",
+     "s": 3580,
+     "e": 3660
+    },
+    {
+     "w": "lease",
+     "s": 3660,
+     "e": 3740
+    },
+    {
+     "w": "is",
+     "s": 3740,
+     "e": 4100
+    },
+    {
+     "w": "a",
+     "s": 4100,
+     "e": 4280
+    },
+    {
+     "w": "promise",
+     "s": 4280,
+     "e": 4520
+    },
+    {
+     "w": "about",
+     "s": 4520,
+     "e": 4860
+    },
+    {
+     "w": "the",
+     "s": 4860,
+     "e": 5040
+    },
+    {
+     "w": "future",
+     "s": 5040,
+     "e": 5400
+    },
+    {
+     "w": "written",
+     "s": 6020,
+     "e": 6240
+    },
+    {
+     "w": "by",
+     "s": 6240,
+     "e": 6500
+    },
+    {
+     "w": "two",
+     "s": 6500,
+     "e": 6700
+    },
+    {
+     "w": "people",
+     "s": 6700,
+     "e": 7040
+    },
+    {
+     "w": "who",
+     "s": 7040,
+     "e": 7260
+    },
+    {
+     "w": "cannot",
+     "s": 7260,
+     "e": 7540
+    },
+    {
+     "w": "see",
+     "s": 7540,
+     "e": 7840
+    },
+    {
+     "w": "it.",
+     "s": 7840,
+     "e": 8340
+    }
+   ]
+  },
+  {
+   "text": "For most of the last century the promise was easy to keep, because a good building in a good city rented itself.",
+   "s": 9100,
+   "e": 15740,
+   "words": [
+    {
+     "w": "For",
+     "s": 9100,
+     "e": 9220
+    },
+    {
+     "w": "most",
+     "s": 9220,
+     "e": 9400
+    },
+    {
+     "w": "of",
+     "s": 9400,
+     "e": 9620
+    },
+    {
+     "w": "the",
+     "s": 9620,
+     "e": 9700
+    },
+    {
+     "w": "last",
+     "s": 9700,
+     "e": 9940
+    },
+    {
+     "w": "century",
+     "s": 9940,
+     "e": 10500
+    },
+    {
+     "w": "the",
+     "s": 10940,
+     "e": 11100
+    },
+    {
+     "w": "promise",
+     "s": 11100,
+     "e": 11340
+    },
+    {
+     "w": "was",
+     "s": 11340,
+     "e": 11580
+    },
+    {
+     "w": "easy",
+     "s": 11580,
+     "e": 11840
+    },
+    {
+     "w": "to",
+     "s": 11840,
+     "e": 12040
+    },
+    {
+     "w": "keep,",
+     "s": 12040,
+     "e": 12340
+    },
+    {
+     "w": "because",
+     "s": 12720,
+     "e": 13100
+    },
+    {
+     "w": "a",
+     "s": 13100,
+     "e": 13260
+    },
+    {
+     "w": "good",
+     "s": 13260,
+     "e": 13460
+    },
+    {
+     "w": "building",
+     "s": 13460,
+     "e": 13840
+    },
+    {
+     "w": "in",
+     "s": 13840,
+     "e": 14160
+    },
+    {
+     "w": "a",
+     "s": 14160,
+     "e": 14260
+    },
+    {
+     "w": "good",
+     "s": 14260,
+     "e": 14420
+    },
+    {
+     "w": "city",
+     "s": 14420,
+     "e": 14800
+    },
+    {
+     "w": "rented",
+     "s": 14800,
+     "e": 15240
+    },
+    {
+     "w": "itself.",
+     "s": 15240,
+     "e": 15740
+    }
+   ]
+  },
+  {
+   "text": "Then the desks emptied, and the arithmetic underneath the promise became visible.",
+   "s": 16860,
+   "e": 22180,
+   "words": [
+    {
+     "w": "Then",
+     "s": 16860,
+     "e": 17180
+    },
+    {
+     "w": "the",
+     "s": 17180,
+     "e": 17720
+    },
+    {
+     "w": "desks",
+     "s": 17720,
+     "e": 18000
+    },
+    {
+     "w": "emptied,",
+     "s": 18000,
+     "e": 18560
+    },
+    {
+     "w": "and",
+     "s": 19120,
+     "e": 19400
+    },
+    {
+     "w": "the",
+     "s": 19400,
+     "e": 19480
+    },
+    {
+     "w": "arithmetic",
+     "s": 19480,
+     "e": 19900
+    },
+    {
+     "w": "underneath",
+     "s": 19900,
+     "e": 20520
+    },
+    {
+     "w": "the",
+     "s": 20520,
+     "e": 20780
+    },
+    {
+     "w": "promise",
+     "s": 20780,
+     "e": 21240
+    },
+    {
+     "w": "became",
+     "s": 21240,
+     "e": 21720
+    },
+    {
+     "w": "visible.",
+     "s": 21720,
+     "e": 22180
+    }
+   ]
+  },
+  {
+   "text": "An office building is not valuable because it is beautiful.",
+   "s": 23520,
+   "e": 26700,
+   "words": [
+    {
+     "w": "An",
+     "s": 23520,
+     "e": 23700
+    },
+    {
+     "w": "office",
+     "s": 23700,
+     "e": 23980
+    },
+    {
+     "w": "building",
+     "s": 23980,
+     "e": 24320
+    },
+    {
+     "w": "is",
+     "s": 24320,
+     "e": 24880
+    },
+    {
+     "w": "not",
+     "s": 24880,
+     "e": 25040
+    },
+    {
+     "w": "valuable",
+     "s": 25040,
+     "e": 25520
+    },
+    {
+     "w": "because",
+     "s": 25520,
+     "e": 25880
+    },
+    {
+     "w": "it",
+     "s": 25880,
+     "e": 26040
+    },
+    {
+     "w": "is",
+     "s": 26040,
+     "e": 26220
+    },
+    {
+     "w": "beautiful.",
+     "s": 26220,
+     "e": 26700
+    }
+   ]
+  },
+  {
+   "text": "It is valuable because it sits where people want to be, and people wanted to be there because that is where the work was.",
+   "s": 26700,
+   "e": 34360,
+   "words": [
+    {
+     "w": "It",
+     "s": 26700,
+     "e": 27580
+    },
+    {
+     "w": "is",
+     "s": 27580,
+     "e": 27720
+    },
+    {
+     "w": "valuable",
+     "s": 27720,
+     "e": 28120
+    },
+    {
+     "w": "because",
+     "s": 28120,
+     "e": 28520
+    },
+    {
+     "w": "it",
+     "s": 28520,
+     "e": 28680
+    },
+    {
+     "w": "sits",
+     "s": 28680,
+     "e": 28920
+    },
+    {
+     "w": "where",
+     "s": 28920,
+     "e": 29200
+    },
+    {
+     "w": "people",
+     "s": 29200,
+     "e": 29420
+    },
+    {
+     "w": "want",
+     "s": 29420,
+     "e": 29700
+    },
+    {
+     "w": "to",
+     "s": 29700,
+     "e": 29880
+    },
+    {
+     "w": "be,",
+     "s": 29880,
+     "e": 30140
+    },
+    {
+     "w": "and",
+     "s": 31080,
+     "e": 31340
+    },
+    {
+     "w": "people",
+     "s": 31340,
+     "e": 31540
+    },
+    {
+     "w": "wanted",
+     "s": 31540,
+     "e": 31840
+    },
+    {
+     "w": "to",
+     "s": 31840,
+     "e": 32020
+    },
+    {
+     "w": "be",
+     "s": 32020,
+     "e": 32160
+    },
+    {
+     "w": "there",
+     "s": 32160,
+     "e": 32540
+    },
+    {
+     "w": "because",
+     "s": 32540,
+     "e": 33080
+    },
+    {
+     "w": "that",
+     "s": 33080,
+     "e": 33340
+    },
+    {
+     "w": "is",
+     "s": 33340,
+     "e": 33480
+    },
+    {
+     "w": "where",
+     "s": 33480,
+     "e": 33640
+    },
+    {
+     "w": "the",
+     "s": 33640,
+     "e": 33780
+    },
+    {
+     "w": "work",
+     "s": 33780,
+     "e": 33980
+    },
+    {
+     "w": "was.",
+     "s": 33980,
+     "e": 34360
+    }
+   ]
+  },
+  {
+   "text": "Once the work can happen somewhere else, the location loses part of its argument, and the building becomes a bet on a habit.",
+   "s": 35420,
+   "e": 42480,
+   "words": [
+    {
+     "w": "Once",
+     "s": 35420,
+     "e": 35660
+    },
+    {
+     "w": "the",
+     "s": 35660,
+     "e": 35840
+    },
+    {
+     "w": "work",
+     "s": 35840,
+     "e": 36000
+    },
+    {
+     "w": "can",
+     "s": 36000,
+     "e": 36180
+    },
+    {
+     "w": "happen",
+     "s": 36180,
+     "e": 36500
+    },
+    {
+     "w": "somewhere",
+     "s": 36500,
+     "e": 36860
+    },
+    {
+     "w": "else,",
+     "s": 36860,
+     "e": 37220
+    },
+    {
+     "w": "the",
+     "s": 37700,
+     "e": 37900
+    },
+    {
+     "w": "location",
+     "s": 37900,
+     "e": 38260
+    },
+    {
+     "w": "loses",
+     "s": 38260,
+     "e": 38640
+    },
+    {
+     "w": "part",
+     "s": 38640,
+     "e": 38980
+    },
+    {
+     "w": "of",
+     "s": 38980,
+     "e": 39100
+    },
+    {
+     "w": "its",
+     "s": 39100,
+     "e": 39220
+    },
+    {
+     "w": "argument,",
+     "s": 39220,
+     "e": 39620
+    },
+    {
+     "w": "and",
+     "s": 40100,
+     "e": 40500
+    },
+    {
+     "w": "the",
+     "s": 40500,
+     "e": 40580
+    },
+    {
+     "w": "building",
+     "s": 40580,
+     "e": 40820
+    },
+    {
+     "w": "becomes",
+     "s": 40820,
+     "e": 41260
+    },
+    {
+     "w": "a",
+     "s": 41260,
+     "e": 41520
+    },
+    {
+     "w": "bet",
+     "s": 41520,
+     "e": 41680
+    },
+    {
+     "w": "on",
+     "s": 41680,
+     "e": 42020
+    },
+    {
+     "w": "a",
+     "s": 42020,
+     "e": 42160
+    },
+    {
+     "w": "habit.",
+     "s": 42160,
+     "e": 42480
+    }
+   ]
+  },
+  {
+   "text": "The owners of the bet are rarely the people who made it.",
+   "s": 43700,
+   "e": 46860,
+   "words": [
+    {
+     "w": "The",
+     "s": 43700,
+     "e": 44000
+    },
+    {
+     "w": "owners",
+     "s": 44000,
+     "e": 44240
+    },
+    {
+     "w": "of",
+     "s": 44240,
+     "e": 44460
+    },
+    {
+     "w": "the",
+     "s": 44460,
+     "e": 44560
+    },
+    {
+     "w": "bet",
+     "s": 44560,
+     "e": 44780
+    },
+    {
+     "w": "are",
+     "s": 44780,
+     "e": 45320
+    },
+    {
+     "w": "rarely",
+     "s": 45320,
+     "e": 45620
+    },
+    {
+     "w": "the",
+     "s": 45620,
+     "e": 45800
+    },
+    {
+     "w": "people",
+     "s": 45800,
+     "e": 46020
+    },
+    {
+     "w": "who",
+     "s": 46020,
+     "e": 46220
+    },
+    {
+     "w": "made",
+     "s": 46220,
+     "e": 46440
+    },
+    {
+     "w": "it.",
+     "s": 46440,
+     "e": 46860
+    }
+   ]
+  },
+  {
+   "text": "Most large buildings are held by funds, which hold them on behalf of pensions and savers, which means the loss arrives somewhere far from the decision.",
+   "s": 47660,
+   "e": 56260,
+   "words": [
+    {
+     "w": "Most",
+     "s": 47660,
+     "e": 47940
+    },
+    {
+     "w": "large",
+     "s": 47940,
+     "e": 48280
+    },
+    {
+     "w": "buildings",
+     "s": 48280,
+     "e": 48660
+    },
+    {
+     "w": "are",
+     "s": 48660,
+     "e": 48900
+    },
+    {
+     "w": "held",
+     "s": 48900,
+     "e": 49100
+    },
+    {
+     "w": "by",
+     "s": 49100,
+     "e": 49320
+    },
+    {
+     "w": "funds,",
+     "s": 49320,
+     "e": 49720
+    },
+    {
+     "w": "which",
+     "s": 49720,
+     "e": 50260
+    },
+    {
+     "w": "hold",
+     "s": 50260,
+     "e": 50500
+    },
+    {
+     "w": "them",
+     "s": 50500,
+     "e": 50640
+    },
+    {
+     "w": "on",
+     "s": 50640,
+     "e": 50800
+    },
+    {
+     "w": "behalf",
+     "s": 50800,
+     "e": 51020
+    },
+    {
+     "w": "of",
+     "s": 51020,
+     "e": 51240
+    },
+    {
+     "w": "pensions",
+     "s": 51240,
+     "e": 51600
+    },
+    {
+     "w": "and",
+     "s": 51600,
+     "e": 51980
+    },
+    {
+     "w": "savers,",
+     "s": 51980,
+     "e": 52400
+    },
+    {
+     "w": "which",
+     "s": 52400,
+     "e": 53220
+    },
+    {
+     "w": "means",
+     "s": 53220,
+     "e": 53480
+    },
+    {
+     "w": "the",
+     "s": 53480,
+     "e": 53840
+    },
+    {
+     "w": "loss",
+     "s": 53840,
+     "e": 54060
+    },
+    {
+     "w": "arrives",
+     "s": 54060,
+     "e": 54540
+    },
+    {
+     "w": "somewhere",
+     "s": 54540,
+     "e": 55020
+    },
+    {
+     "w": "far",
+     "s": 55020,
+     "e": 55460
+    },
+    {
+     "w": "from",
+     "s": 55460,
+     "e": 55740
+    },
+    {
+     "w": "the",
+     "s": 55740,
+     "e": 55860
+    },
+    {
+     "w": "decision.",
+     "s": 55860,
+     "e": 56260
+    }
+   ]
+  },
+  {
+   "text": "This is why the market moves so slowly.",
+   "s": 57580,
+   "e": 59360,
+   "words": [
+    {
+     "w": "This",
+     "s": 57580,
+     "e": 57620
+    },
+    {
+     "w": "is",
+     "s": 57620,
+     "e": 57740
+    },
+    {
+     "w": "why",
+     "s": 57740,
+     "e": 57940
+    },
+    {
+     "w": "the",
+     "s": 57940,
+     "e": 58080
+    },
+    {
+     "w": "market",
+     "s": 58080,
+     "e": 58280
+    },
+    {
+     "w": "moves",
+     "s": 58280,
+     "e": 58580
+    },
+    {
+     "w": "so",
+     "s": 58580,
+     "e": 58820
+    },
+    {
+     "w": "slowly.",
+     "s": 58820,
+     "e": 59360
+    }
+   ]
+  },
+  {
+   "text": "A landlord with an empty floor has three choices: cut the rent, spend money to make the building better, or wait and hope.",
+   "s": 60540,
+   "e": 68620,
+   "words": [
+    {
+     "w": "A",
+     "s": 60540,
+     "e": 60560
+    },
+    {
+     "w": "landlord",
+     "s": 60560,
+     "e": 60940
+    },
+    {
+     "w": "with",
+     "s": 60940,
+     "e": 61180
+    },
+    {
+     "w": "an",
+     "s": 61180,
+     "e": 61300
+    },
+    {
+     "w": "empty",
+     "s": 61300,
+     "e": 61560
+    },
+    {
+     "w": "floor",
+     "s": 61560,
+     "e": 61900
+    },
+    {
+     "w": "has",
+     "s": 61900,
+     "e": 62380
+    },
+    {
+     "w": "three",
+     "s": 62380,
+     "e": 62700
+    },
+    {
+     "w": "choices:",
+     "s": 62700,
+     "e": 63180
+    },
+    {
+     "w": "cut",
+     "s": 64200,
+     "e": 64240
+    },
+    {
+     "w": "the",
+     "s": 64240,
+     "e": 64400
+    },
+    {
+     "w": "rent,",
+     "s": 64400,
+     "e": 64640
+    },
+    {
+     "w": "spend",
+     "s": 65560,
+     "e": 65580
+    },
+    {
+     "w": "money",
+     "s": 65580,
+     "e": 65840
+    },
+    {
+     "w": "to",
+     "s": 65840,
+     "e": 66020
+    },
+    {
+     "w": "make",
+     "s": 66020,
+     "e": 66160
+    },
+    {
+     "w": "the",
+     "s": 66160,
+     "e": 66300
+    },
+    {
+     "w": "building",
+     "s": 66300,
+     "e": 66540
+    },
+    {
+     "w": "better,",
+     "s": 66540,
+     "e": 66860
+    },
+    {
+     "w": "or",
+     "s": 67460,
+     "e": 67740
+    },
+    {
+     "w": "wait",
+     "s": 67740,
+     "e": 67980
+    },
+    {
+     "w": "and",
+     "s": 67980,
+     "e": 68340
+    },
+    {
+     "w": "hope.",
+     "s": 68340,
+     "e": 68620
+    }
+   ]
+  },
+  {
+   "text": "Cutting the rent tells every other tenant what the space is worth, so the landlord waits, and the emptiness becomes a strategy rather than a mistake.",
+   "s": 69940,
+   "e": 78660,
+   "words": [
+    {
+     "w": "Cutting",
+     "s": 69940,
+     "e": 70060
+    },
+    {
+     "w": "the",
+     "s": 70060,
+     "e": 70260
+    },
+    {
+     "w": "rent",
+     "s": 70260,
+     "e": 70480
+    },
+    {
+     "w": "tells",
+     "s": 70480,
+     "e": 71000
+    },
+    {
+     "w": "every",
+     "s": 71000,
+     "e": 71380
+    },
+    {
+     "w": "other",
+     "s": 71380,
+     "e": 71620
+    },
+    {
+     "w": "tenant",
+     "s": 71620,
+     "e": 71920
+    },
+    {
+     "w": "what",
+     "s": 71920,
+     "e": 72160
+    },
+    {
+     "w": "the",
+     "s": 72160,
+     "e": 72320
+    },
+    {
+     "w": "space",
+     "s": 72320,
+     "e": 72560
+    },
+    {
+     "w": "is",
+     "s": 72560,
+     "e": 72720
+    },
+    {
+     "w": "worth,",
+     "s": 72720,
+     "e": 73060
+    },
+    {
+     "w": "so",
+     "s": 73520,
+     "e": 73980
+    },
+    {
+     "w": "the",
+     "s": 73980,
+     "e": 74120
+    },
+    {
+     "w": "landlord",
+     "s": 74120,
+     "e": 74480
+    },
+    {
+     "w": "waits,",
+     "s": 74480,
+     "e": 74820
+    },
+    {
+     "w": "and",
+     "s": 75620,
+     "e": 75800
+    },
+    {
+     "w": "the",
+     "s": 75800,
+     "e": 75880
+    },
+    {
+     "w": "emptiness",
+     "s": 75880,
+     "e": 76240
+    },
+    {
+     "w": "becomes",
+     "s": 76240,
+     "e": 76640
+    },
+    {
+     "w": "a",
+     "s": 76640,
+     "e": 76880
+    },
+    {
+     "w": "strategy",
+     "s": 76880,
+     "e": 77400
+    },
+    {
+     "w": "rather",
+     "s": 77400,
+     "e": 77940
+    },
+    {
+     "w": "than",
+     "s": 77940,
+     "e": 78220
+    },
+    {
+     "w": "a",
+     "s": 78220,
+     "e": 78300
+    },
+    {
+     "w": "mistake.",
+     "s": 78300,
+     "e": 78660
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile the tenant has discovered something the landlord cannot take back.",
+   "s": 79780,
+   "e": 83920,
+   "words": [
+    {
+     "w": "Meanwhile",
+     "s": 79780,
+     "e": 80380
+    },
+    {
+     "w": "the",
+     "s": 80920,
+     "e": 80940
+    },
+    {
+     "w": "tenant",
+     "s": 80940,
+     "e": 81120
+    },
+    {
+     "w": "has",
+     "s": 81120,
+     "e": 81360
+    },
+    {
+     "w": "discovered",
+     "s": 81360,
+     "e": 81760
+    },
+    {
+     "w": "something",
+     "s": 81760,
+     "e": 82100
+    },
+    {
+     "w": "the",
+     "s": 82100,
+     "e": 82300
+    },
+    {
+     "w": "landlord",
+     "s": 82300,
+     "e": 82680
+    },
+    {
+     "w": "cannot",
+     "s": 82680,
+     "e": 83040
+    },
+    {
+     "w": "take",
+     "s": 83040,
+     "e": 83300
+    },
+    {
+     "w": "back.",
+     "s": 83300,
+     "e": 83920
+    }
+   ]
+  },
+  {
+   "text": "A company that has already paid for the empty desks has learned that it can hire people it could never have persuaded to move.",
+   "s": 84820,
+   "e": 90880,
+   "words": [
+    {
+     "w": "A",
+     "s": 84820,
+     "e": 84920
+    },
+    {
+     "w": "company",
+     "s": 84920,
+     "e": 85160
+    },
+    {
+     "w": "that",
+     "s": 85160,
+     "e": 85440
+    },
+    {
+     "w": "has",
+     "s": 85440,
+     "e": 85600
+    },
+    {
+     "w": "already",
+     "s": 85600,
+     "e": 85960
+    },
+    {
+     "w": "paid",
+     "s": 85960,
+     "e": 86260
+    },
+    {
+     "w": "for",
+     "s": 86260,
+     "e": 86480
+    },
+    {
+     "w": "the",
+     "s": 86480,
+     "e": 86580
+    },
+    {
+     "w": "empty",
+     "s": 86580,
+     "e": 86800
+    },
+    {
+     "w": "desks",
+     "s": 86800,
+     "e": 87120
+    },
+    {
+     "w": "has",
+     "s": 87120,
+     "e": 87620
+    },
+    {
+     "w": "learned",
+     "s": 87620,
+     "e": 87920
+    },
+    {
+     "w": "that",
+     "s": 87920,
+     "e": 88080
+    },
+    {
+     "w": "it",
+     "s": 88080,
+     "e": 88220
+    },
+    {
+     "w": "can",
+     "s": 88220,
+     "e": 88360
+    },
+    {
+     "w": "hire",
+     "s": 88360,
+     "e": 88600
+    },
+    {
+     "w": "people",
+     "s": 88600,
+     "e": 89000
+    },
+    {
+     "w": "it",
+     "s": 89000,
+     "e": 89240
+    },
+    {
+     "w": "could",
+     "s": 89240,
+     "e": 89360
+    },
+    {
+     "w": "never",
+     "s": 89360,
+     "e": 89680
+    },
+    {
+     "w": "have",
+     "s": 89680,
+     "e": 89920
+    },
+    {
+     "w": "persuaded",
+     "s": 89920,
+     "e": 90300
+    },
+    {
+     "w": "to",
+     "s": 90300,
+     "e": 90600
+    },
+    {
+     "w": "move.",
+     "s": 90600,
+     "e": 90880
+    }
+   ]
+  },
+  {
+   "text": "The labour market quietly widened, and the widening is permanent.",
+   "s": 91980,
+   "e": 96160,
+   "words": [
+    {
+     "w": "The",
+     "s": 91980,
+     "e": 92240
+    },
+    {
+     "w": "labour",
+     "s": 92240,
+     "e": 92340
+    },
+    {
+     "w": "market",
+     "s": 92440,
+     "e": 92820
+    },
+    {
+     "w": "quietly",
+     "s": 92820,
+     "e": 93420
+    },
+    {
+     "w": "widened,",
+     "s": 93420,
+     "e": 93880
+    },
+    {
+     "w": "and",
+     "s": 94720,
+     "e": 94840
+    },
+    {
+     "w": "the",
+     "s": 94840,
+     "e": 94940
+    },
+    {
+     "w": "widening",
+     "s": 94940,
+     "e": 95280
+    },
+    {
+     "w": "is",
+     "s": 95280,
+     "e": 95760
+    },
+    {
+     "w": "permanent.",
+     "s": 95760,
+     "e": 96160
+    }
+   ]
+  },
+  {
+   "text": "The interesting question is not whether offices come back.",
+   "s": 97660,
+   "e": 100440,
+   "words": [
+    {
+     "w": "The",
+     "s": 97660,
+     "e": 97840
+    },
+    {
+     "w": "interesting",
+     "s": 97840,
+     "e": 98200
+    },
+    {
+     "w": "question",
+     "s": 98200,
+     "e": 98560
+    },
+    {
+     "w": "is",
+     "s": 98560,
+     "e": 98860
+    },
+    {
+     "w": "not",
+     "s": 98860,
+     "e": 99020
+    },
+    {
+     "w": "whether",
+     "s": 99020,
+     "e": 99260
+    },
+    {
+     "w": "offices",
+     "s": 99260,
+     "e": 99720
+    },
+    {
+     "w": "come",
+     "s": 99720,
+     "e": 100060
+    },
+    {
+     "w": "back.",
+     "s": 100060,
+     "e": 100440
+    }
+   ]
+  },
+  {
+   "text": "Some will, smaller and better, for the work that genuinely needs a room.",
+   "s": 101320,
+   "e": 105520,
+   "words": [
+    {
+     "w": "Some",
+     "s": 101320,
+     "e": 101560
+    },
+    {
+     "w": "will,",
+     "s": 101560,
+     "e": 101820
+    },
+    {
+     "w": "smaller",
+     "s": 102340,
+     "e": 102700
+    },
+    {
+     "w": "and",
+     "s": 102700,
+     "e": 103120
+    },
+    {
+     "w": "better,",
+     "s": 103120,
+     "e": 103380
+    },
+    {
+     "w": "for",
+     "s": 103780,
+     "e": 103940
+    },
+    {
+     "w": "the",
+     "s": 103940,
+     "e": 104040
+    },
+    {
+     "w": "work",
+     "s": 104040,
+     "e": 104200
+    },
+    {
+     "w": "that",
+     "s": 104200,
+     "e": 104400
+    },
+    {
+     "w": "genuinely",
+     "s": 104400,
+     "e": 104700
+    },
+    {
+     "w": "needs",
+     "s": 104700,
+     "e": 105100
+    },
+    {
+     "w": "a",
+     "s": 105100,
+     "e": 105260
+    },
+    {
+     "w": "room.",
+     "s": 105260,
+     "e": 105520
+    }
+   ]
+  },
+  {
+   "text": "The question is what a city does when its most expensive buildings are worth less than the loans attached to them, and who is holding the difference.",
+   "s": 106140,
+   "e": 114680,
+   "words": [
+    {
+     "w": "The",
+     "s": 106140,
+     "e": 106700
+    },
+    {
+     "w": "question",
+     "s": 106700,
+     "e": 107120
+    },
+    {
+     "w": "is",
+     "s": 107120,
+     "e": 107680
+    },
+    {
+     "w": "what",
+     "s": 107680,
+     "e": 107880
+    },
+    {
+     "w": "a",
+     "s": 107880,
+     "e": 108000
+    },
+    {
+     "w": "city",
+     "s": 108000,
+     "e": 108140
+    },
+    {
+     "w": "does",
+     "s": 108140,
+     "e": 108520
+    },
+    {
+     "w": "when",
+     "s": 108520,
+     "e": 108840
+    },
+    {
+     "w": "its",
+     "s": 108840,
+     "e": 108980
+    },
+    {
+     "w": "most",
+     "s": 108980,
+     "e": 109180
+    },
+    {
+     "w": "expensive",
+     "s": 109180,
+     "e": 109660
+    },
+    {
+     "w": "buildings",
+     "s": 109660,
+     "e": 110140
+    },
+    {
+     "w": "are",
+     "s": 110140,
+     "e": 110500
+    },
+    {
+     "w": "worth",
+     "s": 110500,
+     "e": 110780
+    },
+    {
+     "w": "less",
+     "s": 110780,
+     "e": 111060
+    },
+    {
+     "w": "than",
+     "s": 111060,
+     "e": 111320
+    },
+    {
+     "w": "the",
+     "s": 111320,
+     "e": 111420
+    },
+    {
+     "w": "loans",
+     "s": 111420,
+     "e": 111660
+    },
+    {
+     "w": "attached",
+     "s": 111660,
+     "e": 112020
+    },
+    {
+     "w": "to",
+     "s": 112020,
+     "e": 112340
+    },
+    {
+     "w": "them,",
+     "s": 112340,
+     "e": 112560
+    },
+    {
+     "w": "and",
+     "s": 112980,
+     "e": 113480
+    },
+    {
+     "w": "who",
+     "s": 113480,
+     "e": 113660
+    },
+    {
+     "w": "is",
+     "s": 113660,
+     "e": 113740
+    },
+    {
+     "w": "holding",
+     "s": 113820,
+     "e": 114140
+    },
+    {
+     "w": "the",
+     "s": 114140,
+     "e": 114340
+    },
+    {
+     "w": "difference.",
+     "s": 114340,
+     "e": 114680
+    }
+   ]
+  },
+  {
+   "text": "An empty building is not a failure of architecture.",
+   "s": 116020,
+   "e": 118600,
+   "words": [
+    {
+     "w": "An",
+     "s": 116020,
+     "e": 116180
+    },
+    {
+     "w": "empty",
+     "s": 116180,
+     "e": 116460
+    },
+    {
+     "w": "building",
+     "s": 116460,
+     "e": 116800
+    },
+    {
+     "w": "is",
+     "s": 116800,
+     "e": 117280
+    },
+    {
+     "w": "not",
+     "s": 117280,
+     "e": 117440
+    },
+    {
+     "w": "a",
+     "s": 117440,
+     "e": 117580
+    },
+    {
+     "w": "failure",
+     "s": 117580,
+     "e": 117880
+    },
+    {
+     "w": "of",
+     "s": 117880,
+     "e": 118100
+    },
+    {
+     "w": "architecture.",
+     "s": 118100,
+     "e": 118600
+    }
+   ]
+  },
+  {
+   "text": "It is a sentence about how the work changed, written in the most expensive ink available.",
+   "s": 119520,
+   "e": 124380,
+   "words": [
+    {
+     "w": "It",
+     "s": 119520,
+     "e": 119720
+    },
+    {
+     "w": "is",
+     "s": 119720,
+     "e": 119820
+    },
+    {
+     "w": "a",
+     "s": 119820,
+     "e": 119980
+    },
+    {
+     "w": "sentence",
+     "s": 119980,
+     "e": 120240
+    },
+    {
+     "w": "about",
+     "s": 120240,
+     "e": 120620
+    },
+    {
+     "w": "how",
+     "s": 120620,
+     "e": 120820
+    },
+    {
+     "w": "the",
+     "s": 120820,
+     "e": 120960
+    },
+    {
+     "w": "work",
+     "s": 120960,
+     "e": 121140
+    },
+    {
+     "w": "changed,",
+     "s": 121140,
+     "e": 121760
+    },
+    {
+     "w": "written",
+     "s": 122300,
+     "e": 122500
+    },
+    {
+     "w": "in",
+     "s": 122500,
+     "e": 122780
+    },
+    {
+     "w": "the",
+     "s": 122780,
+     "e": 122880
+    },
+    {
+     "w": "most",
+     "s": 122880,
+     "e": 123060
+    },
+    {
+     "w": "expensive",
+     "s": 123060,
+     "e": 123520
+    },
+    {
+     "w": "ink",
+     "s": 123520,
+     "e": 123900
+    },
+    {
+     "w": "available.",
+     "s": 123900,
+     "e": 124380
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "lease",
+   "en": "a contract to rent a property for a period",
+   "ar": "عقد إيجار",
+   "ex": "A lease is a promise about the future"
+  },
+  {
+   "w": "arithmetic",
+   "en": "the calculation behind the numbers",
+   "ar": "الحسابات",
+   "ex": "the arithmetic underneath the promise became visible"
+  },
+  {
+   "w": "pensions",
+   "en": "money paid to people after they stop working",
+   "ar": "المعاشات",
+   "ex": "on behalf of pensions and savers"
+  },
+  {
+   "w": "landlord",
+   "en": "the owner who rents property to others",
+   "ar": "المالك اللي بيأجّر",
+   "ex": "A landlord with an empty floor has three choices"
+  },
+  {
+   "w": "tenant",
+   "en": "the one who pays rent to use a space",
+   "ar": "المستأجر",
+   "ex": "Meanwhile the tenant has discovered something"
+  },
+  {
+   "w": "desks",
+   "en": "the tables people work at in an office",
+   "ar": "المكاتب",
+   "ex": "Then the desks emptied"
+  },
+  {
+   "w": "widened",
+   "en": "became larger or broader",
+   "ar": "اتوسّع",
+   "ex": "The labour market quietly widened"
+  },
+  {
+   "w": "permanent",
+   "en": "lasting and not expected to change",
+   "ar": "دايم ومستمر",
+   "ex": "the widening is permanent"
+  },
+  {
+   "w": "loans",
+   "en": "money borrowed and to be paid back",
+   "ar": "قروض",
+   "ex": "worth less than the loans attached to them"
+  },
+  {
+   "w": "architecture",
+   "en": "the design of buildings",
+   "ar": "العمارة",
+   "ex": "not a failure of architecture"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is an office building valuable, according to the piece?",
+   "options": [
+    "a) Because it sits where people want to be",
+    "b) Because it is beautiful",
+    "c) Because the lease is long"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the property market move so slowly?",
+   "options": [
+    "a) Because tenants refuse to leave",
+    "b) Because cutting the rent tells every tenant what the space is worth",
+    "c) Because buildings are hard to sell"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What has the tenant discovered?",
+   "options": [
+    "a) That offices are cheaper now",
+    "b) That cities are shrinking",
+    "c) That it can hire people it could never have persuaded to move"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.77,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1020,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 124.92,
+  "word_count": 326
+ }
+}
