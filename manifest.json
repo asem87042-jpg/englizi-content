@@ -797,12 +797,26 @@
    "audio": "audio/c1-the-intern-that-never-sleeps.mp3",
    "audioSha256": "1c14efba6830348f93181f97e3fc53a56df01446ba24ca354e9003fb92c11577",
    "image": "images/c1-the-intern-that-never-sleeps.jpg"
+  },
+  {
+   "id": "c1-the-office-that-is-empty",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Office That Is Empty",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 326,
+   "durationS": 124.92,
+   "file": "articles/c1-the-office-that-is-empty.json",
+   "audio": "audio/c1-the-office-that-is-empty.mp3",
+   "audioSha256": "1e8f9195efe8744ccd8f45f131b314d9021ed5f917cadf78f1ad0e1ce30d32eb",
+   "image": "images/c1-the-office-that-is-empty.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 58,
+ "version": 59,
  "series": [
   {
    "id": "series-phrasal-verbs",
