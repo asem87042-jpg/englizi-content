@@ -741,12 +741,26 @@
    "audio": "audio/c1-podcast-contract.mp3",
    "audioSha256": "de848b4fb5a21ae91821c3e2c698576120bf5c8e9cab68d422ecad545fda99bb",
    "image": "images/c1-podcast-contract.jpg"
+  },
+  {
+   "id": "c1-a-share-of-the-machine",
+   "ver": 1,
+   "level": "C1",
+   "title": "A Share of the Machine",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 399,
+   "durationS": 149.4,
+   "file": "articles/c1-a-share-of-the-machine.json",
+   "audio": "audio/c1-a-share-of-the-machine.mp3",
+   "audioSha256": "fda8ed722b0e09942bdd3ed8c72e8a99d12cf45401822c4ccb6734151dd434e5",
+   "image": "images/c1-a-share-of-the-machine.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-23",
- "version": 54,
+ "updatedAt": "2026-12-24",
+ "version": 55,
  "series": [
   {
    "id": "series-phrasal-verbs",
