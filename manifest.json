@@ -755,12 +755,26 @@
    "audio": "audio/c1-a-share-of-the-machine.mp3",
    "audioSha256": "fda8ed722b0e09942bdd3ed8c72e8a99d12cf45401822c4ccb6734151dd434e5",
    "image": "images/c1-a-share-of-the-machine.jpg"
+  },
+  {
+   "id": "c1-the-company-that-buys-itself",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Company That Buys Itself",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 387,
+   "durationS": 133.4,
+   "file": "articles/c1-the-company-that-buys-itself.json",
+   "audio": "audio/c1-the-company-that-buys-itself.mp3",
+   "audioSha256": "8fa2447fda0f8553fe80649a80c30ef27814b5c53b7c8a490ff463bafb77eb15",
+   "image": "images/c1-the-company-that-buys-itself.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 55,
+ "version": 56,
  "series": [
   {
    "id": "series-phrasal-verbs",
