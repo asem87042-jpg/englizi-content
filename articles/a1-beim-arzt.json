@@ -1,0 +1,727 @@
+{
+ "id": "a1-beim-arzt",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Beim Arzt",
+ "voice": "male (DE)",
+ "audio": "audio/a1-beim-arzt.mp3",
+ "duration_s": 48.32,
+ "sentences": [
+  {
+   "text": "Beim Arzt",
+   "s": 0,
+   "e": 1080,
+   "words": [
+    {
+     "w": "Beim",
+     "s": 0,
+     "e": 520
+    },
+    {
+     "w": "Arzt",
+     "s": 520,
+     "e": 1080
+    }
+   ]
+  },
+  {
+   "text": "Gestern habe ich lange gearbeitet.",
+   "s": 2280,
+   "e": 4560,
+   "words": [
+    {
+     "w": "Gestern",
+     "s": 2280,
+     "e": 2900
+    },
+    {
+     "w": "habe",
+     "s": 2900,
+     "e": 3260
+    },
+    {
+     "w": "ich",
+     "s": 3260,
+     "e": 3480
+    },
+    {
+     "w": "lange",
+     "s": 3480,
+     "e": 3820
+    },
+    {
+     "w": "gearbeitet.",
+     "s": 3820,
+     "e": 4560
+    }
+   ]
+  },
+  {
+   "text": "Heute Morgen habe ich Kopfschmerzen.",
+   "s": 5480,
+   "e": 7520,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 5480,
+     "e": 5680
+    },
+    {
+     "w": "Morgen",
+     "s": 5680,
+     "e": 6060
+    },
+    {
+     "w": "habe",
+     "s": 6060,
+     "e": 6580
+    },
+    {
+     "w": "ich",
+     "s": 6580,
+     "e": 6780
+    },
+    {
+     "w": "Kopfschmerzen.",
+     "s": 6780,
+     "e": 7520
+    }
+   ]
+  },
+  {
+   "text": "Ich kann nicht arbeiten und ich will nur schlafen.",
+   "s": 8560,
+   "e": 11260,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 8560,
+     "e": 8740
+    },
+    {
+     "w": "kann",
+     "s": 8740,
+     "e": 8980
+    },
+    {
+     "w": "nicht",
+     "s": 8980,
+     "e": 9160
+    },
+    {
+     "w": "arbeiten",
+     "s": 9160,
+     "e": 9680
+    },
+    {
+     "w": "und",
+     "s": 9680,
+     "e": 10160
+    },
+    {
+     "w": "ich",
+     "s": 10160,
+     "e": 10340
+    },
+    {
+     "w": "will",
+     "s": 10340,
+     "e": 10520
+    },
+    {
+     "w": "nur",
+     "s": 10520,
+     "e": 10820
+    },
+    {
+     "w": "schlafen.",
+     "s": 10820,
+     "e": 11260
+    }
+   ]
+  },
+  {
+   "text": "Meine Frau sagt: „Du musst zum Arzt gehen.“",
+   "s": 12320,
+   "e": 14960,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 12320,
+     "e": 12620
+    },
+    {
+     "w": "Frau",
+     "s": 12620,
+     "e": 12860
+    },
+    {
+     "w": "sagt:",
+     "s": 12860,
+     "e": 13220
+    },
+    {
+     "w": "„Du",
+     "s": 13900,
+     "e": 14000
+    },
+    {
+     "w": "musst",
+     "s": 14000,
+     "e": 14180
+    },
+    {
+     "w": "zum",
+     "s": 14180,
+     "e": 14380
+    },
+    {
+     "w": "Arzt",
+     "s": 14380,
+     "e": 14740
+    },
+    {
+     "w": "gehen.“",
+     "s": 14740,
+     "e": 14960
+    }
+   ]
+  },
+  {
+   "text": "Die Praxis ist nicht weit.",
+   "s": 16140,
+   "e": 17660,
+   "words": [
+    {
+     "w": "Die",
+     "s": 16140,
+     "e": 16280
+    },
+    {
+     "w": "Praxis",
+     "s": 16280,
+     "e": 16700
+    },
+    {
+     "w": "ist",
+     "s": 16700,
+     "e": 17080
+    },
+    {
+     "w": "nicht",
+     "s": 17080,
+     "e": 17360
+    },
+    {
+     "w": "weit.",
+     "s": 17360,
+     "e": 17660
+    }
+   ]
+  },
+  {
+   "text": "Ich warte zwanzig Minuten im Zimmer.",
+   "s": 18700,
+   "e": 20580,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 18700,
+     "e": 18920
+    },
+    {
+     "w": "warte",
+     "s": 18920,
+     "e": 19220
+    },
+    {
+     "w": "zwanzig",
+     "s": 19220,
+     "e": 19400
+    },
+    {
+     "w": "Minuten",
+     "s": 19580,
+     "e": 19980
+    },
+    {
+     "w": "im",
+     "s": 19980,
+     "e": 20300
+    },
+    {
+     "w": "Zimmer.",
+     "s": 20300,
+     "e": 20580
+    }
+   ]
+  },
+  {
+   "text": "Dann kommt der Arzt.",
+   "s": 21300,
+   "e": 22480,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 21300,
+     "e": 21720
+    },
+    {
+     "w": "kommt",
+     "s": 21720,
+     "e": 21980
+    },
+    {
+     "w": "der",
+     "s": 21980,
+     "e": 22120
+    },
+    {
+     "w": "Arzt.",
+     "s": 22120,
+     "e": 22480
+    }
+   ]
+  },
+  {
+   "text": "„Guten Tag. Was ist los?“",
+   "s": 23220,
+   "e": 24780,
+   "words": [
+    {
+     "w": "„Guten",
+     "s": 23220,
+     "e": 23460
+    },
+    {
+     "w": "Tag.",
+     "s": 23460,
+     "e": 23740
+    },
+    {
+     "w": "Was",
+     "s": 24340,
+     "e": 24420
+    },
+    {
+     "w": "ist",
+     "s": 24480,
+     "e": 24560
+    },
+    {
+     "w": "los?“",
+     "s": 24560,
+     "e": 24780
+    }
+   ]
+  },
+  {
+   "text": "„Ich habe Kopfschmerzen und Fieber.“",
+   "s": 25760,
+   "e": 27960,
+   "words": [
+    {
+     "w": "„Ich",
+     "s": 25760,
+     "e": 26000
+    },
+    {
+     "w": "habe",
+     "s": 26000,
+     "e": 26280
+    },
+    {
+     "w": "Kopfschmerzen",
+     "s": 26280,
+     "e": 27180
+    },
+    {
+     "w": "und",
+     "s": 27180,
+     "e": 27560
+    },
+    {
+     "w": "Fieber.“",
+     "s": 27560,
+     "e": 27960
+    }
+   ]
+  },
+  {
+   "text": "„Trink viel Wasser und bleib zu Hause!“",
+   "s": 28900,
+   "e": 30840,
+   "words": [
+    {
+     "w": "„Trink",
+     "s": 28900,
+     "e": 29340
+    },
+    {
+     "w": "viel",
+     "s": 29340,
+     "e": 29540
+    },
+    {
+     "w": "Wasser",
+     "s": 29540,
+     "e": 29840
+    },
+    {
+     "w": "und",
+     "s": 29840,
+     "e": 30200
+    },
+    {
+     "w": "bleib",
+     "s": 30200,
+     "e": 30460
+    },
+    {
+     "w": "zu",
+     "s": 30460,
+     "e": 30580
+    },
+    {
+     "w": "Hause!“",
+     "s": 30580,
+     "e": 30840
+    }
+   ]
+  },
+  {
+   "text": "Er gibt mir ein Rezept.",
+   "s": 31940,
+   "e": 32920,
+   "words": [
+    {
+     "w": "Er",
+     "s": 31940,
+     "e": 32100
+    },
+    {
+     "w": "gibt",
+     "s": 32100,
+     "e": 32240
+    },
+    {
+     "w": "mir",
+     "s": 32240,
+     "e": 32440
+    },
+    {
+     "w": "ein",
+     "s": 32440,
+     "e": 32620
+    },
+    {
+     "w": "Rezept.",
+     "s": 32620,
+     "e": 32920
+    }
+   ]
+  },
+  {
+   "text": "Ich gehe in die Apotheke und kaufe die Tabletten.",
+   "s": 33980,
+   "e": 36820,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 33980,
+     "e": 34200
+    },
+    {
+     "w": "gehe",
+     "s": 34200,
+     "e": 34360
+    },
+    {
+     "w": "in",
+     "s": 34360,
+     "e": 34560
+    },
+    {
+     "w": "die",
+     "s": 34560,
+     "e": 34660
+    },
+    {
+     "w": "Apotheke",
+     "s": 34660,
+     "e": 35200
+    },
+    {
+     "w": "und",
+     "s": 35200,
+     "e": 35900
+    },
+    {
+     "w": "kaufe",
+     "s": 35900,
+     "e": 36200
+    },
+    {
+     "w": "die",
+     "s": 36200,
+     "e": 36340
+    },
+    {
+     "w": "Tabletten.",
+     "s": 36340,
+     "e": 36820
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause trinke ich Tee und schlafe.",
+   "s": 37760,
+   "e": 39900,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 37760,
+     "e": 37980
+    },
+    {
+     "w": "Hause",
+     "s": 37980,
+     "e": 38280
+    },
+    {
+     "w": "trinke",
+     "s": 38280,
+     "e": 38740
+    },
+    {
+     "w": "ich",
+     "s": 38740,
+     "e": 38920
+    },
+    {
+     "w": "Tee",
+     "s": 38920,
+     "e": 39360
+    },
+    {
+     "w": "und",
+     "s": 39360,
+     "e": 39520
+    },
+    {
+     "w": "schlafe.",
+     "s": 39520,
+     "e": 39900
+    }
+   ]
+  },
+  {
+   "text": "Am Abend bin ich müde, aber es geht mir besser.",
+   "s": 41140,
+   "e": 44000,
+   "words": [
+    {
+     "w": "Am",
+     "s": 41140,
+     "e": 41320
+    },
+    {
+     "w": "Abend",
+     "s": 41320,
+     "e": 41700
+    },
+    {
+     "w": "bin",
+     "s": 41700,
+     "e": 41900
+    },
+    {
+     "w": "ich",
+     "s": 41900,
+     "e": 42020
+    },
+    {
+     "w": "müde,",
+     "s": 42020,
+     "e": 42400
+    },
+    {
+     "w": "aber",
+     "s": 43080,
+     "e": 43300
+    },
+    {
+     "w": "es",
+     "s": 43300,
+     "e": 43460
+    },
+    {
+     "w": "geht",
+     "s": 43460,
+     "e": 43580
+    },
+    {
+     "w": "mir",
+     "s": 43580,
+     "e": 43740
+    },
+    {
+     "w": "besser.",
+     "s": 43740,
+     "e": 44000
+    }
+   ]
+  },
+  {
+   "text": "Ich sage meiner Frau: „Danke. Du hast recht.“",
+   "s": 44960,
+   "e": 47840,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 44960,
+     "e": 45120
+    },
+    {
+     "w": "sage",
+     "s": 45120,
+     "e": 45260
+    },
+    {
+     "w": "meiner",
+     "s": 45260,
+     "e": 45500
+    },
+    {
+     "w": "Frau:",
+     "s": 45500,
+     "e": 45780
+    },
+    {
+     "w": "„Danke.",
+     "s": 46540,
+     "e": 46720
+    },
+    {
+     "w": "Du",
+     "s": 47460,
+     "e": 47520
+    },
+    {
+     "w": "hast",
+     "s": 47520,
+     "e": 47680
+    },
+    {
+     "w": "recht.“",
+     "s": 47680,
+     "e": 47840
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Kopfschmerzen",
+   "en": "headache",
+   "ar": "صداع",
+   "ex": "Heute Morgen habe ich Kopfschmerzen."
+  },
+  {
+   "w": "Fieber",
+   "en": "fever",
+   "ar": "سخونية",
+   "ex": "„Ich habe Kopfschmerzen und Fieber.“"
+  },
+  {
+   "w": "Praxis",
+   "en": "doctor's office",
+   "ar": "عيادة",
+   "ex": "Die Praxis ist nicht weit."
+  },
+  {
+   "w": "Arzt",
+   "en": "doctor",
+   "ar": "دكتور",
+   "ex": "„Du musst zum Arzt gehen.“"
+  },
+  {
+   "w": "Rezept",
+   "en": "prescription",
+   "ar": "روشتة",
+   "ex": "Er gibt mir ein Rezept."
+  },
+  {
+   "w": "Apotheke",
+   "en": "pharmacy",
+   "ar": "صيدلية",
+   "ex": "Ich gehe in die Apotheke und kaufe die Tabletten."
+  },
+  {
+   "w": "Tabletten",
+   "en": "tablets, pills",
+   "ar": "أقراص",
+   "ex": "Ich gehe in die Apotheke und kaufe die Tabletten."
+  },
+  {
+   "w": "müde",
+   "en": "tired",
+   "ar": "تعبان",
+   "ex": "Am Abend bin ich müde"
+  },
+  {
+   "w": "schlafen",
+   "en": "to sleep",
+   "ar": "ينام",
+   "ex": "Ich kann nicht arbeiten und ich will nur schlafen."
+  },
+  {
+   "w": "weit",
+   "en": "far",
+   "ar": "بعيد",
+   "ex": "Die Praxis ist nicht weit."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was hat die Person?",
+   "options": [
+    "a) Kopfschmerzen und Fieber",
+    "b) Bauchschmerzen",
+    "c) Zahnschmerzen"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was macht die Person in der Apotheke?",
+   "options": [
+    "a) Sie wartet zwanzig Minuten",
+    "b) Sie kauft die Tabletten",
+    "c) Sie trinkt Tee"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was sagt die Person am Abend zu ihrer Frau?",
+   "options": [
+    "a) „Ich gehe zum Arzt.“",
+    "b) „Ich bin sehr krank.“",
+    "c) „Danke. Du hast recht.“"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 760,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 48.32,
+  "word_count": 100
+ }
+}
