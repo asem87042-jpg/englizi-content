@@ -188,7 +188,7 @@ function allItems(){
   (MANIFEST.books||[]).forEach(b => (b.parts||[]).forEach(p => items.push({...p, _book:b.id})));
   return items;
 }
-function byDateAsc(a,b){ return (a.date||'').localeCompare(b.date||''); }
+function byDateDesc(a,b){ return (b.date||'').localeCompare(a.date||''); }
 
 async function loadManifest(fresh){
   const url = BASE + 'manifest.json' + (fresh ? '?ts=' + Date.now() : '');
@@ -199,7 +199,7 @@ async function loadManifest(fresh){
 }
 function buildNav(){
   const cur = location.hash || '#/';
-  const links = [{h:'#/', t:'الرئيسية'}]
+  const links = [{h:'#/', t:'الأحدث'}]
     .concat(LEVELS.map(l => ({h:'#/level/' + l.id, t:l.label})))
     .concat([{h:'#/books', t:'الكتب'}]);
   $('#levelNav').innerHTML = links.map(l =>
@@ -236,17 +236,17 @@ function sectionHTML(title, items, moreHash, sub){
 
 function viewHome(){
   buildNav();
-  const arts = [...(MANIFEST.articles||[])].sort(byDateAsc);
+  const arts = [...(MANIFEST.articles||[])].sort(byDateDesc);
   const hero = arts[0];
   let h = '';
   if(hero){
     h += `<a class="hero" href="#/article/${encodeURIComponent(hero.id)}">
       ${hero.image?`<img src="${BASE + hero.image}" alt="">`:''}
-      <div class="kicker">ابدأ من هنا — ${esc(hero.level)} · ${esc(hero.category||'')}</div>
+      <div class="kicker">الأحدث — ${esc(hero.level)} · ${esc(hero.category||'')}</div>
       <h1>${esc(hero.title)}</h1>
       <div class="meta">⏱ ${fmtDur(hero.durationS)} · ${hero.words||''} كلمة · ${esc(hero.date||'')}</div></a>`;
   }
-  h += sectionHTML('المقالات بالترتيب', arts.slice(1,7));
+  h += sectionHTML('أحدث المقالات', arts.slice(1,7));
   LEVELS.forEach(l => {
     const items = arts.filter(a => a.level === l.id);
     h += sectionHTML(l.label, items.slice(0,3), '#/level/' + l.id);
@@ -270,7 +270,7 @@ function viewHome(){
 function viewLevel(lid){
   buildNav();
   const l = LEVELS.find(x => x.id === lid) || {label: lid};
-  const items = (MANIFEST.articles||[]).filter(a => a.level === lid).sort(byDateAsc);
+  const items = (MANIFEST.articles||[]).filter(a => a.level === lid).sort(byDateDesc);
   app.innerHTML = `<div class="sec-head"><h2>${esc(l.label)}</h2></div>
     ${items.length ? `<div class="grid">${items.map(cardHTML).join('')}</div>`
                    : '<div class="state">لسه مفيش مقالات في المستوى ده.</div>'}`;
