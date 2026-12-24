@@ -1,0 +1,2044 @@
+{
+ "id": "c1-the-company-that-sells-nothing",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Company That Sells Nothing",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-company-that-sells-nothing.mp3",
+ "duration_s": 130.16,
+ "sentences": [
+  {
+   "text": "The Company That Sells Nothing",
+   "s": 0,
+   "e": 2200,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 480
+    },
+    {
+     "w": "Company",
+     "s": 480,
+     "e": 880
+    },
+    {
+     "w": "That",
+     "s": 880,
+     "e": 1280
+    },
+    {
+     "w": "Sells",
+     "s": 1280,
+     "e": 1620
+    },
+    {
+     "w": "Nothing",
+     "s": 1620,
+     "e": 2200
+    }
+   ]
+  },
+  {
+   "text": "There is a kind of company that owns no factories, employs no designers and holds no stock, and it earns more from a name than most manufacturers earn from a product.",
+   "s": 3580,
+   "e": 14320,
+   "words": [
+    {
+     "w": "There",
+     "s": 3580,
+     "e": 3600
+    },
+    {
+     "w": "is",
+     "s": 3600,
+     "e": 3740
+    },
+    {
+     "w": "a",
+     "s": 3740,
+     "e": 3880
+    },
+    {
+     "w": "kind",
+     "s": 3880,
+     "e": 4120
+    },
+    {
+     "w": "of",
+     "s": 4120,
+     "e": 4320
+    },
+    {
+     "w": "company",
+     "s": 4320,
+     "e": 4700
+    },
+    {
+     "w": "that",
+     "s": 4700,
+     "e": 4980
+    },
+    {
+     "w": "owns",
+     "s": 4980,
+     "e": 5340
+    },
+    {
+     "w": "no",
+     "s": 5340,
+     "e": 5620
+    },
+    {
+     "w": "factories,",
+     "s": 5620,
+     "e": 6120
+    },
+    {
+     "w": "employs",
+     "s": 6620,
+     "e": 6940
+    },
+    {
+     "w": "no",
+     "s": 6940,
+     "e": 7260
+    },
+    {
+     "w": "designers",
+     "s": 7260,
+     "e": 7740
+    },
+    {
+     "w": "and",
+     "s": 8240,
+     "e": 8440
+    },
+    {
+     "w": "holds",
+     "s": 8440,
+     "e": 8720
+    },
+    {
+     "w": "no",
+     "s": 8720,
+     "e": 8980
+    },
+    {
+     "w": "stock,",
+     "s": 8980,
+     "e": 9320
+    },
+    {
+     "w": "and",
+     "s": 10180,
+     "e": 10300
+    },
+    {
+     "w": "it",
+     "s": 10300,
+     "e": 10400
+    },
+    {
+     "w": "earns",
+     "s": 10400,
+     "e": 10660
+    },
+    {
+     "w": "more",
+     "s": 10660,
+     "e": 11020
+    },
+    {
+     "w": "from",
+     "s": 11020,
+     "e": 11320
+    },
+    {
+     "w": "a",
+     "s": 11320,
+     "e": 11500
+    },
+    {
+     "w": "name",
+     "s": 11500,
+     "e": 11820
+    },
+    {
+     "w": "than",
+     "s": 11820,
+     "e": 12260
+    },
+    {
+     "w": "most",
+     "s": 12260,
+     "e": 12500
+    },
+    {
+     "w": "manufacturers",
+     "s": 12500,
+     "e": 13180
+    },
+    {
+     "w": "earn",
+     "s": 13180,
+     "e": 13580
+    },
+    {
+     "w": "from",
+     "s": 13580,
+     "e": 13860
+    },
+    {
+     "w": "a",
+     "s": 13860,
+     "e": 13980
+    },
+    {
+     "w": "product.",
+     "s": 13980,
+     "e": 14320
+    }
+   ]
+  },
+  {
+   "text": "Its entire asset is a set of brands.",
+   "s": 15280,
+   "e": 17540,
+   "words": [
+    {
+     "w": "Its",
+     "s": 15280,
+     "e": 15540
+    },
+    {
+     "w": "entire",
+     "s": 15540,
+     "e": 16000
+    },
+    {
+     "w": "asset",
+     "s": 16000,
+     "e": 16480
+    },
+    {
+     "w": "is",
+     "s": 16480,
+     "e": 16780
+    },
+    {
+     "w": "a",
+     "s": 16780,
+     "e": 16940
+    },
+    {
+     "w": "set",
+     "s": 16940,
+     "e": 17080
+    },
+    {
+     "w": "of",
+     "s": 17080,
+     "e": 17220
+    },
+    {
+     "w": "brands.",
+     "s": 17220,
+     "e": 17540
+    }
+   ]
+  },
+  {
+   "text": "It buys a familiar name, sometimes from a company that has run out of money, and then it rents that name to other people who do the actual work.",
+   "s": 18420,
+   "e": 26220,
+   "words": [
+    {
+     "w": "It",
+     "s": 18420,
+     "e": 18620
+    },
+    {
+     "w": "buys",
+     "s": 18620,
+     "e": 18860
+    },
+    {
+     "w": "a",
+     "s": 18860,
+     "e": 19040
+    },
+    {
+     "w": "familiar",
+     "s": 19040,
+     "e": 19320
+    },
+    {
+     "w": "name,",
+     "s": 19320,
+     "e": 19760
+    },
+    {
+     "w": "sometimes",
+     "s": 20120,
+     "e": 20420
+    },
+    {
+     "w": "from",
+     "s": 20420,
+     "e": 20800
+    },
+    {
+     "w": "a",
+     "s": 20800,
+     "e": 20920
+    },
+    {
+     "w": "company",
+     "s": 20920,
+     "e": 21200
+    },
+    {
+     "w": "that",
+     "s": 21200,
+     "e": 21480
+    },
+    {
+     "w": "has",
+     "s": 21480,
+     "e": 21660
+    },
+    {
+     "w": "run",
+     "s": 21660,
+     "e": 21840
+    },
+    {
+     "w": "out",
+     "s": 21840,
+     "e": 21980
+    },
+    {
+     "w": "of",
+     "s": 21980,
+     "e": 22100
+    },
+    {
+     "w": "money,",
+     "s": 22100,
+     "e": 22320
+    },
+    {
+     "w": "and",
+     "s": 22760,
+     "e": 23000
+    },
+    {
+     "w": "then",
+     "s": 23000,
+     "e": 23120
+    },
+    {
+     "w": "it",
+     "s": 23120,
+     "e": 23260
+    },
+    {
+     "w": "rents",
+     "s": 23260,
+     "e": 23520
+    },
+    {
+     "w": "that",
+     "s": 23520,
+     "e": 23760
+    },
+    {
+     "w": "name",
+     "s": 23760,
+     "e": 24040
+    },
+    {
+     "w": "to",
+     "s": 24040,
+     "e": 24280
+    },
+    {
+     "w": "other",
+     "s": 24280,
+     "e": 24520
+    },
+    {
+     "w": "people",
+     "s": 24520,
+     "e": 24800
+    },
+    {
+     "w": "who",
+     "s": 24800,
+     "e": 25160
+    },
+    {
+     "w": "do",
+     "s": 25160,
+     "e": 25280
+    },
+    {
+     "w": "the",
+     "s": 25280,
+     "e": 25440
+    },
+    {
+     "w": "actual",
+     "s": 25440,
+     "e": 25820
+    },
+    {
+     "w": "work.",
+     "s": 25820,
+     "e": 26220
+    }
+   ]
+  },
+  {
+   "text": "The owner of the name decides what the name may be used for, in which countries, at what price, and for how long.",
+   "s": 26800,
+   "e": 33720,
+   "words": [
+    {
+     "w": "The",
+     "s": 26800,
+     "e": 27320
+    },
+    {
+     "w": "owner",
+     "s": 27320,
+     "e": 27580
+    },
+    {
+     "w": "of",
+     "s": 27580,
+     "e": 27800
+    },
+    {
+     "w": "the",
+     "s": 27800,
+     "e": 27900
+    },
+    {
+     "w": "name",
+     "s": 27900,
+     "e": 28180
+    },
+    {
+     "w": "decides",
+     "s": 28180,
+     "e": 28720
+    },
+    {
+     "w": "what",
+     "s": 28720,
+     "e": 29040
+    },
+    {
+     "w": "the",
+     "s": 29040,
+     "e": 29200
+    },
+    {
+     "w": "name",
+     "s": 29200,
+     "e": 29420
+    },
+    {
+     "w": "may",
+     "s": 29420,
+     "e": 29620
+    },
+    {
+     "w": "be",
+     "s": 29620,
+     "e": 29780
+    },
+    {
+     "w": "used",
+     "s": 29780,
+     "e": 30020
+    },
+    {
+     "w": "for,",
+     "s": 30020,
+     "e": 30360
+    },
+    {
+     "w": "in",
+     "s": 30660,
+     "e": 30820
+    },
+    {
+     "w": "which",
+     "s": 30820,
+     "e": 31000
+    },
+    {
+     "w": "countries,",
+     "s": 31000,
+     "e": 31380
+    },
+    {
+     "w": "at",
+     "s": 31680,
+     "e": 31860
+    },
+    {
+     "w": "what",
+     "s": 31860,
+     "e": 32080
+    },
+    {
+     "w": "price,",
+     "s": 32080,
+     "e": 32440
+    },
+    {
+     "w": "and",
+     "s": 32880,
+     "e": 33040
+    },
+    {
+     "w": "for",
+     "s": 33040,
+     "e": 33200
+    },
+    {
+     "w": "how",
+     "s": 33200,
+     "e": 33380
+    },
+    {
+     "w": "long.",
+     "s": 33380,
+     "e": 33720
+    }
+   ]
+  },
+  {
+   "text": "The licensee makes the shirts, runs the shops, hires the staff and carries the risk.",
+   "s": 34560,
+   "e": 39820,
+   "words": [
+    {
+     "w": "The",
+     "s": 34560,
+     "e": 34700
+    },
+    {
+     "w": "licensee",
+     "s": 34700,
+     "e": 35100
+    },
+    {
+     "w": "makes",
+     "s": 35100,
+     "e": 35840
+    },
+    {
+     "w": "the",
+     "s": 35840,
+     "e": 36060
+    },
+    {
+     "w": "shirts,",
+     "s": 36060,
+     "e": 36380
+    },
+    {
+     "w": "runs",
+     "s": 36580,
+     "e": 36860
+    },
+    {
+     "w": "the",
+     "s": 36860,
+     "e": 37140
+    },
+    {
+     "w": "shops,",
+     "s": 37140,
+     "e": 37480
+    },
+    {
+     "w": "hires",
+     "s": 37860,
+     "e": 38060
+    },
+    {
+     "w": "the",
+     "s": 38060,
+     "e": 38300
+    },
+    {
+     "w": "staff",
+     "s": 38300,
+     "e": 38660
+    },
+    {
+     "w": "and",
+     "s": 38980,
+     "e": 39100
+    },
+    {
+     "w": "carries",
+     "s": 39100,
+     "e": 39380
+    },
+    {
+     "w": "the",
+     "s": 39380,
+     "e": 39580
+    },
+    {
+     "w": "risk.",
+     "s": 39580,
+     "e": 39820
+    }
+   ]
+  },
+  {
+   "text": "The brand company collects a royalty, which is a percentage of sales and costs almost nothing to produce.",
+   "s": 40660,
+   "e": 46280,
+   "words": [
+    {
+     "w": "The",
+     "s": 40660,
+     "e": 40880
+    },
+    {
+     "w": "brand",
+     "s": 40880,
+     "e": 41140
+    },
+    {
+     "w": "company",
+     "s": 41140,
+     "e": 41540
+    },
+    {
+     "w": "collects",
+     "s": 41540,
+     "e": 41900
+    },
+    {
+     "w": "a",
+     "s": 41900,
+     "e": 42140
+    },
+    {
+     "w": "royalty,",
+     "s": 42140,
+     "e": 42400
+    },
+    {
+     "w": "which",
+     "s": 42900,
+     "e": 43020
+    },
+    {
+     "w": "is",
+     "s": 43020,
+     "e": 43140
+    },
+    {
+     "w": "a",
+     "s": 43140,
+     "e": 43280
+    },
+    {
+     "w": "percentage",
+     "s": 43280,
+     "e": 43580
+    },
+    {
+     "w": "of",
+     "s": 43580,
+     "e": 43860
+    },
+    {
+     "w": "sales",
+     "s": 43860,
+     "e": 44120
+    },
+    {
+     "w": "and",
+     "s": 44120,
+     "e": 44660
+    },
+    {
+     "w": "costs",
+     "s": 44660,
+     "e": 44900
+    },
+    {
+     "w": "almost",
+     "s": 44900,
+     "e": 45280
+    },
+    {
+     "w": "nothing",
+     "s": 45280,
+     "e": 45740
+    },
+    {
+     "w": "to",
+     "s": 45740,
+     "e": 46000
+    },
+    {
+     "w": "produce.",
+     "s": 46000,
+     "e": 46280
+    }
+   ]
+  },
+  {
+   "text": "This is a very old arrangement, and it has become a very large one.",
+   "s": 47340,
+   "e": 51180,
+   "words": [
+    {
+     "w": "This",
+     "s": 47340,
+     "e": 47600
+    },
+    {
+     "w": "is",
+     "s": 47600,
+     "e": 47720
+    },
+    {
+     "w": "a",
+     "s": 47720,
+     "e": 47860
+    },
+    {
+     "w": "very",
+     "s": 47860,
+     "e": 48080
+    },
+    {
+     "w": "old",
+     "s": 48080,
+     "e": 48440
+    },
+    {
+     "w": "arrangement,",
+     "s": 48440,
+     "e": 48920
+    },
+    {
+     "w": "and",
+     "s": 49240,
+     "e": 49440
+    },
+    {
+     "w": "it",
+     "s": 49440,
+     "e": 49540
+    },
+    {
+     "w": "has",
+     "s": 49540,
+     "e": 49660
+    },
+    {
+     "w": "become",
+     "s": 49660,
+     "e": 50020
+    },
+    {
+     "w": "a",
+     "s": 50020,
+     "e": 50300
+    },
+    {
+     "w": "very",
+     "s": 50300,
+     "e": 50560
+    },
+    {
+     "w": "large",
+     "s": 50560,
+     "e": 50920
+    },
+    {
+     "w": "one.",
+     "s": 50920,
+     "e": 51180
+    }
+   ]
+  },
+  {
+   "text": "The logic is that a brand is not a product; it is a memory, and memories can be rented.",
+   "s": 51180,
+   "e": 57500,
+   "words": [
+    {
+     "w": "The",
+     "s": 51180,
+     "e": 52380
+    },
+    {
+     "w": "logic",
+     "s": 52380,
+     "e": 52740
+    },
+    {
+     "w": "is",
+     "s": 52740,
+     "e": 53200
+    },
+    {
+     "w": "that",
+     "s": 53200,
+     "e": 53320
+    },
+    {
+     "w": "a",
+     "s": 53320,
+     "e": 53460
+    },
+    {
+     "w": "brand",
+     "s": 53460,
+     "e": 53740
+    },
+    {
+     "w": "is",
+     "s": 53740,
+     "e": 53980
+    },
+    {
+     "w": "not",
+     "s": 53980,
+     "e": 54160
+    },
+    {
+     "w": "a",
+     "s": 54160,
+     "e": 54280
+    },
+    {
+     "w": "product;",
+     "s": 54280,
+     "e": 54680
+    },
+    {
+     "w": "it",
+     "s": 55200,
+     "e": 55380
+    },
+    {
+     "w": "is",
+     "s": 55380,
+     "e": 55480
+    },
+    {
+     "w": "a",
+     "s": 55480,
+     "e": 55620
+    },
+    {
+     "w": "memory,",
+     "s": 55620,
+     "e": 56000
+    },
+    {
+     "w": "and",
+     "s": 56440,
+     "e": 56560
+    },
+    {
+     "w": "memories",
+     "s": 56560,
+     "e": 56860
+    },
+    {
+     "w": "can",
+     "s": 56860,
+     "e": 57140
+    },
+    {
+     "w": "be",
+     "s": 57140,
+     "e": 57260
+    },
+    {
+     "w": "rented.",
+     "s": 57260,
+     "e": 57500
+    }
+   ]
+  },
+  {
+   "text": "There is real skill in it.",
+   "s": 58440,
+   "e": 59940,
+   "words": [
+    {
+     "w": "There",
+     "s": 58440,
+     "e": 58600
+    },
+    {
+     "w": "is",
+     "s": 58600,
+     "e": 58720
+    },
+    {
+     "w": "real",
+     "s": 58720,
+     "e": 58940
+    },
+    {
+     "w": "skill",
+     "s": 58940,
+     "e": 59180
+    },
+    {
+     "w": "in",
+     "s": 59180,
+     "e": 59360
+    },
+    {
+     "w": "it.",
+     "s": 59360,
+     "e": 59940
+    }
+   ]
+  },
+  {
+   "text": "A name that is badly licensed becomes cheap, then worthless, and the company holding it has destroyed the only thing it owned.",
+   "s": 60300,
+   "e": 67260,
+   "words": [
+    {
+     "w": "A",
+     "s": 60300,
+     "e": 60480
+    },
+    {
+     "w": "name",
+     "s": 60480,
+     "e": 60700
+    },
+    {
+     "w": "that",
+     "s": 60700,
+     "e": 60920
+    },
+    {
+     "w": "is",
+     "s": 60920,
+     "e": 61080
+    },
+    {
+     "w": "badly",
+     "s": 61080,
+     "e": 61440
+    },
+    {
+     "w": "licensed",
+     "s": 61440,
+     "e": 61960
+    },
+    {
+     "w": "becomes",
+     "s": 61960,
+     "e": 62340
+    },
+    {
+     "w": "cheap,",
+     "s": 62340,
+     "e": 62800
+    },
+    {
+     "w": "then",
+     "s": 63180,
+     "e": 63360
+    },
+    {
+     "w": "worthless,",
+     "s": 63360,
+     "e": 63740
+    },
+    {
+     "w": "and",
+     "s": 64340,
+     "e": 64480
+    },
+    {
+     "w": "the",
+     "s": 64480,
+     "e": 64600
+    },
+    {
+     "w": "company",
+     "s": 64600,
+     "e": 64880
+    },
+    {
+     "w": "holding",
+     "s": 64880,
+     "e": 65200
+    },
+    {
+     "w": "it",
+     "s": 65200,
+     "e": 65480
+    },
+    {
+     "w": "has",
+     "s": 65480,
+     "e": 65680
+    },
+    {
+     "w": "destroyed",
+     "s": 65680,
+     "e": 66080
+    },
+    {
+     "w": "the",
+     "s": 66080,
+     "e": 66300
+    },
+    {
+     "w": "only",
+     "s": 66300,
+     "e": 66600
+    },
+    {
+     "w": "thing",
+     "s": 66600,
+     "e": 66860
+    },
+    {
+     "w": "it",
+     "s": 66860,
+     "e": 67000
+    },
+    {
+     "w": "owned.",
+     "s": 67000,
+     "e": 67260
+    }
+   ]
+  },
+  {
+   "text": "So the good operators are strict: they control quality, they refuse categories, they end agreements.",
+   "s": 68020,
+   "e": 74360,
+   "words": [
+    {
+     "w": "So",
+     "s": 68020,
+     "e": 68240
+    },
+    {
+     "w": "the",
+     "s": 68240,
+     "e": 68360
+    },
+    {
+     "w": "good",
+     "s": 68360,
+     "e": 68520
+    },
+    {
+     "w": "operators",
+     "s": 68520,
+     "e": 69000
+    },
+    {
+     "w": "are",
+     "s": 69000,
+     "e": 69280
+    },
+    {
+     "w": "strict:",
+     "s": 69280,
+     "e": 69640
+    },
+    {
+     "w": "they",
+     "s": 70300,
+     "e": 70480
+    },
+    {
+     "w": "control",
+     "s": 70480,
+     "e": 70820
+    },
+    {
+     "w": "quality,",
+     "s": 70820,
+     "e": 71360
+    },
+    {
+     "w": "they",
+     "s": 71760,
+     "e": 71880
+    },
+    {
+     "w": "refuse",
+     "s": 71880,
+     "e": 72280
+    },
+    {
+     "w": "categories,",
+     "s": 72280,
+     "e": 72860
+    },
+    {
+     "w": "they",
+     "s": 73420,
+     "e": 73560
+    },
+    {
+     "w": "end",
+     "s": 73560,
+     "e": 73880
+    },
+    {
+     "w": "agreements.",
+     "s": 73880,
+     "e": 74360
+    }
+   ]
+  },
+  {
+   "text": "They also understand something manufacturers often forget.",
+   "s": 75260,
+   "e": 78460,
+   "words": [
+    {
+     "w": "They",
+     "s": 75260,
+     "e": 75560
+    },
+    {
+     "w": "also",
+     "s": 75560,
+     "e": 75920
+    },
+    {
+     "w": "understand",
+     "s": 75920,
+     "e": 76440
+    },
+    {
+     "w": "something",
+     "s": 76440,
+     "e": 76800
+    },
+    {
+     "w": "manufacturers",
+     "s": 76800,
+     "e": 77560
+    },
+    {
+     "w": "often",
+     "s": 77560,
+     "e": 78020
+    },
+    {
+     "w": "forget.",
+     "s": 78020,
+     "e": 78460
+    }
+   ]
+  },
+  {
+   "text": "A brand is a promise about consistency, and consistency is easier to police than to produce.",
+   "s": 78460,
+   "e": 85720,
+   "words": [
+    {
+     "w": "A",
+     "s": 78460,
+     "e": 79500
+    },
+    {
+     "w": "brand",
+     "s": 79500,
+     "e": 79840
+    },
+    {
+     "w": "is",
+     "s": 79840,
+     "e": 80120
+    },
+    {
+     "w": "a",
+     "s": 80120,
+     "e": 80340
+    },
+    {
+     "w": "promise",
+     "s": 80340,
+     "e": 80620
+    },
+    {
+     "w": "about",
+     "s": 80620,
+     "e": 81000
+    },
+    {
+     "w": "consistency,",
+     "s": 81000,
+     "e": 81660
+    },
+    {
+     "w": "and",
+     "s": 82380,
+     "e": 82700
+    },
+    {
+     "w": "consistency",
+     "s": 82700,
+     "e": 83280
+    },
+    {
+     "w": "is",
+     "s": 83280,
+     "e": 83880
+    },
+    {
+     "w": "easier",
+     "s": 83880,
+     "e": 84280
+    },
+    {
+     "w": "to",
+     "s": 84280,
+     "e": 84520
+    },
+    {
+     "w": "police",
+     "s": 84520,
+     "e": 84840
+    },
+    {
+     "w": "than",
+     "s": 84840,
+     "e": 85260
+    },
+    {
+     "w": "to",
+     "s": 85260,
+     "e": 85440
+    },
+    {
+     "w": "produce.",
+     "s": 85440,
+     "e": 85720
+    }
+   ]
+  },
+  {
+   "text": "The uncomfortable question arrives when the licensee is the one taking all the risk.",
+   "s": 86860,
+   "e": 91260,
+   "words": [
+    {
+     "w": "The",
+     "s": 86860,
+     "e": 87040
+    },
+    {
+     "w": "uncomfortable",
+     "s": 87040,
+     "e": 87580
+    },
+    {
+     "w": "question",
+     "s": 87580,
+     "e": 87960
+    },
+    {
+     "w": "arrives",
+     "s": 87960,
+     "e": 88480
+    },
+    {
+     "w": "when",
+     "s": 88480,
+     "e": 89020
+    },
+    {
+     "w": "the",
+     "s": 89020,
+     "e": 89220
+    },
+    {
+     "w": "licensee",
+     "s": 89220,
+     "e": 89560
+    },
+    {
+     "w": "is",
+     "s": 89560,
+     "e": 89940
+    },
+    {
+     "w": "the",
+     "s": 89940,
+     "e": 90100
+    },
+    {
+     "w": "one",
+     "s": 90100,
+     "e": 90300
+    },
+    {
+     "w": "taking",
+     "s": 90300,
+     "e": 90540
+    },
+    {
+     "w": "all",
+     "s": 90540,
+     "e": 90880
+    },
+    {
+     "w": "the",
+     "s": 90880,
+     "e": 91020
+    },
+    {
+     "w": "risk.",
+     "s": 91020,
+     "e": 91260
+    }
+   ]
+  },
+  {
+   "text": "If the name adds nothing except recognition, then the recognition is being paid for twice: once by the customer at the till, and once by the licensee in the royalty.",
+   "s": 92180,
+   "e": 102120,
+   "words": [
+    {
+     "w": "If",
+     "s": 92180,
+     "e": 92380
+    },
+    {
+     "w": "the",
+     "s": 92380,
+     "e": 92560
+    },
+    {
+     "w": "name",
+     "s": 92560,
+     "e": 92780
+    },
+    {
+     "w": "adds",
+     "s": 92780,
+     "e": 93180
+    },
+    {
+     "w": "nothing",
+     "s": 93180,
+     "e": 93600
+    },
+    {
+     "w": "except",
+     "s": 93600,
+     "e": 94040
+    },
+    {
+     "w": "recognition,",
+     "s": 94040,
+     "e": 94620
+    },
+    {
+     "w": "then",
+     "s": 95240,
+     "e": 95440
+    },
+    {
+     "w": "the",
+     "s": 95440,
+     "e": 95540
+    },
+    {
+     "w": "recognition",
+     "s": 95540,
+     "e": 95980
+    },
+    {
+     "w": "is",
+     "s": 95980,
+     "e": 96300
+    },
+    {
+     "w": "being",
+     "s": 96300,
+     "e": 96520
+    },
+    {
+     "w": "paid",
+     "s": 96520,
+     "e": 96760
+    },
+    {
+     "w": "for",
+     "s": 96760,
+     "e": 97040
+    },
+    {
+     "w": "twice:",
+     "s": 97040,
+     "e": 97380
+    },
+    {
+     "w": "once",
+     "s": 98380,
+     "e": 98480
+    },
+    {
+     "w": "by",
+     "s": 98480,
+     "e": 98660
+    },
+    {
+     "w": "the",
+     "s": 98660,
+     "e": 98800
+    },
+    {
+     "w": "customer",
+     "s": 98800,
+     "e": 99140
+    },
+    {
+     "w": "at",
+     "s": 99140,
+     "e": 99360
+    },
+    {
+     "w": "the",
+     "s": 99360,
+     "e": 99520
+    },
+    {
+     "w": "till,",
+     "s": 99520,
+     "e": 99680
+    },
+    {
+     "w": "and",
+     "s": 100160,
+     "e": 100320
+    },
+    {
+     "w": "once",
+     "s": 100320,
+     "e": 100580
+    },
+    {
+     "w": "by",
+     "s": 100580,
+     "e": 100820
+    },
+    {
+     "w": "the",
+     "s": 100820,
+     "e": 100940
+    },
+    {
+     "w": "licensee",
+     "s": 100940,
+     "e": 101320
+    },
+    {
+     "w": "in",
+     "s": 101320,
+     "e": 101720
+    },
+    {
+     "w": "the",
+     "s": 101720,
+     "e": 101840
+    },
+    {
+     "w": "royalty.",
+     "s": 101840,
+     "e": 102120
+    }
+   ]
+  },
+  {
+   "text": "If the name adds trust that the licensee could not build alone, the royalty is fair.",
+   "s": 102840,
+   "e": 108000,
+   "words": [
+    {
+     "w": "If",
+     "s": 102840,
+     "e": 103320
+    },
+    {
+     "w": "the",
+     "s": 103320,
+     "e": 103480
+    },
+    {
+     "w": "name",
+     "s": 103480,
+     "e": 103660
+    },
+    {
+     "w": "adds",
+     "s": 103660,
+     "e": 104040
+    },
+    {
+     "w": "trust",
+     "s": 104040,
+     "e": 104400
+    },
+    {
+     "w": "that",
+     "s": 104400,
+     "e": 104800
+    },
+    {
+     "w": "the",
+     "s": 104800,
+     "e": 104960
+    },
+    {
+     "w": "licensee",
+     "s": 104960,
+     "e": 105320
+    },
+    {
+     "w": "could",
+     "s": 105320,
+     "e": 105580
+    },
+    {
+     "w": "not",
+     "s": 105580,
+     "e": 105740
+    },
+    {
+     "w": "build",
+     "s": 105740,
+     "e": 105940
+    },
+    {
+     "w": "alone,",
+     "s": 105940,
+     "e": 106530
+    },
+    {
+     "w": "the",
+     "s": 107120,
+     "e": 107200
+    },
+    {
+     "w": "royalty",
+     "s": 107200,
+     "e": 107440
+    },
+    {
+     "w": "is",
+     "s": 107440,
+     "e": 107740
+    },
+    {
+     "w": "fair.",
+     "s": 107740,
+     "e": 108000
+    }
+   ]
+  },
+  {
+   "text": "Most of the time it is somewhere in between, and the contract decides which side of the line the money falls on.",
+   "s": 109000,
+   "e": 115120,
+   "words": [
+    {
+     "w": "Most",
+     "s": 109000,
+     "e": 109200
+    },
+    {
+     "w": "of",
+     "s": 109200,
+     "e": 109360
+    },
+    {
+     "w": "the",
+     "s": 109360,
+     "e": 109480
+    },
+    {
+     "w": "time",
+     "s": 109480,
+     "e": 109760
+    },
+    {
+     "w": "it",
+     "s": 109800,
+     "e": 110060
+    },
+    {
+     "w": "is",
+     "s": 110060,
+     "e": 110160
+    },
+    {
+     "w": "somewhere",
+     "s": 110160,
+     "e": 110480
+    },
+    {
+     "w": "in",
+     "s": 110480,
+     "e": 110680
+    },
+    {
+     "w": "between,",
+     "s": 110680,
+     "e": 111000
+    },
+    {
+     "w": "and",
+     "s": 111460,
+     "e": 111760
+    },
+    {
+     "w": "the",
+     "s": 111760,
+     "e": 111880
+    },
+    {
+     "w": "contract",
+     "s": 111880,
+     "e": 112260
+    },
+    {
+     "w": "decides",
+     "s": 112260,
+     "e": 112780
+    },
+    {
+     "w": "which",
+     "s": 112780,
+     "e": 113100
+    },
+    {
+     "w": "side",
+     "s": 113100,
+     "e": 113400
+    },
+    {
+     "w": "of",
+     "s": 113400,
+     "e": 113520
+    },
+    {
+     "w": "the",
+     "s": 113520,
+     "e": 113640
+    },
+    {
+     "w": "line",
+     "s": 113640,
+     "e": 113940
+    },
+    {
+     "w": "the",
+     "s": 113940,
+     "e": 114340
+    },
+    {
+     "w": "money",
+     "s": 114340,
+     "e": 114520
+    },
+    {
+     "w": "falls",
+     "s": 114520,
+     "e": 114740
+    },
+    {
+     "w": "on.",
+     "s": 114740,
+     "e": 115120
+    }
+   ]
+  },
+  {
+   "text": "For the people who buy the product, none of this is visible.",
+   "s": 116080,
+   "e": 119040,
+   "words": [
+    {
+     "w": "For",
+     "s": 116080,
+     "e": 116320
+    },
+    {
+     "w": "the",
+     "s": 116320,
+     "e": 116440
+    },
+    {
+     "w": "people",
+     "s": 116440,
+     "e": 116760
+    },
+    {
+     "w": "who",
+     "s": 116760,
+     "e": 116960
+    },
+    {
+     "w": "buy",
+     "s": 116960,
+     "e": 117160
+    },
+    {
+     "w": "the",
+     "s": 117160,
+     "e": 117320
+    },
+    {
+     "w": "product,",
+     "s": 117320,
+     "e": 117720
+    },
+    {
+     "w": "none",
+     "s": 118180,
+     "e": 118300
+    },
+    {
+     "w": "of",
+     "s": 118300,
+     "e": 118440
+    },
+    {
+     "w": "this",
+     "s": 118440,
+     "e": 118580
+    },
+    {
+     "w": "is",
+     "s": 118580,
+     "e": 118720
+    },
+    {
+     "w": "visible.",
+     "s": 118720,
+     "e": 119040
+    }
+   ]
+  },
+  {
+   "text": "They see a label they know on a shirt they like, and the label is doing exactly what it was bought to do.",
+   "s": 119760,
+   "e": 125160,
+   "words": [
+    {
+     "w": "They",
+     "s": 119760,
+     "e": 119920
+    },
+    {
+     "w": "see",
+     "s": 119920,
+     "e": 120100
+    },
+    {
+     "w": "a",
+     "s": 120100,
+     "e": 120280
+    },
+    {
+     "w": "label",
+     "s": 120280,
+     "e": 120480
+    },
+    {
+     "w": "they",
+     "s": 120480,
+     "e": 120680
+    },
+    {
+     "w": "know",
+     "s": 120680,
+     "e": 120920
+    },
+    {
+     "w": "on",
+     "s": 120920,
+     "e": 121200
+    },
+    {
+     "w": "a",
+     "s": 121200,
+     "e": 121340
+    },
+    {
+     "w": "shirt",
+     "s": 121340,
+     "e": 121500
+    },
+    {
+     "w": "they",
+     "s": 121500,
+     "e": 121660
+    },
+    {
+     "w": "like,",
+     "s": 121660,
+     "e": 121940
+    },
+    {
+     "w": "and",
+     "s": 122440,
+     "e": 122680
+    },
+    {
+     "w": "the",
+     "s": 122680,
+     "e": 122800
+    },
+    {
+     "w": "label",
+     "s": 122800,
+     "e": 123020
+    },
+    {
+     "w": "is",
+     "s": 123020,
+     "e": 123220
+    },
+    {
+     "w": "doing",
+     "s": 123220,
+     "e": 123420
+    },
+    {
+     "w": "exactly",
+     "s": 123420,
+     "e": 123940
+    },
+    {
+     "w": "what",
+     "s": 123940,
+     "e": 124320
+    },
+    {
+     "w": "it",
+     "s": 124320,
+     "e": 124420
+    },
+    {
+     "w": "was",
+     "s": 124420,
+     "e": 124560
+    },
+    {
+     "w": "bought",
+     "s": 124560,
+     "e": 124740
+    },
+    {
+     "w": "to",
+     "s": 124740,
+     "e": 124920
+    },
+    {
+     "w": "do.",
+     "s": 124920,
+     "e": 125160
+    }
+   ]
+  },
+  {
+   "text": "The name is the product.",
+   "s": 125920,
+   "e": 127320,
+   "words": [
+    {
+     "w": "The",
+     "s": 125920,
+     "e": 126200
+    },
+    {
+     "w": "name",
+     "s": 126200,
+     "e": 126500
+    },
+    {
+     "w": "is",
+     "s": 126500,
+     "e": 126840
+    },
+    {
+     "w": "the",
+     "s": 126840,
+     "e": 127000
+    },
+    {
+     "w": "product.",
+     "s": 127000,
+     "e": 127320
+    }
+   ]
+  },
+  {
+   "text": "Everything else is a supplier.",
+   "s": 128140,
+   "e": 129720,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 128140,
+     "e": 128500
+    },
+    {
+     "w": "else",
+     "s": 128500,
+     "e": 128760
+    },
+    {
+     "w": "is",
+     "s": 128760,
+     "e": 129280
+    },
+    {
+     "w": "a",
+     "s": 129280,
+     "e": 129420
+    },
+    {
+     "w": "supplier.",
+     "s": 129420,
+     "e": 129720
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "asset",
+   "en": "something valuable that a company owns",
+   "ar": "أصل من أصول الشركة",
+   "ex": "Its entire asset is a set of brands."
+  },
+  {
+   "w": "licensee",
+   "en": "the company that pays to use another's name or property",
+   "ar": "اللي بياخد الترخيص",
+   "ex": "The licensee makes the shirts, runs the shops"
+  },
+  {
+   "w": "royalty",
+   "en": "a payment for the right to use someone else's property",
+   "ar": "إتاوة ترخيص، نسبة",
+   "ex": "The brand company collects a royalty"
+  },
+  {
+   "w": "consistency",
+   "en": "always being the same quality",
+   "ar": "ثبات في المستوى",
+   "ex": "A brand is a promise about consistency"
+  },
+  {
+   "w": "recognition",
+   "en": "the feeling of having seen something before",
+   "ar": "إنك تعرفها من شكلها",
+   "ex": "If the name adds nothing except recognition"
+  },
+  {
+   "w": "categories",
+   "en": "types of product a shop or brand offers",
+   "ar": "فئات المنتجات",
+   "ex": "they refuse categories"
+  },
+  {
+   "w": "contract",
+   "en": "a written legal agreement",
+   "ar": "عقد",
+   "ex": "the contract decides which side of the line the money falls on"
+  },
+  {
+   "w": "visible",
+   "en": "able to be seen",
+   "ar": "ظاهر",
+   "ex": "none of this is visible"
+  },
+  {
+   "w": "label",
+   "en": "the small piece of material on a product with its name",
+   "ar": "اللزقة أو العلامة",
+   "ex": "They see a label they know on a shirt they like"
+  },
+  {
+   "w": "supplier",
+   "en": "a company that provides goods",
+   "ar": "مورد",
+   "ex": "Everything else is a supplier."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is this kind of company's entire asset?",
+   "options": [
+    "a) A set of brands",
+    "b) Its factories",
+    "c) Its stock of goods"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does a licensee do?",
+   "options": [
+    "a) Owns the name",
+    "b) Makes the products and carries the risk, paying a royalty",
+    "c) Sets the royalty rate alone"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When is a royalty fair, according to the piece?",
+   "options": [
+    "a) When it is small",
+    "b) When the contract is short",
+    "c) When the name adds trust the licensee could not build alone"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.72,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1000,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 130.16,
+  "word_count": 355
+ }
+}
