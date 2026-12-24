@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>5 Englizi — اتعلم إنجليزي بالقراءة والاستماع</title>
 <meta name="description" content="مقالات إنجليزية متدرجة المستوى بصوت طبيعي وتظليل كلمة كلمة — نفس محتوى تطبيق 5 Englizi.">
+<meta name="theme-color" content="#052631">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="5 Englizi">
+<meta property="og:title" content="5 Englizi — اتعلم إنجليزي بالقراءة والاستماع">
+<meta property="og:description" content="مقالات إنجليزية متدرجة من A1 للمتقدم، بصوت طبيعي وتظليل كلمة كلمة واختبارات فهم — مقال جديد كل يوم.">
+<meta property="og:url" content="https://asem87042-jpg.github.io/englizi-content/">
+<meta property="og:image" content="https://asem87042-jpg.github.io/englizi-content/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{
   --blue:#005daa; --blue-dark:#003a70; --navy:#052631; --red:#d22630;
@@ -94,9 +105,9 @@ img{display:block;max-width:100%}
 .resume-bar button{background:#fff;border:1px solid var(--blue);color:var(--blue);border-radius:5px;padding:5px 13px;cursor:pointer;font-size:13.5px;font-weight:600}
 .resume-bar button:hover{background:var(--blue);color:#fff}
 
-.article-body{margin-top:26px;direction:ltr;text-align:left}
-.article-body p{font-family:Georgia,serif;font-size:20px;line-height:2.05;color:#14232c;margin-bottom:20px}
-.article-body p.title-line{font-size:24px;font-weight:700}
+.article-body{margin-top:26px;direction:ltr;text-align:left;font-size:20px}
+.article-body p{font-family:Georgia,serif;font-size:1em;line-height:2.05;color:#14232c;margin-bottom:20px}
+.article-body p.title-line{font-size:1.2em;font-weight:700}
 .w{border-radius:3px;padding:1px 1px;cursor:pointer;transition:background .12s}
 .w:hover{background:#e8f2fa}
 .w.on{background:var(--hl);box-shadow:0 0 0 1px #a8d2f0}
@@ -134,13 +145,41 @@ footer{background:var(--navy);color:#cfe0ea;margin-top:56px}
 .foot-links a:hover{color:#fff;text-decoration:underline}
 .foot-in .fine{margin-top:18px;font-size:12.5px;color:#8fb0c2;line-height:1.8}
 
+/* ===== Reader tools (font size / share / sleep) ===== */
+.tools-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tools-row .grp{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:#fff}
+.tools-row .lbl{font-size:13px;color:var(--muted)}
+.fs-btn{border:1px solid var(--line);background:var(--soft);border-radius:5px;min-width:34px;height:30px;font-size:15px;font-weight:700;color:var(--navy);cursor:pointer}
+.fs-btn:hover{border-color:var(--blue);color:var(--blue)}
+.fs-val{font-size:13px;color:var(--navy);min-width:38px;text-align:center;font-variant-numeric:tabular-nums}
+.share-btn{border:1px solid var(--line);background:#fff;border-radius:6px;padding:7px 16px;font-size:14px;font-weight:600;color:var(--blue-dark);cursor:pointer}
+.share-btn:hover{border-color:var(--blue);color:var(--blue)}
+.sleep-wrap{position:relative}
+.sleep-btn{border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13.5px;background:#fff;cursor:pointer;color:var(--navy);white-space:nowrap}
+.sleep-btn.on{border-color:var(--blue);color:var(--blue);font-weight:700}
+.sleep-menu{display:none;position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(5,38,49,.14);padding:6px;z-index:50;min-width:170px;direction:rtl}
+.sleep-menu.show{display:block}
+.sleep-menu button{display:block;width:100%;text-align:right;background:none;border:none;padding:9px 12px;font-size:14px;color:var(--navy);border-radius:5px;cursor:pointer}
+.sleep-menu button:hover{background:var(--soft)}
+.sleep-menu button.sel{color:var(--blue);font-weight:700}
+
+/* ===== Skeleton loading ===== */
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.skel{background:linear-gradient(90deg,#eef2f5 25%,#e0e8ee 50%,#eef2f5 75%);background-size:200% 100%;animation:shimmer 1.3s infinite;border-radius:4px}
+.skel-hero{height:300px;margin-top:22px}
+.skel-line{height:20px;margin-top:14px;width:55%}
+.skel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;margin-top:26px}
+.skel-card .si{height:150px}
+.skel-card .sl{height:16px;margin-top:10px;width:85%}
+.skel-card .sl2{height:12px;margin-top:8px;width:55%}
+
 .state{padding:70px 0;text-align:center;color:var(--muted);font-size:16px}
 .state .retry{margin-top:14px;background:var(--blue);color:#fff;border:none;padding:9px 22px;border-radius:4px;cursor:pointer;font-size:14.5px}
 @media(max-width:640px){
   .logo{font-size:27px}
   .hero h1{font-size:25px}
   .reader-head h1{font-size:25px}
-  .article-body p{font-size:18.5px}
+  .article-body{font-size:18.5px}
   .player{top:49px}
   .time{display:none}
 }
@@ -158,7 +197,18 @@ footer{background:var(--navy);color:#cfe0ea;margin-top:56px}
 
 <nav class="levelnav"><div class="levelnav-in" id="levelNav"></div></nav>
 
-<main class="wrap" id="app"><div class="state">جاري تحميل المكتبة…</div></main>
+<main class="wrap" id="app">
+  <div class="skel skel-hero"></div>
+  <div class="skel skel-line"></div>
+  <div class="skel-grid">
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+    <div class="skel-card"><div class="skel si"></div><div class="skel sl"></div><div class="skel sl2"></div></div>
+  </div>
+</main>
 
 <footer>
   <div class="foot-in">
@@ -314,10 +364,13 @@ function viewBook(bid){
 /* ================= Reader ================= */
 let audio = null, flatWords = [], curWord = -1, quizState = null;
 let saveCurrentPos = null;
+let clearSleepTimer = null;
 
 function stopAudio(){
   if(saveCurrentPos) saveCurrentPos();
   saveCurrentPos = null;
+  if(clearSleepTimer) clearSleepTimer();
+  clearSleepTimer = null;
   if(audio){ audio.pause(); audio.src=''; audio = null; }
   flatWords = []; curWord = -1;
 }
@@ -365,7 +418,22 @@ async function viewArticle(id){
           <option value="1.5">1.5×</option>
         </select>
         <label class="follow"><input type="checkbox" id="followChk" checked> متابعة النص</label>
+        <span class="sleep-wrap">
+          <button class="sleep-btn" id="sleepBtn" type="button">☾ مؤقت النوم</button>
+          <span class="sleep-menu" id="sleepMenu">
+            <button type="button" data-sleep="0">إيقاف المؤقت</button>
+            <button type="button" data-sleep="5">٥ دقائق</button>
+            <button type="button" data-sleep="10">١٠ دقائق</button>
+            <button type="button" data-sleep="15">١٥ دقيقة</button>
+            <button type="button" data-sleep="30">٣٠ دقيقة</button>
+            <button type="button" data-sleep="end">حتى نهاية المقال</button>
+          </span>
+        </span>
       </div>
+    </div>
+    <div class="tools-row">
+      <span class="grp"><span class="lbl">حجم الخط</span><button class="fs-btn" id="fsDown" type="button">−</button><span class="fs-val" id="fsVal"></span><button class="fs-btn" id="fsUp" type="button">+</button></span>
+      <button class="share-btn" id="shareBtn" type="button">مشاركة المقال</button>
     </div>
     <div class="article-body" id="articleBody">${paras}</div>
     ${(art.vocab&&art.vocab.length)?`
@@ -400,6 +468,68 @@ async function viewArticle(id){
   audio.addEventListener('ended', () => playBtn.textContent = '▶');
   seekBar.addEventListener('input', () => { if(audio && audio.duration) audio.currentTime = seekBar.value/1000 * audio.duration; });
   $('#speedSel').addEventListener('change', e => { if(audio) audio.playbackRate = parseFloat(e.target.value); });
+
+  /* ---- font size (persisted) ---- */
+  const bodyEl = $('#articleBody');
+  let fs = parseInt(localStorage.getItem('englizi-fs') || '0', 10);
+  if(!fs) fs = Math.round(parseFloat(getComputedStyle(bodyEl).fontSize)) || 20;
+  function applyFs(){ bodyEl.style.fontSize = fs + 'px'; $('#fsVal').textContent = fs + 'px'; }
+  applyFs();
+  $('#fsUp').addEventListener('click', () => { fs = Math.min(28, fs + 1); localStorage.setItem('englizi-fs', fs); applyFs(); });
+  $('#fsDown').addEventListener('click', () => { fs = Math.max(15, fs - 1); localStorage.setItem('englizi-fs', fs); applyFs(); });
+
+  /* ---- share ---- */
+  $('#shareBtn').addEventListener('click', async () => {
+    if(navigator.share){
+      try{ await navigator.share({title: art.title + ' — 5 Englizi', text: art.title, url: location.href}); }catch(e){}
+    } else {
+      try{
+        await navigator.clipboard.writeText(location.href);
+        const b = $('#shareBtn'); b.textContent = 'اتنسخ الرابط ✓';
+        setTimeout(() => { const b2 = $('#shareBtn'); if(b2) b2.textContent = 'مشاركة المقال'; }, 2000);
+      }catch(e){}
+    }
+  });
+
+  /* ---- sleep timer ---- */
+  const sleepBtn = $('#sleepBtn'), sleepMenu = $('#sleepMenu');
+  let sleepInt = null, sleepEndAt = 0;
+  function clearSleep(){
+    if(sleepInt){ clearInterval(sleepInt); sleepInt = null; }
+    sleepEndAt = 0;
+    sleepBtn.classList.remove('on');
+    sleepBtn.textContent = '☾ مؤقت النوم';
+    sleepMenu.querySelectorAll('button').forEach(b => b.classList.remove('sel'));
+  }
+  clearSleepTimer = clearSleep;
+  function setSleep(mode){
+    clearSleep();
+    if(mode === '0') return;
+    sleepBtn.classList.add('on');
+    sleepMenu.querySelectorAll('button').forEach(b => b.classList.toggle('sel', b.dataset.sleep === mode));
+    if(mode === 'end'){ sleepBtn.textContent = '☾ حتى النهاية'; return; }
+    sleepEndAt = Date.now() + parseInt(mode, 10) * 60000;
+    const tick = () => {
+      const left = sleepEndAt - Date.now();
+      if(left <= 0){ if(audio) audio.pause(); clearSleep(); return; }
+      sleepBtn.textContent = '☾ ' + fmtDur(left / 1000);
+    };
+    tick();
+    sleepInt = setInterval(tick, 500);
+  }
+  sleepBtn.addEventListener('click', e => { e.stopPropagation(); sleepMenu.classList.toggle('show'); });
+  sleepMenu.addEventListener('click', e => e.stopPropagation());
+  document.addEventListener('click', () => sleepMenu.classList.remove('show'));
+  sleepMenu.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { setSleep(b.dataset.sleep); sleepMenu.classList.remove('show'); }));
+  audio.addEventListener('ended', clearSleep);
+
+  /* ---- cache this article's audio for offline reading ---- */
+  if('caches' in window){
+    const aurl = audio.src;
+    caches.open('englizi-v3').then(c => c.match(aurl).then(hit => {
+      if(!hit) fetch(aurl).then(r => { if(r.status === 200) c.put(aurl, r); }).catch(() => {});
+    })).catch(() => {});
+  }
   flatWords.forEach(sp => sp.addEventListener('click', () => {
     if(!audio) return;
     audio.currentTime = parseInt(sp.dataset.s, 10) / 1000;
@@ -507,9 +637,12 @@ $('#refreshBtn').addEventListener('click', async () => {
 (async () => {
   try{ await loadManifest(false); route(); }
   catch(e){
-    app.innerHTML = '<div class="state">مش قادر أوصل للمكتبة دلوقتي.<br><button class="retry" onclick="location.reload()">حاول تاني</button></div>';
+    app.innerHTML = '<div class="state">مش قادر أوصل للمكتبة دلوقتي — شيك النت، ولو فتحت مقالات قبل كده هتلاقيها شغالة من غير نت.<br><button class="retry" onclick="location.reload()">حاول تاني</button></div>';
   }
 })();
+if('serviceWorker' in navigator){
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
 </script>
 </body>
 </html>
