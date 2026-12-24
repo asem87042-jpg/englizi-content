@@ -825,12 +825,26 @@
    "audio": "audio/a1-beim-arzt.mp3",
    "audioSha256": "c25de5bed9f63a3250f73f8aa3ca2cf7e9200ffe8cb88bc0fa2e37ff64a23b75",
    "image": "images/a1-beim-arzt.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep8",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 8: The Campaign Moves Inside the Assistant",
+   "category": "Deep Dive",
+   "date": "2026-12-24",
+   "words": 1480,
+   "durationS": 634.8,
+   "file": "articles/c1-marketing-capsule-ep8.json",
+   "audio": "audio/c1-marketing-capsule-ep8.mp3",
+   "audioSha256": "3ad3e248d901e07862628884aff7100779d6f51f076786e83e74fc9e200c0050",
+   "image": "images/c1-marketing-capsule-ep8.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-24",
- "version": 60,
+ "version": 61,
  "series": [
   {
    "id": "series-phrasal-verbs",
