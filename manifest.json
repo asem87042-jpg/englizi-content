@@ -895,12 +895,26 @@
    "audio": "audio/c1-the-salary-nobody-mentions.mp3",
    "audioSha256": "5bd06e34dfbded98465dda76c5ad4104ca046114fa1dbfa1ff65b2b95da28803",
    "image": "images/c1-the-salary-nobody-mentions.jpg"
+  },
+  {
+   "id": "c1-the-audit-nobody-wants",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Audit Nobody Wants",
+   "category": "Deep Dive",
+   "date": "2026-12-25",
+   "words": 336,
+   "durationS": 124.92,
+   "file": "articles/c1-the-audit-nobody-wants.json",
+   "audio": "audio/c1-the-audit-nobody-wants.mp3",
+   "audioSha256": "e19881d0da91a633624f759cd9f02cb05b72d6d50dc3308609d3911a36e15184",
+   "image": "images/c1-the-audit-nobody-wants.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-25",
- "version": 65,
+ "version": 66,
  "series": [
   {
    "id": "series-phrasal-verbs",
