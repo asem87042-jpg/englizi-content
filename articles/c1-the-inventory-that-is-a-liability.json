@@ -1,0 +1,1939 @@
+{
+ "id": "c1-the-inventory-that-is-a-liability",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Inventory That Is a Liability",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-inventory-that-is-a-liability.mp3",
+ "duration_s": 128.44,
+ "sentences": [
+  {
+   "text": "The Inventory That Is a Liability",
+   "s": 0,
+   "e": 2420,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Inventory",
+     "s": 360,
+     "e": 920
+    },
+    {
+     "w": "That",
+     "s": 920,
+     "e": 1360
+    },
+    {
+     "w": "Is",
+     "s": 1360,
+     "e": 1680
+    },
+    {
+     "w": "a",
+     "s": 1680,
+     "e": 1940
+    },
+    {
+     "w": "Liability",
+     "s": 1940,
+     "e": 2420
+    }
+   ]
+  },
+  {
+   "text": "In an accounts department, stock is an asset.",
+   "s": 3860,
+   "e": 6660,
+   "words": [
+    {
+     "w": "In",
+     "s": 3860,
+     "e": 3940
+    },
+    {
+     "w": "an",
+     "s": 3940,
+     "e": 4120
+    },
+    {
+     "w": "accounts",
+     "s": 4120,
+     "e": 4460
+    },
+    {
+     "w": "department,",
+     "s": 4460,
+     "e": 5020
+    },
+    {
+     "w": "stock",
+     "s": 5560,
+     "e": 5640
+    },
+    {
+     "w": "is",
+     "s": 5640,
+     "e": 6120
+    },
+    {
+     "w": "an",
+     "s": 6120,
+     "e": 6280
+    },
+    {
+     "w": "asset.",
+     "s": 6280,
+     "e": 6660
+    }
+   ]
+  },
+  {
+   "text": "In a warehouse, it is a bill.",
+   "s": 7580,
+   "e": 9500,
+   "words": [
+    {
+     "w": "In",
+     "s": 7580,
+     "e": 7780
+    },
+    {
+     "w": "a",
+     "s": 7780,
+     "e": 7900
+    },
+    {
+     "w": "warehouse,",
+     "s": 7900,
+     "e": 8300
+    },
+    {
+     "w": "it",
+     "s": 8780,
+     "e": 9000
+    },
+    {
+     "w": "is",
+     "s": 9000,
+     "e": 9120
+    },
+    {
+     "w": "a",
+     "s": 9120,
+     "e": 9260
+    },
+    {
+     "w": "bill.",
+     "s": 9260,
+     "e": 9500
+    }
+   ]
+  },
+  {
+   "text": "The difference between those two sentences is one of the most useful things to understand about how a company is run.",
+   "s": 10620,
+   "e": 16960,
+   "words": [
+    {
+     "w": "The",
+     "s": 10620,
+     "e": 10820
+    },
+    {
+     "w": "difference",
+     "s": 10820,
+     "e": 11180
+    },
+    {
+     "w": "between",
+     "s": 11180,
+     "e": 11600
+    },
+    {
+     "w": "those",
+     "s": 11600,
+     "e": 11880
+    },
+    {
+     "w": "two",
+     "s": 11880,
+     "e": 12120
+    },
+    {
+     "w": "sentences",
+     "s": 12120,
+     "e": 12540
+    },
+    {
+     "w": "is",
+     "s": 12540,
+     "e": 13040
+    },
+    {
+     "w": "one",
+     "s": 13040,
+     "e": 13220
+    },
+    {
+     "w": "of",
+     "s": 13220,
+     "e": 13340
+    },
+    {
+     "w": "the",
+     "s": 13340,
+     "e": 13420
+    },
+    {
+     "w": "most",
+     "s": 13420,
+     "e": 13640
+    },
+    {
+     "w": "useful",
+     "s": 13640,
+     "e": 14000
+    },
+    {
+     "w": "things",
+     "s": 14000,
+     "e": 14380
+    },
+    {
+     "w": "to",
+     "s": 14380,
+     "e": 14600
+    },
+    {
+     "w": "understand",
+     "s": 14600,
+     "e": 15160
+    },
+    {
+     "w": "about",
+     "s": 15160,
+     "e": 15700
+    },
+    {
+     "w": "how",
+     "s": 15700,
+     "e": 16020
+    },
+    {
+     "w": "a",
+     "s": 16020,
+     "e": 16220
+    },
+    {
+     "w": "company",
+     "s": 16220,
+     "e": 16480
+    },
+    {
+     "w": "is",
+     "s": 16480,
+     "e": 16720
+    },
+    {
+     "w": "run.",
+     "s": 16720,
+     "e": 16960
+    }
+   ]
+  },
+  {
+   "text": "An asset is something you own that has value.",
+   "s": 18200,
+   "e": 20680,
+   "words": [
+    {
+     "w": "An",
+     "s": 18200,
+     "e": 18340
+    },
+    {
+     "w": "asset",
+     "s": 18340,
+     "e": 18760
+    },
+    {
+     "w": "is",
+     "s": 18760,
+     "e": 19040
+    },
+    {
+     "w": "something",
+     "s": 19040,
+     "e": 19340
+    },
+    {
+     "w": "you",
+     "s": 19340,
+     "e": 19520
+    },
+    {
+     "w": "own",
+     "s": 19520,
+     "e": 19780
+    },
+    {
+     "w": "that",
+     "s": 19780,
+     "e": 20040
+    },
+    {
+     "w": "has",
+     "s": 20040,
+     "e": 20260
+    },
+    {
+     "w": "value.",
+     "s": 20260,
+     "e": 20680
+    }
+   ]
+  },
+  {
+   "text": "A liability is something that costs you money while you wait.",
+   "s": 21680,
+   "e": 24860,
+   "words": [
+    {
+     "w": "A",
+     "s": 21680,
+     "e": 21780
+    },
+    {
+     "w": "liability",
+     "s": 21780,
+     "e": 22200
+    },
+    {
+     "w": "is",
+     "s": 22200,
+     "e": 22780
+    },
+    {
+     "w": "something",
+     "s": 22780,
+     "e": 23060
+    },
+    {
+     "w": "that",
+     "s": 23060,
+     "e": 23280
+    },
+    {
+     "w": "costs",
+     "s": 23280,
+     "e": 23560
+    },
+    {
+     "w": "you",
+     "s": 23560,
+     "e": 23820
+    },
+    {
+     "w": "money",
+     "s": 23820,
+     "e": 24020
+    },
+    {
+     "w": "while",
+     "s": 24020,
+     "e": 24440
+    },
+    {
+     "w": "you",
+     "s": 24440,
+     "e": 24640
+    },
+    {
+     "w": "wait.",
+     "s": 24640,
+     "e": 24860
+    }
+   ]
+  },
+  {
+   "text": "A pallet of coats in October is both, and which one it is depends entirely on whether anybody buys the coats.",
+   "s": 25740,
+   "e": 33120,
+   "words": [
+    {
+     "w": "A",
+     "s": 25740,
+     "e": 26280
+    },
+    {
+     "w": "pallet",
+     "s": 26280,
+     "e": 26420
+    },
+    {
+     "w": "of",
+     "s": 26560,
+     "e": 26840
+    },
+    {
+     "w": "coats",
+     "s": 26840,
+     "e": 27020
+    },
+    {
+     "w": "in",
+     "s": 27020,
+     "e": 27260
+    },
+    {
+     "w": "October",
+     "s": 27260,
+     "e": 27660
+    },
+    {
+     "w": "is",
+     "s": 27660,
+     "e": 28140
+    },
+    {
+     "w": "both,",
+     "s": 28140,
+     "e": 28440
+    },
+    {
+     "w": "and",
+     "s": 29080,
+     "e": 29260
+    },
+    {
+     "w": "which",
+     "s": 29260,
+     "e": 29440
+    },
+    {
+     "w": "one",
+     "s": 29440,
+     "e": 29660
+    },
+    {
+     "w": "it",
+     "s": 29660,
+     "e": 29800
+    },
+    {
+     "w": "is",
+     "s": 29800,
+     "e": 30200
+    },
+    {
+     "w": "depends",
+     "s": 30200,
+     "e": 30620
+    },
+    {
+     "w": "entirely",
+     "s": 30620,
+     "e": 31140
+    },
+    {
+     "w": "on",
+     "s": 31140,
+     "e": 31560
+    },
+    {
+     "w": "whether",
+     "s": 31560,
+     "e": 31800
+    },
+    {
+     "w": "anybody",
+     "s": 31800,
+     "e": 32180
+    },
+    {
+     "w": "buys",
+     "s": 32180,
+     "e": 32560
+    },
+    {
+     "w": "the",
+     "s": 32560,
+     "e": 32860
+    },
+    {
+     "w": "coats.",
+     "s": 32860,
+     "e": 33120
+    }
+   ]
+  },
+  {
+   "text": "Holding stock is not free.",
+   "s": 34540,
+   "e": 36040,
+   "words": [
+    {
+     "w": "Holding",
+     "s": 34540,
+     "e": 34740
+    },
+    {
+     "w": "stock",
+     "s": 34740,
+     "e": 35120
+    },
+    {
+     "w": "is",
+     "s": 35120,
+     "e": 35540
+    },
+    {
+     "w": "not",
+     "s": 35540,
+     "e": 35740
+    },
+    {
+     "w": "free.",
+     "s": 35740,
+     "e": 36040
+    }
+   ]
+  },
+  {
+   "text": "It occupies space that must be rented, heated and guarded, it must be counted, it can be damaged, and it can go out of fashion while sitting still.",
+   "s": 36940,
+   "e": 46320,
+   "words": [
+    {
+     "w": "It",
+     "s": 36940,
+     "e": 37120
+    },
+    {
+     "w": "occupies",
+     "s": 37120,
+     "e": 37600
+    },
+    {
+     "w": "space",
+     "s": 37600,
+     "e": 37980
+    },
+    {
+     "w": "that",
+     "s": 37980,
+     "e": 38240
+    },
+    {
+     "w": "must",
+     "s": 38240,
+     "e": 38380
+    },
+    {
+     "w": "be",
+     "s": 38380,
+     "e": 38600
+    },
+    {
+     "w": "rented,",
+     "s": 38600,
+     "e": 38900
+    },
+    {
+     "w": "heated",
+     "s": 39360,
+     "e": 39560
+    },
+    {
+     "w": "and",
+     "s": 39980,
+     "e": 40040
+    },
+    {
+     "w": "guarded,",
+     "s": 40040,
+     "e": 40380
+    },
+    {
+     "w": "it",
+     "s": 41140,
+     "e": 41260
+    },
+    {
+     "w": "must",
+     "s": 41260,
+     "e": 41400
+    },
+    {
+     "w": "be",
+     "s": 41400,
+     "e": 41580
+    },
+    {
+     "w": "counted,",
+     "s": 41580,
+     "e": 41920
+    },
+    {
+     "w": "it",
+     "s": 42740,
+     "e": 42840
+    },
+    {
+     "w": "can",
+     "s": 42840,
+     "e": 42960
+    },
+    {
+     "w": "be",
+     "s": 42960,
+     "e": 43100
+    },
+    {
+     "w": "damaged,",
+     "s": 43100,
+     "e": 43500
+    },
+    {
+     "w": "and",
+     "s": 44240,
+     "e": 44320
+    },
+    {
+     "w": "it",
+     "s": 44320,
+     "e": 44420
+    },
+    {
+     "w": "can",
+     "s": 44420,
+     "e": 44520
+    },
+    {
+     "w": "go",
+     "s": 44520,
+     "e": 44680
+    },
+    {
+     "w": "out",
+     "s": 44680,
+     "e": 44820
+    },
+    {
+     "w": "of",
+     "s": 44820,
+     "e": 44940
+    },
+    {
+     "w": "fashion",
+     "s": 44940,
+     "e": 45320
+    },
+    {
+     "w": "while",
+     "s": 45320,
+     "e": 45740
+    },
+    {
+     "w": "sitting",
+     "s": 45740,
+     "e": 46000
+    },
+    {
+     "w": "still.",
+     "s": 46000,
+     "e": 46320
+    }
+   ]
+  },
+  {
+   "text": "The cost of all that is real, and it is invisible on the price tag, which is why companies spent thirty years trying to hold less of it.",
+   "s": 47580,
+   "e": 56600,
+   "words": [
+    {
+     "w": "The",
+     "s": 47580,
+     "e": 47840
+    },
+    {
+     "w": "cost",
+     "s": 47840,
+     "e": 48080
+    },
+    {
+     "w": "of",
+     "s": 48080,
+     "e": 48240
+    },
+    {
+     "w": "all",
+     "s": 48240,
+     "e": 48400
+    },
+    {
+     "w": "that",
+     "s": 48400,
+     "e": 48620
+    },
+    {
+     "w": "is",
+     "s": 48620,
+     "e": 48860
+    },
+    {
+     "w": "real,",
+     "s": 48860,
+     "e": 49200
+    },
+    {
+     "w": "and",
+     "s": 49900,
+     "e": 50140
+    },
+    {
+     "w": "it",
+     "s": 50140,
+     "e": 50280
+    },
+    {
+     "w": "is",
+     "s": 50280,
+     "e": 50520
+    },
+    {
+     "w": "invisible",
+     "s": 50520,
+     "e": 51040
+    },
+    {
+     "w": "on",
+     "s": 51040,
+     "e": 51480
+    },
+    {
+     "w": "the",
+     "s": 51480,
+     "e": 51580
+    },
+    {
+     "w": "price",
+     "s": 51580,
+     "e": 51800
+    },
+    {
+     "w": "tag,",
+     "s": 51800,
+     "e": 52140
+    },
+    {
+     "w": "which",
+     "s": 52140,
+     "e": 53180
+    },
+    {
+     "w": "is",
+     "s": 53180,
+     "e": 53340
+    },
+    {
+     "w": "why",
+     "s": 53340,
+     "e": 53560
+    },
+    {
+     "w": "companies",
+     "s": 53560,
+     "e": 53880
+    },
+    {
+     "w": "spent",
+     "s": 53880,
+     "e": 54280
+    },
+    {
+     "w": "thirty",
+     "s": 54280,
+     "e": 54470
+    },
+    {
+     "w": "years",
+     "s": 54660,
+     "e": 55060
+    },
+    {
+     "w": "trying",
+     "s": 55060,
+     "e": 55480
+    },
+    {
+     "w": "to",
+     "s": 55480,
+     "e": 55660
+    },
+    {
+     "w": "hold",
+     "s": 55660,
+     "e": 55860
+    },
+    {
+     "w": "less",
+     "s": 55860,
+     "e": 56100
+    },
+    {
+     "w": "of",
+     "s": 56100,
+     "e": 56280
+    },
+    {
+     "w": "it.",
+     "s": 56280,
+     "e": 56600
+    }
+   ]
+  },
+  {
+   "text": "The lean version of retail is a beautiful machine when demand is predictable and a brittle one when it is not.",
+   "s": 57760,
+   "e": 64440,
+   "words": [
+    {
+     "w": "The",
+     "s": 57760,
+     "e": 57840
+    },
+    {
+     "w": "lean",
+     "s": 57840,
+     "e": 58120
+    },
+    {
+     "w": "version",
+     "s": 58120,
+     "e": 58480
+    },
+    {
+     "w": "of",
+     "s": 58480,
+     "e": 58680
+    },
+    {
+     "w": "retail",
+     "s": 58680,
+     "e": 59040
+    },
+    {
+     "w": "is",
+     "s": 59040,
+     "e": 59400
+    },
+    {
+     "w": "a",
+     "s": 59400,
+     "e": 59580
+    },
+    {
+     "w": "beautiful",
+     "s": 59580,
+     "e": 59940
+    },
+    {
+     "w": "machine",
+     "s": 59940,
+     "e": 60380
+    },
+    {
+     "w": "when",
+     "s": 60380,
+     "e": 60840
+    },
+    {
+     "w": "demand",
+     "s": 60840,
+     "e": 61180
+    },
+    {
+     "w": "is",
+     "s": 61180,
+     "e": 61420
+    },
+    {
+     "w": "predictable",
+     "s": 61420,
+     "e": 61860
+    },
+    {
+     "w": "and",
+     "s": 62280,
+     "e": 62860
+    },
+    {
+     "w": "a",
+     "s": 62860,
+     "e": 62940
+    },
+    {
+     "w": "brittle",
+     "s": 62940,
+     "e": 63140
+    },
+    {
+     "w": "one",
+     "s": 63140,
+     "e": 63480
+    },
+    {
+     "w": "when",
+     "s": 63480,
+     "e": 63820
+    },
+    {
+     "w": "it",
+     "s": 63820,
+     "e": 64020
+    },
+    {
+     "w": "is",
+     "s": 64020,
+     "e": 64160
+    },
+    {
+     "w": "not.",
+     "s": 64160,
+     "e": 64440
+    }
+   ]
+  },
+  {
+   "text": "A port closes, a supplier fails, a trend arrives early, and a company that holds nothing has nothing to sell.",
+   "s": 65440,
+   "e": 72740,
+   "words": [
+    {
+     "w": "A",
+     "s": 65440,
+     "e": 65680
+    },
+    {
+     "w": "port",
+     "s": 65680,
+     "e": 65900
+    },
+    {
+     "w": "closes,",
+     "s": 65900,
+     "e": 66340
+    },
+    {
+     "w": "a",
+     "s": 66860,
+     "e": 67000
+    },
+    {
+     "w": "supplier",
+     "s": 67000,
+     "e": 67400
+    },
+    {
+     "w": "fails,",
+     "s": 67400,
+     "e": 67820
+    },
+    {
+     "w": "a",
+     "s": 68340,
+     "e": 68560
+    },
+    {
+     "w": "trend",
+     "s": 68560,
+     "e": 68780
+    },
+    {
+     "w": "arrives",
+     "s": 68780,
+     "e": 69140
+    },
+    {
+     "w": "early,",
+     "s": 69140,
+     "e": 69540
+    },
+    {
+     "w": "and",
+     "s": 70040,
+     "e": 70320
+    },
+    {
+     "w": "a",
+     "s": 70320,
+     "e": 70440
+    },
+    {
+     "w": "company",
+     "s": 70440,
+     "e": 70660
+    },
+    {
+     "w": "that",
+     "s": 70660,
+     "e": 70920
+    },
+    {
+     "w": "holds",
+     "s": 70920,
+     "e": 71160
+    },
+    {
+     "w": "nothing",
+     "s": 71160,
+     "e": 71560
+    },
+    {
+     "w": "has",
+     "s": 71560,
+     "e": 72020
+    },
+    {
+     "w": "nothing",
+     "s": 72020,
+     "e": 72300
+    },
+    {
+     "w": "to",
+     "s": 72300,
+     "e": 72480
+    },
+    {
+     "w": "sell.",
+     "s": 72480,
+     "e": 72740
+    }
+   ]
+  },
+  {
+   "text": "So the last few years have produced a quiet reversal.",
+   "s": 74000,
+   "e": 76800,
+   "words": [
+    {
+     "w": "So",
+     "s": 74000,
+     "e": 74220
+    },
+    {
+     "w": "the",
+     "s": 74220,
+     "e": 74340
+    },
+    {
+     "w": "last",
+     "s": 74340,
+     "e": 74560
+    },
+    {
+     "w": "few",
+     "s": 74560,
+     "e": 74860
+    },
+    {
+     "w": "years",
+     "s": 74860,
+     "e": 75160
+    },
+    {
+     "w": "have",
+     "s": 75160,
+     "e": 75380
+    },
+    {
+     "w": "produced",
+     "s": 75380,
+     "e": 75760
+    },
+    {
+     "w": "a",
+     "s": 75760,
+     "e": 76000
+    },
+    {
+     "w": "quiet",
+     "s": 76000,
+     "e": 76300
+    },
+    {
+     "w": "reversal.",
+     "s": 76300,
+     "e": 76800
+    }
+   ]
+  },
+  {
+   "text": "Firms that had spent a decade shrinking their warehouses started talking about resilience, which is the polite word for holding more stock on purpose.",
+   "s": 77660,
+   "e": 86100,
+   "words": [
+    {
+     "w": "Firms",
+     "s": 77660,
+     "e": 78220
+    },
+    {
+     "w": "that",
+     "s": 78220,
+     "e": 78420
+    },
+    {
+     "w": "had",
+     "s": 78420,
+     "e": 78560
+    },
+    {
+     "w": "spent",
+     "s": 78560,
+     "e": 78780
+    },
+    {
+     "w": "a",
+     "s": 78780,
+     "e": 78960
+    },
+    {
+     "w": "decade",
+     "s": 78960,
+     "e": 79280
+    },
+    {
+     "w": "shrinking",
+     "s": 79280,
+     "e": 79660
+    },
+    {
+     "w": "their",
+     "s": 79660,
+     "e": 79960
+    },
+    {
+     "w": "warehouses",
+     "s": 79960,
+     "e": 80440
+    },
+    {
+     "w": "started",
+     "s": 80440,
+     "e": 81260
+    },
+    {
+     "w": "talking",
+     "s": 81260,
+     "e": 81680
+    },
+    {
+     "w": "about",
+     "s": 81680,
+     "e": 82000
+    },
+    {
+     "w": "resilience,",
+     "s": 82000,
+     "e": 82600
+    },
+    {
+     "w": "which",
+     "s": 83080,
+     "e": 83480
+    },
+    {
+     "w": "is",
+     "s": 83480,
+     "e": 83620
+    },
+    {
+     "w": "the",
+     "s": 83620,
+     "e": 83760
+    },
+    {
+     "w": "polite",
+     "s": 83760,
+     "e": 84020
+    },
+    {
+     "w": "word",
+     "s": 84020,
+     "e": 84320
+    },
+    {
+     "w": "for",
+     "s": 84320,
+     "e": 84540
+    },
+    {
+     "w": "holding",
+     "s": 84540,
+     "e": 84820
+    },
+    {
+     "w": "more",
+     "s": 84820,
+     "e": 85080
+    },
+    {
+     "w": "stock",
+     "s": 85080,
+     "e": 85380
+    },
+    {
+     "w": "on",
+     "s": 85380,
+     "e": 85720
+    },
+    {
+     "w": "purpose.",
+     "s": 85720,
+     "e": 86100
+    }
+   ]
+  },
+  {
+   "text": "The balance is genuinely difficult, and it is different for every product.",
+   "s": 87500,
+   "e": 91700,
+   "words": [
+    {
+     "w": "The",
+     "s": 87500,
+     "e": 87560
+    },
+    {
+     "w": "balance",
+     "s": 87560,
+     "e": 87880
+    },
+    {
+     "w": "is",
+     "s": 87880,
+     "e": 88200
+    },
+    {
+     "w": "genuinely",
+     "s": 88200,
+     "e": 88680
+    },
+    {
+     "w": "difficult,",
+     "s": 88680,
+     "e": 89200
+    },
+    {
+     "w": "and",
+     "s": 89800,
+     "e": 90020
+    },
+    {
+     "w": "it",
+     "s": 90020,
+     "e": 90220
+    },
+    {
+     "w": "is",
+     "s": 90220,
+     "e": 90380
+    },
+    {
+     "w": "different",
+     "s": 90380,
+     "e": 90760
+    },
+    {
+     "w": "for",
+     "s": 90760,
+     "e": 91000
+    },
+    {
+     "w": "every",
+     "s": 91000,
+     "e": 91300
+    },
+    {
+     "w": "product.",
+     "s": 91300,
+     "e": 91700
+    }
+   ]
+  },
+  {
+   "text": "A shirt can wait a season.",
+   "s": 92760,
+   "e": 94060,
+   "words": [
+    {
+     "w": "A",
+     "s": 92760,
+     "e": 92940
+    },
+    {
+     "w": "shirt",
+     "s": 92940,
+     "e": 93180
+    },
+    {
+     "w": "can",
+     "s": 93180,
+     "e": 93420
+    },
+    {
+     "w": "wait",
+     "s": 93420,
+     "e": 93600
+    },
+    {
+     "w": "a",
+     "s": 93600,
+     "e": 93760
+    },
+    {
+     "w": "season.",
+     "s": 93760,
+     "e": 94060
+    }
+   ]
+  },
+  {
+   "text": "A medicine cannot wait a day.",
+   "s": 94680,
+   "e": 96280,
+   "words": [
+    {
+     "w": "A",
+     "s": 94680,
+     "e": 94820
+    },
+    {
+     "w": "medicine",
+     "s": 94820,
+     "e": 95200
+    },
+    {
+     "w": "cannot",
+     "s": 95200,
+     "e": 95640
+    },
+    {
+     "w": "wait",
+     "s": 95640,
+     "e": 95900
+    },
+    {
+     "w": "a",
+     "s": 95900,
+     "e": 96060
+    },
+    {
+     "w": "day.",
+     "s": 96060,
+     "e": 96280
+    }
+   ]
+  },
+  {
+   "text": "The interesting failure is not too much stock or too little.",
+   "s": 97640,
+   "e": 100740,
+   "words": [
+    {
+     "w": "The",
+     "s": 97640,
+     "e": 97820
+    },
+    {
+     "w": "interesting",
+     "s": 97820,
+     "e": 98200
+    },
+    {
+     "w": "failure",
+     "s": 98200,
+     "e": 98680
+    },
+    {
+     "w": "is",
+     "s": 98680,
+     "e": 98900
+    },
+    {
+     "w": "not",
+     "s": 98900,
+     "e": 99120
+    },
+    {
+     "w": "too",
+     "s": 99120,
+     "e": 99360
+    },
+    {
+     "w": "much",
+     "s": 99360,
+     "e": 99580
+    },
+    {
+     "w": "stock",
+     "s": 99580,
+     "e": 99920
+    },
+    {
+     "w": "or",
+     "s": 99920,
+     "e": 100280
+    },
+    {
+     "w": "too",
+     "s": 100280,
+     "e": 100520
+    },
+    {
+     "w": "little.",
+     "s": 100520,
+     "e": 100740
+    }
+   ]
+  },
+  {
+   "text": "It is a company that does not know which of its products is which, and treats a perishable item with the same relaxed arithmetic as a spare part.",
+   "s": 101600,
+   "e": 109680,
+   "words": [
+    {
+     "w": "It",
+     "s": 101600,
+     "e": 101820
+    },
+    {
+     "w": "is",
+     "s": 101820,
+     "e": 101920
+    },
+    {
+     "w": "a",
+     "s": 101920,
+     "e": 102060
+    },
+    {
+     "w": "company",
+     "s": 102060,
+     "e": 102300
+    },
+    {
+     "w": "that",
+     "s": 102300,
+     "e": 102580
+    },
+    {
+     "w": "does",
+     "s": 102580,
+     "e": 102740
+    },
+    {
+     "w": "not",
+     "s": 102740,
+     "e": 102960
+    },
+    {
+     "w": "know",
+     "s": 102960,
+     "e": 103140
+    },
+    {
+     "w": "which",
+     "s": 103140,
+     "e": 103360
+    },
+    {
+     "w": "of",
+     "s": 103360,
+     "e": 103540
+    },
+    {
+     "w": "its",
+     "s": 103540,
+     "e": 103680
+    },
+    {
+     "w": "products",
+     "s": 103680,
+     "e": 104040
+    },
+    {
+     "w": "is",
+     "s": 104040,
+     "e": 104340
+    },
+    {
+     "w": "which,",
+     "s": 104340,
+     "e": 104620
+    },
+    {
+     "w": "and",
+     "s": 105140,
+     "e": 105420
+    },
+    {
+     "w": "treats",
+     "s": 105420,
+     "e": 105660
+    },
+    {
+     "w": "a",
+     "s": 105660,
+     "e": 105880
+    },
+    {
+     "w": "perishable",
+     "s": 105880,
+     "e": 106260
+    },
+    {
+     "w": "item",
+     "s": 106260,
+     "e": 106660
+    },
+    {
+     "w": "with",
+     "s": 106660,
+     "e": 107000
+    },
+    {
+     "w": "the",
+     "s": 107000,
+     "e": 107140
+    },
+    {
+     "w": "same",
+     "s": 107140,
+     "e": 107420
+    },
+    {
+     "w": "relaxed",
+     "s": 107420,
+     "e": 107920
+    },
+    {
+     "w": "arithmetic",
+     "s": 107920,
+     "e": 108360
+    },
+    {
+     "w": "as",
+     "s": 108360,
+     "e": 108980
+    },
+    {
+     "w": "a",
+     "s": 108980,
+     "e": 109080
+    },
+    {
+     "w": "spare",
+     "s": 109080,
+     "e": 109280
+    },
+    {
+     "w": "part.",
+     "s": 109280,
+     "e": 109680
+    }
+   ]
+  },
+  {
+   "text": "Inventory is a bet about the future, taken in physical form, and paid for every month it sits there.",
+   "s": 110980,
+   "e": 117840,
+   "words": [
+    {
+     "w": "Inventory",
+     "s": 110980,
+     "e": 111380
+    },
+    {
+     "w": "is",
+     "s": 111380,
+     "e": 111840
+    },
+    {
+     "w": "a",
+     "s": 111840,
+     "e": 111980
+    },
+    {
+     "w": "bet",
+     "s": 111980,
+     "e": 112180
+    },
+    {
+     "w": "about",
+     "s": 112180,
+     "e": 112600
+    },
+    {
+     "w": "the",
+     "s": 112600,
+     "e": 112780
+    },
+    {
+     "w": "future,",
+     "s": 112780,
+     "e": 113120
+    },
+    {
+     "w": "taken",
+     "s": 113680,
+     "e": 113960
+    },
+    {
+     "w": "in",
+     "s": 113960,
+     "e": 114300
+    },
+    {
+     "w": "physical",
+     "s": 114300,
+     "e": 114580
+    },
+    {
+     "w": "form,",
+     "s": 114580,
+     "e": 115040
+    },
+    {
+     "w": "and",
+     "s": 115700,
+     "e": 115860
+    },
+    {
+     "w": "paid",
+     "s": 115860,
+     "e": 116060
+    },
+    {
+     "w": "for",
+     "s": 116060,
+     "e": 116360
+    },
+    {
+     "w": "every",
+     "s": 116360,
+     "e": 116740
+    },
+    {
+     "w": "month",
+     "s": 116740,
+     "e": 117000
+    },
+    {
+     "w": "it",
+     "s": 117000,
+     "e": 117320
+    },
+    {
+     "w": "sits",
+     "s": 117320,
+     "e": 117500
+    },
+    {
+     "w": "there.",
+     "s": 117500,
+     "e": 117840
+    }
+   ]
+  },
+  {
+   "text": "The companies that do it well are not the ones with the most space or the least.",
+   "s": 119060,
+   "e": 122760,
+   "words": [
+    {
+     "w": "The",
+     "s": 119060,
+     "e": 119180
+    },
+    {
+     "w": "companies",
+     "s": 119180,
+     "e": 119460
+    },
+    {
+     "w": "that",
+     "s": 119460,
+     "e": 119720
+    },
+    {
+     "w": "do",
+     "s": 119720,
+     "e": 119860
+    },
+    {
+     "w": "it",
+     "s": 119860,
+     "e": 120000
+    },
+    {
+     "w": "well",
+     "s": 120000,
+     "e": 120240
+    },
+    {
+     "w": "are",
+     "s": 120240,
+     "e": 120560
+    },
+    {
+     "w": "not",
+     "s": 120560,
+     "e": 120740
+    },
+    {
+     "w": "the",
+     "s": 120740,
+     "e": 120860
+    },
+    {
+     "w": "ones",
+     "s": 120860,
+     "e": 121060
+    },
+    {
+     "w": "with",
+     "s": 121060,
+     "e": 121260
+    },
+    {
+     "w": "the",
+     "s": 121260,
+     "e": 121400
+    },
+    {
+     "w": "most",
+     "s": 121400,
+     "e": 121580
+    },
+    {
+     "w": "space",
+     "s": 121580,
+     "e": 121920
+    },
+    {
+     "w": "or",
+     "s": 121920,
+     "e": 122360
+    },
+    {
+     "w": "the",
+     "s": 122360,
+     "e": 122500
+    },
+    {
+     "w": "least.",
+     "s": 122500,
+     "e": 122760
+    }
+   ]
+  },
+  {
+   "text": "They are the ones that know, item by item, how much a month of waiting costs.",
+   "s": 123620,
+   "e": 127940,
+   "words": [
+    {
+     "w": "They",
+     "s": 123620,
+     "e": 123780
+    },
+    {
+     "w": "are",
+     "s": 123780,
+     "e": 123900
+    },
+    {
+     "w": "the",
+     "s": 123900,
+     "e": 124020
+    },
+    {
+     "w": "ones",
+     "s": 124020,
+     "e": 124220
+    },
+    {
+     "w": "that",
+     "s": 124220,
+     "e": 124440
+    },
+    {
+     "w": "know,",
+     "s": 124440,
+     "e": 124720
+    },
+    {
+     "w": "item",
+     "s": 125100,
+     "e": 125200
+    },
+    {
+     "w": "by",
+     "s": 125200,
+     "e": 125420
+    },
+    {
+     "w": "item,",
+     "s": 125420,
+     "e": 125780
+    },
+    {
+     "w": "how",
+     "s": 126280,
+     "e": 126420
+    },
+    {
+     "w": "much",
+     "s": 126420,
+     "e": 126640
+    },
+    {
+     "w": "a",
+     "s": 126640,
+     "e": 126940
+    },
+    {
+     "w": "month",
+     "s": 126940,
+     "e": 127120
+    },
+    {
+     "w": "of",
+     "s": 127120,
+     "e": 127300
+    },
+    {
+     "w": "waiting",
+     "s": 127300,
+     "e": 127500
+    },
+    {
+     "w": "costs.",
+     "s": 127500,
+     "e": 127940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "inventory",
+   "en": "all the stock a business holds",
+   "ar": "المخزون",
+   "ex": "Inventory is a bet about the future"
+  },
+  {
+   "w": "warehouse",
+   "en": "a large building for storing goods",
+   "ar": "مخزن",
+   "ex": "In a warehouse, it is a bill."
+  },
+  {
+   "w": "pallet",
+   "en": "a flat platform for stacking and moving goods",
+   "ar": "طبليّة خشب للتحميل",
+   "ex": "A pallet of coats in October is both"
+  },
+  {
+   "w": "occupies",
+   "en": "takes up space or time",
+   "ar": "بيشغل حيز",
+   "ex": "It occupies space that must be rented"
+  },
+  {
+   "w": "brittle",
+   "en": "strong looking but easily broken",
+   "ar": "هشّ",
+   "ex": "a brittle one when it is not"
+  },
+  {
+   "w": "reversal",
+   "en": "a change to the opposite direction",
+   "ar": "انعكاس في الاتجاه",
+   "ex": "a quiet reversal"
+  },
+  {
+   "w": "resilience",
+   "en": "the ability to keep going through difficulty",
+   "ar": "قدرة على الصمود",
+   "ex": "started talking about resilience"
+  },
+  {
+   "w": "perishable",
+   "en": "going bad after a short time",
+   "ar": "سريع التلف",
+   "ex": "treats a perishable item with the same relaxed arithmetic"
+  },
+  {
+   "w": "arithmetic",
+   "en": "the calculation behind the numbers",
+   "ar": "الحسابات",
+   "ex": "the same relaxed arithmetic as a spare part"
+  },
+  {
+   "w": "trend",
+   "en": "the general direction something is moving in",
+   "ar": "ترند أو اتجاه",
+   "ex": "a trend arrives early"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What decides whether stock is an asset or a liability?",
+   "options": [
+    "a) Whether anybody buys it",
+    "b) Whether it is insured",
+    "c) Whether it was imported"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why did companies try to hold less stock?",
+   "options": [
+    "a) Because warehouses are restricted in cities",
+    "b) Because holding stock costs money that never appears on the price tag",
+    "c) Because suppliers demanded it"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the interesting failure?",
+   "options": [
+    "a) Too much stock",
+    "b) Too little stock",
+    "c) Not knowing which products are perishable and which are not"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.7,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 820,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 128.44,
+  "word_count": 334
+ }
+}
