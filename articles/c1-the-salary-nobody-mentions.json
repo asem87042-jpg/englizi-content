@@ -1,0 +1,1843 @@
+{
+ "id": "c1-the-salary-nobody-mentions",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Salary Nobody Mentions",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-salary-nobody-mentions.mp3",
+ "duration_s": 115.04,
+ "sentences": [
+  {
+   "text": "The Salary Nobody Mentions",
+   "s": 0,
+   "e": 2140,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Salary",
+     "s": 440,
+     "e": 1000
+    },
+    {
+     "w": "Nobody",
+     "s": 1000,
+     "e": 1580
+    },
+    {
+     "w": "Mentions",
+     "s": 1580,
+     "e": 2140
+    }
+   ]
+  },
+  {
+   "text": "For most of the history of the office, pay was a secret kept by the employer and a rumor kept by everyone else.",
+   "s": 3520,
+   "e": 10380,
+   "words": [
+    {
+     "w": "For",
+     "s": 3520,
+     "e": 3580
+    },
+    {
+     "w": "most",
+     "s": 3580,
+     "e": 3800
+    },
+    {
+     "w": "of",
+     "s": 3800,
+     "e": 4060
+    },
+    {
+     "w": "the",
+     "s": 4060,
+     "e": 4200
+    },
+    {
+     "w": "history",
+     "s": 4200,
+     "e": 4560
+    },
+    {
+     "w": "of",
+     "s": 4560,
+     "e": 4740
+    },
+    {
+     "w": "the",
+     "s": 4740,
+     "e": 4880
+    },
+    {
+     "w": "office,",
+     "s": 4880,
+     "e": 5320
+    },
+    {
+     "w": "pay",
+     "s": 5960,
+     "e": 6000
+    },
+    {
+     "w": "was",
+     "s": 6000,
+     "e": 6320
+    },
+    {
+     "w": "a",
+     "s": 6320,
+     "e": 6540
+    },
+    {
+     "w": "secret",
+     "s": 6540,
+     "e": 6920
+    },
+    {
+     "w": "kept",
+     "s": 6920,
+     "e": 7220
+    },
+    {
+     "w": "by",
+     "s": 7220,
+     "e": 7520
+    },
+    {
+     "w": "the",
+     "s": 7520,
+     "e": 7640
+    },
+    {
+     "w": "employer",
+     "s": 7640,
+     "e": 8120
+    },
+    {
+     "w": "and",
+     "s": 8460,
+     "e": 8620
+    },
+    {
+     "w": "a",
+     "s": 8620,
+     "e": 8740
+    },
+    {
+     "w": "rumor",
+     "s": 8740,
+     "e": 9040
+    },
+    {
+     "w": "kept",
+     "s": 9040,
+     "e": 9440
+    },
+    {
+     "w": "by",
+     "s": 9440,
+     "e": 9740
+    },
+    {
+     "w": "everyone",
+     "s": 9740,
+     "e": 10080
+    },
+    {
+     "w": "else.",
+     "s": 10080,
+     "e": 10380
+    }
+   ]
+  },
+  {
+   "text": "You knew roughly what your colleagues earned, because you knew what they drove and where they lived, and you were usually wrong in an interesting direction.",
+   "s": 11300,
+   "e": 19380,
+   "words": [
+    {
+     "w": "You",
+     "s": 11300,
+     "e": 11460
+    },
+    {
+     "w": "knew",
+     "s": 11460,
+     "e": 11640
+    },
+    {
+     "w": "roughly",
+     "s": 11640,
+     "e": 11940
+    },
+    {
+     "w": "what",
+     "s": 11940,
+     "e": 12340
+    },
+    {
+     "w": "your",
+     "s": 12340,
+     "e": 12500
+    },
+    {
+     "w": "colleagues",
+     "s": 12500,
+     "e": 12860
+    },
+    {
+     "w": "earned,",
+     "s": 12860,
+     "e": 13420
+    },
+    {
+     "w": "because",
+     "s": 13420,
+     "e": 13860
+    },
+    {
+     "w": "you",
+     "s": 13860,
+     "e": 14060
+    },
+    {
+     "w": "knew",
+     "s": 14060,
+     "e": 14300
+    },
+    {
+     "w": "what",
+     "s": 14300,
+     "e": 14520
+    },
+    {
+     "w": "they",
+     "s": 14520,
+     "e": 14660
+    },
+    {
+     "w": "drove",
+     "s": 14660,
+     "e": 15000
+    },
+    {
+     "w": "and",
+     "s": 15000,
+     "e": 15440
+    },
+    {
+     "w": "where",
+     "s": 15440,
+     "e": 15580
+    },
+    {
+     "w": "they",
+     "s": 15580,
+     "e": 15760
+    },
+    {
+     "w": "lived,",
+     "s": 15760,
+     "e": 16120
+    },
+    {
+     "w": "and",
+     "s": 16600,
+     "e": 16820
+    },
+    {
+     "w": "you",
+     "s": 16820,
+     "e": 16920
+    },
+    {
+     "w": "were",
+     "s": 16920,
+     "e": 17060
+    },
+    {
+     "w": "usually",
+     "s": 17060,
+     "e": 17460
+    },
+    {
+     "w": "wrong",
+     "s": 17460,
+     "e": 17860
+    },
+    {
+     "w": "in",
+     "s": 17860,
+     "e": 18300
+    },
+    {
+     "w": "an",
+     "s": 18300,
+     "e": 18420
+    },
+    {
+     "w": "interesting",
+     "s": 18420,
+     "e": 18860
+    },
+    {
+     "w": "direction.",
+     "s": 18860,
+     "e": 19380
+    }
+   ]
+  },
+  {
+   "text": "Then a series of laws began to require companies to put a number in the advertisement.",
+   "s": 20720,
+   "e": 25620,
+   "words": [
+    {
+     "w": "Then",
+     "s": 20720,
+     "e": 21040
+    },
+    {
+     "w": "a",
+     "s": 21040,
+     "e": 21360
+    },
+    {
+     "w": "series",
+     "s": 21360,
+     "e": 21660
+    },
+    {
+     "w": "of",
+     "s": 21660,
+     "e": 21920
+    },
+    {
+     "w": "laws",
+     "s": 21920,
+     "e": 22280
+    },
+    {
+     "w": "began",
+     "s": 22280,
+     "e": 22740
+    },
+    {
+     "w": "to",
+     "s": 22740,
+     "e": 22960
+    },
+    {
+     "w": "require",
+     "s": 22960,
+     "e": 23280
+    },
+    {
+     "w": "companies",
+     "s": 23280,
+     "e": 23740
+    },
+    {
+     "w": "to",
+     "s": 23740,
+     "e": 24060
+    },
+    {
+     "w": "put",
+     "s": 24060,
+     "e": 24220
+    },
+    {
+     "w": "a",
+     "s": 24220,
+     "e": 24400
+    },
+    {
+     "w": "number",
+     "s": 24400,
+     "e": 24620
+    },
+    {
+     "w": "in",
+     "s": 24620,
+     "e": 24920
+    },
+    {
+     "w": "the",
+     "s": 24920,
+     "e": 25040
+    },
+    {
+     "w": "advertisement.",
+     "s": 25040,
+     "e": 25620
+    }
+   ]
+  },
+  {
+   "text": "The effect was not what either side predicted.",
+   "s": 26440,
+   "e": 28740,
+   "words": [
+    {
+     "w": "The",
+     "s": 26440,
+     "e": 26640
+    },
+    {
+     "w": "effect",
+     "s": 26640,
+     "e": 26940
+    },
+    {
+     "w": "was",
+     "s": 26940,
+     "e": 27200
+    },
+    {
+     "w": "not",
+     "s": 27200,
+     "e": 27480
+    },
+    {
+     "w": "what",
+     "s": 27480,
+     "e": 27740
+    },
+    {
+     "w": "either",
+     "s": 27740,
+     "e": 27960
+    },
+    {
+     "w": "side",
+     "s": 27960,
+     "e": 28300
+    },
+    {
+     "w": "predicted.",
+     "s": 28300,
+     "e": 28740
+    }
+   ]
+  },
+  {
+   "text": "Employers said the rules would make hiring harder, and in some places they did, mostly for the companies that had been paying badly.",
+   "s": 28740,
+   "e": 37240,
+   "words": [
+    {
+     "w": "Employers",
+     "s": 28740,
+     "e": 29880
+    },
+    {
+     "w": "said",
+     "s": 29880,
+     "e": 30380
+    },
+    {
+     "w": "the",
+     "s": 30380,
+     "e": 30560
+    },
+    {
+     "w": "rules",
+     "s": 30560,
+     "e": 30920
+    },
+    {
+     "w": "would",
+     "s": 30920,
+     "e": 31140
+    },
+    {
+     "w": "make",
+     "s": 31140,
+     "e": 31300
+    },
+    {
+     "w": "hiring",
+     "s": 31300,
+     "e": 31680
+    },
+    {
+     "w": "harder,",
+     "s": 31680,
+     "e": 32140
+    },
+    {
+     "w": "and",
+     "s": 32140,
+     "e": 32720
+    },
+    {
+     "w": "in",
+     "s": 32720,
+     "e": 32840
+    },
+    {
+     "w": "some",
+     "s": 32840,
+     "e": 33100
+    },
+    {
+     "w": "places",
+     "s": 33100,
+     "e": 33500
+    },
+    {
+     "w": "they",
+     "s": 33500,
+     "e": 33860
+    },
+    {
+     "w": "did,",
+     "s": 33860,
+     "e": 34120
+    },
+    {
+     "w": "mostly",
+     "s": 34680,
+     "e": 34860
+    },
+    {
+     "w": "for",
+     "s": 34860,
+     "e": 35200
+    },
+    {
+     "w": "the",
+     "s": 35200,
+     "e": 35320
+    },
+    {
+     "w": "companies",
+     "s": 35320,
+     "e": 35660
+    },
+    {
+     "w": "that",
+     "s": 35660,
+     "e": 35940
+    },
+    {
+     "w": "had",
+     "s": 35940,
+     "e": 36100
+    },
+    {
+     "w": "been",
+     "s": 36100,
+     "e": 36280
+    },
+    {
+     "w": "paying",
+     "s": 36280,
+     "e": 36500
+    },
+    {
+     "w": "badly.",
+     "s": 36500,
+     "e": 37240
+    }
+   ]
+  },
+  {
+   "text": "Employees said the rules would make pay fairer, and in some places they did, mostly for the people who had been negotiating alone.",
+   "s": 38160,
+   "e": 45780,
+   "words": [
+    {
+     "w": "Employees",
+     "s": 38160,
+     "e": 38300
+    },
+    {
+     "w": "said",
+     "s": 38300,
+     "e": 38780
+    },
+    {
+     "w": "the",
+     "s": 38780,
+     "e": 38980
+    },
+    {
+     "w": "rules",
+     "s": 38980,
+     "e": 39320
+    },
+    {
+     "w": "would",
+     "s": 39320,
+     "e": 39600
+    },
+    {
+     "w": "make",
+     "s": 39600,
+     "e": 39820
+    },
+    {
+     "w": "pay",
+     "s": 39820,
+     "e": 40140
+    },
+    {
+     "w": "fairer,",
+     "s": 40140,
+     "e": 41040
+    },
+    {
+     "w": "and",
+     "s": 41040,
+     "e": 41420
+    },
+    {
+     "w": "in",
+     "s": 41420,
+     "e": 41560
+    },
+    {
+     "w": "some",
+     "s": 41560,
+     "e": 41820
+    },
+    {
+     "w": "places",
+     "s": 41820,
+     "e": 42200
+    },
+    {
+     "w": "they",
+     "s": 42200,
+     "e": 42480
+    },
+    {
+     "w": "did,",
+     "s": 42480,
+     "e": 42820
+    },
+    {
+     "w": "mostly",
+     "s": 43200,
+     "e": 43540
+    },
+    {
+     "w": "for",
+     "s": 43540,
+     "e": 43840
+    },
+    {
+     "w": "the",
+     "s": 43840,
+     "e": 43960
+    },
+    {
+     "w": "people",
+     "s": 43960,
+     "e": 44240
+    },
+    {
+     "w": "who",
+     "s": 44240,
+     "e": 44480
+    },
+    {
+     "w": "had",
+     "s": 44480,
+     "e": 44600
+    },
+    {
+     "w": "been",
+     "s": 44600,
+     "e": 44760
+    },
+    {
+     "w": "negotiating",
+     "s": 44760,
+     "e": 45340
+    },
+    {
+     "w": "alone.",
+     "s": 45340,
+     "e": 45780
+    }
+   ]
+  },
+  {
+   "text": "The most interesting change was quieter.",
+   "s": 46880,
+   "e": 49080,
+   "words": [
+    {
+     "w": "The",
+     "s": 46880,
+     "e": 47000
+    },
+    {
+     "w": "most",
+     "s": 47000,
+     "e": 47180
+    },
+    {
+     "w": "interesting",
+     "s": 47180,
+     "e": 47720
+    },
+    {
+     "w": "change",
+     "s": 47720,
+     "e": 48220
+    },
+    {
+     "w": "was",
+     "s": 48220,
+     "e": 48500
+    },
+    {
+     "w": "quieter.",
+     "s": 48500,
+     "e": 49080
+    }
+   ]
+  },
+  {
+   "text": "When a range appears in a job advertisement, a negotiation stops being a conversation about what you are worth and becomes a conversation about where you sit inside a range that everyone can see.",
+   "s": 49840,
+   "e": 61140,
+   "words": [
+    {
+     "w": "When",
+     "s": 49840,
+     "e": 50060
+    },
+    {
+     "w": "a",
+     "s": 50060,
+     "e": 50160
+    },
+    {
+     "w": "range",
+     "s": 50160,
+     "e": 50440
+    },
+    {
+     "w": "appears",
+     "s": 50440,
+     "e": 50820
+    },
+    {
+     "w": "in",
+     "s": 50820,
+     "e": 51060
+    },
+    {
+     "w": "a",
+     "s": 51060,
+     "e": 51180
+    },
+    {
+     "w": "job",
+     "s": 51180,
+     "e": 51440
+    },
+    {
+     "w": "advertisement,",
+     "s": 51440,
+     "e": 52200
+    },
+    {
+     "w": "a",
+     "s": 52760,
+     "e": 52840
+    },
+    {
+     "w": "negotiation",
+     "s": 52840,
+     "e": 53220
+    },
+    {
+     "w": "stops",
+     "s": 53220,
+     "e": 53760
+    },
+    {
+     "w": "being",
+     "s": 53760,
+     "e": 54100
+    },
+    {
+     "w": "a",
+     "s": 54100,
+     "e": 54280
+    },
+    {
+     "w": "conversation",
+     "s": 54280,
+     "e": 54820
+    },
+    {
+     "w": "about",
+     "s": 54820,
+     "e": 55260
+    },
+    {
+     "w": "what",
+     "s": 55260,
+     "e": 55560
+    },
+    {
+     "w": "you",
+     "s": 55560,
+     "e": 55760
+    },
+    {
+     "w": "are",
+     "s": 55760,
+     "e": 55920
+    },
+    {
+     "w": "worth",
+     "s": 55920,
+     "e": 56280
+    },
+    {
+     "w": "and",
+     "s": 56280,
+     "e": 56780
+    },
+    {
+     "w": "becomes",
+     "s": 56780,
+     "e": 57080
+    },
+    {
+     "w": "a",
+     "s": 57080,
+     "e": 57260
+    },
+    {
+     "w": "conversation",
+     "s": 57260,
+     "e": 57760
+    },
+    {
+     "w": "about",
+     "s": 57760,
+     "e": 58140
+    },
+    {
+     "w": "where",
+     "s": 58140,
+     "e": 58540
+    },
+    {
+     "w": "you",
+     "s": 58540,
+     "e": 58740
+    },
+    {
+     "w": "sit",
+     "s": 58740,
+     "e": 59060
+    },
+    {
+     "w": "inside",
+     "s": 59060,
+     "e": 59480
+    },
+    {
+     "w": "a",
+     "s": 59480,
+     "e": 59680
+    },
+    {
+     "w": "range",
+     "s": 59680,
+     "e": 59940
+    },
+    {
+     "w": "that",
+     "s": 59940,
+     "e": 60220
+    },
+    {
+     "w": "everyone",
+     "s": 60220,
+     "e": 60540
+    },
+    {
+     "w": "can",
+     "s": 60540,
+     "e": 60820
+    },
+    {
+     "w": "see.",
+     "s": 60820,
+     "e": 61140
+    }
+   ]
+  },
+  {
+   "text": "That is a smaller conversation, and it is also a more honest one.",
+   "s": 62100,
+   "e": 66040,
+   "words": [
+    {
+     "w": "That",
+     "s": 62100,
+     "e": 62360
+    },
+    {
+     "w": "is",
+     "s": 62360,
+     "e": 62480
+    },
+    {
+     "w": "a",
+     "s": 62480,
+     "e": 62660
+    },
+    {
+     "w": "smaller",
+     "s": 62660,
+     "e": 63040
+    },
+    {
+     "w": "conversation,",
+     "s": 63040,
+     "e": 63680
+    },
+    {
+     "w": "and",
+     "s": 64220,
+     "e": 64420
+    },
+    {
+     "w": "it",
+     "s": 64420,
+     "e": 64540
+    },
+    {
+     "w": "is",
+     "s": 64540,
+     "e": 64660
+    },
+    {
+     "w": "also",
+     "s": 64660,
+     "e": 65000
+    },
+    {
+     "w": "a",
+     "s": 65000,
+     "e": 65220
+    },
+    {
+     "w": "more",
+     "s": 65220,
+     "e": 65380
+    },
+    {
+     "w": "honest",
+     "s": 65380,
+     "e": 65740
+    },
+    {
+     "w": "one.",
+     "s": 65740,
+     "e": 66040
+    }
+   ]
+  },
+  {
+   "text": "It removes one of the oldest advantages an employer had: the ability to pay the person who asked well and the person who did not ask badly, for the same work.",
+   "s": 66680,
+   "e": 76260,
+   "words": [
+    {
+     "w": "It",
+     "s": 66680,
+     "e": 66920
+    },
+    {
+     "w": "removes",
+     "s": 66920,
+     "e": 67240
+    },
+    {
+     "w": "one",
+     "s": 67240,
+     "e": 67480
+    },
+    {
+     "w": "of",
+     "s": 67480,
+     "e": 67560
+    },
+    {
+     "w": "the",
+     "s": 67560,
+     "e": 67640
+    },
+    {
+     "w": "oldest",
+     "s": 67640,
+     "e": 67980
+    },
+    {
+     "w": "advantages",
+     "s": 67980,
+     "e": 68620
+    },
+    {
+     "w": "an",
+     "s": 68620,
+     "e": 68860
+    },
+    {
+     "w": "employer",
+     "s": 68860,
+     "e": 69240
+    },
+    {
+     "w": "had:",
+     "s": 69240,
+     "e": 69720
+    },
+    {
+     "w": "the",
+     "s": 70180,
+     "e": 70340
+    },
+    {
+     "w": "ability",
+     "s": 70340,
+     "e": 70640
+    },
+    {
+     "w": "to",
+     "s": 70640,
+     "e": 70980
+    },
+    {
+     "w": "pay",
+     "s": 70980,
+     "e": 71220
+    },
+    {
+     "w": "the",
+     "s": 71220,
+     "e": 71380
+    },
+    {
+     "w": "person",
+     "s": 71380,
+     "e": 71680
+    },
+    {
+     "w": "who",
+     "s": 71680,
+     "e": 71860
+    },
+    {
+     "w": "asked",
+     "s": 71860,
+     "e": 72300
+    },
+    {
+     "w": "well",
+     "s": 72300,
+     "e": 72800
+    },
+    {
+     "w": "and",
+     "s": 72800,
+     "e": 73380
+    },
+    {
+     "w": "the",
+     "s": 73380,
+     "e": 73480
+    },
+    {
+     "w": "person",
+     "s": 73480,
+     "e": 73720
+    },
+    {
+     "w": "who",
+     "s": 73720,
+     "e": 73900
+    },
+    {
+     "w": "did",
+     "s": 73900,
+     "e": 74020
+    },
+    {
+     "w": "not",
+     "s": 74020,
+     "e": 74280
+    },
+    {
+     "w": "ask",
+     "s": 74280,
+     "e": 74720
+    },
+    {
+     "w": "badly,",
+     "s": 74720,
+     "e": 75200
+    },
+    {
+     "w": "for",
+     "s": 75200,
+     "e": 75600
+    },
+    {
+     "w": "the",
+     "s": 75600,
+     "e": 75720
+    },
+    {
+     "w": "same",
+     "s": 75720,
+     "e": 75920
+    },
+    {
+     "w": "work.",
+     "s": 75920,
+     "e": 76260
+    }
+   ]
+  },
+  {
+   "text": "It also creates a new skill, which is reading the range.",
+   "s": 77020,
+   "e": 80360,
+   "words": [
+    {
+     "w": "It",
+     "s": 77020,
+     "e": 77340
+    },
+    {
+     "w": "also",
+     "s": 77340,
+     "e": 77580
+    },
+    {
+     "w": "creates",
+     "s": 77580,
+     "e": 77920
+    },
+    {
+     "w": "a",
+     "s": 77920,
+     "e": 78160
+    },
+    {
+     "w": "new",
+     "s": 78160,
+     "e": 78340
+    },
+    {
+     "w": "skill,",
+     "s": 78340,
+     "e": 78740
+    },
+    {
+     "w": "which",
+     "s": 79160,
+     "e": 79360
+    },
+    {
+     "w": "is",
+     "s": 79360,
+     "e": 79580
+    },
+    {
+     "w": "reading",
+     "s": 79580,
+     "e": 79800
+    },
+    {
+     "w": "the",
+     "s": 79800,
+     "e": 80020
+    },
+    {
+     "w": "range.",
+     "s": 80020,
+     "e": 80360
+    }
+   ]
+  },
+  {
+   "text": "A range that starts low and ends high is a range that expects to hire near the bottom.",
+   "s": 80360,
+   "e": 86040,
+   "words": [
+    {
+     "w": "A",
+     "s": 80360,
+     "e": 81320
+    },
+    {
+     "w": "range",
+     "s": 81320,
+     "e": 81520
+    },
+    {
+     "w": "that",
+     "s": 81520,
+     "e": 81760
+    },
+    {
+     "w": "starts",
+     "s": 81760,
+     "e": 82100
+    },
+    {
+     "w": "low",
+     "s": 82100,
+     "e": 82480
+    },
+    {
+     "w": "and",
+     "s": 82480,
+     "e": 82740
+    },
+    {
+     "w": "ends",
+     "s": 82740,
+     "e": 83020
+    },
+    {
+     "w": "high",
+     "s": 83020,
+     "e": 83400
+    },
+    {
+     "w": "is",
+     "s": 83400,
+     "e": 83800
+    },
+    {
+     "w": "a",
+     "s": 83800,
+     "e": 83940
+    },
+    {
+     "w": "range",
+     "s": 83940,
+     "e": 84120
+    },
+    {
+     "w": "that",
+     "s": 84120,
+     "e": 84340
+    },
+    {
+     "w": "expects",
+     "s": 84340,
+     "e": 84680
+    },
+    {
+     "w": "to",
+     "s": 84680,
+     "e": 85000
+    },
+    {
+     "w": "hire",
+     "s": 85000,
+     "e": 85260
+    },
+    {
+     "w": "near",
+     "s": 85260,
+     "e": 85540
+    },
+    {
+     "w": "the",
+     "s": 85540,
+     "e": 85700
+    },
+    {
+     "w": "bottom.",
+     "s": 85700,
+     "e": 86040
+    }
+   ]
+  },
+  {
+   "text": "A narrow range is a company telling you what it has already decided.",
+   "s": 86840,
+   "e": 90180,
+   "words": [
+    {
+     "w": "A",
+     "s": 86840,
+     "e": 86960
+    },
+    {
+     "w": "narrow",
+     "s": 86960,
+     "e": 87200
+    },
+    {
+     "w": "range",
+     "s": 87200,
+     "e": 87620
+    },
+    {
+     "w": "is",
+     "s": 87620,
+     "e": 87860
+    },
+    {
+     "w": "a",
+     "s": 87860,
+     "e": 87980
+    },
+    {
+     "w": "company",
+     "s": 87980,
+     "e": 88180
+    },
+    {
+     "w": "telling",
+     "s": 88180,
+     "e": 88500
+    },
+    {
+     "w": "you",
+     "s": 88500,
+     "e": 88780
+    },
+    {
+     "w": "what",
+     "s": 88780,
+     "e": 88980
+    },
+    {
+     "w": "it",
+     "s": 88980,
+     "e": 89100
+    },
+    {
+     "w": "has",
+     "s": 89100,
+     "e": 89260
+    },
+    {
+     "w": "already",
+     "s": 89260,
+     "e": 89640
+    },
+    {
+     "w": "decided.",
+     "s": 89640,
+     "e": 90180
+    }
+   ]
+  },
+  {
+   "text": "None of this makes pay fair.",
+   "s": 91360,
+   "e": 93040,
+   "words": [
+    {
+     "w": "None",
+     "s": 91360,
+     "e": 91540
+    },
+    {
+     "w": "of",
+     "s": 91540,
+     "e": 91720
+    },
+    {
+     "w": "this",
+     "s": 91720,
+     "e": 91960
+    },
+    {
+     "w": "makes",
+     "s": 91960,
+     "e": 92220
+    },
+    {
+     "w": "pay",
+     "s": 92220,
+     "e": 92580
+    },
+    {
+     "w": "fair.",
+     "s": 92580,
+     "e": 93040
+    }
+   ]
+  },
+  {
+   "text": "A published range can be satisfied by hiring everyone at the floor, and a company can publish a generous range and never pay the top of it.",
+   "s": 93800,
+   "e": 101420,
+   "words": [
+    {
+     "w": "A",
+     "s": 93800,
+     "e": 93920
+    },
+    {
+     "w": "published",
+     "s": 93920,
+     "e": 94280
+    },
+    {
+     "w": "range",
+     "s": 94280,
+     "e": 94760
+    },
+    {
+     "w": "can",
+     "s": 94760,
+     "e": 95040
+    },
+    {
+     "w": "be",
+     "s": 95040,
+     "e": 95180
+    },
+    {
+     "w": "satisfied",
+     "s": 95180,
+     "e": 95640
+    },
+    {
+     "w": "by",
+     "s": 95640,
+     "e": 95920
+    },
+    {
+     "w": "hiring",
+     "s": 95920,
+     "e": 96280
+    },
+    {
+     "w": "everyone",
+     "s": 96280,
+     "e": 96720
+    },
+    {
+     "w": "at",
+     "s": 96720,
+     "e": 96940
+    },
+    {
+     "w": "the",
+     "s": 96940,
+     "e": 97080
+    },
+    {
+     "w": "floor,",
+     "s": 97080,
+     "e": 97340
+    },
+    {
+     "w": "and",
+     "s": 97880,
+     "e": 98040
+    },
+    {
+     "w": "a",
+     "s": 98040,
+     "e": 98160
+    },
+    {
+     "w": "company",
+     "s": 98160,
+     "e": 98400
+    },
+    {
+     "w": "can",
+     "s": 98400,
+     "e": 98680
+    },
+    {
+     "w": "publish",
+     "s": 98680,
+     "e": 98960
+    },
+    {
+     "w": "a",
+     "s": 98960,
+     "e": 99220
+    },
+    {
+     "w": "generous",
+     "s": 99220,
+     "e": 99580
+    },
+    {
+     "w": "range",
+     "s": 99580,
+     "e": 99960
+    },
+    {
+     "w": "and",
+     "s": 99960,
+     "e": 100320
+    },
+    {
+     "w": "never",
+     "s": 100320,
+     "e": 100520
+    },
+    {
+     "w": "pay",
+     "s": 100520,
+     "e": 100720
+    },
+    {
+     "w": "the",
+     "s": 100720,
+     "e": 100880
+    },
+    {
+     "w": "top",
+     "s": 100880,
+     "e": 101060
+    },
+    {
+     "w": "of",
+     "s": 101060,
+     "e": 101200
+    },
+    {
+     "w": "it.",
+     "s": 101200,
+     "e": 101420
+    }
+   ]
+  },
+  {
+   "text": "What the law does is make the argument visible.",
+   "s": 102140,
+   "e": 104620,
+   "words": [
+    {
+     "w": "What",
+     "s": 102140,
+     "e": 102340
+    },
+    {
+     "w": "the",
+     "s": 102340,
+     "e": 102500
+    },
+    {
+     "w": "law",
+     "s": 102500,
+     "e": 102680
+    },
+    {
+     "w": "does",
+     "s": 102680,
+     "e": 103060
+    },
+    {
+     "w": "is",
+     "s": 103060,
+     "e": 103360
+    },
+    {
+     "w": "make",
+     "s": 103360,
+     "e": 103520
+    },
+    {
+     "w": "the",
+     "s": 103520,
+     "e": 103660
+    },
+    {
+     "w": "argument",
+     "s": 103660,
+     "e": 104140
+    },
+    {
+     "w": "visible.",
+     "s": 104140,
+     "e": 104620
+    }
+   ]
+  },
+  {
+   "text": "A secret is a decision nobody has to defend.",
+   "s": 105460,
+   "e": 108020,
+   "words": [
+    {
+     "w": "A",
+     "s": 105460,
+     "e": 105620
+    },
+    {
+     "w": "secret",
+     "s": 105620,
+     "e": 105940
+    },
+    {
+     "w": "is",
+     "s": 105940,
+     "e": 106240
+    },
+    {
+     "w": "a",
+     "s": 106240,
+     "e": 106400
+    },
+    {
+     "w": "decision",
+     "s": 106400,
+     "e": 106740
+    },
+    {
+     "w": "nobody",
+     "s": 106740,
+     "e": 107120
+    },
+    {
+     "w": "has",
+     "s": 107120,
+     "e": 107480
+    },
+    {
+     "w": "to",
+     "s": 107480,
+     "e": 107680
+    },
+    {
+     "w": "defend.",
+     "s": 107680,
+     "e": 108020
+    }
+   ]
+  },
+  {
+   "text": "A number in an advertisement is a decision that anyone can compare, and comparison is the beginning of pressure.",
+   "s": 108020,
+   "e": 114580,
+   "words": [
+    {
+     "w": "A",
+     "s": 108020,
+     "e": 108820
+    },
+    {
+     "w": "number",
+     "s": 108820,
+     "e": 109040
+    },
+    {
+     "w": "in",
+     "s": 109040,
+     "e": 109280
+    },
+    {
+     "w": "an",
+     "s": 109280,
+     "e": 109380
+    },
+    {
+     "w": "advertisement",
+     "s": 109380,
+     "e": 109920
+    },
+    {
+     "w": "is",
+     "s": 109920,
+     "e": 110340
+    },
+    {
+     "w": "a",
+     "s": 110340,
+     "e": 110460
+    },
+    {
+     "w": "decision",
+     "s": 110460,
+     "e": 110780
+    },
+    {
+     "w": "that",
+     "s": 110780,
+     "e": 111100
+    },
+    {
+     "w": "anyone",
+     "s": 111100,
+     "e": 111420
+    },
+    {
+     "w": "can",
+     "s": 111420,
+     "e": 111720
+    },
+    {
+     "w": "compare,",
+     "s": 111720,
+     "e": 112200
+    },
+    {
+     "w": "and",
+     "s": 112540,
+     "e": 112740
+    },
+    {
+     "w": "comparison",
+     "s": 112740,
+     "e": 113200
+    },
+    {
+     "w": "is",
+     "s": 113200,
+     "e": 113680
+    },
+    {
+     "w": "the",
+     "s": 113680,
+     "e": 113820
+    },
+    {
+     "w": "beginning",
+     "s": 113820,
+     "e": 114080
+    },
+    {
+     "w": "of",
+     "s": 114080,
+     "e": 114340
+    },
+    {
+     "w": "pressure.",
+     "s": 114340,
+     "e": 114580
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "rumor",
+   "en": "a story people repeat that may not be true",
+   "ar": "كلام متداول مش متأكد",
+   "ex": "a rumor kept by everyone else"
+  },
+  {
+   "w": "negotiation",
+   "en": "a discussion aimed at reaching an agreement",
+   "ar": "تفاوض",
+   "ex": "a negotiation stops being a conversation about what you are worth"
+  },
+  {
+   "w": "range",
+   "en": "the spread between a lowest and highest amount",
+   "ar": "المدى بين أقل وأعلى",
+   "ex": "When a range appears in a job advertisement"
+  },
+  {
+   "w": "advantages",
+   "en": "things that put you in a better position",
+   "ar": "مزايا وأفضلية",
+   "ex": "one of the oldest advantages an employer had"
+  },
+  {
+   "w": "floor",
+   "en": "the lowest level allowed",
+   "ar": "الحد الأدنى",
+   "ex": "hiring everyone at the floor"
+  },
+  {
+   "w": "generous",
+   "en": "larger or kinder than expected",
+   "ar": "كريم وسخي",
+   "ex": "a company can publish a generous range"
+  },
+  {
+   "w": "visible",
+   "en": "able to be seen",
+   "ar": "ظاهر",
+   "ex": "What the law does is make the argument visible."
+  },
+  {
+   "w": "defend",
+   "en": "give reasons why something is right",
+   "ar": "يدافع ويبرّر",
+   "ex": "a decision nobody has to defend"
+  },
+  {
+   "w": "comparison",
+   "en": "the act of judging two things against each other",
+   "ar": "مقارنة",
+   "ex": "comparison is the beginning of pressure"
+  },
+  {
+   "w": "advertisement",
+   "en": "a public notice offering a job or a product",
+   "ar": "إعلان",
+   "ex": "a number in the advertisement"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did these laws require?",
+   "options": [
+    "a) A number in the advertisement",
+    "b) A public list of every salary",
+    "c) A cap on executive pay"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does a range that starts low and ends high suggest?",
+   "options": [
+    "a) A generous employer",
+    "b) A company that expects to hire near the bottom",
+    "c) A mistake in the advert"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say the law really does?",
+   "options": [
+    "a) Makes pay fair",
+    "b) Raises wages automatically",
+    "c) Makes the argument visible so anyone can compare"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 640,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 115.04,
+  "word_count": 319
+ }
+}
