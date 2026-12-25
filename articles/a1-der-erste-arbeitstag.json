@@ -1,0 +1,742 @@
+{
+ "id": "a1-der-erste-arbeitstag",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Der erste Arbeitstag",
+ "voice": "male (DE)",
+ "audio": "audio/a1-der-erste-arbeitstag.mp3",
+ "duration_s": 55.04,
+ "sentences": [
+  {
+   "text": "Der erste Arbeitstag",
+   "s": 0,
+   "e": 2240,
+   "words": [
+    {
+     "w": "Der",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "erste",
+     "s": 360,
+     "e": 1100
+    },
+    {
+     "w": "Arbeitstag",
+     "s": 1100,
+     "e": 2240
+    }
+   ]
+  },
+  {
+   "text": "Heute ist mein erster Arbeitstag.",
+   "s": 3300,
+   "e": 5980,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 3300,
+     "e": 3840
+    },
+    {
+     "w": "ist",
+     "s": 3840,
+     "e": 4340
+    },
+    {
+     "w": "mein",
+     "s": 4340,
+     "e": 4560
+    },
+    {
+     "w": "erster",
+     "s": 4560,
+     "e": 5080
+    },
+    {
+     "w": "Arbeitstag.",
+     "s": 5080,
+     "e": 5980
+    }
+   ]
+  },
+  {
+   "text": "Ich habe gut geschlafen.",
+   "s": 6760,
+   "e": 8100,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 6760,
+     "e": 6940
+    },
+    {
+     "w": "habe",
+     "s": 6940,
+     "e": 7140
+    },
+    {
+     "w": "gut",
+     "s": 7140,
+     "e": 7520
+    },
+    {
+     "w": "geschlafen.",
+     "s": 7520,
+     "e": 8100
+    }
+   ]
+  },
+  {
+   "text": "Ich stehe früh auf und trinke einen Kaffee.",
+   "s": 8880,
+   "e": 11660,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 8880,
+     "e": 9000
+    },
+    {
+     "w": "stehe",
+     "s": 9000,
+     "e": 9240
+    },
+    {
+     "w": "früh",
+     "s": 9240,
+     "e": 9600
+    },
+    {
+     "w": "auf",
+     "s": 9600,
+     "e": 10040
+    },
+    {
+     "w": "und",
+     "s": 10040,
+     "e": 10480
+    },
+    {
+     "w": "trinke",
+     "s": 10480,
+     "e": 10860
+    },
+    {
+     "w": "einen",
+     "s": 10860,
+     "e": 11120
+    },
+    {
+     "w": "Kaffee.",
+     "s": 11120,
+     "e": 11660
+    }
+   ]
+  },
+  {
+   "text": "Meine Schwester sagt: „Sei pünktlich!“",
+   "s": 12560,
+   "e": 15020,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 12560,
+     "e": 12780
+    },
+    {
+     "w": "Schwester",
+     "s": 12780,
+     "e": 13180
+    },
+    {
+     "w": "sagt:",
+     "s": 13180,
+     "e": 13520
+    },
+    {
+     "w": "„Sei",
+     "s": 14060,
+     "e": 14220
+    },
+    {
+     "w": "pünktlich!“",
+     "s": 14220,
+     "e": 15020
+    }
+   ]
+  },
+  {
+   "text": "Ich fahre mit dem Bus in die Stadt.",
+   "s": 16140,
+   "e": 17840,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 16140,
+     "e": 16340
+    },
+    {
+     "w": "fahre",
+     "s": 16340,
+     "e": 16680
+    },
+    {
+     "w": "mit",
+     "s": 16680,
+     "e": 16840
+    },
+    {
+     "w": "dem",
+     "s": 16840,
+     "e": 17020
+    },
+    {
+     "w": "Bus",
+     "s": 17020,
+     "e": 17340
+    },
+    {
+     "w": "in",
+     "s": 17340,
+     "e": 17500
+    },
+    {
+     "w": "die",
+     "s": 17500,
+     "e": 17600
+    },
+    {
+     "w": "Stadt.",
+     "s": 17600,
+     "e": 17840
+    }
+   ]
+  },
+  {
+   "text": "Das Büro ist im dritten Stock.",
+   "s": 18620,
+   "e": 20680,
+   "words": [
+    {
+     "w": "Das",
+     "s": 18620,
+     "e": 18800
+    },
+    {
+     "w": "Büro",
+     "s": 18800,
+     "e": 19260
+    },
+    {
+     "w": "ist",
+     "s": 19260,
+     "e": 19800
+    },
+    {
+     "w": "im",
+     "s": 19800,
+     "e": 19960
+    },
+    {
+     "w": "dritten",
+     "s": 19960,
+     "e": 20360
+    },
+    {
+     "w": "Stock.",
+     "s": 20360,
+     "e": 20680
+    }
+   ]
+  },
+  {
+   "text": "Meine Kollegin heißt Nina.",
+   "s": 21580,
+   "e": 23620,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 21580,
+     "e": 21880
+    },
+    {
+     "w": "Kollegin",
+     "s": 21880,
+     "e": 22520
+    },
+    {
+     "w": "heißt",
+     "s": 22520,
+     "e": 23120
+    },
+    {
+     "w": "Nina.",
+     "s": 23120,
+     "e": 23620
+    }
+   ]
+  },
+  {
+   "text": "Sie muss mir alles zeigen: das Büro, die Küche und den Computer.",
+   "s": 24580,
+   "e": 29940,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 24580,
+     "e": 24800
+    },
+    {
+     "w": "muss",
+     "s": 24800,
+     "e": 24980
+    },
+    {
+     "w": "mir",
+     "s": 24980,
+     "e": 25180
+    },
+    {
+     "w": "alles",
+     "s": 25180,
+     "e": 25500
+    },
+    {
+     "w": "zeigen:",
+     "s": 25500,
+     "e": 26020
+    },
+    {
+     "w": "das",
+     "s": 26020,
+     "e": 26860
+    },
+    {
+     "w": "Büro,",
+     "s": 26860,
+     "e": 27280
+    },
+    {
+     "w": "die",
+     "s": 27900,
+     "e": 28080
+    },
+    {
+     "w": "Küche",
+     "s": 28080,
+     "e": 28460
+    },
+    {
+     "w": "und",
+     "s": 28460,
+     "e": 29240
+    },
+    {
+     "w": "den",
+     "s": 29240,
+     "e": 29480
+    },
+    {
+     "w": "Computer.",
+     "s": 29480,
+     "e": 29940
+    }
+   ]
+  },
+  {
+   "text": "„Du kannst hier Kaffee trinken“, sagt sie.",
+   "s": 31180,
+   "e": 33380,
+   "words": [
+    {
+     "w": "„Du",
+     "s": 31180,
+     "e": 31360
+    },
+    {
+     "w": "kannst",
+     "s": 31360,
+     "e": 31580
+    },
+    {
+     "w": "hier",
+     "s": 31580,
+     "e": 31860
+    },
+    {
+     "w": "Kaffee",
+     "s": 31860,
+     "e": 32300
+    },
+    {
+     "w": "trinken“,",
+     "s": 32300,
+     "e": 32620
+    },
+    {
+     "w": "sagt",
+     "s": 32900,
+     "e": 33140
+    },
+    {
+     "w": "sie.",
+     "s": 33140,
+     "e": 33380
+    }
+   ]
+  },
+  {
+   "text": "Um zwölf Uhr essen wir zusammen.",
+   "s": 34640,
+   "e": 36420,
+   "words": [
+    {
+     "w": "Um",
+     "s": 34640,
+     "e": 34780
+    },
+    {
+     "w": "zwölf",
+     "s": 34780,
+     "e": 34970
+    },
+    {
+     "w": "Uhr",
+     "s": 35160,
+     "e": 35480
+    },
+    {
+     "w": "essen",
+     "s": 35480,
+     "e": 35880
+    },
+    {
+     "w": "wir",
+     "s": 35880,
+     "e": 36060
+    },
+    {
+     "w": "zusammen.",
+     "s": 36060,
+     "e": 36420
+    }
+   ]
+  },
+  {
+   "text": "Ich habe viele Fragen und Nina hilft mir.",
+   "s": 37400,
+   "e": 40140,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 37400,
+     "e": 37540
+    },
+    {
+     "w": "habe",
+     "s": 37540,
+     "e": 37700
+    },
+    {
+     "w": "viele",
+     "s": 37700,
+     "e": 38080
+    },
+    {
+     "w": "Fragen",
+     "s": 38080,
+     "e": 38480
+    },
+    {
+     "w": "und",
+     "s": 38480,
+     "e": 39020
+    },
+    {
+     "w": "Nina",
+     "s": 39020,
+     "e": 39400
+    },
+    {
+     "w": "hilft",
+     "s": 39400,
+     "e": 39860
+    },
+    {
+     "w": "mir.",
+     "s": 39860,
+     "e": 40140
+    }
+   ]
+  },
+  {
+   "text": "Am Abend bin ich müde, aber glücklich.",
+   "s": 41140,
+   "e": 43880,
+   "words": [
+    {
+     "w": "Am",
+     "s": 41140,
+     "e": 41340
+    },
+    {
+     "w": "Abend",
+     "s": 41340,
+     "e": 41820
+    },
+    {
+     "w": "bin",
+     "s": 41820,
+     "e": 42260
+    },
+    {
+     "w": "ich",
+     "s": 42260,
+     "e": 42440
+    },
+    {
+     "w": "müde,",
+     "s": 42440,
+     "e": 42940
+    },
+    {
+     "w": "aber",
+     "s": 43340,
+     "e": 43420
+    },
+    {
+     "w": "glücklich.",
+     "s": 43420,
+     "e": 43880
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Danke für alles!“",
+   "s": 44600,
+   "e": 46360,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 44600,
+     "e": 44740
+    },
+    {
+     "w": "sage:",
+     "s": 44740,
+     "e": 44980
+    },
+    {
+     "w": "„Danke",
+     "s": 44980,
+     "e": 45800
+    },
+    {
+     "w": "für",
+     "s": 45800,
+     "e": 46080
+    },
+    {
+     "w": "alles!“",
+     "s": 46080,
+     "e": 46360
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause frage ich meine Schwester: „Und morgen?“",
+   "s": 47540,
+   "e": 50500,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 47540,
+     "e": 47820
+    },
+    {
+     "w": "Hause",
+     "s": 47820,
+     "e": 48120
+    },
+    {
+     "w": "frage",
+     "s": 48120,
+     "e": 48520
+    },
+    {
+     "w": "ich",
+     "s": 48520,
+     "e": 48640
+    },
+    {
+     "w": "meine",
+     "s": 48640,
+     "e": 48820
+    },
+    {
+     "w": "Schwester:",
+     "s": 48820,
+     "e": 49260
+    },
+    {
+     "w": "„Und",
+     "s": 49260,
+     "e": 50100
+    },
+    {
+     "w": "morgen?“",
+     "s": 50100,
+     "e": 50500
+    }
+   ]
+  },
+  {
+   "text": "Sie lacht: „Morgen ist auch ein Arbeitstag.“",
+   "s": 51440,
+   "e": 54560,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 51440,
+     "e": 51680
+    },
+    {
+     "w": "lacht:",
+     "s": 51680,
+     "e": 51960
+    },
+    {
+     "w": "„Morgen",
+     "s": 52560,
+     "e": 53020
+    },
+    {
+     "w": "ist",
+     "s": 53020,
+     "e": 53380
+    },
+    {
+     "w": "auch",
+     "s": 53380,
+     "e": 53640
+    },
+    {
+     "w": "ein",
+     "s": 53640,
+     "e": 53880
+    },
+    {
+     "w": "Arbeitstag.“",
+     "s": 53880,
+     "e": 54560
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Arbeitstag",
+   "en": "working day",
+   "ar": "يوم شغل",
+   "ex": "Heute ist mein erster Arbeitstag."
+  },
+  {
+   "w": "früh",
+   "en": "early",
+   "ar": "بدري",
+   "ex": "Ich stehe früh auf"
+  },
+  {
+   "w": "pünktlich",
+   "en": "on time",
+   "ar": "في الميعاد",
+   "ex": "„Sei pünktlich!“"
+  },
+  {
+   "w": "Büro",
+   "en": "office",
+   "ar": "مكتب",
+   "ex": "Das Büro ist im dritten Stock."
+  },
+  {
+   "w": "Stock",
+   "en": "floor, storey",
+   "ar": "الدور",
+   "ex": "Das Büro ist im dritten Stock."
+  },
+  {
+   "w": "Kollegin",
+   "en": "colleague (female)",
+   "ar": "زميلة",
+   "ex": "Meine Kollegin heißt Nina."
+  },
+  {
+   "w": "zeigen",
+   "en": "to show",
+   "ar": "يورّي",
+   "ex": "Sie muss mir alles zeigen"
+  },
+  {
+   "w": "Küche",
+   "en": "kitchen",
+   "ar": "مطبخ",
+   "ex": "das Büro, die Küche und den Computer"
+  },
+  {
+   "w": "Fragen",
+   "en": "questions",
+   "ar": "أسئلة",
+   "ex": "Ich habe viele Fragen"
+  },
+  {
+   "w": "glücklich",
+   "en": "happy",
+   "ar": "مبسوط",
+   "ex": "Am Abend bin ich müde, aber glücklich."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wann steht die Person auf?",
+   "options": [
+    "a) Früh",
+    "b) Um zwölf Uhr",
+    "c) Am Abend"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wer ist Nina?",
+   "options": [
+    "a) Die Schwester",
+    "b) Die Kollegin",
+    "c) Die Chefin"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie ist die Person am Abend?",
+   "options": [
+    "a) Traurig",
+    "b) Krank",
+    "c) Müde, aber glücklich"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.04,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 55.04,
+  "word_count": 103
+ }
+}
