@@ -1,0 +1,732 @@
+{
+ "id": "a1-im-supermarkt",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Im Supermarkt",
+ "voice": "male (DE)",
+ "audio": "audio/a1-im-supermarkt.mp3",
+ "duration_s": 50.36,
+ "sentences": [
+  {
+   "text": "Im Supermarkt",
+   "s": 0,
+   "e": 1080,
+   "words": [
+    {
+     "w": "Im",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Supermarkt",
+     "s": 400,
+     "e": 1080
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag muss ich einkaufen gehen.",
+   "s": 2360,
+   "e": 4440,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2360,
+     "e": 2560
+    },
+    {
+     "w": "Samstag",
+     "s": 2560,
+     "e": 3000
+    },
+    {
+     "w": "muss",
+     "s": 3000,
+     "e": 3360
+    },
+    {
+     "w": "ich",
+     "s": 3360,
+     "e": 3520
+    },
+    {
+     "w": "einkaufen",
+     "s": 3520,
+     "e": 4140
+    },
+    {
+     "w": "gehen.",
+     "s": 4140,
+     "e": 4440
+    }
+   ]
+  },
+  {
+   "text": "Meine Frau hat eine Liste geschrieben.",
+   "s": 5180,
+   "e": 6800,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 5180,
+     "e": 5380
+    },
+    {
+     "w": "Frau",
+     "s": 5380,
+     "e": 5720
+    },
+    {
+     "w": "hat",
+     "s": 5720,
+     "e": 5940
+    },
+    {
+     "w": "eine",
+     "s": 5940,
+     "e": 6140
+    },
+    {
+     "w": "Liste",
+     "s": 6140,
+     "e": 6440
+    },
+    {
+     "w": "geschrieben.",
+     "s": 6440,
+     "e": 6800
+    }
+   ]
+  },
+  {
+   "text": "Ich brauche Milch, Brot, Käse und Tomaten.",
+   "s": 7740,
+   "e": 11180,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 7740,
+     "e": 7840
+    },
+    {
+     "w": "brauche",
+     "s": 7840,
+     "e": 8200
+    },
+    {
+     "w": "Milch,",
+     "s": 8200,
+     "e": 8760
+    },
+    {
+     "w": "Brot,",
+     "s": 9160,
+     "e": 9540
+    },
+    {
+     "w": "Käse",
+     "s": 10080,
+     "e": 10440
+    },
+    {
+     "w": "und",
+     "s": 10440,
+     "e": 10780
+    },
+    {
+     "w": "Tomaten.",
+     "s": 10780,
+     "e": 11180
+    }
+   ]
+  },
+  {
+   "text": "Der Supermarkt ist groß und sehr voll.",
+   "s": 12280,
+   "e": 14840,
+   "words": [
+    {
+     "w": "Der",
+     "s": 12280,
+     "e": 12540
+    },
+    {
+     "w": "Supermarkt",
+     "s": 12540,
+     "e": 13100
+    },
+    {
+     "w": "ist",
+     "s": 13100,
+     "e": 13300
+    },
+    {
+     "w": "groß",
+     "s": 13300,
+     "e": 13720
+    },
+    {
+     "w": "und",
+     "s": 13720,
+     "e": 14180
+    },
+    {
+     "w": "sehr",
+     "s": 14180,
+     "e": 14460
+    },
+    {
+     "w": "voll.",
+     "s": 14460,
+     "e": 14840
+    }
+   ]
+  },
+  {
+   "text": "Ich finde die Milch nicht.",
+   "s": 15780,
+   "e": 17080,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 15780,
+     "e": 15980
+    },
+    {
+     "w": "finde",
+     "s": 15980,
+     "e": 16220
+    },
+    {
+     "w": "die",
+     "s": 16220,
+     "e": 16440
+    },
+    {
+     "w": "Milch",
+     "s": 16440,
+     "e": 16860
+    },
+    {
+     "w": "nicht.",
+     "s": 16860,
+     "e": 17080
+    }
+   ]
+  },
+  {
+   "text": "Eine Frau sagt: „Die Milch ist dort, neben dem Käse.“",
+   "s": 18340,
+   "e": 21700,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 18340,
+     "e": 18640
+    },
+    {
+     "w": "Frau",
+     "s": 18640,
+     "e": 18840
+    },
+    {
+     "w": "sagt:",
+     "s": 18840,
+     "e": 19200
+    },
+    {
+     "w": "„Die",
+     "s": 19760,
+     "e": 19880
+    },
+    {
+     "w": "Milch",
+     "s": 19880,
+     "e": 20160
+    },
+    {
+     "w": "ist",
+     "s": 20160,
+     "e": 20280
+    },
+    {
+     "w": "dort,",
+     "s": 20280,
+     "e": 20600
+    },
+    {
+     "w": "neben",
+     "s": 20940,
+     "e": 21100
+    },
+    {
+     "w": "dem",
+     "s": 21100,
+     "e": 21260
+    },
+    {
+     "w": "Käse.“",
+     "s": 21260,
+     "e": 21700
+    }
+   ]
+  },
+  {
+   "text": "„Danke schön!“",
+   "s": 21700,
+   "e": 22700,
+   "words": [
+    {
+     "w": "„Danke",
+     "s": 21700,
+     "e": 22200
+    },
+    {
+     "w": "schön!“",
+     "s": 22200,
+     "e": 22700
+    }
+   ]
+  },
+  {
+   "text": "Ich nehme zwei Flaschen Milch und ein Brot.",
+   "s": 24220,
+   "e": 26800,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 24220,
+     "e": 24460
+    },
+    {
+     "w": "nehme",
+     "s": 24460,
+     "e": 24640
+    },
+    {
+     "w": "zwei",
+     "s": 24640,
+     "e": 25020
+    },
+    {
+     "w": "Flaschen",
+     "s": 25020,
+     "e": 25480
+    },
+    {
+     "w": "Milch",
+     "s": 25480,
+     "e": 26000
+    },
+    {
+     "w": "und",
+     "s": 26000,
+     "e": 26240
+    },
+    {
+     "w": "ein",
+     "s": 26240,
+     "e": 26440
+    },
+    {
+     "w": "Brot.",
+     "s": 26440,
+     "e": 26800
+    }
+   ]
+  },
+  {
+   "text": "An der Kasse muss ich lange warten.",
+   "s": 26800,
+   "e": 29700,
+   "words": [
+    {
+     "w": "An",
+     "s": 26800,
+     "e": 27960
+    },
+    {
+     "w": "der",
+     "s": 27960,
+     "e": 28080
+    },
+    {
+     "w": "Kasse",
+     "s": 28080,
+     "e": 28480
+    },
+    {
+     "w": "muss",
+     "s": 28480,
+     "e": 28700
+    },
+    {
+     "w": "ich",
+     "s": 28700,
+     "e": 28880
+    },
+    {
+     "w": "lange",
+     "s": 28880,
+     "e": 29200
+    },
+    {
+     "w": "warten.",
+     "s": 29200,
+     "e": 29700
+    }
+   ]
+  },
+  {
+   "text": "Die Kassiererin fragt: „Haben Sie eine Tüte?“",
+   "s": 30760,
+   "e": 33400,
+   "words": [
+    {
+     "w": "Die",
+     "s": 30760,
+     "e": 30960
+    },
+    {
+     "w": "Kassiererin",
+     "s": 30960,
+     "e": 31660
+    },
+    {
+     "w": "fragt:",
+     "s": 31660,
+     "e": 32100
+    },
+    {
+     "w": "„Haben",
+     "s": 32460,
+     "e": 32740
+    },
+    {
+     "w": "Sie",
+     "s": 32740,
+     "e": 32880
+    },
+    {
+     "w": "eine",
+     "s": 32880,
+     "e": 33060
+    },
+    {
+     "w": "Tüte?“",
+     "s": 33060,
+     "e": 33400
+    }
+   ]
+  },
+  {
+   "text": "„Ja, ich habe eine Tüte.“",
+   "s": 34140,
+   "e": 35480,
+   "words": [
+    {
+     "w": "„Ja,",
+     "s": 34140,
+     "e": 34400
+    },
+    {
+     "w": "ich",
+     "s": 34700,
+     "e": 34820
+    },
+    {
+     "w": "habe",
+     "s": 34820,
+     "e": 34960
+    },
+    {
+     "w": "eine",
+     "s": 34960,
+     "e": 35160
+    },
+    {
+     "w": "Tüte.“",
+     "s": 35160,
+     "e": 35480
+    }
+   ]
+  },
+  {
+   "text": "Ich muss bezahlen und gehe nach Hause.",
+   "s": 36700,
+   "e": 38660,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 36700,
+     "e": 36920
+    },
+    {
+     "w": "muss",
+     "s": 36920,
+     "e": 37060
+    },
+    {
+     "w": "bezahlen",
+     "s": 37060,
+     "e": 37620
+    },
+    {
+     "w": "und",
+     "s": 37620,
+     "e": 37960
+    },
+    {
+     "w": "gehe",
+     "s": 37960,
+     "e": 38140
+    },
+    {
+     "w": "nach",
+     "s": 38140,
+     "e": 38360
+    },
+    {
+     "w": "Hause.",
+     "s": 38360,
+     "e": 38660
+    }
+   ]
+  },
+  {
+   "text": "Meine Frau fragt: „Hast du alles?“",
+   "s": 39920,
+   "e": 41940,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 39920,
+     "e": 40320
+    },
+    {
+     "w": "Frau",
+     "s": 40320,
+     "e": 40540
+    },
+    {
+     "w": "fragt:",
+     "s": 40540,
+     "e": 41080
+    },
+    {
+     "w": "„Hast",
+     "s": 41460,
+     "e": 41620
+    },
+    {
+     "w": "du",
+     "s": 41620,
+     "e": 41760
+    },
+    {
+     "w": "alles?“",
+     "s": 41760,
+     "e": 41940
+    }
+   ]
+  },
+  {
+   "text": "„Ja, fast alles. Aber ich habe die Tomaten vergessen.“",
+   "s": 42920,
+   "e": 46400,
+   "words": [
+    {
+     "w": "„Ja,",
+     "s": 42920,
+     "e": 43180
+    },
+    {
+     "w": "fast",
+     "s": 43540,
+     "e": 43820
+    },
+    {
+     "w": "alles.",
+     "s": 43820,
+     "e": 44180
+    },
+    {
+     "w": "Aber",
+     "s": 44760,
+     "e": 45040
+    },
+    {
+     "w": "ich",
+     "s": 45040,
+     "e": 45200
+    },
+    {
+     "w": "habe",
+     "s": 45200,
+     "e": 45340
+    },
+    {
+     "w": "die",
+     "s": 45340,
+     "e": 45500
+    },
+    {
+     "w": "Tomaten",
+     "s": 45500,
+     "e": 46000
+    },
+    {
+     "w": "vergessen.“",
+     "s": 46000,
+     "e": 46400
+    }
+   ]
+  },
+  {
+   "text": "Meine Frau sagt: „Vergiss die Tomaten nicht!“",
+   "s": 47500,
+   "e": 49980,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 47500,
+     "e": 47760
+    },
+    {
+     "w": "Frau",
+     "s": 47760,
+     "e": 47980
+    },
+    {
+     "w": "sagt:",
+     "s": 47980,
+     "e": 48300
+    },
+    {
+     "w": "„Vergiss",
+     "s": 48880,
+     "e": 49160
+    },
+    {
+     "w": "die",
+     "s": 49160,
+     "e": 49300
+    },
+    {
+     "w": "Tomaten",
+     "s": 49300,
+     "e": 49740
+    },
+    {
+     "w": "nicht!“",
+     "s": 49740,
+     "e": 49980
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "einkaufen",
+   "en": "to shop, to buy groceries",
+   "ar": "يشتري حاجات البيت",
+   "ex": "Am Samstag muss ich einkaufen gehen."
+  },
+  {
+   "w": "Liste",
+   "en": "list",
+   "ar": "لستة",
+   "ex": "Meine Frau hat eine Liste geschrieben."
+  },
+  {
+   "w": "Milch",
+   "en": "milk",
+   "ar": "لبن",
+   "ex": "Ich brauche Milch, Brot, Käse und Tomaten."
+  },
+  {
+   "w": "Käse",
+   "en": "cheese",
+   "ar": "جبنة",
+   "ex": "neben dem Käse"
+  },
+  {
+   "w": "voll",
+   "en": "full, crowded",
+   "ar": "مليان",
+   "ex": "Der Supermarkt ist groß und sehr voll."
+  },
+  {
+   "w": "Kasse",
+   "en": "checkout, till",
+   "ar": "الكاشير",
+   "ex": "An der Kasse muss ich lange warten."
+  },
+  {
+   "w": "Tüte",
+   "en": "bag",
+   "ar": "كيس",
+   "ex": "Haben Sie eine Tüte?"
+  },
+  {
+   "w": "bezahlen",
+   "en": "to pay",
+   "ar": "يدفع",
+   "ex": "Ich muss bezahlen und gehe nach Hause."
+  },
+  {
+   "w": "vergessen",
+   "en": "to forget",
+   "ar": "ينسى",
+   "ex": "Aber ich habe die Tomaten vergessen."
+  },
+  {
+   "w": "Flasche",
+   "en": "bottle",
+   "ar": "إزازة",
+   "ex": "Ich nehme zwei Flaschen Milch und ein Brot."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was braucht die Person?",
+   "options": [
+    "a) Milch, Brot, Käse und Tomaten",
+    "b) Nur Brot und Kaffee",
+    "c) Kaffee und Zucker"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wo ist die Milch?",
+   "options": [
+    "a) An der Kasse",
+    "b) Neben dem Käse",
+    "c) Zu Hause"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was hat die Person vergessen?",
+   "options": [
+    "a) Die Milch",
+    "b) Das Brot",
+    "c) Die Tomaten"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 580,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 50.36,
+  "word_count": 101
+ }
+}
