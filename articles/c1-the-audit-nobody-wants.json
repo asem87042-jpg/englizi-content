@@ -1,0 +1,1921 @@
+{
+ "id": "c1-the-audit-nobody-wants",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Audit Nobody Wants",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-audit-nobody-wants.mp3",
+ "duration_s": 124.92,
+ "sentences": [
+  {
+   "text": "The Audit Nobody Wants",
+   "s": 0,
+   "e": 1940,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Audit",
+     "s": 360,
+     "e": 760
+    },
+    {
+     "w": "Nobody",
+     "s": 760,
+     "e": 1280
+    },
+    {
+     "w": "Wants",
+     "s": 1280,
+     "e": 1940
+    }
+   ]
+  },
+  {
+   "text": "Every year, a company pays an outside firm to examine its own accounts and say whether they are true.",
+   "s": 3160,
+   "e": 9780,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3160,
+     "e": 3420
+    },
+    {
+     "w": "year,",
+     "s": 3420,
+     "e": 3760
+    },
+    {
+     "w": "a",
+     "s": 4180,
+     "e": 4220
+    },
+    {
+     "w": "company",
+     "s": 4220,
+     "e": 4480
+    },
+    {
+     "w": "pays",
+     "s": 4480,
+     "e": 4920
+    },
+    {
+     "w": "an",
+     "s": 4920,
+     "e": 5140
+    },
+    {
+     "w": "outside",
+     "s": 5140,
+     "e": 5700
+    },
+    {
+     "w": "firm",
+     "s": 5700,
+     "e": 6180
+    },
+    {
+     "w": "to",
+     "s": 6180,
+     "e": 6540
+    },
+    {
+     "w": "examine",
+     "s": 6540,
+     "e": 7000
+    },
+    {
+     "w": "its",
+     "s": 7000,
+     "e": 7260
+    },
+    {
+     "w": "own",
+     "s": 7260,
+     "e": 7440
+    },
+    {
+     "w": "accounts",
+     "s": 7440,
+     "e": 7920
+    },
+    {
+     "w": "and",
+     "s": 7920,
+     "e": 8600
+    },
+    {
+     "w": "say",
+     "s": 8600,
+     "e": 8880
+    },
+    {
+     "w": "whether",
+     "s": 8880,
+     "e": 9100
+    },
+    {
+     "w": "they",
+     "s": 9100,
+     "e": 9340
+    },
+    {
+     "w": "are",
+     "s": 9340,
+     "e": 9500
+    },
+    {
+     "w": "true.",
+     "s": 9500,
+     "e": 9780
+    }
+   ]
+  },
+  {
+   "text": "The arrangement is strange if you look at it for longer than a second.",
+   "s": 10780,
+   "e": 14380,
+   "words": [
+    {
+     "w": "The",
+     "s": 10780,
+     "e": 11040
+    },
+    {
+     "w": "arrangement",
+     "s": 11040,
+     "e": 11360
+    },
+    {
+     "w": "is",
+     "s": 11360,
+     "e": 11760
+    },
+    {
+     "w": "strange",
+     "s": 11760,
+     "e": 12200
+    },
+    {
+     "w": "if",
+     "s": 12200,
+     "e": 12560
+    },
+    {
+     "w": "you",
+     "s": 12560,
+     "e": 12700
+    },
+    {
+     "w": "look",
+     "s": 12700,
+     "e": 12920
+    },
+    {
+     "w": "at",
+     "s": 12920,
+     "e": 13120
+    },
+    {
+     "w": "it",
+     "s": 13120,
+     "e": 13240
+    },
+    {
+     "w": "for",
+     "s": 13240,
+     "e": 13440
+    },
+    {
+     "w": "longer",
+     "s": 13440,
+     "e": 13700
+    },
+    {
+     "w": "than",
+     "s": 13700,
+     "e": 13940
+    },
+    {
+     "w": "a",
+     "s": 13940,
+     "e": 14100
+    },
+    {
+     "w": "second.",
+     "s": 14100,
+     "e": 14380
+    }
+   ]
+  },
+  {
+   "text": "The company chooses the auditor, the company pays the auditor, and the auditor's opinion is the thing that tells investors the company can be trusted.",
+   "s": 15160,
+   "e": 23980,
+   "words": [
+    {
+     "w": "The",
+     "s": 15160,
+     "e": 15380
+    },
+    {
+     "w": "company",
+     "s": 15380,
+     "e": 15680
+    },
+    {
+     "w": "chooses",
+     "s": 15680,
+     "e": 16140
+    },
+    {
+     "w": "the",
+     "s": 16140,
+     "e": 16440
+    },
+    {
+     "w": "auditor,",
+     "s": 16440,
+     "e": 16760
+    },
+    {
+     "w": "the",
+     "s": 17300,
+     "e": 17420
+    },
+    {
+     "w": "company",
+     "s": 17420,
+     "e": 17720
+    },
+    {
+     "w": "pays",
+     "s": 17720,
+     "e": 18080
+    },
+    {
+     "w": "the",
+     "s": 18080,
+     "e": 18340
+    },
+    {
+     "w": "auditor,",
+     "s": 18340,
+     "e": 18740
+    },
+    {
+     "w": "and",
+     "s": 19400,
+     "e": 19520
+    },
+    {
+     "w": "the",
+     "s": 19520,
+     "e": 19660
+    },
+    {
+     "w": "auditor's",
+     "s": 19660,
+     "e": 20140
+    },
+    {
+     "w": "opinion",
+     "s": 20140,
+     "e": 20460
+    },
+    {
+     "w": "is",
+     "s": 20460,
+     "e": 21140
+    },
+    {
+     "w": "the",
+     "s": 21140,
+     "e": 21300
+    },
+    {
+     "w": "thing",
+     "s": 21300,
+     "e": 21520
+    },
+    {
+     "w": "that",
+     "s": 21520,
+     "e": 21720
+    },
+    {
+     "w": "tells",
+     "s": 21720,
+     "e": 22040
+    },
+    {
+     "w": "investors",
+     "s": 22040,
+     "e": 22600
+    },
+    {
+     "w": "the",
+     "s": 22600,
+     "e": 22980
+    },
+    {
+     "w": "company",
+     "s": 22980,
+     "e": 23320
+    },
+    {
+     "w": "can",
+     "s": 23320,
+     "e": 23540
+    },
+    {
+     "w": "be",
+     "s": 23540,
+     "e": 23680
+    },
+    {
+     "w": "trusted.",
+     "s": 23680,
+     "e": 23980
+    }
+   ]
+  },
+  {
+   "text": "This is not a secret and it is not new.",
+   "s": 25080,
+   "e": 27620,
+   "words": [
+    {
+     "w": "This",
+     "s": 25080,
+     "e": 25460
+    },
+    {
+     "w": "is",
+     "s": 25460,
+     "e": 25640
+    },
+    {
+     "w": "not",
+     "s": 25640,
+     "e": 25840
+    },
+    {
+     "w": "a",
+     "s": 25840,
+     "e": 26000
+    },
+    {
+     "w": "secret",
+     "s": 26000,
+     "e": 26300
+    },
+    {
+     "w": "and",
+     "s": 26660,
+     "e": 26920
+    },
+    {
+     "w": "it",
+     "s": 26920,
+     "e": 27040
+    },
+    {
+     "w": "is",
+     "s": 27040,
+     "e": 27160
+    },
+    {
+     "w": "not",
+     "s": 27160,
+     "e": 27360
+    },
+    {
+     "w": "new.",
+     "s": 27360,
+     "e": 27620
+    }
+   ]
+  },
+  {
+   "text": "It is a compromise that has been patched, reviewed and legislated for a century, and it survives because the alternative, nobody checking anything, is worse.",
+   "s": 27620,
+   "e": 38860,
+   "words": [
+    {
+     "w": "It",
+     "s": 27620,
+     "e": 28600
+    },
+    {
+     "w": "is",
+     "s": 28600,
+     "e": 28880
+    },
+    {
+     "w": "a",
+     "s": 28880,
+     "e": 29000
+    },
+    {
+     "w": "compromise",
+     "s": 29000,
+     "e": 29460
+    },
+    {
+     "w": "that",
+     "s": 29460,
+     "e": 29980
+    },
+    {
+     "w": "has",
+     "s": 29980,
+     "e": 30100
+    },
+    {
+     "w": "been",
+     "s": 30100,
+     "e": 30320
+    },
+    {
+     "w": "patched,",
+     "s": 30320,
+     "e": 30780
+    },
+    {
+     "w": "reviewed",
+     "s": 31140,
+     "e": 31460
+    },
+    {
+     "w": "and",
+     "s": 31860,
+     "e": 31960
+    },
+    {
+     "w": "legislated",
+     "s": 31960,
+     "e": 32580
+    },
+    {
+     "w": "for",
+     "s": 32580,
+     "e": 32800
+    },
+    {
+     "w": "a",
+     "s": 32800,
+     "e": 32960
+    },
+    {
+     "w": "century,",
+     "s": 32960,
+     "e": 33320
+    },
+    {
+     "w": "and",
+     "s": 33620,
+     "e": 34280
+    },
+    {
+     "w": "it",
+     "s": 34280,
+     "e": 34380
+    },
+    {
+     "w": "survives",
+     "s": 34380,
+     "e": 34760
+    },
+    {
+     "w": "because",
+     "s": 34760,
+     "e": 35260
+    },
+    {
+     "w": "the",
+     "s": 35260,
+     "e": 35460
+    },
+    {
+     "w": "alternative,",
+     "s": 35460,
+     "e": 36060
+    },
+    {
+     "w": "nobody",
+     "s": 36800,
+     "e": 37040
+    },
+    {
+     "w": "checking",
+     "s": 37040,
+     "e": 37400
+    },
+    {
+     "w": "anything,",
+     "s": 37400,
+     "e": 37880
+    },
+    {
+     "w": "is",
+     "s": 38360,
+     "e": 38600
+    },
+    {
+     "w": "worse.",
+     "s": 38600,
+     "e": 38860
+    }
+   ]
+  },
+  {
+   "text": "The checks are real.",
+   "s": 40260,
+   "e": 41420,
+   "words": [
+    {
+     "w": "The",
+     "s": 40260,
+     "e": 40580
+    },
+    {
+     "w": "checks",
+     "s": 40580,
+     "e": 40780
+    },
+    {
+     "w": "are",
+     "s": 40780,
+     "e": 41100
+    },
+    {
+     "w": "real.",
+     "s": 41100,
+     "e": 41420
+    }
+   ]
+  },
+  {
+   "text": "Auditors rotate, they are inspected by regulators, and the largest firms have been fined and, occasionally, destroyed for getting it wrong.",
+   "s": 42340,
+   "e": 50240,
+   "words": [
+    {
+     "w": "Auditors",
+     "s": 42340,
+     "e": 42580
+    },
+    {
+     "w": "rotate,",
+     "s": 42580,
+     "e": 43040
+    },
+    {
+     "w": "they",
+     "s": 43560,
+     "e": 43700
+    },
+    {
+     "w": "are",
+     "s": 43700,
+     "e": 43800
+    },
+    {
+     "w": "inspected",
+     "s": 43800,
+     "e": 44280
+    },
+    {
+     "w": "by",
+     "s": 44280,
+     "e": 44540
+    },
+    {
+     "w": "regulators,",
+     "s": 44540,
+     "e": 45020
+    },
+    {
+     "w": "and",
+     "s": 45580,
+     "e": 45780
+    },
+    {
+     "w": "the",
+     "s": 45780,
+     "e": 45920
+    },
+    {
+     "w": "largest",
+     "s": 45920,
+     "e": 46260
+    },
+    {
+     "w": "firms",
+     "s": 46260,
+     "e": 46700
+    },
+    {
+     "w": "have",
+     "s": 46700,
+     "e": 46980
+    },
+    {
+     "w": "been",
+     "s": 46980,
+     "e": 47180
+    },
+    {
+     "w": "fined",
+     "s": 47180,
+     "e": 47580
+    },
+    {
+     "w": "and,",
+     "s": 47580,
+     "e": 48040
+    },
+    {
+     "w": "occasionally,",
+     "s": 48040,
+     "e": 48540
+    },
+    {
+     "w": "destroyed",
+     "s": 48540,
+     "e": 49240
+    },
+    {
+     "w": "for",
+     "s": 49240,
+     "e": 49640
+    },
+    {
+     "w": "getting",
+     "s": 49640,
+     "e": 49840
+    },
+    {
+     "w": "it",
+     "s": 49840,
+     "e": 50000
+    },
+    {
+     "w": "wrong.",
+     "s": 50000,
+     "e": 50240
+    }
+   ]
+  },
+  {
+   "text": "But the incentive has never quite gone away.",
+   "s": 51160,
+   "e": 53740,
+   "words": [
+    {
+     "w": "But",
+     "s": 51160,
+     "e": 51580
+    },
+    {
+     "w": "the",
+     "s": 51580,
+     "e": 51700
+    },
+    {
+     "w": "incentive",
+     "s": 51700,
+     "e": 52060
+    },
+    {
+     "w": "has",
+     "s": 52060,
+     "e": 52380
+    },
+    {
+     "w": "never",
+     "s": 52380,
+     "e": 52720
+    },
+    {
+     "w": "quite",
+     "s": 52720,
+     "e": 53040
+    },
+    {
+     "w": "gone",
+     "s": 53040,
+     "e": 53300
+    },
+    {
+     "w": "away.",
+     "s": 53300,
+     "e": 53740
+    }
+   ]
+  },
+  {
+   "text": "A client who is told that the numbers do not add up can take the work somewhere else next year, and the firm that loses the client loses the fee and the relationship.",
+   "s": 54400,
+   "e": 63960,
+   "words": [
+    {
+     "w": "A",
+     "s": 54400,
+     "e": 54920
+    },
+    {
+     "w": "client",
+     "s": 54920,
+     "e": 55240
+    },
+    {
+     "w": "who",
+     "s": 55240,
+     "e": 55400
+    },
+    {
+     "w": "is",
+     "s": 55400,
+     "e": 55540
+    },
+    {
+     "w": "told",
+     "s": 55540,
+     "e": 55760
+    },
+    {
+     "w": "that",
+     "s": 55760,
+     "e": 56000
+    },
+    {
+     "w": "the",
+     "s": 56000,
+     "e": 56140
+    },
+    {
+     "w": "numbers",
+     "s": 56140,
+     "e": 56400
+    },
+    {
+     "w": "do",
+     "s": 56400,
+     "e": 56600
+    },
+    {
+     "w": "not",
+     "s": 56600,
+     "e": 56760
+    },
+    {
+     "w": "add",
+     "s": 56760,
+     "e": 57000
+    },
+    {
+     "w": "up",
+     "s": 57000,
+     "e": 57280
+    },
+    {
+     "w": "can",
+     "s": 57280,
+     "e": 57780
+    },
+    {
+     "w": "take",
+     "s": 57780,
+     "e": 57960
+    },
+    {
+     "w": "the",
+     "s": 57960,
+     "e": 58120
+    },
+    {
+     "w": "work",
+     "s": 58120,
+     "e": 58300
+    },
+    {
+     "w": "somewhere",
+     "s": 58300,
+     "e": 58620
+    },
+    {
+     "w": "else",
+     "s": 58620,
+     "e": 58860
+    },
+    {
+     "w": "next",
+     "s": 58860,
+     "e": 59100
+    },
+    {
+     "w": "year,",
+     "s": 59100,
+     "e": 59360
+    },
+    {
+     "w": "and",
+     "s": 59840,
+     "e": 60180
+    },
+    {
+     "w": "the",
+     "s": 60180,
+     "e": 60300
+    },
+    {
+     "w": "firm",
+     "s": 60300,
+     "e": 60520
+    },
+    {
+     "w": "that",
+     "s": 60520,
+     "e": 60740
+    },
+    {
+     "w": "loses",
+     "s": 60740,
+     "e": 61000
+    },
+    {
+     "w": "the",
+     "s": 61000,
+     "e": 61280
+    },
+    {
+     "w": "client",
+     "s": 61280,
+     "e": 61660
+    },
+    {
+     "w": "loses",
+     "s": 61660,
+     "e": 62240
+    },
+    {
+     "w": "the",
+     "s": 62240,
+     "e": 62560
+    },
+    {
+     "w": "fee",
+     "s": 62560,
+     "e": 62820
+    },
+    {
+     "w": "and",
+     "s": 62820,
+     "e": 63320
+    },
+    {
+     "w": "the",
+     "s": 63320,
+     "e": 63440
+    },
+    {
+     "w": "relationship.",
+     "s": 63440,
+     "e": 63960
+    }
+   ]
+  },
+  {
+   "text": "So the profession has built rules designed to make the temptation smaller: limits on other services sold to the same client, mandatory rotation of the lead partner, and a committee of the client's own directors to approve the choice.",
+   "s": 65180,
+   "e": 79160,
+   "words": [
+    {
+     "w": "So",
+     "s": 65180,
+     "e": 65420
+    },
+    {
+     "w": "the",
+     "s": 65420,
+     "e": 65560
+    },
+    {
+     "w": "profession",
+     "s": 65560,
+     "e": 65900
+    },
+    {
+     "w": "has",
+     "s": 65900,
+     "e": 66160
+    },
+    {
+     "w": "built",
+     "s": 66160,
+     "e": 66400
+    },
+    {
+     "w": "rules",
+     "s": 66400,
+     "e": 66900
+    },
+    {
+     "w": "designed",
+     "s": 66900,
+     "e": 67360
+    },
+    {
+     "w": "to",
+     "s": 67360,
+     "e": 67560
+    },
+    {
+     "w": "make",
+     "s": 67560,
+     "e": 67700
+    },
+    {
+     "w": "the",
+     "s": 67700,
+     "e": 67860
+    },
+    {
+     "w": "temptation",
+     "s": 67860,
+     "e": 68280
+    },
+    {
+     "w": "smaller:",
+     "s": 68280,
+     "e": 68920
+    },
+    {
+     "w": "limits",
+     "s": 69940,
+     "e": 70100
+    },
+    {
+     "w": "on",
+     "s": 70100,
+     "e": 70400
+    },
+    {
+     "w": "other",
+     "s": 70400,
+     "e": 70660
+    },
+    {
+     "w": "services",
+     "s": 70660,
+     "e": 71180
+    },
+    {
+     "w": "sold",
+     "s": 71180,
+     "e": 71500
+    },
+    {
+     "w": "to",
+     "s": 71500,
+     "e": 71740
+    },
+    {
+     "w": "the",
+     "s": 71740,
+     "e": 71840
+    },
+    {
+     "w": "same",
+     "s": 71840,
+     "e": 72040
+    },
+    {
+     "w": "client,",
+     "s": 72040,
+     "e": 72480
+    },
+    {
+     "w": "mandatory",
+     "s": 73640,
+     "e": 73720
+    },
+    {
+     "w": "rotation",
+     "s": 73720,
+     "e": 74320
+    },
+    {
+     "w": "of",
+     "s": 74320,
+     "e": 74560
+    },
+    {
+     "w": "the",
+     "s": 74560,
+     "e": 74660
+    },
+    {
+     "w": "lead",
+     "s": 74660,
+     "e": 74820
+    },
+    {
+     "w": "partner,",
+     "s": 74820,
+     "e": 75200
+    },
+    {
+     "w": "and",
+     "s": 75840,
+     "e": 76040
+    },
+    {
+     "w": "a",
+     "s": 76040,
+     "e": 76160
+    },
+    {
+     "w": "committee",
+     "s": 76160,
+     "e": 76400
+    },
+    {
+     "w": "of",
+     "s": 76400,
+     "e": 76680
+    },
+    {
+     "w": "the",
+     "s": 76680,
+     "e": 76820
+    },
+    {
+     "w": "client's",
+     "s": 76820,
+     "e": 77220
+    },
+    {
+     "w": "own",
+     "s": 77220,
+     "e": 77460
+    },
+    {
+     "w": "directors",
+     "s": 77460,
+     "e": 77940
+    },
+    {
+     "w": "to",
+     "s": 77940,
+     "e": 78300
+    },
+    {
+     "w": "approve",
+     "s": 78300,
+     "e": 78660
+    },
+    {
+     "w": "the",
+     "s": 78660,
+     "e": 78840
+    },
+    {
+     "w": "choice.",
+     "s": 78840,
+     "e": 79160
+    }
+   ]
+  },
+  {
+   "text": "Each rule helps, and each rule is a substitute for the one thing that would help more, which is an auditor paid by someone other than the company being audited.",
+   "s": 79980,
+   "e": 89580,
+   "words": [
+    {
+     "w": "Each",
+     "s": 79980,
+     "e": 80500
+    },
+    {
+     "w": "rule",
+     "s": 80500,
+     "e": 80840
+    },
+    {
+     "w": "helps,",
+     "s": 80840,
+     "e": 81240
+    },
+    {
+     "w": "and",
+     "s": 82020,
+     "e": 82080
+    },
+    {
+     "w": "each",
+     "s": 82080,
+     "e": 82320
+    },
+    {
+     "w": "rule",
+     "s": 82320,
+     "e": 82620
+    },
+    {
+     "w": "is",
+     "s": 82620,
+     "e": 82780
+    },
+    {
+     "w": "a",
+     "s": 82780,
+     "e": 82940
+    },
+    {
+     "w": "substitute",
+     "s": 82940,
+     "e": 83300
+    },
+    {
+     "w": "for",
+     "s": 83300,
+     "e": 83660
+    },
+    {
+     "w": "the",
+     "s": 83660,
+     "e": 83800
+    },
+    {
+     "w": "one",
+     "s": 83800,
+     "e": 84020
+    },
+    {
+     "w": "thing",
+     "s": 84020,
+     "e": 84360
+    },
+    {
+     "w": "that",
+     "s": 84360,
+     "e": 84540
+    },
+    {
+     "w": "would",
+     "s": 84540,
+     "e": 84680
+    },
+    {
+     "w": "help",
+     "s": 84680,
+     "e": 84900
+    },
+    {
+     "w": "more,",
+     "s": 84900,
+     "e": 85220
+    },
+    {
+     "w": "which",
+     "s": 85920,
+     "e": 86000
+    },
+    {
+     "w": "is",
+     "s": 86000,
+     "e": 86140
+    },
+    {
+     "w": "an",
+     "s": 86140,
+     "e": 86300
+    },
+    {
+     "w": "auditor",
+     "s": 86300,
+     "e": 86640
+    },
+    {
+     "w": "paid",
+     "s": 86640,
+     "e": 87080
+    },
+    {
+     "w": "by",
+     "s": 87080,
+     "e": 87320
+    },
+    {
+     "w": "someone",
+     "s": 87320,
+     "e": 87700
+    },
+    {
+     "w": "other",
+     "s": 87700,
+     "e": 88000
+    },
+    {
+     "w": "than",
+     "s": 88000,
+     "e": 88440
+    },
+    {
+     "w": "the",
+     "s": 88440,
+     "e": 88580
+    },
+    {
+     "w": "company",
+     "s": 88580,
+     "e": 88880
+    },
+    {
+     "w": "being",
+     "s": 88880,
+     "e": 89140
+    },
+    {
+     "w": "audited.",
+     "s": 89140,
+     "e": 89580
+    }
+   ]
+  },
+  {
+   "text": "Nobody has found a clean way to do that.",
+   "s": 90680,
+   "e": 92640,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 90680,
+     "e": 91040
+    },
+    {
+     "w": "has",
+     "s": 91040,
+     "e": 91320
+    },
+    {
+     "w": "found",
+     "s": 91320,
+     "e": 91560
+    },
+    {
+     "w": "a",
+     "s": 91560,
+     "e": 91700
+    },
+    {
+     "w": "clean",
+     "s": 91700,
+     "e": 91920
+    },
+    {
+     "w": "way",
+     "s": 91920,
+     "e": 92120
+    },
+    {
+     "w": "to",
+     "s": 92120,
+     "e": 92240
+    },
+    {
+     "w": "do",
+     "s": 92240,
+     "e": 92380
+    },
+    {
+     "w": "that.",
+     "s": 92380,
+     "e": 92640
+    }
+   ]
+  },
+  {
+   "text": "The most useful way to read an audit is not as a guarantee but as a description of the questions that were asked.",
+   "s": 93580,
+   "e": 99980,
+   "words": [
+    {
+     "w": "The",
+     "s": 93580,
+     "e": 93840
+    },
+    {
+     "w": "most",
+     "s": 93840,
+     "e": 94020
+    },
+    {
+     "w": "useful",
+     "s": 94020,
+     "e": 94400
+    },
+    {
+     "w": "way",
+     "s": 94400,
+     "e": 94680
+    },
+    {
+     "w": "to",
+     "s": 94680,
+     "e": 94900
+    },
+    {
+     "w": "read",
+     "s": 94900,
+     "e": 95100
+    },
+    {
+     "w": "an",
+     "s": 95100,
+     "e": 95280
+    },
+    {
+     "w": "audit",
+     "s": 95280,
+     "e": 95500
+    },
+    {
+     "w": "is",
+     "s": 95500,
+     "e": 96040
+    },
+    {
+     "w": "not",
+     "s": 96040,
+     "e": 96260
+    },
+    {
+     "w": "as",
+     "s": 96260,
+     "e": 96480
+    },
+    {
+     "w": "a",
+     "s": 96480,
+     "e": 96600
+    },
+    {
+     "w": "guarantee",
+     "s": 96600,
+     "e": 97040
+    },
+    {
+     "w": "but",
+     "s": 97380,
+     "e": 97560
+    },
+    {
+     "w": "as",
+     "s": 97560,
+     "e": 97740
+    },
+    {
+     "w": "a",
+     "s": 97740,
+     "e": 97860
+    },
+    {
+     "w": "description",
+     "s": 97860,
+     "e": 98180
+    },
+    {
+     "w": "of",
+     "s": 98180,
+     "e": 98600
+    },
+    {
+     "w": "the",
+     "s": 98600,
+     "e": 98760
+    },
+    {
+     "w": "questions",
+     "s": 98760,
+     "e": 99180
+    },
+    {
+     "w": "that",
+     "s": 99180,
+     "e": 99480
+    },
+    {
+     "w": "were",
+     "s": 99480,
+     "e": 99620
+    },
+    {
+     "w": "asked.",
+     "s": 99620,
+     "e": 99980
+    }
+   ]
+  },
+  {
+   "text": "The opinion says the accounts are fairly presented, and the notes say what the auditor looked at and what it accepted.",
+   "s": 100940,
+   "e": 107060,
+   "words": [
+    {
+     "w": "The",
+     "s": 100940,
+     "e": 101140
+    },
+    {
+     "w": "opinion",
+     "s": 101140,
+     "e": 101400
+    },
+    {
+     "w": "says",
+     "s": 101400,
+     "e": 101760
+    },
+    {
+     "w": "the",
+     "s": 101760,
+     "e": 101980
+    },
+    {
+     "w": "accounts",
+     "s": 101980,
+     "e": 102320
+    },
+    {
+     "w": "are",
+     "s": 102320,
+     "e": 102500
+    },
+    {
+     "w": "fairly",
+     "s": 102500,
+     "e": 102880
+    },
+    {
+     "w": "presented,",
+     "s": 102880,
+     "e": 103380
+    },
+    {
+     "w": "and",
+     "s": 103740,
+     "e": 104080
+    },
+    {
+     "w": "the",
+     "s": 104080,
+     "e": 104200
+    },
+    {
+     "w": "notes",
+     "s": 104200,
+     "e": 104420
+    },
+    {
+     "w": "say",
+     "s": 104420,
+     "e": 104720
+    },
+    {
+     "w": "what",
+     "s": 104720,
+     "e": 104920
+    },
+    {
+     "w": "the",
+     "s": 104920,
+     "e": 105080
+    },
+    {
+     "w": "auditor",
+     "s": 105080,
+     "e": 105440
+    },
+    {
+     "w": "looked",
+     "s": 105440,
+     "e": 105720
+    },
+    {
+     "w": "at",
+     "s": 105720,
+     "e": 106020
+    },
+    {
+     "w": "and",
+     "s": 106020,
+     "e": 106400
+    },
+    {
+     "w": "what",
+     "s": 106400,
+     "e": 106560
+    },
+    {
+     "w": "it",
+     "s": 106560,
+     "e": 106660
+    },
+    {
+     "w": "accepted.",
+     "s": 106660,
+     "e": 107060
+    }
+   ]
+  },
+  {
+   "text": "The gap between those two sentences is where the interesting work happens, and it is the part almost nobody reads.",
+   "s": 107840,
+   "e": 114540,
+   "words": [
+    {
+     "w": "The",
+     "s": 107840,
+     "e": 108360
+    },
+    {
+     "w": "gap",
+     "s": 108360,
+     "e": 108600
+    },
+    {
+     "w": "between",
+     "s": 108600,
+     "e": 108940
+    },
+    {
+     "w": "those",
+     "s": 108940,
+     "e": 109160
+    },
+    {
+     "w": "two",
+     "s": 109160,
+     "e": 109340
+    },
+    {
+     "w": "sentences",
+     "s": 109340,
+     "e": 109720
+    },
+    {
+     "w": "is",
+     "s": 109720,
+     "e": 110380
+    },
+    {
+     "w": "where",
+     "s": 110380,
+     "e": 110540
+    },
+    {
+     "w": "the",
+     "s": 110540,
+     "e": 110680
+    },
+    {
+     "w": "interesting",
+     "s": 110680,
+     "e": 111100
+    },
+    {
+     "w": "work",
+     "s": 111100,
+     "e": 111400
+    },
+    {
+     "w": "happens,",
+     "s": 111400,
+     "e": 111800
+    },
+    {
+     "w": "and",
+     "s": 112000,
+     "e": 112600
+    },
+    {
+     "w": "it",
+     "s": 112600,
+     "e": 112720
+    },
+    {
+     "w": "is",
+     "s": 112720,
+     "e": 112820
+    },
+    {
+     "w": "the",
+     "s": 112820,
+     "e": 112980
+    },
+    {
+     "w": "part",
+     "s": 112980,
+     "e": 113200
+    },
+    {
+     "w": "almost",
+     "s": 113200,
+     "e": 113600
+    },
+    {
+     "w": "nobody",
+     "s": 113600,
+     "e": 114100
+    },
+    {
+     "w": "reads.",
+     "s": 114100,
+     "e": 114540
+    }
+   ]
+  },
+  {
+   "text": "A clean audit is not a promise that a company is healthy.",
+   "s": 115760,
+   "e": 118580,
+   "words": [
+    {
+     "w": "A",
+     "s": 115760,
+     "e": 115820
+    },
+    {
+     "w": "clean",
+     "s": 115820,
+     "e": 116100
+    },
+    {
+     "w": "audit",
+     "s": 116100,
+     "e": 116440
+    },
+    {
+     "w": "is",
+     "s": 116440,
+     "e": 116720
+    },
+    {
+     "w": "not",
+     "s": 116720,
+     "e": 116900
+    },
+    {
+     "w": "a",
+     "s": 116900,
+     "e": 117120
+    },
+    {
+     "w": "promise",
+     "s": 117120,
+     "e": 117360
+    },
+    {
+     "w": "that",
+     "s": 117360,
+     "e": 117620
+    },
+    {
+     "w": "a",
+     "s": 117620,
+     "e": 117720
+    },
+    {
+     "w": "company",
+     "s": 117720,
+     "e": 117960
+    },
+    {
+     "w": "is",
+     "s": 117960,
+     "e": 118200
+    },
+    {
+     "w": "healthy.",
+     "s": 118200,
+     "e": 118580
+    }
+   ]
+  },
+  {
+   "text": "It is a statement that its numbers were built in a way that somebody qualified was willing to sign.",
+   "s": 119440,
+   "e": 124560,
+   "words": [
+    {
+     "w": "It",
+     "s": 119440,
+     "e": 119600
+    },
+    {
+     "w": "is",
+     "s": 119600,
+     "e": 119700
+    },
+    {
+     "w": "a",
+     "s": 119700,
+     "e": 119880
+    },
+    {
+     "w": "statement",
+     "s": 119880,
+     "e": 120100
+    },
+    {
+     "w": "that",
+     "s": 120100,
+     "e": 120420
+    },
+    {
+     "w": "its",
+     "s": 120420,
+     "e": 120580
+    },
+    {
+     "w": "numbers",
+     "s": 120580,
+     "e": 120880
+    },
+    {
+     "w": "were",
+     "s": 120880,
+     "e": 121180
+    },
+    {
+     "w": "built",
+     "s": 121180,
+     "e": 121460
+    },
+    {
+     "w": "in",
+     "s": 121460,
+     "e": 121680
+    },
+    {
+     "w": "a",
+     "s": 121680,
+     "e": 121820
+    },
+    {
+     "w": "way",
+     "s": 121820,
+     "e": 122040
+    },
+    {
+     "w": "that",
+     "s": 122040,
+     "e": 122340
+    },
+    {
+     "w": "somebody",
+     "s": 122340,
+     "e": 122740
+    },
+    {
+     "w": "qualified",
+     "s": 122740,
+     "e": 123400
+    },
+    {
+     "w": "was",
+     "s": 123400,
+     "e": 123880
+    },
+    {
+     "w": "willing",
+     "s": 123880,
+     "e": 124140
+    },
+    {
+     "w": "to",
+     "s": 124140,
+     "e": 124320
+    },
+    {
+     "w": "sign.",
+     "s": 124320,
+     "e": 124560
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "audit",
+   "en": "an official examination of a company's accounts",
+   "ar": "مراجعة الحسابات",
+   "ex": "The most useful way to read an audit"
+  },
+  {
+   "w": "auditor",
+   "en": "the person or firm that carries out an audit",
+   "ar": "مراجع الحسابات",
+   "ex": "The company chooses the auditor"
+  },
+  {
+   "w": "opinion",
+   "en": "the formal judgment an auditor gives",
+   "ar": "رأي المراجع",
+   "ex": "the auditor's opinion is the thing that tells investors"
+  },
+  {
+   "w": "regulators",
+   "en": "official bodies that supervise an industry",
+   "ar": "الجهات الرقابية",
+   "ex": "they are inspected by regulators"
+  },
+  {
+   "w": "fined",
+   "en": "made to pay a penalty",
+   "ar": "اتغرّم",
+   "ex": "the largest firms have been fined"
+  },
+  {
+   "w": "incentive",
+   "en": "a reason that pushes someone to act a certain way",
+   "ar": "حافز",
+   "ex": "the incentive has never quite gone away"
+  },
+  {
+   "w": "mandatory",
+   "en": "required by rule",
+   "ar": "إجباري",
+   "ex": "mandatory rotation of the lead partner"
+  },
+  {
+   "w": "rotation",
+   "en": "regularly changing who does a job",
+   "ar": "تبديل دوري",
+   "ex": "mandatory rotation of the lead partner"
+  },
+  {
+   "w": "temptation",
+   "en": "the pull towards doing something you should not",
+   "ar": "إغراء",
+   "ex": "rules designed to make the temptation smaller"
+  },
+  {
+   "w": "guarantee",
+   "en": "a firm promise that something is true",
+   "ar": "ضمان",
+   "ex": "not as a guarantee but as a description"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is the arrangement strange?",
+   "options": [
+    "a) The company chooses and pays the auditor who judges it",
+    "b) Auditors work for free",
+    "c) Investors pay the audit fee"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What have the rules tried to do?",
+   "options": [
+    "a) Remove the audit entirely",
+    "b) Make the temptation smaller through rotation and limits on other services",
+    "c) Increase the auditor's fee"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say a clean audit is?",
+   "options": [
+    "a) A promise that the company is healthy",
+    "b) A guarantee of profit",
+    "c) A statement that qualified people were willing to sign the numbers"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1160,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 124.92,
+  "word_count": 336
+ }
+}
