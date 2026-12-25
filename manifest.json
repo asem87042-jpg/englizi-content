@@ -839,12 +839,26 @@
    "audio": "audio/c1-marketing-capsule-ep8.mp3",
    "audioSha256": "3ad3e248d901e07862628884aff7100779d6f51f076786e83e74fc9e200c0050",
    "image": "images/c1-marketing-capsule-ep8.jpg"
+  },
+  {
+   "id": "c1-a-five-percent-christmas",
+   "ver": 1,
+   "level": "C1",
+   "title": "A Five Percent Christmas",
+   "category": "Deep Dive",
+   "date": "2026-12-25",
+   "words": 390,
+   "durationS": 147.48,
+   "file": "articles/c1-a-five-percent-christmas.json",
+   "audio": "audio/c1-a-five-percent-christmas.mp3",
+   "audioSha256": "74693229fa6bed5c494ae039a294a316a97e0005f398c338bc8ecb0e67c804e4",
+   "image": "images/c1-a-five-percent-christmas.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-24",
- "version": 61,
+ "updatedAt": "2026-12-25",
+ "version": 62,
  "series": [
   {
    "id": "series-phrasal-verbs",
