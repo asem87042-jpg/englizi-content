@@ -1,0 +1,1992 @@
+{
+ "id": "c1-the-queue-as-a-product",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Queue as a Product",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-queue-as-a-product.mp3",
+ "duration_s": 116.72,
+ "sentences": [
+  {
+   "text": "The Queue as a Product",
+   "s": 0,
+   "e": 1720,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Queue",
+     "s": 400,
+     "e": 720
+    },
+    {
+     "w": "as",
+     "s": 720,
+     "e": 1160
+    },
+    {
+     "w": "a",
+     "s": 1160,
+     "e": 1300
+    },
+    {
+     "w": "Product",
+     "s": 1300,
+     "e": 1720
+    }
+   ]
+  },
+  {
+   "text": "A queue used to be a failure.",
+   "s": 2920,
+   "e": 4300,
+   "words": [
+    {
+     "w": "A",
+     "s": 2920,
+     "e": 2940
+    },
+    {
+     "w": "queue",
+     "s": 2940,
+     "e": 3220
+    },
+    {
+     "w": "used",
+     "s": 3220,
+     "e": 3480
+    },
+    {
+     "w": "to",
+     "s": 3480,
+     "e": 3640
+    },
+    {
+     "w": "be",
+     "s": 3640,
+     "e": 3740
+    },
+    {
+     "w": "a",
+     "s": 3740,
+     "e": 3880
+    },
+    {
+     "w": "failure.",
+     "s": 3880,
+     "e": 4300
+    }
+   ]
+  },
+  {
+   "text": "It meant the shop had misjudged demand, or the website had crashed, or the tickets had been sold to people who arrived before you.",
+   "s": 5080,
+   "e": 12420,
+   "words": [
+    {
+     "w": "It",
+     "s": 5080,
+     "e": 5220
+    },
+    {
+     "w": "meant",
+     "s": 5220,
+     "e": 5380
+    },
+    {
+     "w": "the",
+     "s": 5380,
+     "e": 5580
+    },
+    {
+     "w": "shop",
+     "s": 5580,
+     "e": 5840
+    },
+    {
+     "w": "had",
+     "s": 5840,
+     "e": 6080
+    },
+    {
+     "w": "misjudged",
+     "s": 6080,
+     "e": 6660
+    },
+    {
+     "w": "demand,",
+     "s": 6660,
+     "e": 7100
+    },
+    {
+     "w": "or",
+     "s": 7440,
+     "e": 7720
+    },
+    {
+     "w": "the",
+     "s": 7720,
+     "e": 7860
+    },
+    {
+     "w": "website",
+     "s": 7860,
+     "e": 8200
+    },
+    {
+     "w": "had",
+     "s": 8200,
+     "e": 8420
+    },
+    {
+     "w": "crashed,",
+     "s": 8420,
+     "e": 8820
+    },
+    {
+     "w": "or",
+     "s": 9220,
+     "e": 9500
+    },
+    {
+     "w": "the",
+     "s": 9500,
+     "e": 9680
+    },
+    {
+     "w": "tickets",
+     "s": 9680,
+     "e": 9940
+    },
+    {
+     "w": "had",
+     "s": 9940,
+     "e": 10180
+    },
+    {
+     "w": "been",
+     "s": 10180,
+     "e": 10360
+    },
+    {
+     "w": "sold",
+     "s": 10360,
+     "e": 10600
+    },
+    {
+     "w": "to",
+     "s": 10600,
+     "e": 10800
+    },
+    {
+     "w": "people",
+     "s": 10800,
+     "e": 11060
+    },
+    {
+     "w": "who",
+     "s": 11060,
+     "e": 11300
+    },
+    {
+     "w": "arrived",
+     "s": 11300,
+     "e": 11680
+    },
+    {
+     "w": "before",
+     "s": 11680,
+     "e": 12120
+    },
+    {
+     "w": "you.",
+     "s": 12120,
+     "e": 12420
+    }
+   ]
+  },
+  {
+   "text": "Now a queue is often the product, and the waiting is the point.",
+   "s": 13220,
+   "e": 17140,
+   "words": [
+    {
+     "w": "Now",
+     "s": 13220,
+     "e": 13580
+    },
+    {
+     "w": "a",
+     "s": 13780,
+     "e": 13840
+    },
+    {
+     "w": "queue",
+     "s": 13840,
+     "e": 14060
+    },
+    {
+     "w": "is",
+     "s": 14060,
+     "e": 14180
+    },
+    {
+     "w": "often",
+     "s": 14180,
+     "e": 14500
+    },
+    {
+     "w": "the",
+     "s": 14500,
+     "e": 14740
+    },
+    {
+     "w": "product,",
+     "s": 14740,
+     "e": 15160
+    },
+    {
+     "w": "and",
+     "s": 15660,
+     "e": 15980
+    },
+    {
+     "w": "the",
+     "s": 15980,
+     "e": 16120
+    },
+    {
+     "w": "waiting",
+     "s": 16120,
+     "e": 16360
+    },
+    {
+     "w": "is",
+     "s": 16360,
+     "e": 16720
+    },
+    {
+     "w": "the",
+     "s": 16720,
+     "e": 16880
+    },
+    {
+     "w": "point.",
+     "s": 16880,
+     "e": 17140
+    }
+   ]
+  },
+  {
+   "text": "A limited release works because the limit is visible.",
+   "s": 18200,
+   "e": 20780,
+   "words": [
+    {
+     "w": "A",
+     "s": 18200,
+     "e": 18380
+    },
+    {
+     "w": "limited",
+     "s": 18380,
+     "e": 18620
+    },
+    {
+     "w": "release",
+     "s": 18620,
+     "e": 19000
+    },
+    {
+     "w": "works",
+     "s": 19000,
+     "e": 19380
+    },
+    {
+     "w": "because",
+     "s": 19380,
+     "e": 19720
+    },
+    {
+     "w": "the",
+     "s": 19720,
+     "e": 19920
+    },
+    {
+     "w": "limit",
+     "s": 19920,
+     "e": 20140
+    },
+    {
+     "w": "is",
+     "s": 20140,
+     "e": 20380
+    },
+    {
+     "w": "visible.",
+     "s": 20380,
+     "e": 20780
+    }
+   ]
+  },
+  {
+   "text": "A thousand pairs of shoes, a numbered print, a table two months from now: the scarcity is not a side effect of the supply, it is the reason the thing is wanted.",
+   "s": 21860,
+   "e": 31620,
+   "words": [
+    {
+     "w": "A",
+     "s": 21860,
+     "e": 21900
+    },
+    {
+     "w": "thousand",
+     "s": 21900,
+     "e": 22200
+    },
+    {
+     "w": "pairs",
+     "s": 22200,
+     "e": 22500
+    },
+    {
+     "w": "of",
+     "s": 22500,
+     "e": 22740
+    },
+    {
+     "w": "shoes,",
+     "s": 22740,
+     "e": 23060
+    },
+    {
+     "w": "a",
+     "s": 23600,
+     "e": 23740
+    },
+    {
+     "w": "numbered",
+     "s": 23740,
+     "e": 23960
+    },
+    {
+     "w": "print,",
+     "s": 23960,
+     "e": 24280
+    },
+    {
+     "w": "a",
+     "s": 24780,
+     "e": 25000
+    },
+    {
+     "w": "table",
+     "s": 25000,
+     "e": 25260
+    },
+    {
+     "w": "two",
+     "s": 25260,
+     "e": 25560
+    },
+    {
+     "w": "months",
+     "s": 25560,
+     "e": 25740
+    },
+    {
+     "w": "from",
+     "s": 25740,
+     "e": 25960
+    },
+    {
+     "w": "now:",
+     "s": 25960,
+     "e": 26300
+    },
+    {
+     "w": "the",
+     "s": 26300,
+     "e": 27160
+    },
+    {
+     "w": "scarcity",
+     "s": 27160,
+     "e": 27460
+    },
+    {
+     "w": "is",
+     "s": 27460,
+     "e": 27820
+    },
+    {
+     "w": "not",
+     "s": 27820,
+     "e": 27980
+    },
+    {
+     "w": "a",
+     "s": 27980,
+     "e": 28140
+    },
+    {
+     "w": "side",
+     "s": 28140,
+     "e": 28380
+    },
+    {
+     "w": "effect",
+     "s": 28380,
+     "e": 28640
+    },
+    {
+     "w": "of",
+     "s": 28640,
+     "e": 28920
+    },
+    {
+     "w": "the",
+     "s": 28920,
+     "e": 29040
+    },
+    {
+     "w": "supply,",
+     "s": 29040,
+     "e": 29420
+    },
+    {
+     "w": "it",
+     "s": 29980,
+     "e": 30120
+    },
+    {
+     "w": "is",
+     "s": 30120,
+     "e": 30280
+    },
+    {
+     "w": "the",
+     "s": 30280,
+     "e": 30480
+    },
+    {
+     "w": "reason",
+     "s": 30480,
+     "e": 30760
+    },
+    {
+     "w": "the",
+     "s": 30760,
+     "e": 31040
+    },
+    {
+     "w": "thing",
+     "s": 31040,
+     "e": 31160
+    },
+    {
+     "w": "is",
+     "s": 31160,
+     "e": 31300
+    },
+    {
+     "w": "wanted.",
+     "s": 31300,
+     "e": 31620
+    }
+   ]
+  },
+  {
+   "text": "This is not new.",
+   "s": 32540,
+   "e": 33380,
+   "words": [
+    {
+     "w": "This",
+     "s": 32540,
+     "e": 32700
+    },
+    {
+     "w": "is",
+     "s": 32700,
+     "e": 32820
+    },
+    {
+     "w": "not",
+     "s": 32820,
+     "e": 33080
+    },
+    {
+     "w": "new.",
+     "s": 33080,
+     "e": 33380
+    }
+   ]
+  },
+  {
+   "text": "Every auction has known it for centuries, and every jeweller who says there is only one has sold the second one more easily because of it.",
+   "s": 34240,
+   "e": 41720,
+   "words": [
+    {
+     "w": "Every",
+     "s": 34240,
+     "e": 34420
+    },
+    {
+     "w": "auction",
+     "s": 34420,
+     "e": 34780
+    },
+    {
+     "w": "has",
+     "s": 34780,
+     "e": 35080
+    },
+    {
+     "w": "known",
+     "s": 35080,
+     "e": 35280
+    },
+    {
+     "w": "it",
+     "s": 35280,
+     "e": 35440
+    },
+    {
+     "w": "for",
+     "s": 35440,
+     "e": 35640
+    },
+    {
+     "w": "centuries,",
+     "s": 35640,
+     "e": 36100
+    },
+    {
+     "w": "and",
+     "s": 36680,
+     "e": 36800
+    },
+    {
+     "w": "every",
+     "s": 36800,
+     "e": 37020
+    },
+    {
+     "w": "jeweller",
+     "s": 37020,
+     "e": 37210
+    },
+    {
+     "w": "who",
+     "s": 37400,
+     "e": 37500
+    },
+    {
+     "w": "says",
+     "s": 37500,
+     "e": 37720
+    },
+    {
+     "w": "there",
+     "s": 37720,
+     "e": 38000
+    },
+    {
+     "w": "is",
+     "s": 38000,
+     "e": 38120
+    },
+    {
+     "w": "only",
+     "s": 38120,
+     "e": 38360
+    },
+    {
+     "w": "one",
+     "s": 38360,
+     "e": 38780
+    },
+    {
+     "w": "has",
+     "s": 38780,
+     "e": 39200
+    },
+    {
+     "w": "sold",
+     "s": 39200,
+     "e": 39440
+    },
+    {
+     "w": "the",
+     "s": 39440,
+     "e": 39640
+    },
+    {
+     "w": "second",
+     "s": 39640,
+     "e": 39880
+    },
+    {
+     "w": "one",
+     "s": 39880,
+     "e": 40240
+    },
+    {
+     "w": "more",
+     "s": 40240,
+     "e": 40440
+    },
+    {
+     "w": "easily",
+     "s": 40440,
+     "e": 40860
+    },
+    {
+     "w": "because",
+     "s": 40860,
+     "e": 41240
+    },
+    {
+     "w": "of",
+     "s": 41240,
+     "e": 41420
+    },
+    {
+     "w": "it.",
+     "s": 41420,
+     "e": 41720
+    }
+   ]
+  },
+  {
+   "text": "What is new is how precisely it can be manufactured and measured.",
+   "s": 42260,
+   "e": 45880,
+   "words": [
+    {
+     "w": "What",
+     "s": 42260,
+     "e": 42480
+    },
+    {
+     "w": "is",
+     "s": 42480,
+     "e": 42760
+    },
+    {
+     "w": "new",
+     "s": 42760,
+     "e": 43040
+    },
+    {
+     "w": "is",
+     "s": 43040,
+     "e": 43280
+    },
+    {
+     "w": "how",
+     "s": 43280,
+     "e": 43480
+    },
+    {
+     "w": "precisely",
+     "s": 43480,
+     "e": 43880
+    },
+    {
+     "w": "it",
+     "s": 43880,
+     "e": 44220
+    },
+    {
+     "w": "can",
+     "s": 44220,
+     "e": 44360
+    },
+    {
+     "w": "be",
+     "s": 44360,
+     "e": 44480
+    },
+    {
+     "w": "manufactured",
+     "s": 44480,
+     "e": 45020
+    },
+    {
+     "w": "and",
+     "s": 45020,
+     "e": 45500
+    },
+    {
+     "w": "measured.",
+     "s": 45500,
+     "e": 45880
+    }
+   ]
+  },
+  {
+   "text": "A company can release in small numbers, watch what happens, and release again, learning the exact price at which the waiting turns into desire and the point where it turns into resentment.",
+   "s": 46880,
+   "e": 57220,
+   "words": [
+    {
+     "w": "A",
+     "s": 46880,
+     "e": 47100
+    },
+    {
+     "w": "company",
+     "s": 47100,
+     "e": 47280
+    },
+    {
+     "w": "can",
+     "s": 47280,
+     "e": 47520
+    },
+    {
+     "w": "release",
+     "s": 47520,
+     "e": 47820
+    },
+    {
+     "w": "in",
+     "s": 47820,
+     "e": 48080
+    },
+    {
+     "w": "small",
+     "s": 48080,
+     "e": 48380
+    },
+    {
+     "w": "numbers,",
+     "s": 48380,
+     "e": 48780
+    },
+    {
+     "w": "watch",
+     "s": 49340,
+     "e": 49540
+    },
+    {
+     "w": "what",
+     "s": 49540,
+     "e": 49700
+    },
+    {
+     "w": "happens,",
+     "s": 49700,
+     "e": 50040
+    },
+    {
+     "w": "and",
+     "s": 50480,
+     "e": 50680
+    },
+    {
+     "w": "release",
+     "s": 50680,
+     "e": 50900
+    },
+    {
+     "w": "again,",
+     "s": 50900,
+     "e": 51260
+    },
+    {
+     "w": "learning",
+     "s": 52040,
+     "e": 52260
+    },
+    {
+     "w": "the",
+     "s": 52360,
+     "e": 52520
+    },
+    {
+     "w": "exact",
+     "s": 52520,
+     "e": 52860
+    },
+    {
+     "w": "price",
+     "s": 52860,
+     "e": 53260
+    },
+    {
+     "w": "at",
+     "s": 53260,
+     "e": 53460
+    },
+    {
+     "w": "which",
+     "s": 53460,
+     "e": 53620
+    },
+    {
+     "w": "the",
+     "s": 53620,
+     "e": 53800
+    },
+    {
+     "w": "waiting",
+     "s": 53800,
+     "e": 53990
+    },
+    {
+     "w": "turns",
+     "s": 54180,
+     "e": 54420
+    },
+    {
+     "w": "into",
+     "s": 54420,
+     "e": 54660
+    },
+    {
+     "w": "desire",
+     "s": 54660,
+     "e": 55080
+    },
+    {
+     "w": "and",
+     "s": 55080,
+     "e": 55740
+    },
+    {
+     "w": "the",
+     "s": 55740,
+     "e": 55840
+    },
+    {
+     "w": "point",
+     "s": 55840,
+     "e": 56040
+    },
+    {
+     "w": "where",
+     "s": 56040,
+     "e": 56260
+    },
+    {
+     "w": "it",
+     "s": 56260,
+     "e": 56400
+    },
+    {
+     "w": "turns",
+     "s": 56400,
+     "e": 56560
+    },
+    {
+     "w": "into",
+     "s": 56560,
+     "e": 56820
+    },
+    {
+     "w": "resentment.",
+     "s": 56820,
+     "e": 57220
+    }
+   ]
+  },
+  {
+   "text": "The mechanics are simple and slightly cruel.",
+   "s": 58240,
+   "e": 60740,
+   "words": [
+    {
+     "w": "The",
+     "s": 58240,
+     "e": 58320
+    },
+    {
+     "w": "mechanics",
+     "s": 58320,
+     "e": 58580
+    },
+    {
+     "w": "are",
+     "s": 58580,
+     "e": 58860
+    },
+    {
+     "w": "simple",
+     "s": 58860,
+     "e": 59240
+    },
+    {
+     "w": "and",
+     "s": 59240,
+     "e": 59960
+    },
+    {
+     "w": "slightly",
+     "s": 59960,
+     "e": 60300
+    },
+    {
+     "w": "cruel.",
+     "s": 60300,
+     "e": 60740
+    }
+   ]
+  },
+  {
+   "text": "The first release teaches the market that the thing is hard to get.",
+   "s": 61740,
+   "e": 64560,
+   "words": [
+    {
+     "w": "The",
+     "s": 61740,
+     "e": 61960
+    },
+    {
+     "w": "first",
+     "s": 61960,
+     "e": 62160
+    },
+    {
+     "w": "release",
+     "s": 62160,
+     "e": 62480
+    },
+    {
+     "w": "teaches",
+     "s": 62480,
+     "e": 62860
+    },
+    {
+     "w": "the",
+     "s": 62860,
+     "e": 63080
+    },
+    {
+     "w": "market",
+     "s": 63080,
+     "e": 63280
+    },
+    {
+     "w": "that",
+     "s": 63280,
+     "e": 63520
+    },
+    {
+     "w": "the",
+     "s": 63520,
+     "e": 63660
+    },
+    {
+     "w": "thing",
+     "s": 63660,
+     "e": 63800
+    },
+    {
+     "w": "is",
+     "s": 63800,
+     "e": 63960
+    },
+    {
+     "w": "hard",
+     "s": 63960,
+     "e": 64160
+    },
+    {
+     "w": "to",
+     "s": 64160,
+     "e": 64360
+    },
+    {
+     "w": "get.",
+     "s": 64360,
+     "e": 64560
+    }
+   ]
+  },
+  {
+   "text": "The second release rewards the people who missed it, at a higher price.",
+   "s": 65420,
+   "e": 68820,
+   "words": [
+    {
+     "w": "The",
+     "s": 65420,
+     "e": 65620
+    },
+    {
+     "w": "second",
+     "s": 65620,
+     "e": 65860
+    },
+    {
+     "w": "release",
+     "s": 65860,
+     "e": 66180
+    },
+    {
+     "w": "rewards",
+     "s": 66180,
+     "e": 66620
+    },
+    {
+     "w": "the",
+     "s": 66620,
+     "e": 66840
+    },
+    {
+     "w": "people",
+     "s": 66840,
+     "e": 67040
+    },
+    {
+     "w": "who",
+     "s": 67040,
+     "e": 67220
+    },
+    {
+     "w": "missed",
+     "s": 67220,
+     "e": 67420
+    },
+    {
+     "w": "it,",
+     "s": 67420,
+     "e": 67760
+    },
+    {
+     "w": "at",
+     "s": 67760,
+     "e": 68140
+    },
+    {
+     "w": "a",
+     "s": 68140,
+     "e": 68240
+    },
+    {
+     "w": "higher",
+     "s": 68240,
+     "e": 68460
+    },
+    {
+     "w": "price.",
+     "s": 68460,
+     "e": 68820
+    }
+   ]
+  },
+  {
+   "text": "The third is where a product becomes a brand, because by then the queue itself has become the advertisement.",
+   "s": 69920,
+   "e": 75240,
+   "words": [
+    {
+     "w": "The",
+     "s": 69920,
+     "e": 70060
+    },
+    {
+     "w": "third",
+     "s": 70060,
+     "e": 70320
+    },
+    {
+     "w": "is",
+     "s": 70320,
+     "e": 70680
+    },
+    {
+     "w": "where",
+     "s": 70680,
+     "e": 70860
+    },
+    {
+     "w": "a",
+     "s": 70860,
+     "e": 71020
+    },
+    {
+     "w": "product",
+     "s": 71020,
+     "e": 71260
+    },
+    {
+     "w": "becomes",
+     "s": 71260,
+     "e": 71640
+    },
+    {
+     "w": "a",
+     "s": 71640,
+     "e": 71820
+    },
+    {
+     "w": "brand,",
+     "s": 71820,
+     "e": 72100
+    },
+    {
+     "w": "because",
+     "s": 72480,
+     "e": 72900
+    },
+    {
+     "w": "by",
+     "s": 72900,
+     "e": 73060
+    },
+    {
+     "w": "then",
+     "s": 73060,
+     "e": 73320
+    },
+    {
+     "w": "the",
+     "s": 73320,
+     "e": 73500
+    },
+    {
+     "w": "queue",
+     "s": 73500,
+     "e": 73680
+    },
+    {
+     "w": "itself",
+     "s": 73680,
+     "e": 74040
+    },
+    {
+     "w": "has",
+     "s": 74040,
+     "e": 74340
+    },
+    {
+     "w": "become",
+     "s": 74340,
+     "e": 74600
+    },
+    {
+     "w": "the",
+     "s": 74600,
+     "e": 74740
+    },
+    {
+     "w": "advertisement.",
+     "s": 74740,
+     "e": 75240
+    }
+   ]
+  },
+  {
+   "text": "For the customer, the deal is not obviously bad.",
+   "s": 76100,
+   "e": 78600,
+   "words": [
+    {
+     "w": "For",
+     "s": 76100,
+     "e": 76360
+    },
+    {
+     "w": "the",
+     "s": 76360,
+     "e": 76480
+    },
+    {
+     "w": "customer,",
+     "s": 76480,
+     "e": 76820
+    },
+    {
+     "w": "the",
+     "s": 77060,
+     "e": 77100
+    },
+    {
+     "w": "deal",
+     "s": 77100,
+     "e": 77300
+    },
+    {
+     "w": "is",
+     "s": 77300,
+     "e": 77500
+    },
+    {
+     "w": "not",
+     "s": 77500,
+     "e": 77780
+    },
+    {
+     "w": "obviously",
+     "s": 77780,
+     "e": 78280
+    },
+    {
+     "w": "bad.",
+     "s": 78280,
+     "e": 78600
+    }
+   ]
+  },
+  {
+   "text": "Scarcity is a signal, and signals are useful when you have no other way to judge quality.",
+   "s": 79660,
+   "e": 83960,
+   "words": [
+    {
+     "w": "Scarcity",
+     "s": 79660,
+     "e": 79820
+    },
+    {
+     "w": "is",
+     "s": 79820,
+     "e": 80120
+    },
+    {
+     "w": "a",
+     "s": 80120,
+     "e": 80280
+    },
+    {
+     "w": "signal,",
+     "s": 80280,
+     "e": 80560
+    },
+    {
+     "w": "and",
+     "s": 81240,
+     "e": 81300
+    },
+    {
+     "w": "signals",
+     "s": 81300,
+     "e": 81560
+    },
+    {
+     "w": "are",
+     "s": 81560,
+     "e": 81740
+    },
+    {
+     "w": "useful",
+     "s": 81740,
+     "e": 82060
+    },
+    {
+     "w": "when",
+     "s": 82060,
+     "e": 82300
+    },
+    {
+     "w": "you",
+     "s": 82300,
+     "e": 82380
+    },
+    {
+     "w": "have",
+     "s": 82380,
+     "e": 82520
+    },
+    {
+     "w": "no",
+     "s": 82520,
+     "e": 82720
+    },
+    {
+     "w": "other",
+     "s": 82720,
+     "e": 82920
+    },
+    {
+     "w": "way",
+     "s": 82920,
+     "e": 83100
+    },
+    {
+     "w": "to",
+     "s": 83100,
+     "e": 83300
+    },
+    {
+     "w": "judge",
+     "s": 83300,
+     "e": 83500
+    },
+    {
+     "w": "quality.",
+     "s": 83500,
+     "e": 83960
+    }
+   ]
+  },
+  {
+   "text": "The trouble begins when scarcity is faked, because a faked queue is a lie about the one thing the customer was using to decide.",
+   "s": 85000,
+   "e": 91320,
+   "words": [
+    {
+     "w": "The",
+     "s": 85000,
+     "e": 85100
+    },
+    {
+     "w": "trouble",
+     "s": 85100,
+     "e": 85300
+    },
+    {
+     "w": "begins",
+     "s": 85300,
+     "e": 85660
+    },
+    {
+     "w": "when",
+     "s": 85660,
+     "e": 85900
+    },
+    {
+     "w": "scarcity",
+     "s": 85900,
+     "e": 86320
+    },
+    {
+     "w": "is",
+     "s": 86320,
+     "e": 86600
+    },
+    {
+     "w": "faked,",
+     "s": 86600,
+     "e": 86880
+    },
+    {
+     "w": "because",
+     "s": 87420,
+     "e": 87700
+    },
+    {
+     "w": "a",
+     "s": 87700,
+     "e": 87820
+    },
+    {
+     "w": "faked",
+     "s": 87820,
+     "e": 88020
+    },
+    {
+     "w": "queue",
+     "s": 88020,
+     "e": 88170
+    },
+    {
+     "w": "is",
+     "s": 88320,
+     "e": 88560
+    },
+    {
+     "w": "a",
+     "s": 88560,
+     "e": 88700
+    },
+    {
+     "w": "lie",
+     "s": 88700,
+     "e": 88900
+    },
+    {
+     "w": "about",
+     "s": 88900,
+     "e": 89120
+    },
+    {
+     "w": "the",
+     "s": 89120,
+     "e": 89280
+    },
+    {
+     "w": "one",
+     "s": 89280,
+     "e": 89500
+    },
+    {
+     "w": "thing",
+     "s": 89500,
+     "e": 89740
+    },
+    {
+     "w": "the",
+     "s": 89740,
+     "e": 89920
+    },
+    {
+     "w": "customer",
+     "s": 89920,
+     "e": 90220
+    },
+    {
+     "w": "was",
+     "s": 90220,
+     "e": 90420
+    },
+    {
+     "w": "using",
+     "s": 90420,
+     "e": 90720
+    },
+    {
+     "w": "to",
+     "s": 90720,
+     "e": 90940
+    },
+    {
+     "w": "decide.",
+     "s": 90940,
+     "e": 91320
+    }
+   ]
+  },
+  {
+   "text": "And it ends when the queue becomes the only thing on offer and the waiting is longer than the pleasure of owning.",
+   "s": 92200,
+   "e": 97380,
+   "words": [
+    {
+     "w": "And",
+     "s": 92200,
+     "e": 92380
+    },
+    {
+     "w": "it",
+     "s": 92380,
+     "e": 92480
+    },
+    {
+     "w": "ends",
+     "s": 92480,
+     "e": 92780
+    },
+    {
+     "w": "when",
+     "s": 92780,
+     "e": 93020
+    },
+    {
+     "w": "the",
+     "s": 93020,
+     "e": 93160
+    },
+    {
+     "w": "queue",
+     "s": 93160,
+     "e": 93250
+    },
+    {
+     "w": "becomes",
+     "s": 93340,
+     "e": 93620
+    },
+    {
+     "w": "the",
+     "s": 93620,
+     "e": 93820
+    },
+    {
+     "w": "only",
+     "s": 93820,
+     "e": 94100
+    },
+    {
+     "w": "thing",
+     "s": 94100,
+     "e": 94360
+    },
+    {
+     "w": "on",
+     "s": 94360,
+     "e": 94540
+    },
+    {
+     "w": "offer",
+     "s": 94540,
+     "e": 94840
+    },
+    {
+     "w": "and",
+     "s": 95300,
+     "e": 95480
+    },
+    {
+     "w": "the",
+     "s": 95480,
+     "e": 95580
+    },
+    {
+     "w": "waiting",
+     "s": 95580,
+     "e": 95780
+    },
+    {
+     "w": "is",
+     "s": 95780,
+     "e": 96060
+    },
+    {
+     "w": "longer",
+     "s": 96060,
+     "e": 96340
+    },
+    {
+     "w": "than",
+     "s": 96340,
+     "e": 96640
+    },
+    {
+     "w": "the",
+     "s": 96640,
+     "e": 96740
+    },
+    {
+     "w": "pleasure",
+     "s": 96740,
+     "e": 96960
+    },
+    {
+     "w": "of",
+     "s": 96960,
+     "e": 97180
+    },
+    {
+     "w": "owning.",
+     "s": 97180,
+     "e": 97380
+    }
+   ]
+  },
+  {
+   "text": "Every market has a natural level of frustration.",
+   "s": 98420,
+   "e": 100600,
+   "words": [
+    {
+     "w": "Every",
+     "s": 98420,
+     "e": 98720
+    },
+    {
+     "w": "market",
+     "s": 98720,
+     "e": 99000
+    },
+    {
+     "w": "has",
+     "s": 99000,
+     "e": 99260
+    },
+    {
+     "w": "a",
+     "s": 99260,
+     "e": 99420
+    },
+    {
+     "w": "natural",
+     "s": 99420,
+     "e": 99720
+    },
+    {
+     "w": "level",
+     "s": 99720,
+     "e": 100000
+    },
+    {
+     "w": "of",
+     "s": 100000,
+     "e": 100180
+    },
+    {
+     "w": "frustration.",
+     "s": 100180,
+     "e": 100600
+    }
+   ]
+  },
+  {
+   "text": "Sell below it and the thing feels cheap; sell above it and the customer stops believing the limit is real.",
+   "s": 101680,
+   "e": 107220,
+   "words": [
+    {
+     "w": "Sell",
+     "s": 101680,
+     "e": 101700
+    },
+    {
+     "w": "below",
+     "s": 101700,
+     "e": 101960
+    },
+    {
+     "w": "it",
+     "s": 101960,
+     "e": 102140
+    },
+    {
+     "w": "and",
+     "s": 102420,
+     "e": 102560
+    },
+    {
+     "w": "the",
+     "s": 102560,
+     "e": 102660
+    },
+    {
+     "w": "thing",
+     "s": 102660,
+     "e": 102780
+    },
+    {
+     "w": "feels",
+     "s": 102780,
+     "e": 103020
+    },
+    {
+     "w": "cheap;",
+     "s": 103020,
+     "e": 103300
+    },
+    {
+     "w": "sell",
+     "s": 104060,
+     "e": 104280
+    },
+    {
+     "w": "above",
+     "s": 104280,
+     "e": 104540
+    },
+    {
+     "w": "it",
+     "s": 104540,
+     "e": 104740
+    },
+    {
+     "w": "and",
+     "s": 104900,
+     "e": 105160
+    },
+    {
+     "w": "the",
+     "s": 105160,
+     "e": 105280
+    },
+    {
+     "w": "customer",
+     "s": 105280,
+     "e": 105560
+    },
+    {
+     "w": "stops",
+     "s": 105560,
+     "e": 105840
+    },
+    {
+     "w": "believing",
+     "s": 105840,
+     "e": 106260
+    },
+    {
+     "w": "the",
+     "s": 106260,
+     "e": 106520
+    },
+    {
+     "w": "limit",
+     "s": 106520,
+     "e": 106700
+    },
+    {
+     "w": "is",
+     "s": 106700,
+     "e": 106900
+    },
+    {
+     "w": "real.",
+     "s": 106900,
+     "e": 107220
+    }
+   ]
+  },
+  {
+   "text": "The companies that last are the ones that know where that line is, which is why the most sophisticated marketing departments in the world now spend their time on supply.",
+   "s": 108160,
+   "e": 116280,
+   "words": [
+    {
+     "w": "The",
+     "s": 108160,
+     "e": 108240
+    },
+    {
+     "w": "companies",
+     "s": 108240,
+     "e": 108480
+    },
+    {
+     "w": "that",
+     "s": 108480,
+     "e": 108740
+    },
+    {
+     "w": "last",
+     "s": 108740,
+     "e": 109040
+    },
+    {
+     "w": "are",
+     "s": 109040,
+     "e": 109280
+    },
+    {
+     "w": "the",
+     "s": 109280,
+     "e": 109400
+    },
+    {
+     "w": "ones",
+     "s": 109400,
+     "e": 109580
+    },
+    {
+     "w": "that",
+     "s": 109580,
+     "e": 109780
+    },
+    {
+     "w": "know",
+     "s": 109780,
+     "e": 109980
+    },
+    {
+     "w": "where",
+     "s": 109980,
+     "e": 110280
+    },
+    {
+     "w": "that",
+     "s": 110280,
+     "e": 110520
+    },
+    {
+     "w": "line",
+     "s": 110520,
+     "e": 110760
+    },
+    {
+     "w": "is,",
+     "s": 110760,
+     "e": 111080
+    },
+    {
+     "w": "which",
+     "s": 111520,
+     "e": 111760
+    },
+    {
+     "w": "is",
+     "s": 111760,
+     "e": 111880
+    },
+    {
+     "w": "why",
+     "s": 111880,
+     "e": 112040
+    },
+    {
+     "w": "the",
+     "s": 112040,
+     "e": 112160
+    },
+    {
+     "w": "most",
+     "s": 112160,
+     "e": 112300
+    },
+    {
+     "w": "sophisticated",
+     "s": 112300,
+     "e": 112840
+    },
+    {
+     "w": "marketing",
+     "s": 112840,
+     "e": 113300
+    },
+    {
+     "w": "departments",
+     "s": 113300,
+     "e": 113740
+    },
+    {
+     "w": "in",
+     "s": 113740,
+     "e": 113920
+    },
+    {
+     "w": "the",
+     "s": 113920,
+     "e": 114060
+    },
+    {
+     "w": "world",
+     "s": 114060,
+     "e": 114400
+    },
+    {
+     "w": "now",
+     "s": 114400,
+     "e": 114920
+    },
+    {
+     "w": "spend",
+     "s": 114920,
+     "e": 115160
+    },
+    {
+     "w": "their",
+     "s": 115160,
+     "e": 115340
+    },
+    {
+     "w": "time",
+     "s": 115340,
+     "e": 115640
+    },
+    {
+     "w": "on",
+     "s": 115640,
+     "e": 115920
+    },
+    {
+     "w": "supply.",
+     "s": 115920,
+     "e": 116280
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "demand",
+   "en": "how much people want to buy something",
+   "ar": "الطلب",
+   "ex": "the shop had misjudged demand"
+  },
+  {
+   "w": "scarcity",
+   "en": "the state of being hard to get",
+   "ar": "الندرة",
+   "ex": "the scarcity is not a side effect of the supply"
+  },
+  {
+   "w": "auction",
+   "en": "a sale where buyers bid against each other",
+   "ar": "مزاد",
+   "ex": "Every auction has known it for centuries"
+  },
+  {
+   "w": "release",
+   "en": "an occasion when something new becomes available",
+   "ar": "إطلاق أو نزول",
+   "ex": "A limited release works because the limit is visible."
+  },
+  {
+   "w": "manufactured",
+   "en": "made or created deliberately",
+   "ar": "مصنوع ومتعمّد",
+   "ex": "how precisely it can be manufactured and measured"
+  },
+  {
+   "w": "signal",
+   "en": "something that communicates information indirectly",
+   "ar": "إشارة",
+   "ex": "Scarcity is a signal"
+  },
+  {
+   "w": "faked",
+   "en": "made to look real when it is not",
+   "ar": "مزيّف",
+   "ex": "The trouble begins when scarcity is faked"
+  },
+  {
+   "w": "resentment",
+   "en": "a bitter feeling after being treated unfairly",
+   "ar": "زعل ومرارة",
+   "ex": "the point where it turns into resentment"
+  },
+  {
+   "w": "frustration",
+   "en": "the feeling of being blocked or kept waiting",
+   "ar": "إحباط",
+   "ex": "Every market has a natural level of frustration."
+  },
+  {
+   "w": "sophisticated",
+   "en": "advanced and carefully worked out",
+   "ar": "متطور وشديد الذكاء",
+   "ex": "the most sophisticated marketing departments"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does a limited release work because of?",
+   "options": [
+    "a) The visible limit",
+    "b) The low price",
+    "c) The size of the advertising budget"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens at the second release?",
+   "options": [
+    "a) Prices fall",
+    "b) The people who missed it are rewarded, at a higher price",
+    "c) The product is discontinued"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When does the trouble begin?",
+   "options": [
+    "a) When the queue is too short",
+    "b) When the price is too low",
+    "c) When scarcity is faked"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.84,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 780,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 116.72,
+  "word_count": 346
+ }
+}
