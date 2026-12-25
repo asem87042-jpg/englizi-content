@@ -923,12 +923,26 @@
    "audio": "audio/a1-im-supermarkt.mp3",
    "audioSha256": "5b1d08d06d5195a49c120f015176e9969fd8409fabdab6a1405ab24c70013389",
    "image": "images/a1-im-supermarkt.jpg"
+  },
+  {
+   "id": "a1-der-erste-arbeitstag",
+   "ver": 1,
+   "level": "A1",
+   "title": "Der erste Arbeitstag",
+   "category": "Daily Life",
+   "date": "2026-12-25",
+   "words": 103,
+   "durationS": 55.04,
+   "file": "articles/a1-der-erste-arbeitstag.json",
+   "audio": "audio/a1-der-erste-arbeitstag.mp3",
+   "audioSha256": "987d3c1220ec8cdc56781f04a2d1dc197f1dfb01f0d73b07cd31d93069843e1e",
+   "image": "images/a1-der-erste-arbeitstag.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-25",
- "version": 67,
+ "version": 68,
  "series": [
   {
    "id": "series-phrasal-verbs",
