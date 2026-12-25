@@ -867,12 +867,26 @@
    "audio": "audio/c1-the-queue-as-a-product.mp3",
    "audioSha256": "ca8e005c87a143883838ebb66e66429b71164b0fd6ff0ddb1650446d2889af18",
    "image": "images/c1-the-queue-as-a-product.jpg"
+  },
+  {
+   "id": "c1-the-inventory-that-is-a-liability",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Inventory That Is a Liability",
+   "category": "Deep Dive",
+   "date": "2026-12-25",
+   "words": 334,
+   "durationS": 128.44,
+   "file": "articles/c1-the-inventory-that-is-a-liability.json",
+   "audio": "audio/c1-the-inventory-that-is-a-liability.mp3",
+   "audioSha256": "3e11d18196c229be89fae96a1e4c43524f48c93dc5c2142d15a5591dc8531291",
+   "image": "images/c1-the-inventory-that-is-a-liability.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-25",
- "version": 63,
+ "version": 64,
  "series": [
   {
    "id": "series-phrasal-verbs",
