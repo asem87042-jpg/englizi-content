@@ -937,12 +937,26 @@
    "audio": "audio/a1-der-erste-arbeitstag.mp3",
    "audioSha256": "987d3c1220ec8cdc56781f04a2d1dc197f1dfb01f0d73b07cd31d93069843e1e",
    "image": "images/a1-der-erste-arbeitstag.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep9",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 9: Gemini Can Touch Your Budget Now",
+   "category": "Deep Dive",
+   "date": "2026-12-25",
+   "words": 1598,
+   "durationS": 687.8,
+   "file": "articles/c1-marketing-capsule-ep9.json",
+   "audio": "audio/c1-marketing-capsule-ep9.mp3",
+   "audioSha256": "93827894ab1dec6e6fc78ecc74a984c8c9b16b446192183f3ecb918eb58cd999",
+   "image": "images/c1-marketing-capsule-ep9.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-25",
- "version": 68,
+ "version": 69,
  "series": [
   {
    "id": "series-phrasal-verbs",
