@@ -881,12 +881,26 @@
    "audio": "audio/c1-the-inventory-that-is-a-liability.mp3",
    "audioSha256": "3e11d18196c229be89fae96a1e4c43524f48c93dc5c2142d15a5591dc8531291",
    "image": "images/c1-the-inventory-that-is-a-liability.jpg"
+  },
+  {
+   "id": "c1-the-salary-nobody-mentions",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Salary Nobody Mentions",
+   "category": "Deep Dive",
+   "date": "2026-12-25",
+   "words": 319,
+   "durationS": 115.04,
+   "file": "articles/c1-the-salary-nobody-mentions.json",
+   "audio": "audio/c1-the-salary-nobody-mentions.mp3",
+   "audioSha256": "5bd06e34dfbded98465dda76c5ad4104ca046114fa1dbfa1ff65b2b95da28803",
+   "image": "images/c1-the-salary-nobody-mentions.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-25",
- "version": 64,
+ "version": 65,
  "series": [
   {
    "id": "series-phrasal-verbs",
