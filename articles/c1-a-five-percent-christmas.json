@@ -1,0 +1,2240 @@
+{
+ "id": "c1-a-five-percent-christmas",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "A Five Percent Christmas",
+ "voice": "male (US)",
+ "audio": "audio/c1-a-five-percent-christmas.mp3",
+ "duration_s": 147.48,
+ "sentences": [
+  {
+   "text": "A Five Percent Christmas",
+   "s": 0,
+   "e": 1800,
+   "words": [
+    {
+     "w": "A",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Five",
+     "s": 380,
+     "e": 680
+    },
+    {
+     "w": "Percent",
+     "s": 680,
+     "e": 980
+    },
+    {
+     "w": "Christmas",
+     "s": 1280,
+     "e": 1800
+    }
+   ]
+  },
+  {
+   "text": "Every year, a few days before the holiday, two payments companies publish their estimate of what the season was worth.",
+   "s": 3120,
+   "e": 10320,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3120,
+     "e": 3720
+    },
+    {
+     "w": "year,",
+     "s": 3720,
+     "e": 4100
+    },
+    {
+     "w": "a",
+     "s": 4460,
+     "e": 4560
+    },
+    {
+     "w": "few",
+     "s": 4560,
+     "e": 4760
+    },
+    {
+     "w": "days",
+     "s": 4760,
+     "e": 5000
+    },
+    {
+     "w": "before",
+     "s": 5000,
+     "e": 5380
+    },
+    {
+     "w": "the",
+     "s": 5380,
+     "e": 5540
+    },
+    {
+     "w": "holiday,",
+     "s": 5540,
+     "e": 5940
+    },
+    {
+     "w": "two",
+     "s": 6500,
+     "e": 6820
+    },
+    {
+     "w": "payments",
+     "s": 6820,
+     "e": 7220
+    },
+    {
+     "w": "companies",
+     "s": 7220,
+     "e": 7640
+    },
+    {
+     "w": "publish",
+     "s": 7640,
+     "e": 8140
+    },
+    {
+     "w": "their",
+     "s": 8140,
+     "e": 8460
+    },
+    {
+     "w": "estimate",
+     "s": 8460,
+     "e": 8840
+    },
+    {
+     "w": "of",
+     "s": 8840,
+     "e": 9140
+    },
+    {
+     "w": "what",
+     "s": 9140,
+     "e": 9320
+    },
+    {
+     "w": "the",
+     "s": 9320,
+     "e": 9480
+    },
+    {
+     "w": "season",
+     "s": 9480,
+     "e": 9760
+    },
+    {
+     "w": "was",
+     "s": 9760,
+     "e": 10020
+    },
+    {
+     "w": "worth.",
+     "s": 10020,
+     "e": 10320
+    }
+   ]
+  },
+  {
+   "text": "The numbers are preliminary, they measure different baskets, and they arrive before the last and busiest week has finished.",
+   "s": 11580,
+   "e": 18200,
+   "words": [
+    {
+     "w": "The",
+     "s": 11580,
+     "e": 11740
+    },
+    {
+     "w": "numbers",
+     "s": 11740,
+     "e": 12020
+    },
+    {
+     "w": "are",
+     "s": 12020,
+     "e": 12320
+    },
+    {
+     "w": "preliminary,",
+     "s": 12320,
+     "e": 12780
+    },
+    {
+     "w": "they",
+     "s": 13480,
+     "e": 13600
+    },
+    {
+     "w": "measure",
+     "s": 13600,
+     "e": 13860
+    },
+    {
+     "w": "different",
+     "s": 13860,
+     "e": 14220
+    },
+    {
+     "w": "baskets,",
+     "s": 14220,
+     "e": 14580
+    },
+    {
+     "w": "and",
+     "s": 15080,
+     "e": 15280
+    },
+    {
+     "w": "they",
+     "s": 15280,
+     "e": 15420
+    },
+    {
+     "w": "arrive",
+     "s": 15420,
+     "e": 15740
+    },
+    {
+     "w": "before",
+     "s": 15740,
+     "e": 16040
+    },
+    {
+     "w": "the",
+     "s": 16040,
+     "e": 16200
+    },
+    {
+     "w": "last",
+     "s": 16200,
+     "e": 16540
+    },
+    {
+     "w": "and",
+     "s": 16540,
+     "e": 16780
+    },
+    {
+     "w": "busiest",
+     "s": 16780,
+     "e": 17100
+    },
+    {
+     "w": "week",
+     "s": 17100,
+     "e": 17480
+    },
+    {
+     "w": "has",
+     "s": 17480,
+     "e": 17740
+    },
+    {
+     "w": "finished.",
+     "s": 17740,
+     "e": 18200
+    }
+   ]
+  },
+  {
+   "text": "They are also the closest thing to a verdict that retail gets.",
+   "s": 19040,
+   "e": 22160,
+   "words": [
+    {
+     "w": "They",
+     "s": 19040,
+     "e": 19240
+    },
+    {
+     "w": "are",
+     "s": 19240,
+     "e": 19340
+    },
+    {
+     "w": "also",
+     "s": 19340,
+     "e": 19640
+    },
+    {
+     "w": "the",
+     "s": 19640,
+     "e": 19820
+    },
+    {
+     "w": "closest",
+     "s": 19820,
+     "e": 20120
+    },
+    {
+     "w": "thing",
+     "s": 20120,
+     "e": 20420
+    },
+    {
+     "w": "to",
+     "s": 20420,
+     "e": 20620
+    },
+    {
+     "w": "a",
+     "s": 20620,
+     "e": 20760
+    },
+    {
+     "w": "verdict",
+     "s": 20760,
+     "e": 21040
+    },
+    {
+     "w": "that",
+     "s": 21040,
+     "e": 21440
+    },
+    {
+     "w": "retail",
+     "s": 21440,
+     "e": 21760
+    },
+    {
+     "w": "gets.",
+     "s": 21760,
+     "e": 22160
+    }
+   ]
+  },
+  {
+   "text": "This year both said the same thing in different accents.",
+   "s": 23200,
+   "e": 26040,
+   "words": [
+    {
+     "w": "This",
+     "s": 23200,
+     "e": 23460
+    },
+    {
+     "w": "year",
+     "s": 23460,
+     "e": 23660
+    },
+    {
+     "w": "both",
+     "s": 23660,
+     "e": 23920
+    },
+    {
+     "w": "said",
+     "s": 23920,
+     "e": 24220
+    },
+    {
+     "w": "the",
+     "s": 24220,
+     "e": 24380
+    },
+    {
+     "w": "same",
+     "s": 24380,
+     "e": 24600
+    },
+    {
+     "w": "thing",
+     "s": 24600,
+     "e": 24960
+    },
+    {
+     "w": "in",
+     "s": 24960,
+     "e": 25320
+    },
+    {
+     "w": "different",
+     "s": 25320,
+     "e": 25600
+    },
+    {
+     "w": "accents.",
+     "s": 25600,
+     "e": 26040
+    }
+   ]
+  },
+  {
+   "text": "Visa measured American holiday spending up five percent on last year, roughly double the growth of the previous season.",
+   "s": 26760,
+   "e": 33780,
+   "words": [
+    {
+     "w": "Visa",
+     "s": 26760,
+     "e": 27360
+    },
+    {
+     "w": "measured",
+     "s": 27360,
+     "e": 27960
+    },
+    {
+     "w": "American",
+     "s": 27960,
+     "e": 28440
+    },
+    {
+     "w": "holiday",
+     "s": 28440,
+     "e": 28740
+    },
+    {
+     "w": "spending",
+     "s": 28740,
+     "e": 29260
+    },
+    {
+     "w": "up",
+     "s": 29260,
+     "e": 29520
+    },
+    {
+     "w": "five",
+     "s": 29520,
+     "e": 29767
+    },
+    {
+     "w": "percent",
+     "s": 29767,
+     "e": 30013
+    },
+    {
+     "w": "on",
+     "s": 30260,
+     "e": 30560
+    },
+    {
+     "w": "last",
+     "s": 30560,
+     "e": 30820
+    },
+    {
+     "w": "year,",
+     "s": 30820,
+     "e": 31160
+    },
+    {
+     "w": "roughly",
+     "s": 31740,
+     "e": 31960
+    },
+    {
+     "w": "double",
+     "s": 31960,
+     "e": 32200
+    },
+    {
+     "w": "the",
+     "s": 32200,
+     "e": 32440
+    },
+    {
+     "w": "growth",
+     "s": 32440,
+     "e": 32660
+    },
+    {
+     "w": "of",
+     "s": 32660,
+     "e": 32920
+    },
+    {
+     "w": "the",
+     "s": 32920,
+     "e": 33060
+    },
+    {
+     "w": "previous",
+     "s": 33060,
+     "e": 33360
+    },
+    {
+     "w": "season.",
+     "s": 33360,
+     "e": 33780
+    }
+   ]
+  },
+  {
+   "text": "Mastercard, counting a slightly different set of shops, put the rise at five point seven, the strongest since the year the shops reopened.",
+   "s": 34940,
+   "e": 42740,
+   "words": [
+    {
+     "w": "Mastercard,",
+     "s": 34940,
+     "e": 35380
+    },
+    {
+     "w": "counting",
+     "s": 35780,
+     "e": 36080
+    },
+    {
+     "w": "a",
+     "s": 36080,
+     "e": 36260
+    },
+    {
+     "w": "slightly",
+     "s": 36260,
+     "e": 36500
+    },
+    {
+     "w": "different",
+     "s": 36500,
+     "e": 36960
+    },
+    {
+     "w": "set",
+     "s": 36960,
+     "e": 37220
+    },
+    {
+     "w": "of",
+     "s": 37220,
+     "e": 37420
+    },
+    {
+     "w": "shops,",
+     "s": 37420,
+     "e": 37680
+    },
+    {
+     "w": "put",
+     "s": 38080,
+     "e": 38240
+    },
+    {
+     "w": "the",
+     "s": 38240,
+     "e": 38380
+    },
+    {
+     "w": "rise",
+     "s": 38380,
+     "e": 38660
+    },
+    {
+     "w": "at",
+     "s": 38660,
+     "e": 38920
+    },
+    {
+     "w": "five",
+     "s": 38920,
+     "e": 39265
+    },
+    {
+     "w": "point",
+     "s": 39265,
+     "e": 39610
+    },
+    {
+     "w": "seven,",
+     "s": 39610,
+     "e": 39955
+    },
+    {
+     "w": "the",
+     "s": 40300,
+     "e": 40540
+    },
+    {
+     "w": "strongest",
+     "s": 40540,
+     "e": 40900
+    },
+    {
+     "w": "since",
+     "s": 40900,
+     "e": 41440
+    },
+    {
+     "w": "the",
+     "s": 41440,
+     "e": 41640
+    },
+    {
+     "w": "year",
+     "s": 41640,
+     "e": 41800
+    },
+    {
+     "w": "the",
+     "s": 41800,
+     "e": 41960
+    },
+    {
+     "w": "shops",
+     "s": 41960,
+     "e": 42220
+    },
+    {
+     "w": "reopened.",
+     "s": 42220,
+     "e": 42740
+    }
+   ]
+  },
+  {
+   "text": "Read those sentences quickly and the story is simple: the consumer is fine.",
+   "s": 44000,
+   "e": 48380,
+   "words": [
+    {
+     "w": "Read",
+     "s": 44000,
+     "e": 44200
+    },
+    {
+     "w": "those",
+     "s": 44200,
+     "e": 44380
+    },
+    {
+     "w": "sentences",
+     "s": 44380,
+     "e": 44780
+    },
+    {
+     "w": "quickly",
+     "s": 44780,
+     "e": 45180
+    },
+    {
+     "w": "and",
+     "s": 45180,
+     "e": 45700
+    },
+    {
+     "w": "the",
+     "s": 45700,
+     "e": 45840
+    },
+    {
+     "w": "story",
+     "s": 45840,
+     "e": 46080
+    },
+    {
+     "w": "is",
+     "s": 46080,
+     "e": 46300
+    },
+    {
+     "w": "simple:",
+     "s": 46300,
+     "e": 46620
+    },
+    {
+     "w": "the",
+     "s": 47080,
+     "e": 47200
+    },
+    {
+     "w": "consumer",
+     "s": 47200,
+     "e": 47560
+    },
+    {
+     "w": "is",
+     "s": 47560,
+     "e": 48100
+    },
+    {
+     "w": "fine.",
+     "s": 48100,
+     "e": 48380
+    }
+   ]
+  },
+  {
+   "text": "Read them slowly and three qualifications appear.",
+   "s": 49380,
+   "e": 52180,
+   "words": [
+    {
+     "w": "Read",
+     "s": 49380,
+     "e": 49560
+    },
+    {
+     "w": "them",
+     "s": 49560,
+     "e": 49740
+    },
+    {
+     "w": "slowly",
+     "s": 49740,
+     "e": 50060
+    },
+    {
+     "w": "and",
+     "s": 50060,
+     "e": 50620
+    },
+    {
+     "w": "three",
+     "s": 50620,
+     "e": 50880
+    },
+    {
+     "w": "qualifications",
+     "s": 50880,
+     "e": 51500
+    },
+    {
+     "w": "appear.",
+     "s": 51500,
+     "e": 52180
+    }
+   ]
+  },
+  {
+   "text": "The first is that neither number is adjusted for inflation.",
+   "s": 52840,
+   "e": 56040,
+   "words": [
+    {
+     "w": "The",
+     "s": 52840,
+     "e": 53400
+    },
+    {
+     "w": "first",
+     "s": 53400,
+     "e": 53660
+    },
+    {
+     "w": "is",
+     "s": 53660,
+     "e": 53900
+    },
+    {
+     "w": "that",
+     "s": 53900,
+     "e": 54060
+    },
+    {
+     "w": "neither",
+     "s": 54060,
+     "e": 54280
+    },
+    {
+     "w": "number",
+     "s": 54280,
+     "e": 54660
+    },
+    {
+     "w": "is",
+     "s": 54660,
+     "e": 54920
+    },
+    {
+     "w": "adjusted",
+     "s": 54920,
+     "e": 55280
+    },
+    {
+     "w": "for",
+     "s": 55280,
+     "e": 55580
+    },
+    {
+     "w": "inflation.",
+     "s": 55580,
+     "e": 56040
+    }
+   ]
+  },
+  {
+   "text": "A five percent rise in spending is a five percent rise in money handed over, not in goods carried home, and in a season when prices also moved, part of the growth is simply the price.",
+   "s": 56940,
+   "e": 68060,
+   "words": [
+    {
+     "w": "A",
+     "s": 56940,
+     "e": 57100
+    },
+    {
+     "w": "five",
+     "s": 57100,
+     "e": 57293
+    },
+    {
+     "w": "percent",
+     "s": 57293,
+     "e": 57487
+    },
+    {
+     "w": "rise",
+     "s": 57680,
+     "e": 58020
+    },
+    {
+     "w": "in",
+     "s": 58020,
+     "e": 58240
+    },
+    {
+     "w": "spending",
+     "s": 58240,
+     "e": 58580
+    },
+    {
+     "w": "is",
+     "s": 58580,
+     "e": 59060
+    },
+    {
+     "w": "a",
+     "s": 59060,
+     "e": 59200
+    },
+    {
+     "w": "five",
+     "s": 59200,
+     "e": 59400
+    },
+    {
+     "w": "percent",
+     "s": 59400,
+     "e": 59600
+    },
+    {
+     "w": "rise",
+     "s": 59800,
+     "e": 60100
+    },
+    {
+     "w": "in",
+     "s": 60100,
+     "e": 60380
+    },
+    {
+     "w": "money",
+     "s": 60380,
+     "e": 60580
+    },
+    {
+     "w": "handed",
+     "s": 60580,
+     "e": 60920
+    },
+    {
+     "w": "over,",
+     "s": 60920,
+     "e": 61300
+    },
+    {
+     "w": "not",
+     "s": 61700,
+     "e": 61920
+    },
+    {
+     "w": "in",
+     "s": 61920,
+     "e": 62100
+    },
+    {
+     "w": "goods",
+     "s": 62100,
+     "e": 62380
+    },
+    {
+     "w": "carried",
+     "s": 62380,
+     "e": 62660
+    },
+    {
+     "w": "home,",
+     "s": 62660,
+     "e": 63000
+    },
+    {
+     "w": "and",
+     "s": 63720,
+     "e": 63940
+    },
+    {
+     "w": "in",
+     "s": 63940,
+     "e": 64040
+    },
+    {
+     "w": "a",
+     "s": 64040,
+     "e": 64180
+    },
+    {
+     "w": "season",
+     "s": 64180,
+     "e": 64400
+    },
+    {
+     "w": "when",
+     "s": 64400,
+     "e": 64700
+    },
+    {
+     "w": "prices",
+     "s": 64700,
+     "e": 65040
+    },
+    {
+     "w": "also",
+     "s": 65040,
+     "e": 65520
+    },
+    {
+     "w": "moved,",
+     "s": 65520,
+     "e": 65940
+    },
+    {
+     "w": "part",
+     "s": 66400,
+     "e": 66540
+    },
+    {
+     "w": "of",
+     "s": 66540,
+     "e": 66680
+    },
+    {
+     "w": "the",
+     "s": 66680,
+     "e": 66780
+    },
+    {
+     "w": "growth",
+     "s": 66780,
+     "e": 67020
+    },
+    {
+     "w": "is",
+     "s": 67020,
+     "e": 67280
+    },
+    {
+     "w": "simply",
+     "s": 67280,
+     "e": 67600
+    },
+    {
+     "w": "the",
+     "s": 67600,
+     "e": 67780
+    },
+    {
+     "w": "price.",
+     "s": 67780,
+     "e": 68060
+    }
+   ]
+  },
+  {
+   "text": "The second is the shape of the season.",
+   "s": 69220,
+   "e": 71080,
+   "words": [
+    {
+     "w": "The",
+     "s": 69220,
+     "e": 69480
+    },
+    {
+     "w": "second",
+     "s": 69480,
+     "e": 69680
+    },
+    {
+     "w": "is",
+     "s": 69680,
+     "e": 70000
+    },
+    {
+     "w": "the",
+     "s": 70000,
+     "e": 70180
+    },
+    {
+     "w": "shape",
+     "s": 70180,
+     "e": 70400
+    },
+    {
+     "w": "of",
+     "s": 70400,
+     "e": 70640
+    },
+    {
+     "w": "the",
+     "s": 70640,
+     "e": 70780
+    },
+    {
+     "w": "season.",
+     "s": 70780,
+     "e": 71080
+    }
+   ]
+  },
+  {
+   "text": "November did most of the work, because the big discount days fell in November this year, and growth in that month was faster than December's.",
+   "s": 72120,
+   "e": 79620,
+   "words": [
+    {
+     "w": "November",
+     "s": 72120,
+     "e": 72260
+    },
+    {
+     "w": "did",
+     "s": 72260,
+     "e": 72560
+    },
+    {
+     "w": "most",
+     "s": 72560,
+     "e": 72820
+    },
+    {
+     "w": "of",
+     "s": 72820,
+     "e": 72980
+    },
+    {
+     "w": "the",
+     "s": 72980,
+     "e": 73100
+    },
+    {
+     "w": "work,",
+     "s": 73100,
+     "e": 73340
+    },
+    {
+     "w": "because",
+     "s": 73720,
+     "e": 74040
+    },
+    {
+     "w": "the",
+     "s": 74040,
+     "e": 74220
+    },
+    {
+     "w": "big",
+     "s": 74220,
+     "e": 74380
+    },
+    {
+     "w": "discount",
+     "s": 74380,
+     "e": 74800
+    },
+    {
+     "w": "days",
+     "s": 74800,
+     "e": 75100
+    },
+    {
+     "w": "fell",
+     "s": 75100,
+     "e": 75360
+    },
+    {
+     "w": "in",
+     "s": 75360,
+     "e": 75540
+    },
+    {
+     "w": "November",
+     "s": 75540,
+     "e": 75860
+    },
+    {
+     "w": "this",
+     "s": 75860,
+     "e": 76140
+    },
+    {
+     "w": "year,",
+     "s": 76140,
+     "e": 76400
+    },
+    {
+     "w": "and",
+     "s": 76900,
+     "e": 77240
+    },
+    {
+     "w": "growth",
+     "s": 77240,
+     "e": 77480
+    },
+    {
+     "w": "in",
+     "s": 77480,
+     "e": 77660
+    },
+    {
+     "w": "that",
+     "s": 77660,
+     "e": 77840
+    },
+    {
+     "w": "month",
+     "s": 77840,
+     "e": 78100
+    },
+    {
+     "w": "was",
+     "s": 78100,
+     "e": 78300
+    },
+    {
+     "w": "faster",
+     "s": 78300,
+     "e": 78680
+    },
+    {
+     "w": "than",
+     "s": 78680,
+     "e": 79000
+    },
+    {
+     "w": "December's.",
+     "s": 79000,
+     "e": 79620
+    }
+   ]
+  },
+  {
+   "text": "A season that is front-loaded looks strong in a summary and quiet in the last two weeks, which is exactly what both companies described.",
+   "s": 79620,
+   "e": 88080,
+   "words": [
+    {
+     "w": "A",
+     "s": 79620,
+     "e": 80640
+    },
+    {
+     "w": "season",
+     "s": 80640,
+     "e": 80960
+    },
+    {
+     "w": "that",
+     "s": 80960,
+     "e": 81160
+    },
+    {
+     "w": "is",
+     "s": 81160,
+     "e": 81300
+    },
+    {
+     "w": "front-loaded",
+     "s": 81300,
+     "e": 81590
+    },
+    {
+     "w": "looks",
+     "s": 81880,
+     "e": 82360
+    },
+    {
+     "w": "strong",
+     "s": 82360,
+     "e": 82800
+    },
+    {
+     "w": "in",
+     "s": 82800,
+     "e": 83060
+    },
+    {
+     "w": "a",
+     "s": 83060,
+     "e": 83200
+    },
+    {
+     "w": "summary",
+     "s": 83200,
+     "e": 83480
+    },
+    {
+     "w": "and",
+     "s": 83480,
+     "e": 83980
+    },
+    {
+     "w": "quiet",
+     "s": 83980,
+     "e": 84360
+    },
+    {
+     "w": "in",
+     "s": 84360,
+     "e": 84680
+    },
+    {
+     "w": "the",
+     "s": 84680,
+     "e": 84780
+    },
+    {
+     "w": "last",
+     "s": 84780,
+     "e": 84980
+    },
+    {
+     "w": "two",
+     "s": 84980,
+     "e": 85200
+    },
+    {
+     "w": "weeks,",
+     "s": 85200,
+     "e": 85540
+    },
+    {
+     "w": "which",
+     "s": 85980,
+     "e": 86100
+    },
+    {
+     "w": "is",
+     "s": 86100,
+     "e": 86260
+    },
+    {
+     "w": "exactly",
+     "s": 86260,
+     "e": 86600
+    },
+    {
+     "w": "what",
+     "s": 86600,
+     "e": 86940
+    },
+    {
+     "w": "both",
+     "s": 86940,
+     "e": 87160
+    },
+    {
+     "w": "companies",
+     "s": 87160,
+     "e": 87540
+    },
+    {
+     "w": "described.",
+     "s": 87540,
+     "e": 88080
+    }
+   ]
+  },
+  {
+   "text": "The third is the mix.",
+   "s": 89200,
+   "e": 90220,
+   "words": [
+    {
+     "w": "The",
+     "s": 89200,
+     "e": 89260
+    },
+    {
+     "w": "third",
+     "s": 89260,
+     "e": 89500
+    },
+    {
+     "w": "is",
+     "s": 89500,
+     "e": 89800
+    },
+    {
+     "w": "the",
+     "s": 89800,
+     "e": 89960
+    },
+    {
+     "w": "mix.",
+     "s": 89960,
+     "e": 90220
+    }
+   ]
+  },
+  {
+   "text": "Electronics and software grew far faster than everything else, and the categories that exist to be given as presents, clothes and jewelry, grew slowly or barely at all.",
+   "s": 91620,
+   "e": 101260,
+   "words": [
+    {
+     "w": "Electronics",
+     "s": 91620,
+     "e": 91700
+    },
+    {
+     "w": "and",
+     "s": 91700,
+     "e": 91960
+    },
+    {
+     "w": "software",
+     "s": 91960,
+     "e": 92420
+    },
+    {
+     "w": "grew",
+     "s": 92420,
+     "e": 92720
+    },
+    {
+     "w": "far",
+     "s": 92720,
+     "e": 93020
+    },
+    {
+     "w": "faster",
+     "s": 93020,
+     "e": 93340
+    },
+    {
+     "w": "than",
+     "s": 93340,
+     "e": 93660
+    },
+    {
+     "w": "everything",
+     "s": 93660,
+     "e": 94060
+    },
+    {
+     "w": "else,",
+     "s": 94060,
+     "e": 94360
+    },
+    {
+     "w": "and",
+     "s": 94920,
+     "e": 95140
+    },
+    {
+     "w": "the",
+     "s": 95140,
+     "e": 95240
+    },
+    {
+     "w": "categories",
+     "s": 95240,
+     "e": 95620
+    },
+    {
+     "w": "that",
+     "s": 95620,
+     "e": 95860
+    },
+    {
+     "w": "exist",
+     "s": 95860,
+     "e": 96160
+    },
+    {
+     "w": "to",
+     "s": 96160,
+     "e": 96480
+    },
+    {
+     "w": "be",
+     "s": 96480,
+     "e": 96600
+    },
+    {
+     "w": "given",
+     "s": 96600,
+     "e": 96780
+    },
+    {
+     "w": "as",
+     "s": 96780,
+     "e": 96980
+    },
+    {
+     "w": "presents,",
+     "s": 96980,
+     "e": 97380
+    },
+    {
+     "w": "clothes",
+     "s": 97960,
+     "e": 98160
+    },
+    {
+     "w": "and",
+     "s": 98480,
+     "e": 98540
+    },
+    {
+     "w": "jewelry,",
+     "s": 98540,
+     "e": 98920
+    },
+    {
+     "w": "grew",
+     "s": 98920,
+     "e": 99480
+    },
+    {
+     "w": "slowly",
+     "s": 99480,
+     "e": 99920
+    },
+    {
+     "w": "or",
+     "s": 99920,
+     "e": 100420
+    },
+    {
+     "w": "barely",
+     "s": 100420,
+     "e": 100680
+    },
+    {
+     "w": "at",
+     "s": 100680,
+     "e": 100880
+    },
+    {
+     "w": "all.",
+     "s": 100880,
+     "e": 101260
+    }
+   ]
+  },
+  {
+   "text": "People spent, but they spent on things they chose for themselves, often online, often after comparing prices.",
+   "s": 102040,
+   "e": 108400,
+   "words": [
+    {
+     "w": "People",
+     "s": 102040,
+     "e": 102420
+    },
+    {
+     "w": "spent,",
+     "s": 102420,
+     "e": 102760
+    },
+    {
+     "w": "but",
+     "s": 103100,
+     "e": 103320
+    },
+    {
+     "w": "they",
+     "s": 103320,
+     "e": 103460
+    },
+    {
+     "w": "spent",
+     "s": 103460,
+     "e": 103720
+    },
+    {
+     "w": "on",
+     "s": 103720,
+     "e": 103980
+    },
+    {
+     "w": "things",
+     "s": 103980,
+     "e": 104220
+    },
+    {
+     "w": "they",
+     "s": 104220,
+     "e": 104400
+    },
+    {
+     "w": "chose",
+     "s": 104400,
+     "e": 104640
+    },
+    {
+     "w": "for",
+     "s": 104640,
+     "e": 104840
+    },
+    {
+     "w": "themselves,",
+     "s": 104840,
+     "e": 105320
+    },
+    {
+     "w": "often",
+     "s": 105800,
+     "e": 106020
+    },
+    {
+     "w": "online,",
+     "s": 106020,
+     "e": 106520
+    },
+    {
+     "w": "often",
+     "s": 107040,
+     "e": 107200
+    },
+    {
+     "w": "after",
+     "s": 107200,
+     "e": 107520
+    },
+    {
+     "w": "comparing",
+     "s": 107520,
+     "e": 108020
+    },
+    {
+     "w": "prices.",
+     "s": 108020,
+     "e": 108400
+    }
+   ]
+  },
+  {
+   "text": "That is not a weak consumer.",
+   "s": 108400,
+   "e": 110780,
+   "words": [
+    {
+     "w": "That",
+     "s": 108400,
+     "e": 109100
+    },
+    {
+     "w": "is",
+     "s": 109100,
+     "e": 109600
+    },
+    {
+     "w": "not",
+     "s": 109600,
+     "e": 109780
+    },
+    {
+     "w": "a",
+     "s": 109780,
+     "e": 109900
+    },
+    {
+     "w": "weak",
+     "s": 109900,
+     "e": 110160
+    },
+    {
+     "w": "consumer.",
+     "s": 110160,
+     "e": 110780
+    }
+   ]
+  },
+  {
+   "text": "It is a consumer who has learned to treat a holiday as a sale.",
+   "s": 111460,
+   "e": 114520,
+   "words": [
+    {
+     "w": "It",
+     "s": 111460,
+     "e": 111520
+    },
+    {
+     "w": "is",
+     "s": 111520,
+     "e": 111640
+    },
+    {
+     "w": "a",
+     "s": 111640,
+     "e": 111780
+    },
+    {
+     "w": "consumer",
+     "s": 111780,
+     "e": 112060
+    },
+    {
+     "w": "who",
+     "s": 112060,
+     "e": 112360
+    },
+    {
+     "w": "has",
+     "s": 112360,
+     "e": 112480
+    },
+    {
+     "w": "learned",
+     "s": 112480,
+     "e": 112740
+    },
+    {
+     "w": "to",
+     "s": 112740,
+     "e": 113040
+    },
+    {
+     "w": "treat",
+     "s": 113040,
+     "e": 113220
+    },
+    {
+     "w": "a",
+     "s": 113220,
+     "e": 113360
+    },
+    {
+     "w": "holiday",
+     "s": 113360,
+     "e": 113700
+    },
+    {
+     "w": "as",
+     "s": 113700,
+     "e": 114080
+    },
+    {
+     "w": "a",
+     "s": 114080,
+     "e": 114220
+    },
+    {
+     "w": "sale.",
+     "s": 114220,
+     "e": 114520
+    }
+   ]
+  },
+  {
+   "text": "For the shops, the lesson is uncomfortable and familiar.",
+   "s": 115420,
+   "e": 118220,
+   "words": [
+    {
+     "w": "For",
+     "s": 115420,
+     "e": 115520
+    },
+    {
+     "w": "the",
+     "s": 115520,
+     "e": 115640
+    },
+    {
+     "w": "shops,",
+     "s": 115640,
+     "e": 115840
+    },
+    {
+     "w": "the",
+     "s": 116260,
+     "e": 116380
+    },
+    {
+     "w": "lesson",
+     "s": 116380,
+     "e": 116600
+    },
+    {
+     "w": "is",
+     "s": 116600,
+     "e": 116880
+    },
+    {
+     "w": "uncomfortable",
+     "s": 116880,
+     "e": 117360
+    },
+    {
+     "w": "and",
+     "s": 117360,
+     "e": 117800
+    },
+    {
+     "w": "familiar.",
+     "s": 117800,
+     "e": 118220
+    }
+   ]
+  },
+  {
+   "text": "The days when a season could be carried by full-price gifts are thinning, and the days when it is carried by a discount event in November are not.",
+   "s": 119060,
+   "e": 126480,
+   "words": [
+    {
+     "w": "The",
+     "s": 119060,
+     "e": 119180
+    },
+    {
+     "w": "days",
+     "s": 119180,
+     "e": 119400
+    },
+    {
+     "w": "when",
+     "s": 119400,
+     "e": 119620
+    },
+    {
+     "w": "a",
+     "s": 119620,
+     "e": 119740
+    },
+    {
+     "w": "season",
+     "s": 119740,
+     "e": 120020
+    },
+    {
+     "w": "could",
+     "s": 120020,
+     "e": 120260
+    },
+    {
+     "w": "be",
+     "s": 120260,
+     "e": 120420
+    },
+    {
+     "w": "carried",
+     "s": 120420,
+     "e": 120740
+    },
+    {
+     "w": "by",
+     "s": 120740,
+     "e": 120960
+    },
+    {
+     "w": "full-price",
+     "s": 120960,
+     "e": 121200
+    },
+    {
+     "w": "gifts",
+     "s": 121440,
+     "e": 121760
+    },
+    {
+     "w": "are",
+     "s": 121760,
+     "e": 122080
+    },
+    {
+     "w": "thinning,",
+     "s": 122080,
+     "e": 122500
+    },
+    {
+     "w": "and",
+     "s": 122880,
+     "e": 123140
+    },
+    {
+     "w": "the",
+     "s": 123140,
+     "e": 123240
+    },
+    {
+     "w": "days",
+     "s": 123240,
+     "e": 123420
+    },
+    {
+     "w": "when",
+     "s": 123420,
+     "e": 123620
+    },
+    {
+     "w": "it",
+     "s": 123620,
+     "e": 123720
+    },
+    {
+     "w": "is",
+     "s": 123720,
+     "e": 123880
+    },
+    {
+     "w": "carried",
+     "s": 123880,
+     "e": 124140
+    },
+    {
+     "w": "by",
+     "s": 124140,
+     "e": 124340
+    },
+    {
+     "w": "a",
+     "s": 124340,
+     "e": 124500
+    },
+    {
+     "w": "discount",
+     "s": 124500,
+     "e": 124800
+    },
+    {
+     "w": "event",
+     "s": 124800,
+     "e": 125100
+    },
+    {
+     "w": "in",
+     "s": 125100,
+     "e": 125320
+    },
+    {
+     "w": "November",
+     "s": 125320,
+     "e": 125620
+    },
+    {
+     "w": "are",
+     "s": 125620,
+     "e": 126200
+    },
+    {
+     "w": "not.",
+     "s": 126200,
+     "e": 126480
+    }
+   ]
+  },
+  {
+   "text": "Both companies will publish final numbers in January, and they will probably be revised.",
+   "s": 127120,
+   "e": 132680,
+   "words": [
+    {
+     "w": "Both",
+     "s": 127120,
+     "e": 127360
+    },
+    {
+     "w": "companies",
+     "s": 127360,
+     "e": 127800
+    },
+    {
+     "w": "will",
+     "s": 127800,
+     "e": 128140
+    },
+    {
+     "w": "publish",
+     "s": 128140,
+     "e": 128500
+    },
+    {
+     "w": "final",
+     "s": 128500,
+     "e": 128960
+    },
+    {
+     "w": "numbers",
+     "s": 128960,
+     "e": 129460
+    },
+    {
+     "w": "in",
+     "s": 129460,
+     "e": 129740
+    },
+    {
+     "w": "January,",
+     "s": 129740,
+     "e": 130280
+    },
+    {
+     "w": "and",
+     "s": 130780,
+     "e": 131100
+    },
+    {
+     "w": "they",
+     "s": 131100,
+     "e": 131260
+    },
+    {
+     "w": "will",
+     "s": 131260,
+     "e": 131420
+    },
+    {
+     "w": "probably",
+     "s": 131420,
+     "e": 131820
+    },
+    {
+     "w": "be",
+     "s": 131820,
+     "e": 132160
+    },
+    {
+     "w": "revised.",
+     "s": 132160,
+     "e": 132680
+    }
+   ]
+  },
+  {
+   "text": "What will not be revised is the habit.",
+   "s": 133740,
+   "e": 135880,
+   "words": [
+    {
+     "w": "What",
+     "s": 133740,
+     "e": 133900
+    },
+    {
+     "w": "will",
+     "s": 133900,
+     "e": 134100
+    },
+    {
+     "w": "not",
+     "s": 134100,
+     "e": 134320
+    },
+    {
+     "w": "be",
+     "s": 134320,
+     "e": 134540
+    },
+    {
+     "w": "revised",
+     "s": 134540,
+     "e": 135120
+    },
+    {
+     "w": "is",
+     "s": 135120,
+     "e": 135440
+    },
+    {
+     "w": "the",
+     "s": 135440,
+     "e": 135580
+    },
+    {
+     "w": "habit.",
+     "s": 135580,
+     "e": 135880
+    }
+   ]
+  },
+  {
+   "text": "A country that shops this way is not spending more because it feels richer.",
+   "s": 136680,
+   "e": 141380,
+   "words": [
+    {
+     "w": "A",
+     "s": 136680,
+     "e": 136940
+    },
+    {
+     "w": "country",
+     "s": 136940,
+     "e": 137240
+    },
+    {
+     "w": "that",
+     "s": 137240,
+     "e": 137540
+    },
+    {
+     "w": "shops",
+     "s": 137540,
+     "e": 137860
+    },
+    {
+     "w": "this",
+     "s": 137860,
+     "e": 138140
+    },
+    {
+     "w": "way",
+     "s": 138140,
+     "e": 138500
+    },
+    {
+     "w": "is",
+     "s": 138500,
+     "e": 138900
+    },
+    {
+     "w": "not",
+     "s": 138900,
+     "e": 139120
+    },
+    {
+     "w": "spending",
+     "s": 139120,
+     "e": 139520
+    },
+    {
+     "w": "more",
+     "s": 139520,
+     "e": 140040
+    },
+    {
+     "w": "because",
+     "s": 140040,
+     "e": 140440
+    },
+    {
+     "w": "it",
+     "s": 140440,
+     "e": 140620
+    },
+    {
+     "w": "feels",
+     "s": 140620,
+     "e": 140900
+    },
+    {
+     "w": "richer.",
+     "s": 140900,
+     "e": 141380
+    }
+   ]
+  },
+  {
+   "text": "It is spending more because it has become very good at waiting for the price it wants.",
+   "s": 142220,
+   "e": 147060,
+   "words": [
+    {
+     "w": "It",
+     "s": 142220,
+     "e": 142300
+    },
+    {
+     "w": "is",
+     "s": 142300,
+     "e": 142420
+    },
+    {
+     "w": "spending",
+     "s": 142420,
+     "e": 142680
+    },
+    {
+     "w": "more",
+     "s": 142680,
+     "e": 143100
+    },
+    {
+     "w": "because",
+     "s": 143100,
+     "e": 143520
+    },
+    {
+     "w": "it",
+     "s": 143520,
+     "e": 143680
+    },
+    {
+     "w": "has",
+     "s": 143680,
+     "e": 143800
+    },
+    {
+     "w": "become",
+     "s": 143800,
+     "e": 144180
+    },
+    {
+     "w": "very",
+     "s": 144180,
+     "e": 144600
+    },
+    {
+     "w": "good",
+     "s": 144600,
+     "e": 145060
+    },
+    {
+     "w": "at",
+     "s": 145060,
+     "e": 145540
+    },
+    {
+     "w": "waiting",
+     "s": 145540,
+     "e": 145800
+    },
+    {
+     "w": "for",
+     "s": 145800,
+     "e": 146100
+    },
+    {
+     "w": "the",
+     "s": 146100,
+     "e": 146240
+    },
+    {
+     "w": "price",
+     "s": 146240,
+     "e": 146540
+    },
+    {
+     "w": "it",
+     "s": 146540,
+     "e": 146780
+    },
+    {
+     "w": "wants.",
+     "s": 146780,
+     "e": 147060
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "preliminary",
+   "en": "early and likely to change",
+   "ar": "مبدئي، لسه ممكن يتغير",
+   "ex": "The numbers are preliminary"
+  },
+  {
+   "w": "verdict",
+   "en": "the final judgment on something",
+   "ar": "الحكم النهائي",
+   "ex": "the closest thing to a verdict that retail gets"
+  },
+  {
+   "w": "adjusted",
+   "en": "changed to account for something else, such as inflation",
+   "ar": "معدّل",
+   "ex": "neither number is adjusted for inflation"
+  },
+  {
+   "w": "inflation",
+   "en": "a general rise in prices",
+   "ar": "تضخم",
+   "ex": "adjusted for inflation"
+  },
+  {
+   "w": "front-loaded",
+   "en": "with most of the activity at the beginning",
+   "ar": "محشور في الأول",
+   "ex": "A season that is front-loaded looks strong in a summary"
+  },
+  {
+   "w": "jewelry",
+   "en": "rings, necklaces and other ornaments",
+   "ar": "مجوهرات",
+   "ex": "clothes and jewelry, grew slowly"
+  },
+  {
+   "w": "categories",
+   "en": "types of product",
+   "ar": "فئات المنتجات",
+   "ex": "the categories that exist to be given as presents"
+  },
+  {
+   "w": "discount",
+   "en": "a reduction in price",
+   "ar": "خصم",
+   "ex": "carried by a discount event in November"
+  },
+  {
+   "w": "revised",
+   "en": "changed after being looked at again",
+   "ar": "اتعدّل بعد المراجعة",
+   "ex": "they will probably be revised"
+  },
+  {
+   "w": "habit",
+   "en": "something you do regularly without deciding to",
+   "ar": "عادة",
+   "ex": "What will not be revised is the habit."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is headline growth not the same as more goods?",
+   "options": [
+    "a) Because the figures are not adjusted for inflation",
+    "b) Because they leave out online sales",
+    "c) Because they are final numbers"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What shape did the season have?",
+   "options": [
+    "a) A quiet November and a busy December",
+    "b) Front-loaded, with November doing most of the work",
+    "c) Even across both months"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say about the shopper?",
+   "options": [
+    "a) They are spending less than last year",
+    "b) They feel richer",
+    "c) They have learned to treat a holiday as a sale and wait for the price they want"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.72,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 147.48,
+  "word_count": 390
+ }
+}
