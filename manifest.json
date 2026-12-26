@@ -965,12 +965,26 @@
    "audio": "audio/c1-famous-enough-to-ban.mp3",
    "audioSha256": "55a176637d1c2a8ad7a13ea251766de050571504ed4a07290b8a4ec2c4ba346d",
    "image": "images/c1-famous-enough-to-ban.jpg"
+  },
+  {
+   "id": "c1-the-bill-for-the-weather",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Bill for the Weather",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 323,
+   "durationS": 112.48,
+   "file": "articles/c1-the-bill-for-the-weather.json",
+   "audio": "audio/c1-the-bill-for-the-weather.mp3",
+   "audioSha256": "17b5113568f0d36dcd91c558b846d028eeddf07f69f5b67e3e258f8f670a3c9f",
+   "image": "images/c1-the-bill-for-the-weather.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 70,
+ "version": 71,
  "series": [
   {
    "id": "series-phrasal-verbs",
