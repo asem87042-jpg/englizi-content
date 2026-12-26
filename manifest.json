@@ -1049,12 +1049,26 @@
    "audio": "audio/a1-im-kino.mp3",
    "audioSha256": "23076461a5df3facec053353c480ea258cdf4e0493350495c65b1d9062fecd76",
    "image": "images/a1-im-kino.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep10",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 10: Meta Can Remember You for 90 Days",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 1668,
+   "durationS": 719.6,
+   "file": "articles/c1-marketing-capsule-ep10.json",
+   "audio": "audio/c1-marketing-capsule-ep10.mp3",
+   "audioSha256": "9b8c5862cbe1b68ac098fcf4b1041d182df77879bf74e218cefcbd8b152d3471",
+   "image": "images/c1-marketing-capsule-ep10.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 76,
+ "version": 77,
  "series": [
   {
    "id": "series-phrasal-verbs",
