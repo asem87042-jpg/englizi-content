@@ -951,12 +951,26 @@
    "audio": "audio/c1-marketing-capsule-ep9.mp3",
    "audioSha256": "93827894ab1dec6e6fc78ecc74a984c8c9b16b446192183f3ecb918eb58cd999",
    "image": "images/c1-marketing-capsule-ep9.jpg"
+  },
+  {
+   "id": "c1-famous-enough-to-ban",
+   "ver": 1,
+   "level": "C1",
+   "title": "Famous Enough to Ban",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 369,
+   "durationS": 130.08,
+   "file": "articles/c1-famous-enough-to-ban.json",
+   "audio": "audio/c1-famous-enough-to-ban.mp3",
+   "audioSha256": "55a176637d1c2a8ad7a13ea251766de050571504ed4a07290b8a4ec2c4ba346d",
+   "image": "images/c1-famous-enough-to-ban.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-25",
- "version": 69,
+ "updatedAt": "2026-12-26",
+ "version": 70,
  "series": [
   {
    "id": "series-phrasal-verbs",
