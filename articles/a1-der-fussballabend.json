@@ -1,0 +1,730 @@
+{
+ "id": "a1-der-fussballabend",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Der Fußballabend",
+ "voice": "male (DE)",
+ "audio": "audio/a1-der-fussballabend.mp3",
+ "duration_s": 52.44,
+ "sentences": [
+  {
+   "text": "Der Fußballabend",
+   "s": 0,
+   "e": 1560,
+   "words": [
+    {
+     "w": "Der",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Fußballabend",
+     "s": 460,
+     "e": 1560
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag ist ein wichtiges Spiel.",
+   "s": 2620,
+   "e": 4880,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2620,
+     "e": 2800
+    },
+    {
+     "w": "Samstag",
+     "s": 2800,
+     "e": 3260
+    },
+    {
+     "w": "ist",
+     "s": 3260,
+     "e": 3820
+    },
+    {
+     "w": "ein",
+     "s": 3820,
+     "e": 4040
+    },
+    {
+     "w": "wichtiges",
+     "s": 4040,
+     "e": 4640
+    },
+    {
+     "w": "Spiel.",
+     "s": 4640,
+     "e": 4880
+    }
+   ]
+  },
+  {
+   "text": "Mein Freund kommt um sieben Uhr zu mir.",
+   "s": 5780,
+   "e": 7840,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 5780,
+     "e": 5960
+    },
+    {
+     "w": "Freund",
+     "s": 5960,
+     "e": 6260
+    },
+    {
+     "w": "kommt",
+     "s": 6260,
+     "e": 6640
+    },
+    {
+     "w": "um",
+     "s": 6640,
+     "e": 6840
+    },
+    {
+     "w": "sieben",
+     "s": 6840,
+     "e": 6980
+    },
+    {
+     "w": "Uhr",
+     "s": 7120,
+     "e": 7420
+    },
+    {
+     "w": "zu",
+     "s": 7420,
+     "e": 7640
+    },
+    {
+     "w": "mir.",
+     "s": 7640,
+     "e": 7840
+    }
+   ]
+  },
+  {
+   "text": "Wir haben Pizza und Wasser gekauft.",
+   "s": 8700,
+   "e": 10720,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 8700,
+     "e": 8840
+    },
+    {
+     "w": "haben",
+     "s": 8840,
+     "e": 9000
+    },
+    {
+     "w": "Pizza",
+     "s": 9000,
+     "e": 9440
+    },
+    {
+     "w": "und",
+     "s": 9440,
+     "e": 9900
+    },
+    {
+     "w": "Wasser",
+     "s": 9900,
+     "e": 10220
+    },
+    {
+     "w": "gekauft.",
+     "s": 10220,
+     "e": 10720
+    }
+   ]
+  },
+  {
+   "text": "Um acht Uhr beginnt das Spiel.",
+   "s": 11900,
+   "e": 13920,
+   "words": [
+    {
+     "w": "Um",
+     "s": 11900,
+     "e": 12140
+    },
+    {
+     "w": "acht",
+     "s": 12140,
+     "e": 12330
+    },
+    {
+     "w": "Uhr",
+     "s": 12520,
+     "e": 12880
+    },
+    {
+     "w": "beginnt",
+     "s": 12880,
+     "e": 13500
+    },
+    {
+     "w": "das",
+     "s": 13500,
+     "e": 13640
+    },
+    {
+     "w": "Spiel.",
+     "s": 13640,
+     "e": 13920
+    }
+   ]
+  },
+  {
+   "text": "Unsere Mannschaft spielt gut, aber sie hat kein Glück.",
+   "s": 15320,
+   "e": 18720,
+   "words": [
+    {
+     "w": "Unsere",
+     "s": 15320,
+     "e": 15700
+    },
+    {
+     "w": "Mannschaft",
+     "s": 15700,
+     "e": 16120
+    },
+    {
+     "w": "spielt",
+     "s": 16120,
+     "e": 16460
+    },
+    {
+     "w": "gut,",
+     "s": 16460,
+     "e": 16740
+    },
+    {
+     "w": "aber",
+     "s": 17320,
+     "e": 17640
+    },
+    {
+     "w": "sie",
+     "s": 17640,
+     "e": 18000
+    },
+    {
+     "w": "hat",
+     "s": 18000,
+     "e": 18180
+    },
+    {
+     "w": "kein",
+     "s": 18180,
+     "e": 18420
+    },
+    {
+     "w": "Glück.",
+     "s": 18420,
+     "e": 18720
+    }
+   ]
+  },
+  {
+   "text": "In der zweiten Halbzeit macht der andere Verein ein Tor.",
+   "s": 19660,
+   "e": 23200,
+   "words": [
+    {
+     "w": "In",
+     "s": 19660,
+     "e": 19800
+    },
+    {
+     "w": "der",
+     "s": 19800,
+     "e": 19920
+    },
+    {
+     "w": "zweiten",
+     "s": 19920,
+     "e": 20320
+    },
+    {
+     "w": "Halbzeit",
+     "s": 20320,
+     "e": 20940
+    },
+    {
+     "w": "macht",
+     "s": 20940,
+     "e": 21420
+    },
+    {
+     "w": "der",
+     "s": 21420,
+     "e": 21620
+    },
+    {
+     "w": "andere",
+     "s": 21620,
+     "e": 22000
+    },
+    {
+     "w": "Verein",
+     "s": 22000,
+     "e": 22440
+    },
+    {
+     "w": "ein",
+     "s": 22440,
+     "e": 22920
+    },
+    {
+     "w": "Tor.",
+     "s": 22920,
+     "e": 23200
+    }
+   ]
+  },
+  {
+   "text": "Mein Freund ruft: „Schau, das war kein Tor!“",
+   "s": 24120,
+   "e": 26920,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 24120,
+     "e": 24380
+    },
+    {
+     "w": "Freund",
+     "s": 24380,
+     "e": 24640
+    },
+    {
+     "w": "ruft:",
+     "s": 24640,
+     "e": 24960
+    },
+    {
+     "w": "„Schau,",
+     "s": 25460,
+     "e": 25720
+    },
+    {
+     "w": "das",
+     "s": 26060,
+     "e": 26120
+    },
+    {
+     "w": "war",
+     "s": 26120,
+     "e": 26380
+    },
+    {
+     "w": "kein",
+     "s": 26380,
+     "e": 26640
+    },
+    {
+     "w": "Tor!“",
+     "s": 26640,
+     "e": 26920
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Sei ruhig! Wir müssen weiter zuschauen.“",
+   "s": 27640,
+   "e": 31280,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 27640,
+     "e": 28220
+    },
+    {
+     "w": "sage:",
+     "s": 28220,
+     "e": 28480
+    },
+    {
+     "w": "„Sei",
+     "s": 28960,
+     "e": 29180
+    },
+    {
+     "w": "ruhig!",
+     "s": 29180,
+     "e": 29660
+    },
+    {
+     "w": "Wir",
+     "s": 30060,
+     "e": 30140
+    },
+    {
+     "w": "müssen",
+     "s": 30140,
+     "e": 30400
+    },
+    {
+     "w": "weiter",
+     "s": 30400,
+     "e": 30620
+    },
+    {
+     "w": "zuschauen.“",
+     "s": 30620,
+     "e": 31280
+    }
+   ]
+  },
+  {
+   "text": "Am Ende verlieren wir eins zu null.",
+   "s": 32800,
+   "e": 35820,
+   "words": [
+    {
+     "w": "Am",
+     "s": 32800,
+     "e": 32960
+    },
+    {
+     "w": "Ende",
+     "s": 32960,
+     "e": 33320
+    },
+    {
+     "w": "verlieren",
+     "s": 33320,
+     "e": 34340
+    },
+    {
+     "w": "wir",
+     "s": 34340,
+     "e": 34480
+    },
+    {
+     "w": "eins",
+     "s": 34480,
+     "e": 34940
+    },
+    {
+     "w": "zu",
+     "s": 35400,
+     "e": 35740
+    },
+    {
+     "w": "null.",
+     "s": 35740,
+     "e": 35820
+    }
+   ]
+  },
+  {
+   "text": "Mein Freund ist traurig.",
+   "s": 37280,
+   "e": 38600,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 37280,
+     "e": 37500
+    },
+    {
+     "w": "Freund",
+     "s": 37500,
+     "e": 37800
+    },
+    {
+     "w": "ist",
+     "s": 37800,
+     "e": 38060
+    },
+    {
+     "w": "traurig.",
+     "s": 38060,
+     "e": 38600
+    }
+   ]
+  },
+  {
+   "text": "Ich auch.",
+   "s": 39540,
+   "e": 40100,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 39540,
+     "e": 39800
+    },
+    {
+     "w": "auch.",
+     "s": 39800,
+     "e": 40100
+    }
+   ]
+  },
+  {
+   "text": "Aber wir müssen nicht traurig sein: Nächste Woche gibt es ein neues Spiel.",
+   "s": 40960,
+   "e": 45520,
+   "words": [
+    {
+     "w": "Aber",
+     "s": 40960,
+     "e": 41320
+    },
+    {
+     "w": "wir",
+     "s": 41320,
+     "e": 41680
+    },
+    {
+     "w": "müssen",
+     "s": 41680,
+     "e": 41940
+    },
+    {
+     "w": "nicht",
+     "s": 41940,
+     "e": 42160
+    },
+    {
+     "w": "traurig",
+     "s": 42160,
+     "e": 42640
+    },
+    {
+     "w": "sein:",
+     "s": 42640,
+     "e": 42820
+    },
+    {
+     "w": "Nächste",
+     "s": 43500,
+     "e": 43920
+    },
+    {
+     "w": "Woche",
+     "s": 43920,
+     "e": 44100
+    },
+    {
+     "w": "gibt",
+     "s": 44100,
+     "e": 44540
+    },
+    {
+     "w": "es",
+     "s": 44540,
+     "e": 44720
+    },
+    {
+     "w": "ein",
+     "s": 44720,
+     "e": 44900
+    },
+    {
+     "w": "neues",
+     "s": 44900,
+     "e": 45180
+    },
+    {
+     "w": "Spiel.",
+     "s": 45180,
+     "e": 45520
+    }
+   ]
+  },
+  {
+   "text": "„Komm, wir essen die Pizza“, sage ich.",
+   "s": 46640,
+   "e": 49060,
+   "words": [
+    {
+     "w": "„Komm,",
+     "s": 46640,
+     "e": 46860
+    },
+    {
+     "w": "wir",
+     "s": 47340,
+     "e": 47460
+    },
+    {
+     "w": "essen",
+     "s": 47460,
+     "e": 47660
+    },
+    {
+     "w": "die",
+     "s": 47660,
+     "e": 47800
+    },
+    {
+     "w": "Pizza“,",
+     "s": 47800,
+     "e": 48080
+    },
+    {
+     "w": "sage",
+     "s": 48640,
+     "e": 48820
+    },
+    {
+     "w": "ich.",
+     "s": 48820,
+     "e": 49060
+    }
+   ]
+  },
+  {
+   "text": "Er lacht und sagt: „Gute Idee.“",
+   "s": 49940,
+   "e": 52000,
+   "words": [
+    {
+     "w": "Er",
+     "s": 49940,
+     "e": 50200
+    },
+    {
+     "w": "lacht",
+     "s": 50200,
+     "e": 50480
+    },
+    {
+     "w": "und",
+     "s": 50480,
+     "e": 50620
+    },
+    {
+     "w": "sagt:",
+     "s": 50620,
+     "e": 50880
+    },
+    {
+     "w": "„Gute",
+     "s": 51460,
+     "e": 51640
+    },
+    {
+     "w": "Idee.“",
+     "s": 51640,
+     "e": 52000
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "wichtig",
+   "en": "important",
+   "ar": "مهم",
+   "ex": "Am Samstag ist ein wichtiges Spiel."
+  },
+  {
+   "w": "Spiel",
+   "en": "match, game",
+   "ar": "ماتش",
+   "ex": "Am Samstag ist ein wichtiges Spiel."
+  },
+  {
+   "w": "Freund",
+   "en": "friend",
+   "ar": "صاحب",
+   "ex": "Mein Freund kommt um sieben Uhr zu mir."
+  },
+  {
+   "w": "Mannschaft",
+   "en": "team",
+   "ar": "فريق",
+   "ex": "Unsere Mannschaft spielt gut"
+  },
+  {
+   "w": "Halbzeit",
+   "en": "half (of a match)",
+   "ar": "شوط",
+   "ex": "In der zweiten Halbzeit"
+  },
+  {
+   "w": "Tor",
+   "en": "goal",
+   "ar": "جون",
+   "ex": "macht der andere Verein ein Tor"
+  },
+  {
+   "w": "verlieren",
+   "en": "to lose",
+   "ar": "يخسر",
+   "ex": "Am Ende verlieren wir eins zu null."
+  },
+  {
+   "w": "traurig",
+   "en": "sad",
+   "ar": "زعلان",
+   "ex": "Mein Freund ist traurig."
+  },
+  {
+   "w": "Ende",
+   "en": "end",
+   "ar": "الآخر",
+   "ex": "Am Ende verlieren wir"
+  },
+  {
+   "w": "Idee",
+   "en": "idea",
+   "ar": "فكرة",
+   "ex": "„Gute Idee.“"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wann beginnt das Spiel?",
+   "options": [
+    "a) Um acht Uhr",
+    "b) Um sieben Uhr",
+    "c) Am Sonntag"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was macht der andere Verein in der zweiten Halbzeit?",
+   "options": [
+    "a) Er kauft Pizza",
+    "b) Er macht ein Tor",
+    "c) Er geht nach Hause"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie ist der Freund am Ende?",
+   "options": [
+    "a) Glücklich",
+    "b) Müde",
+    "c) Traurig"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 96.12,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": false,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 52.44,
+  "word_count": 102
+ }
+}
