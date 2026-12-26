@@ -1,0 +1,683 @@
+{
+ "id": "a1-im-kino",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Im Kino",
+ "voice": "male (DE)",
+ "audio": "audio/a1-im-kino.mp3",
+ "duration_s": 43.68,
+ "sentences": [
+  {
+   "text": "Im Kino",
+   "s": 0,
+   "e": 920,
+   "words": [
+    {
+     "w": "Im",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Kino",
+     "s": 360,
+     "e": 920
+    }
+   ]
+  },
+  {
+   "text": "Am Freitag will ich ins Kino gehen.",
+   "s": 2020,
+   "e": 4380,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2020,
+     "e": 2200
+    },
+    {
+     "w": "Freitag",
+     "s": 2200,
+     "e": 2980
+    },
+    {
+     "w": "will",
+     "s": 2980,
+     "e": 3300
+    },
+    {
+     "w": "ich",
+     "s": 3300,
+     "e": 3460
+    },
+    {
+     "w": "ins",
+     "s": 3460,
+     "e": 3680
+    },
+    {
+     "w": "Kino",
+     "s": 3680,
+     "e": 4120
+    },
+    {
+     "w": "gehen.",
+     "s": 4120,
+     "e": 4380
+    }
+   ]
+  },
+  {
+   "text": "Der Film beginnt um acht Uhr.",
+   "s": 5320,
+   "e": 7100,
+   "words": [
+    {
+     "w": "Der",
+     "s": 5320,
+     "e": 5480
+    },
+    {
+     "w": "Film",
+     "s": 5480,
+     "e": 5820
+    },
+    {
+     "w": "beginnt",
+     "s": 5820,
+     "e": 6360
+    },
+    {
+     "w": "um",
+     "s": 6360,
+     "e": 6480
+    },
+    {
+     "w": "acht",
+     "s": 6480,
+     "e": 6640
+    },
+    {
+     "w": "Uhr.",
+     "s": 6800,
+     "e": 7100
+    }
+   ]
+  },
+  {
+   "text": "Meine Schwester hat keine Zeit, deshalb gehe ich allein.",
+   "s": 8260,
+   "e": 11740,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 8260,
+     "e": 8400
+    },
+    {
+     "w": "Schwester",
+     "s": 8400,
+     "e": 8940
+    },
+    {
+     "w": "hat",
+     "s": 8940,
+     "e": 9200
+    },
+    {
+     "w": "keine",
+     "s": 9200,
+     "e": 9600
+    },
+    {
+     "w": "Zeit,",
+     "s": 9600,
+     "e": 10020
+    },
+    {
+     "w": "deshalb",
+     "s": 10540,
+     "e": 10880
+    },
+    {
+     "w": "gehe",
+     "s": 10880,
+     "e": 11160
+    },
+    {
+     "w": "ich",
+     "s": 11160,
+     "e": 11420
+    },
+    {
+     "w": "allein.",
+     "s": 11420,
+     "e": 11740
+    }
+   ]
+  },
+  {
+   "text": "An der Kasse habe ich eine Karte gekauft.",
+   "s": 12840,
+   "e": 15160,
+   "words": [
+    {
+     "w": "An",
+     "s": 12840,
+     "e": 13040
+    },
+    {
+     "w": "der",
+     "s": 13040,
+     "e": 13140
+    },
+    {
+     "w": "Kasse",
+     "s": 13140,
+     "e": 13540
+    },
+    {
+     "w": "habe",
+     "s": 13540,
+     "e": 14020
+    },
+    {
+     "w": "ich",
+     "s": 14020,
+     "e": 14200
+    },
+    {
+     "w": "eine",
+     "s": 14200,
+     "e": 14380
+    },
+    {
+     "w": "Karte",
+     "s": 14380,
+     "e": 14720
+    },
+    {
+     "w": "gekauft.",
+     "s": 14720,
+     "e": 15160
+    }
+   ]
+  },
+  {
+   "text": "Der Film ist lustig und die Musik ist schön.",
+   "s": 16180,
+   "e": 18740,
+   "words": [
+    {
+     "w": "Der",
+     "s": 16180,
+     "e": 16360
+    },
+    {
+     "w": "Film",
+     "s": 16360,
+     "e": 16580
+    },
+    {
+     "w": "ist",
+     "s": 16580,
+     "e": 16800
+    },
+    {
+     "w": "lustig",
+     "s": 16800,
+     "e": 17400
+    },
+    {
+     "w": "und",
+     "s": 17400,
+     "e": 17600
+    },
+    {
+     "w": "die",
+     "s": 17600,
+     "e": 17740
+    },
+    {
+     "w": "Musik",
+     "s": 17740,
+     "e": 18040
+    },
+    {
+     "w": "ist",
+     "s": 18040,
+     "e": 18340
+    },
+    {
+     "w": "schön.",
+     "s": 18340,
+     "e": 18740
+    }
+   ]
+  },
+  {
+   "text": "In der Pause kaufe ich Popcorn und ein Wasser.",
+   "s": 19680,
+   "e": 22500,
+   "words": [
+    {
+     "w": "In",
+     "s": 19680,
+     "e": 19840
+    },
+    {
+     "w": "der",
+     "s": 19840,
+     "e": 19940
+    },
+    {
+     "w": "Pause",
+     "s": 19940,
+     "e": 20340
+    },
+    {
+     "w": "kaufe",
+     "s": 20340,
+     "e": 21060
+    },
+    {
+     "w": "ich",
+     "s": 21060,
+     "e": 21200
+    },
+    {
+     "w": "Popcorn",
+     "s": 21200,
+     "e": 21840
+    },
+    {
+     "w": "und",
+     "s": 21840,
+     "e": 22120
+    },
+    {
+     "w": "ein",
+     "s": 22120,
+     "e": 22260
+    },
+    {
+     "w": "Wasser.",
+     "s": 22260,
+     "e": 22500
+    }
+   ]
+  },
+  {
+   "text": "Der Mann neben mir spricht laut am Telefon.",
+   "s": 23380,
+   "e": 26080,
+   "words": [
+    {
+     "w": "Der",
+     "s": 23380,
+     "e": 23560
+    },
+    {
+     "w": "Mann",
+     "s": 23560,
+     "e": 23800
+    },
+    {
+     "w": "neben",
+     "s": 23800,
+     "e": 24220
+    },
+    {
+     "w": "mir",
+     "s": 24220,
+     "e": 24500
+    },
+    {
+     "w": "spricht",
+     "s": 24500,
+     "e": 24840
+    },
+    {
+     "w": "laut",
+     "s": 24840,
+     "e": 25240
+    },
+    {
+     "w": "am",
+     "s": 25240,
+     "e": 25500
+    },
+    {
+     "w": "Telefon.",
+     "s": 25500,
+     "e": 26080
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Bitte sei leise!“",
+   "s": 26460,
+   "e": 28260,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 26460,
+     "e": 26580
+    },
+    {
+     "w": "sage:",
+     "s": 26580,
+     "e": 26760
+    },
+    {
+     "w": "„Bitte",
+     "s": 27420,
+     "e": 27640
+    },
+    {
+     "w": "sei",
+     "s": 27640,
+     "e": 27900
+    },
+    {
+     "w": "leise!“",
+     "s": 27900,
+     "e": 28260
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Oh, Entschuldigung.“",
+   "s": 28260,
+   "e": 31000,
+   "words": [
+    {
+     "w": "Er",
+     "s": 28260,
+     "e": 29320
+    },
+    {
+     "w": "sagt:",
+     "s": 29320,
+     "e": 29500
+    },
+    {
+     "w": "„Oh,",
+     "s": 30100,
+     "e": 30180
+    },
+    {
+     "w": "Entschuldigung.“",
+     "s": 30560,
+     "e": 31000
+    }
+   ]
+  },
+  {
+   "text": "Am Ende ist der Film sehr gut.",
+   "s": 32180,
+   "e": 34220,
+   "words": [
+    {
+     "w": "Am",
+     "s": 32180,
+     "e": 32340
+    },
+    {
+     "w": "Ende",
+     "s": 32340,
+     "e": 32680
+    },
+    {
+     "w": "ist",
+     "s": 32680,
+     "e": 32940
+    },
+    {
+     "w": "der",
+     "s": 32940,
+     "e": 33080
+    },
+    {
+     "w": "Film",
+     "s": 33080,
+     "e": 33420
+    },
+    {
+     "w": "sehr",
+     "s": 33420,
+     "e": 33940
+    },
+    {
+     "w": "gut.",
+     "s": 33940,
+     "e": 34220
+    }
+   ]
+  },
+  {
+   "text": "Ich gehe nach Hause und sage meiner Schwester: „Du musst den Film auch sehen!“",
+   "s": 34920,
+   "e": 39260,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 34920,
+     "e": 35120
+    },
+    {
+     "w": "gehe",
+     "s": 35120,
+     "e": 35280
+    },
+    {
+     "w": "nach",
+     "s": 35280,
+     "e": 35480
+    },
+    {
+     "w": "Hause",
+     "s": 35480,
+     "e": 35820
+    },
+    {
+     "w": "und",
+     "s": 35820,
+     "e": 36340
+    },
+    {
+     "w": "sage",
+     "s": 36340,
+     "e": 36500
+    },
+    {
+     "w": "meiner",
+     "s": 36500,
+     "e": 36720
+    },
+    {
+     "w": "Schwester:",
+     "s": 36720,
+     "e": 37180
+    },
+    {
+     "w": "„Du",
+     "s": 37660,
+     "e": 37780
+    },
+    {
+     "w": "musst",
+     "s": 37780,
+     "e": 38160
+    },
+    {
+     "w": "den",
+     "s": 38160,
+     "e": 38380
+    },
+    {
+     "w": "Film",
+     "s": 38380,
+     "e": 38700
+    },
+    {
+     "w": "auch",
+     "s": 38700,
+     "e": 38960
+    },
+    {
+     "w": "sehen!“",
+     "s": 38960,
+     "e": 39260
+    }
+   ]
+  },
+  {
+   "text": "Sie fragt: „Wann?“",
+   "s": 40080,
+   "e": 41120,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 40080,
+     "e": 40240
+    },
+    {
+     "w": "fragt:",
+     "s": 40240,
+     "e": 40820
+    },
+    {
+     "w": "„Wann?“",
+     "s": 40980,
+     "e": 41120
+    }
+   ]
+  },
+  {
+   "text": "„Morgen! Komm mit!“",
+   "s": 41940,
+   "e": 43240,
+   "words": [
+    {
+     "w": "„Morgen!",
+     "s": 41940,
+     "e": 42340
+    },
+    {
+     "w": "Komm",
+     "s": 42920,
+     "e": 43040
+    },
+    {
+     "w": "mit!“",
+     "s": 43040,
+     "e": 43240
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Kino",
+   "en": "cinema",
+   "ar": "سينما",
+   "ex": "Am Freitag will ich ins Kino gehen."
+  },
+  {
+   "w": "Film",
+   "en": "film, movie",
+   "ar": "فيلم",
+   "ex": "Der Film beginnt um acht Uhr."
+  },
+  {
+   "w": "Kasse",
+   "en": "ticket desk, checkout",
+   "ar": "شباك التذاكر",
+   "ex": "An der Kasse habe ich eine Karte gekauft."
+  },
+  {
+   "w": "Karte",
+   "en": "ticket",
+   "ar": "تذكرة",
+   "ex": "habe ich eine Karte gekauft"
+  },
+  {
+   "w": "lustig",
+   "en": "funny",
+   "ar": "مضحك",
+   "ex": "Der Film ist lustig"
+  },
+  {
+   "w": "Pause",
+   "en": "break, interval",
+   "ar": "بريك",
+   "ex": "In der Pause kaufe ich Popcorn"
+  },
+  {
+   "w": "Popcorn",
+   "en": "popcorn",
+   "ar": "فشار",
+   "ex": "In der Pause kaufe ich Popcorn und ein Wasser."
+  },
+  {
+   "w": "leise",
+   "en": "quiet",
+   "ar": "هادي",
+   "ex": "„Bitte sei leise!“"
+  },
+  {
+   "w": "Ende",
+   "en": "end",
+   "ar": "الآخر",
+   "ex": "Am Ende ist der Film sehr gut."
+  },
+  {
+   "w": "Entschuldigung",
+   "en": "excuse me, sorry",
+   "ar": "معلش، آسف",
+   "ex": "„Oh, Entschuldigung.“"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wann beginnt der Film?",
+   "options": [
+    "a) Um acht Uhr",
+    "b) Um sieben Uhr",
+    "c) Am Samstag"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was kauft die Person in der Pause?",
+   "options": [
+    "a) Eine Karte",
+    "b) Popcorn und ein Wasser",
+    "c) Eine Pizza"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was sagt die Schwester am Ende?",
+   "options": [
+    "a) „Ich habe keine Zeit.“",
+    "b) „Der Film ist schlecht.“",
+    "c) „Wann?“"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.94,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 43.68,
+  "word_count": 94
+ }
+}
