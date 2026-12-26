@@ -993,12 +993,26 @@
    "audio": "audio/c1-the-manager-in-the-middle.mp3",
    "audioSha256": "9ab21e580a76428eeb533f95516c38dc81a6e003827d40227a55a3e7a369512e",
    "image": "images/c1-the-manager-in-the-middle.jpg"
+  },
+  {
+   "id": "c1-the-debt-that-is-someone-elses",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Debt That Is Someone Else's",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 324,
+   "durationS": 114.52,
+   "file": "articles/c1-the-debt-that-is-someone-elses.json",
+   "audio": "audio/c1-the-debt-that-is-someone-elses.mp3",
+   "audioSha256": "9320e26ebb2be1077fc791cb1377317bd3cfaa8654ead662764edb52243dfc2b",
+   "image": "images/c1-the-debt-that-is-someone-elses.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 72,
+ "version": 73,
  "series": [
   {
    "id": "series-phrasal-verbs",
