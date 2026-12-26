@@ -1,0 +1,1763 @@
+{
+ "id": "c1-the-manager-in-the-middle",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Manager in the Middle",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-manager-in-the-middle.mp3",
+ "duration_s": 108.16,
+ "sentences": [
+  {
+   "text": "The Manager in the Middle",
+   "s": 0,
+   "e": 1600,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Manager",
+     "s": 380,
+     "e": 780
+    },
+    {
+     "w": "in",
+     "s": 780,
+     "e": 1200
+    },
+    {
+     "w": "the",
+     "s": 1200,
+     "e": 1320
+    },
+    {
+     "w": "Middle",
+     "s": 1320,
+     "e": 1600
+    }
+   ]
+  },
+  {
+   "text": "Every organisation has a layer that everybody complains about and nobody can quite remove.",
+   "s": 2900,
+   "e": 8240,
+   "words": [
+    {
+     "w": "Every",
+     "s": 2900,
+     "e": 3440
+    },
+    {
+     "w": "organisation",
+     "s": 3440,
+     "e": 3640
+    },
+    {
+     "w": "has",
+     "s": 3840,
+     "e": 4460
+    },
+    {
+     "w": "a",
+     "s": 4460,
+     "e": 4640
+    },
+    {
+     "w": "layer",
+     "s": 4640,
+     "e": 4800
+    },
+    {
+     "w": "that",
+     "s": 4800,
+     "e": 5060
+    },
+    {
+     "w": "everybody",
+     "s": 5060,
+     "e": 5540
+    },
+    {
+     "w": "complains",
+     "s": 5540,
+     "e": 6000
+    },
+    {
+     "w": "about",
+     "s": 6000,
+     "e": 6340
+    },
+    {
+     "w": "and",
+     "s": 6740,
+     "e": 6900
+    },
+    {
+     "w": "nobody",
+     "s": 6900,
+     "e": 7220
+    },
+    {
+     "w": "can",
+     "s": 7220,
+     "e": 7560
+    },
+    {
+     "w": "quite",
+     "s": 7560,
+     "e": 7860
+    },
+    {
+     "w": "remove.",
+     "s": 7860,
+     "e": 8240
+    }
+   ]
+  },
+  {
+   "text": "It sits between the people who decide and the people who do, and its job is to turn one into the other.",
+   "s": 9180,
+   "e": 14640,
+   "words": [
+    {
+     "w": "It",
+     "s": 9180,
+     "e": 9320
+    },
+    {
+     "w": "sits",
+     "s": 9320,
+     "e": 9500
+    },
+    {
+     "w": "between",
+     "s": 9500,
+     "e": 9880
+    },
+    {
+     "w": "the",
+     "s": 9880,
+     "e": 10040
+    },
+    {
+     "w": "people",
+     "s": 10040,
+     "e": 10300
+    },
+    {
+     "w": "who",
+     "s": 10300,
+     "e": 10460
+    },
+    {
+     "w": "decide",
+     "s": 10460,
+     "e": 10920
+    },
+    {
+     "w": "and",
+     "s": 10920,
+     "e": 11320
+    },
+    {
+     "w": "the",
+     "s": 11320,
+     "e": 11420
+    },
+    {
+     "w": "people",
+     "s": 11420,
+     "e": 11640
+    },
+    {
+     "w": "who",
+     "s": 11640,
+     "e": 11820
+    },
+    {
+     "w": "do,",
+     "s": 11820,
+     "e": 12060
+    },
+    {
+     "w": "and",
+     "s": 12440,
+     "e": 12700
+    },
+    {
+     "w": "its",
+     "s": 12700,
+     "e": 12840
+    },
+    {
+     "w": "job",
+     "s": 12840,
+     "e": 13140
+    },
+    {
+     "w": "is",
+     "s": 13140,
+     "e": 13360
+    },
+    {
+     "w": "to",
+     "s": 13360,
+     "e": 13500
+    },
+    {
+     "w": "turn",
+     "s": 13500,
+     "e": 13680
+    },
+    {
+     "w": "one",
+     "s": 13680,
+     "e": 13940
+    },
+    {
+     "w": "into",
+     "s": 13940,
+     "e": 14200
+    },
+    {
+     "w": "the",
+     "s": 14200,
+     "e": 14420
+    },
+    {
+     "w": "other.",
+     "s": 14420,
+     "e": 14640
+    }
+   ]
+  },
+  {
+   "text": "The complaints are familiar.",
+   "s": 15720,
+   "e": 16640,
+   "words": [
+    {
+     "w": "The",
+     "s": 15720,
+     "e": 15840
+    },
+    {
+     "w": "complaints",
+     "s": 15840,
+     "e": 16140
+    },
+    {
+     "w": "are",
+     "s": 16140,
+     "e": 16320
+    },
+    {
+     "w": "familiar.",
+     "s": 16320,
+     "e": 16640
+    }
+   ]
+  },
+  {
+   "text": "Middle managers hold meetings, ask for updates, protect their teams from nonsense and produce the nonsense themselves.",
+   "s": 17480,
+   "e": 24160,
+   "words": [
+    {
+     "w": "Middle",
+     "s": 17480,
+     "e": 17640
+    },
+    {
+     "w": "managers",
+     "s": 17640,
+     "e": 18060
+    },
+    {
+     "w": "hold",
+     "s": 18060,
+     "e": 18400
+    },
+    {
+     "w": "meetings,",
+     "s": 18400,
+     "e": 18840
+    },
+    {
+     "w": "ask",
+     "s": 19320,
+     "e": 19480
+    },
+    {
+     "w": "for",
+     "s": 19480,
+     "e": 19700
+    },
+    {
+     "w": "updates,",
+     "s": 19700,
+     "e": 20140
+    },
+    {
+     "w": "protect",
+     "s": 20720,
+     "e": 20940
+    },
+    {
+     "w": "their",
+     "s": 20940,
+     "e": 21140
+    },
+    {
+     "w": "teams",
+     "s": 21140,
+     "e": 21440
+    },
+    {
+     "w": "from",
+     "s": 21440,
+     "e": 21720
+    },
+    {
+     "w": "nonsense",
+     "s": 21720,
+     "e": 22140
+    },
+    {
+     "w": "and",
+     "s": 22580,
+     "e": 22780
+    },
+    {
+     "w": "produce",
+     "s": 22780,
+     "e": 23080
+    },
+    {
+     "w": "the",
+     "s": 23080,
+     "e": 23280
+    },
+    {
+     "w": "nonsense",
+     "s": 23280,
+     "e": 23600
+    },
+    {
+     "w": "themselves.",
+     "s": 23600,
+     "e": 24160
+    }
+   ]
+  },
+  {
+   "text": "When costs need cutting, this is the layer that looks easiest to cut, because removing it does not stop a machine or close a shop.",
+   "s": 25320,
+   "e": 32400,
+   "words": [
+    {
+     "w": "When",
+     "s": 25320,
+     "e": 25520
+    },
+    {
+     "w": "costs",
+     "s": 25520,
+     "e": 25740
+    },
+    {
+     "w": "need",
+     "s": 25740,
+     "e": 25980
+    },
+    {
+     "w": "cutting,",
+     "s": 25980,
+     "e": 26300
+    },
+    {
+     "w": "this",
+     "s": 26680,
+     "e": 26900
+    },
+    {
+     "w": "is",
+     "s": 26900,
+     "e": 27020
+    },
+    {
+     "w": "the",
+     "s": 27020,
+     "e": 27180
+    },
+    {
+     "w": "layer",
+     "s": 27180,
+     "e": 27360
+    },
+    {
+     "w": "that",
+     "s": 27360,
+     "e": 27540
+    },
+    {
+     "w": "looks",
+     "s": 27540,
+     "e": 27720
+    },
+    {
+     "w": "easiest",
+     "s": 27720,
+     "e": 28160
+    },
+    {
+     "w": "to",
+     "s": 28160,
+     "e": 28420
+    },
+    {
+     "w": "cut,",
+     "s": 28420,
+     "e": 28600
+    },
+    {
+     "w": "because",
+     "s": 28600,
+     "e": 29360
+    },
+    {
+     "w": "removing",
+     "s": 29360,
+     "e": 29680
+    },
+    {
+     "w": "it",
+     "s": 29680,
+     "e": 29980
+    },
+    {
+     "w": "does",
+     "s": 29980,
+     "e": 30300
+    },
+    {
+     "w": "not",
+     "s": 30300,
+     "e": 30460
+    },
+    {
+     "w": "stop",
+     "s": 30460,
+     "e": 30760
+    },
+    {
+     "w": "a",
+     "s": 30760,
+     "e": 30920
+    },
+    {
+     "w": "machine",
+     "s": 30920,
+     "e": 31280
+    },
+    {
+     "w": "or",
+     "s": 31280,
+     "e": 31620
+    },
+    {
+     "w": "close",
+     "s": 31620,
+     "e": 31900
+    },
+    {
+     "w": "a",
+     "s": 31900,
+     "e": 32060
+    },
+    {
+     "w": "shop.",
+     "s": 32060,
+     "e": 32400
+    }
+   ]
+  },
+  {
+   "text": "So companies flatten, and the announcement is always the same: fewer layers, faster decisions, more autonomy for the people doing the work.",
+   "s": 33200,
+   "e": 41480,
+   "words": [
+    {
+     "w": "So",
+     "s": 33200,
+     "e": 33400
+    },
+    {
+     "w": "companies",
+     "s": 33400,
+     "e": 33740
+    },
+    {
+     "w": "flatten,",
+     "s": 33740,
+     "e": 34240
+    },
+    {
+     "w": "and",
+     "s": 34580,
+     "e": 34700
+    },
+    {
+     "w": "the",
+     "s": 34700,
+     "e": 34800
+    },
+    {
+     "w": "announcement",
+     "s": 34800,
+     "e": 35160
+    },
+    {
+     "w": "is",
+     "s": 35160,
+     "e": 35480
+    },
+    {
+     "w": "always",
+     "s": 35480,
+     "e": 35880
+    },
+    {
+     "w": "the",
+     "s": 35880,
+     "e": 36120
+    },
+    {
+     "w": "same:",
+     "s": 36120,
+     "e": 36440
+    },
+    {
+     "w": "fewer",
+     "s": 37120,
+     "e": 37340
+    },
+    {
+     "w": "layers,",
+     "s": 37340,
+     "e": 37720
+    },
+    {
+     "w": "faster",
+     "s": 38240,
+     "e": 38420
+    },
+    {
+     "w": "decisions,",
+     "s": 38420,
+     "e": 39020
+    },
+    {
+     "w": "more",
+     "s": 39500,
+     "e": 39720
+    },
+    {
+     "w": "autonomy",
+     "s": 39720,
+     "e": 40200
+    },
+    {
+     "w": "for",
+     "s": 40200,
+     "e": 40440
+    },
+    {
+     "w": "the",
+     "s": 40440,
+     "e": 40540
+    },
+    {
+     "w": "people",
+     "s": 40540,
+     "e": 40760
+    },
+    {
+     "w": "doing",
+     "s": 40760,
+     "e": 41080
+    },
+    {
+     "w": "the",
+     "s": 41080,
+     "e": 41280
+    },
+    {
+     "w": "work.",
+     "s": 41280,
+     "e": 41480
+    }
+   ]
+  },
+  {
+   "text": "The first year usually looks like a success.",
+   "s": 42440,
+   "e": 44360,
+   "words": [
+    {
+     "w": "The",
+     "s": 42440,
+     "e": 42760
+    },
+    {
+     "w": "first",
+     "s": 42760,
+     "e": 42940
+    },
+    {
+     "w": "year",
+     "s": 42940,
+     "e": 43160
+    },
+    {
+     "w": "usually",
+     "s": 43160,
+     "e": 43380
+    },
+    {
+     "w": "looks",
+     "s": 43380,
+     "e": 43720
+    },
+    {
+     "w": "like",
+     "s": 43720,
+     "e": 43900
+    },
+    {
+     "w": "a",
+     "s": 43900,
+     "e": 44020
+    },
+    {
+     "w": "success.",
+     "s": 44020,
+     "e": 44360
+    }
+   ]
+  },
+  {
+   "text": "Then something quieter happens.",
+   "s": 45400,
+   "e": 47020,
+   "words": [
+    {
+     "w": "Then",
+     "s": 45400,
+     "e": 45640
+    },
+    {
+     "w": "something",
+     "s": 45640,
+     "e": 46040
+    },
+    {
+     "w": "quieter",
+     "s": 46040,
+     "e": 46480
+    },
+    {
+     "w": "happens.",
+     "s": 46480,
+     "e": 47020
+    }
+   ]
+  },
+  {
+   "text": "The decisions that used to be made by someone who knew the team's history start being made by a spreadsheet, or by a manager three time zones away, or by nobody at all.",
+   "s": 47880,
+   "e": 57320,
+   "words": [
+    {
+     "w": "The",
+     "s": 47880,
+     "e": 48180
+    },
+    {
+     "w": "decisions",
+     "s": 48180,
+     "e": 48520
+    },
+    {
+     "w": "that",
+     "s": 48520,
+     "e": 48820
+    },
+    {
+     "w": "used",
+     "s": 48820,
+     "e": 49020
+    },
+    {
+     "w": "to",
+     "s": 49020,
+     "e": 49140
+    },
+    {
+     "w": "be",
+     "s": 49140,
+     "e": 49240
+    },
+    {
+     "w": "made",
+     "s": 49240,
+     "e": 49440
+    },
+    {
+     "w": "by",
+     "s": 49440,
+     "e": 49660
+    },
+    {
+     "w": "someone",
+     "s": 49660,
+     "e": 50020
+    },
+    {
+     "w": "who",
+     "s": 50020,
+     "e": 50220
+    },
+    {
+     "w": "knew",
+     "s": 50220,
+     "e": 50440
+    },
+    {
+     "w": "the",
+     "s": 50440,
+     "e": 50620
+    },
+    {
+     "w": "team's",
+     "s": 50620,
+     "e": 50960
+    },
+    {
+     "w": "history",
+     "s": 50960,
+     "e": 51360
+    },
+    {
+     "w": "start",
+     "s": 51360,
+     "e": 51960
+    },
+    {
+     "w": "being",
+     "s": 51960,
+     "e": 52180
+    },
+    {
+     "w": "made",
+     "s": 52180,
+     "e": 52440
+    },
+    {
+     "w": "by",
+     "s": 52440,
+     "e": 52660
+    },
+    {
+     "w": "a",
+     "s": 52660,
+     "e": 52800
+    },
+    {
+     "w": "spreadsheet,",
+     "s": 52800,
+     "e": 53260
+    },
+    {
+     "w": "or",
+     "s": 53680,
+     "e": 53960
+    },
+    {
+     "w": "by",
+     "s": 53960,
+     "e": 54160
+    },
+    {
+     "w": "a",
+     "s": 54160,
+     "e": 54300
+    },
+    {
+     "w": "manager",
+     "s": 54300,
+     "e": 54640
+    },
+    {
+     "w": "three",
+     "s": 54640,
+     "e": 54920
+    },
+    {
+     "w": "time",
+     "s": 54920,
+     "e": 55200
+    },
+    {
+     "w": "zones",
+     "s": 55200,
+     "e": 55400
+    },
+    {
+     "w": "away,",
+     "s": 55400,
+     "e": 55820
+    },
+    {
+     "w": "or",
+     "s": 56120,
+     "e": 56440
+    },
+    {
+     "w": "by",
+     "s": 56440,
+     "e": 56620
+    },
+    {
+     "w": "nobody",
+     "s": 56620,
+     "e": 56920
+    },
+    {
+     "w": "at",
+     "s": 56920,
+     "e": 57100
+    },
+    {
+     "w": "all.",
+     "s": 57100,
+     "e": 57320
+    }
+   ]
+  },
+  {
+   "text": "Work slows in a way that is hard to attribute: not a stoppage, just a thousand small questions that no longer have an obvious owner.",
+   "s": 58040,
+   "e": 66140,
+   "words": [
+    {
+     "w": "Work",
+     "s": 58040,
+     "e": 58600
+    },
+    {
+     "w": "slows",
+     "s": 58600,
+     "e": 58940
+    },
+    {
+     "w": "in",
+     "s": 58940,
+     "e": 59200
+    },
+    {
+     "w": "a",
+     "s": 59200,
+     "e": 59360
+    },
+    {
+     "w": "way",
+     "s": 59360,
+     "e": 59520
+    },
+    {
+     "w": "that",
+     "s": 59520,
+     "e": 59780
+    },
+    {
+     "w": "is",
+     "s": 59780,
+     "e": 60080
+    },
+    {
+     "w": "hard",
+     "s": 60080,
+     "e": 60300
+    },
+    {
+     "w": "to",
+     "s": 60300,
+     "e": 60480
+    },
+    {
+     "w": "attribute:",
+     "s": 60480,
+     "e": 60900
+    },
+    {
+     "w": "not",
+     "s": 61640,
+     "e": 61860
+    },
+    {
+     "w": "a",
+     "s": 61860,
+     "e": 62000
+    },
+    {
+     "w": "stoppage,",
+     "s": 62000,
+     "e": 62440
+    },
+    {
+     "w": "just",
+     "s": 62760,
+     "e": 62920
+    },
+    {
+     "w": "a",
+     "s": 62920,
+     "e": 63140
+    },
+    {
+     "w": "thousand",
+     "s": 63140,
+     "e": 63500
+    },
+    {
+     "w": "small",
+     "s": 63500,
+     "e": 63960
+    },
+    {
+     "w": "questions",
+     "s": 63960,
+     "e": 64420
+    },
+    {
+     "w": "that",
+     "s": 64420,
+     "e": 64660
+    },
+    {
+     "w": "no",
+     "s": 64660,
+     "e": 64820
+    },
+    {
+     "w": "longer",
+     "s": 64820,
+     "e": 65060
+    },
+    {
+     "w": "have",
+     "s": 65060,
+     "e": 65300
+    },
+    {
+     "w": "an",
+     "s": 65300,
+     "e": 65420
+    },
+    {
+     "w": "obvious",
+     "s": 65420,
+     "e": 65780
+    },
+    {
+     "w": "owner.",
+     "s": 65780,
+     "e": 66140
+    }
+   ]
+  },
+  {
+   "text": "The middle layer was never really about control.",
+   "s": 67240,
+   "e": 69220,
+   "words": [
+    {
+     "w": "The",
+     "s": 67240,
+     "e": 67340
+    },
+    {
+     "w": "middle",
+     "s": 67340,
+     "e": 67520
+    },
+    {
+     "w": "layer",
+     "s": 67520,
+     "e": 67760
+    },
+    {
+     "w": "was",
+     "s": 67760,
+     "e": 67940
+    },
+    {
+     "w": "never",
+     "s": 67940,
+     "e": 68160
+    },
+    {
+     "w": "really",
+     "s": 68160,
+     "e": 68480
+    },
+    {
+     "w": "about",
+     "s": 68480,
+     "e": 68760
+    },
+    {
+     "w": "control.",
+     "s": 68760,
+     "e": 69220
+    }
+   ]
+  },
+  {
+   "text": "It was about translation, and translation is expensive because it requires someone who understands both languages.",
+   "s": 69740,
+   "e": 75740,
+   "words": [
+    {
+     "w": "It",
+     "s": 69740,
+     "e": 69900
+    },
+    {
+     "w": "was",
+     "s": 69900,
+     "e": 70000
+    },
+    {
+     "w": "about",
+     "s": 70000,
+     "e": 70220
+    },
+    {
+     "w": "translation,",
+     "s": 70220,
+     "e": 70780
+    },
+    {
+     "w": "and",
+     "s": 71680,
+     "e": 71700
+    },
+    {
+     "w": "translation",
+     "s": 71700,
+     "e": 72080
+    },
+    {
+     "w": "is",
+     "s": 72080,
+     "e": 72420
+    },
+    {
+     "w": "expensive",
+     "s": 72420,
+     "e": 72860
+    },
+    {
+     "w": "because",
+     "s": 72860,
+     "e": 73440
+    },
+    {
+     "w": "it",
+     "s": 73440,
+     "e": 73580
+    },
+    {
+     "w": "requires",
+     "s": 73580,
+     "e": 73880
+    },
+    {
+     "w": "someone",
+     "s": 73880,
+     "e": 74300
+    },
+    {
+     "w": "who",
+     "s": 74300,
+     "e": 74460
+    },
+    {
+     "w": "understands",
+     "s": 74460,
+     "e": 74920
+    },
+    {
+     "w": "both",
+     "s": 74920,
+     "e": 75240
+    },
+    {
+     "w": "languages.",
+     "s": 75240,
+     "e": 75740
+    }
+   ]
+  },
+  {
+   "text": "A senior team speaks in targets and quarters.",
+   "s": 76780,
+   "e": 79120,
+   "words": [
+    {
+     "w": "A",
+     "s": 76780,
+     "e": 77040
+    },
+    {
+     "w": "senior",
+     "s": 77040,
+     "e": 77260
+    },
+    {
+     "w": "team",
+     "s": 77260,
+     "e": 77620
+    },
+    {
+     "w": "speaks",
+     "s": 77620,
+     "e": 77880
+    },
+    {
+     "w": "in",
+     "s": 77880,
+     "e": 78100
+    },
+    {
+     "w": "targets",
+     "s": 78100,
+     "e": 78500
+    },
+    {
+     "w": "and",
+     "s": 78500,
+     "e": 78800
+    },
+    {
+     "w": "quarters.",
+     "s": 78800,
+     "e": 79120
+    }
+   ]
+  },
+  {
+   "text": "A working team speaks in customers, tools and the specific problem in front of them.",
+   "s": 79780,
+   "e": 84160,
+   "words": [
+    {
+     "w": "A",
+     "s": 79780,
+     "e": 79960
+    },
+    {
+     "w": "working",
+     "s": 79960,
+     "e": 80240
+    },
+    {
+     "w": "team",
+     "s": 80240,
+     "e": 80540
+    },
+    {
+     "w": "speaks",
+     "s": 80540,
+     "e": 80820
+    },
+    {
+     "w": "in",
+     "s": 80820,
+     "e": 81060
+    },
+    {
+     "w": "customers,",
+     "s": 81060,
+     "e": 81540
+    },
+    {
+     "w": "tools",
+     "s": 81840,
+     "e": 82160
+    },
+    {
+     "w": "and",
+     "s": 82420,
+     "e": 82640
+    },
+    {
+     "w": "the",
+     "s": 82640,
+     "e": 82760
+    },
+    {
+     "w": "specific",
+     "s": 82760,
+     "e": 83120
+    },
+    {
+     "w": "problem",
+     "s": 83120,
+     "e": 83480
+    },
+    {
+     "w": "in",
+     "s": 83480,
+     "e": 83740
+    },
+    {
+     "w": "front",
+     "s": 83740,
+     "e": 83860
+    },
+    {
+     "w": "of",
+     "s": 83860,
+     "e": 84000
+    },
+    {
+     "w": "them.",
+     "s": 84000,
+     "e": 84160
+    }
+   ]
+  },
+  {
+   "text": "Somebody has to stand in the middle and be accountable for both, and that person is the one who absorbs the pressure when the two versions of reality disagree.",
+   "s": 84980,
+   "e": 92480,
+   "words": [
+    {
+     "w": "Somebody",
+     "s": 84980,
+     "e": 85420
+    },
+    {
+     "w": "has",
+     "s": 85420,
+     "e": 85700
+    },
+    {
+     "w": "to",
+     "s": 85700,
+     "e": 85860
+    },
+    {
+     "w": "stand",
+     "s": 85860,
+     "e": 86060
+    },
+    {
+     "w": "in",
+     "s": 86060,
+     "e": 86200
+    },
+    {
+     "w": "the",
+     "s": 86200,
+     "e": 86300
+    },
+    {
+     "w": "middle",
+     "s": 86300,
+     "e": 86500
+    },
+    {
+     "w": "and",
+     "s": 86500,
+     "e": 86780
+    },
+    {
+     "w": "be",
+     "s": 86780,
+     "e": 86880
+    },
+    {
+     "w": "accountable",
+     "s": 86880,
+     "e": 87200
+    },
+    {
+     "w": "for",
+     "s": 87200,
+     "e": 87480
+    },
+    {
+     "w": "both,",
+     "s": 87480,
+     "e": 87720
+    },
+    {
+     "w": "and",
+     "s": 88180,
+     "e": 88520
+    },
+    {
+     "w": "that",
+     "s": 88520,
+     "e": 88680
+    },
+    {
+     "w": "person",
+     "s": 88680,
+     "e": 88900
+    },
+    {
+     "w": "is",
+     "s": 88900,
+     "e": 89220
+    },
+    {
+     "w": "the",
+     "s": 89220,
+     "e": 89340
+    },
+    {
+     "w": "one",
+     "s": 89340,
+     "e": 89520
+    },
+    {
+     "w": "who",
+     "s": 89520,
+     "e": 89680
+    },
+    {
+     "w": "absorbs",
+     "s": 89680,
+     "e": 90020
+    },
+    {
+     "w": "the",
+     "s": 90020,
+     "e": 90240
+    },
+    {
+     "w": "pressure",
+     "s": 90240,
+     "e": 90500
+    },
+    {
+     "w": "when",
+     "s": 90500,
+     "e": 90760
+    },
+    {
+     "w": "the",
+     "s": 90760,
+     "e": 90880
+    },
+    {
+     "w": "two",
+     "s": 90880,
+     "e": 91060
+    },
+    {
+     "w": "versions",
+     "s": 91060,
+     "e": 91380
+    },
+    {
+     "w": "of",
+     "s": 91380,
+     "e": 91540
+    },
+    {
+     "w": "reality",
+     "s": 91540,
+     "e": 91980
+    },
+    {
+     "w": "disagree.",
+     "s": 91980,
+     "e": 92480
+    }
+   ]
+  },
+  {
+   "text": "None of this defends bad management, and there is plenty of it.",
+   "s": 93760,
+   "e": 96680,
+   "words": [
+    {
+     "w": "None",
+     "s": 93760,
+     "e": 93860
+    },
+    {
+     "w": "of",
+     "s": 93860,
+     "e": 94000
+    },
+    {
+     "w": "this",
+     "s": 94000,
+     "e": 94140
+    },
+    {
+     "w": "defends",
+     "s": 94140,
+     "e": 94500
+    },
+    {
+     "w": "bad",
+     "s": 94500,
+     "e": 94820
+    },
+    {
+     "w": "management,",
+     "s": 94820,
+     "e": 95260
+    },
+    {
+     "w": "and",
+     "s": 95600,
+     "e": 95840
+    },
+    {
+     "w": "there",
+     "s": 95840,
+     "e": 95960
+    },
+    {
+     "w": "is",
+     "s": 95960,
+     "e": 96080
+    },
+    {
+     "w": "plenty",
+     "s": 96080,
+     "e": 96280
+    },
+    {
+     "w": "of",
+     "s": 96280,
+     "e": 96520
+    },
+    {
+     "w": "it.",
+     "s": 96520,
+     "e": 96680
+    }
+   ]
+  },
+  {
+   "text": "The point is narrower.",
+   "s": 97340,
+   "e": 98180,
+   "words": [
+    {
+     "w": "The",
+     "s": 97340,
+     "e": 97480
+    },
+    {
+     "w": "point",
+     "s": 97480,
+     "e": 97640
+    },
+    {
+     "w": "is",
+     "s": 97640,
+     "e": 97840
+    },
+    {
+     "w": "narrower.",
+     "s": 97840,
+     "e": 98180
+    }
+   ]
+  },
+  {
+   "text": "A layer that is easy to cut is not the same as a layer that is unnecessary, and the difference only becomes visible two years later, in the things that stopped happening.",
+   "s": 98860,
+   "e": 107780,
+   "words": [
+    {
+     "w": "A",
+     "s": 98860,
+     "e": 99100
+    },
+    {
+     "w": "layer",
+     "s": 99100,
+     "e": 99340
+    },
+    {
+     "w": "that",
+     "s": 99340,
+     "e": 99540
+    },
+    {
+     "w": "is",
+     "s": 99540,
+     "e": 99660
+    },
+    {
+     "w": "easy",
+     "s": 99660,
+     "e": 99880
+    },
+    {
+     "w": "to",
+     "s": 99880,
+     "e": 100080
+    },
+    {
+     "w": "cut",
+     "s": 100080,
+     "e": 100340
+    },
+    {
+     "w": "is",
+     "s": 100340,
+     "e": 100860
+    },
+    {
+     "w": "not",
+     "s": 100860,
+     "e": 101040
+    },
+    {
+     "w": "the",
+     "s": 101040,
+     "e": 101200
+    },
+    {
+     "w": "same",
+     "s": 101200,
+     "e": 101400
+    },
+    {
+     "w": "as",
+     "s": 101400,
+     "e": 101580
+    },
+    {
+     "w": "a",
+     "s": 101580,
+     "e": 101700
+    },
+    {
+     "w": "layer",
+     "s": 101700,
+     "e": 101900
+    },
+    {
+     "w": "that",
+     "s": 101900,
+     "e": 102080
+    },
+    {
+     "w": "is",
+     "s": 102080,
+     "e": 102180
+    },
+    {
+     "w": "unnecessary,",
+     "s": 102180,
+     "e": 102720
+    },
+    {
+     "w": "and",
+     "s": 103500,
+     "e": 103740
+    },
+    {
+     "w": "the",
+     "s": 103740,
+     "e": 103860
+    },
+    {
+     "w": "difference",
+     "s": 103860,
+     "e": 104120
+    },
+    {
+     "w": "only",
+     "s": 104120,
+     "e": 104440
+    },
+    {
+     "w": "becomes",
+     "s": 104440,
+     "e": 104740
+    },
+    {
+     "w": "visible",
+     "s": 104740,
+     "e": 105120
+    },
+    {
+     "w": "two",
+     "s": 105120,
+     "e": 105400
+    },
+    {
+     "w": "years",
+     "s": 105400,
+     "e": 105620
+    },
+    {
+     "w": "later,",
+     "s": 105620,
+     "e": 105940
+    },
+    {
+     "w": "in",
+     "s": 106440,
+     "e": 106600
+    },
+    {
+     "w": "the",
+     "s": 106600,
+     "e": 106720
+    },
+    {
+     "w": "things",
+     "s": 106720,
+     "e": 106940
+    },
+    {
+     "w": "that",
+     "s": 106940,
+     "e": 107120
+    },
+    {
+     "w": "stopped",
+     "s": 107120,
+     "e": 107400
+    },
+    {
+     "w": "happening.",
+     "s": 107400,
+     "e": 107780
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "layers",
+   "en": "levels of rank in an organisation",
+   "ar": "طبقات المستويات",
+   "ex": "fewer layers, faster decisions"
+  },
+  {
+   "w": "familiar",
+   "en": "well known to you",
+   "ar": "مألوف",
+   "ex": "The complaints are familiar."
+  },
+  {
+   "w": "flatten",
+   "en": "remove levels so the organisation becomes less tall",
+   "ar": "بيسطّح الهيكل",
+   "ex": "So companies flatten"
+  },
+  {
+   "w": "autonomy",
+   "en": "the freedom to decide for yourself",
+   "ar": "استقلالية",
+   "ex": "more autonomy for the people doing the work"
+  },
+  {
+   "w": "attribute",
+   "en": "say what caused something",
+   "ar": "ينسب السبب لـ",
+   "ex": "hard to attribute"
+  },
+  {
+   "w": "translation",
+   "en": "turning one language or world into another",
+   "ar": "ترجمة",
+   "ex": "It was about translation"
+  },
+  {
+   "w": "accountable",
+   "en": "responsible and expected to answer for it",
+   "ar": "مسؤول ومحاسَب",
+   "ex": "be accountable for both"
+  },
+  {
+   "w": "absorbs",
+   "en": "takes in and softens the effect of something",
+   "ar": "بيمتص الضغط",
+   "ex": "absorbs the pressure"
+  },
+  {
+   "w": "unnecessary",
+   "en": "not needed",
+   "ar": "مش ضروري",
+   "ex": "a layer that is unnecessary"
+  },
+  {
+   "w": "visible",
+   "en": "able to be seen",
+   "ar": "ظاهر",
+   "ex": "only becomes visible two years later"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is the middle layer the easiest to cut?",
+   "options": [
+    "a) Because removing it does not stop a machine or close a shop",
+    "b) Because managers are paid the most",
+    "c) Because it is legally separate"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the middle layer really do?",
+   "options": [
+    "a) It controls the budget",
+    "b) It translates between two languages of work",
+    "c) It writes the strategy"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When does the damage show up?",
+   "options": [
+    "a) Immediately",
+    "b) At the next annual report",
+    "c) Two years later, in the things that stopped happening"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.67,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 900,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 108.16,
+  "word_count": 303
+ }
+}
