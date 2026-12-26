@@ -1,0 +1,1847 @@
+{
+ "id": "c1-the-debt-that-is-someone-elses",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Debt That Is Someone Else's",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-debt-that-is-someone-elses.mp3",
+ "duration_s": 114.52,
+ "sentences": [
+  {
+   "text": "The Debt That Is Someone Else's",
+   "s": 0,
+   "e": 2440,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Debt",
+     "s": 400,
+     "e": 660
+    },
+    {
+     "w": "That",
+     "s": 660,
+     "e": 1040
+    },
+    {
+     "w": "Is",
+     "s": 1040,
+     "e": 1180
+    },
+    {
+     "w": "Someone",
+     "s": 1180,
+     "e": 1500
+    },
+    {
+     "w": "Else's",
+     "s": 1500,
+     "e": 2440
+    }
+   ]
+  },
+  {
+   "text": "A bank that lends money for a house carries a risk for thirty years.",
+   "s": 3060,
+   "e": 7620,
+   "words": [
+    {
+     "w": "A",
+     "s": 3060,
+     "e": 3260
+    },
+    {
+     "w": "bank",
+     "s": 3260,
+     "e": 3500
+    },
+    {
+     "w": "that",
+     "s": 3500,
+     "e": 3820
+    },
+    {
+     "w": "lends",
+     "s": 3820,
+     "e": 4080
+    },
+    {
+     "w": "money",
+     "s": 4080,
+     "e": 4420
+    },
+    {
+     "w": "for",
+     "s": 4420,
+     "e": 4740
+    },
+    {
+     "w": "a",
+     "s": 4740,
+     "e": 4940
+    },
+    {
+     "w": "house",
+     "s": 4940,
+     "e": 5280
+    },
+    {
+     "w": "carries",
+     "s": 5280,
+     "e": 5900
+    },
+    {
+     "w": "a",
+     "s": 5900,
+     "e": 6120
+    },
+    {
+     "w": "risk",
+     "s": 6120,
+     "e": 6380
+    },
+    {
+     "w": "for",
+     "s": 6380,
+     "e": 6740
+    },
+    {
+     "w": "thirty",
+     "s": 6740,
+     "e": 6970
+    },
+    {
+     "w": "years.",
+     "s": 7200,
+     "e": 7620
+    }
+   ]
+  },
+  {
+   "text": "A bank that sells the loan to somebody else carries it for an afternoon.",
+   "s": 8440,
+   "e": 12460,
+   "words": [
+    {
+     "w": "A",
+     "s": 8440,
+     "e": 8580
+    },
+    {
+     "w": "bank",
+     "s": 8580,
+     "e": 8760
+    },
+    {
+     "w": "that",
+     "s": 8760,
+     "e": 9000
+    },
+    {
+     "w": "sells",
+     "s": 9000,
+     "e": 9300
+    },
+    {
+     "w": "the",
+     "s": 9300,
+     "e": 9520
+    },
+    {
+     "w": "loan",
+     "s": 9520,
+     "e": 9720
+    },
+    {
+     "w": "to",
+     "s": 9720,
+     "e": 9940
+    },
+    {
+     "w": "somebody",
+     "s": 9940,
+     "e": 10280
+    },
+    {
+     "w": "else",
+     "s": 10280,
+     "e": 10660
+    },
+    {
+     "w": "carries",
+     "s": 10660,
+     "e": 11340
+    },
+    {
+     "w": "it",
+     "s": 11340,
+     "e": 11580
+    },
+    {
+     "w": "for",
+     "s": 11580,
+     "e": 11860
+    },
+    {
+     "w": "an",
+     "s": 11860,
+     "e": 12000
+    },
+    {
+     "w": "afternoon.",
+     "s": 12000,
+     "e": 12460
+    }
+   ]
+  },
+  {
+   "text": "That difference explains a great deal about how modern finance works, and why a crisis that begins with borrowers in one country can arrive, quite suddenly, in the pension of a teacher in another.",
+   "s": 13400,
+   "e": 25820,
+   "words": [
+    {
+     "w": "That",
+     "s": 13400,
+     "e": 13700
+    },
+    {
+     "w": "difference",
+     "s": 13700,
+     "e": 14140
+    },
+    {
+     "w": "explains",
+     "s": 14140,
+     "e": 14780
+    },
+    {
+     "w": "a",
+     "s": 14780,
+     "e": 15040
+    },
+    {
+     "w": "great",
+     "s": 15040,
+     "e": 15360
+    },
+    {
+     "w": "deal",
+     "s": 15360,
+     "e": 15760
+    },
+    {
+     "w": "about",
+     "s": 15760,
+     "e": 16080
+    },
+    {
+     "w": "how",
+     "s": 16080,
+     "e": 16420
+    },
+    {
+     "w": "modern",
+     "s": 16420,
+     "e": 16820
+    },
+    {
+     "w": "finance",
+     "s": 16820,
+     "e": 17340
+    },
+    {
+     "w": "works,",
+     "s": 17340,
+     "e": 17740
+    },
+    {
+     "w": "and",
+     "s": 17740,
+     "e": 18440
+    },
+    {
+     "w": "why",
+     "s": 18440,
+     "e": 18660
+    },
+    {
+     "w": "a",
+     "s": 18660,
+     "e": 18840
+    },
+    {
+     "w": "crisis",
+     "s": 18840,
+     "e": 19120
+    },
+    {
+     "w": "that",
+     "s": 19120,
+     "e": 19460
+    },
+    {
+     "w": "begins",
+     "s": 19460,
+     "e": 19860
+    },
+    {
+     "w": "with",
+     "s": 19860,
+     "e": 20180
+    },
+    {
+     "w": "borrowers",
+     "s": 20180,
+     "e": 20640
+    },
+    {
+     "w": "in",
+     "s": 20640,
+     "e": 21040
+    },
+    {
+     "w": "one",
+     "s": 21040,
+     "e": 21280
+    },
+    {
+     "w": "country",
+     "s": 21280,
+     "e": 21660
+    },
+    {
+     "w": "can",
+     "s": 21660,
+     "e": 22200
+    },
+    {
+     "w": "arrive,",
+     "s": 22200,
+     "e": 22580
+    },
+    {
+     "w": "quite",
+     "s": 22800,
+     "e": 23100
+    },
+    {
+     "w": "suddenly,",
+     "s": 23100,
+     "e": 23600
+    },
+    {
+     "w": "in",
+     "s": 23940,
+     "e": 24060
+    },
+    {
+     "w": "the",
+     "s": 24060,
+     "e": 24160
+    },
+    {
+     "w": "pension",
+     "s": 24160,
+     "e": 24460
+    },
+    {
+     "w": "of",
+     "s": 24460,
+     "e": 24780
+    },
+    {
+     "w": "a",
+     "s": 24780,
+     "e": 24900
+    },
+    {
+     "w": "teacher",
+     "s": 24900,
+     "e": 25140
+    },
+    {
+     "w": "in",
+     "s": 25140,
+     "e": 25540
+    },
+    {
+     "w": "another.",
+     "s": 25540,
+     "e": 25820
+    }
+   ]
+  },
+  {
+   "text": "The mechanism is called securitization, which is a dull word for a clever idea.",
+   "s": 26580,
+   "e": 31800,
+   "words": [
+    {
+     "w": "The",
+     "s": 26580,
+     "e": 27140
+    },
+    {
+     "w": "mechanism",
+     "s": 27140,
+     "e": 27440
+    },
+    {
+     "w": "is",
+     "s": 27440,
+     "e": 27840
+    },
+    {
+     "w": "called",
+     "s": 27840,
+     "e": 28180
+    },
+    {
+     "w": "securitization,",
+     "s": 28180,
+     "e": 29220
+    },
+    {
+     "w": "which",
+     "s": 29600,
+     "e": 29840
+    },
+    {
+     "w": "is",
+     "s": 29840,
+     "e": 30000
+    },
+    {
+     "w": "a",
+     "s": 30000,
+     "e": 30160
+    },
+    {
+     "w": "dull",
+     "s": 30160,
+     "e": 30320
+    },
+    {
+     "w": "word",
+     "s": 30320,
+     "e": 30660
+    },
+    {
+     "w": "for",
+     "s": 30660,
+     "e": 30960
+    },
+    {
+     "w": "a",
+     "s": 30960,
+     "e": 31200
+    },
+    {
+     "w": "clever",
+     "s": 31200,
+     "e": 31320
+    },
+    {
+     "w": "idea.",
+     "s": 31320,
+     "e": 31800
+    }
+   ]
+  },
+  {
+   "text": "Take a thousand loans, put them in a pool, and sell shares in the pool's future payments.",
+   "s": 32580,
+   "e": 37600,
+   "words": [
+    {
+     "w": "Take",
+     "s": 32580,
+     "e": 32840
+    },
+    {
+     "w": "a",
+     "s": 32840,
+     "e": 32960
+    },
+    {
+     "w": "thousand",
+     "s": 32960,
+     "e": 33280
+    },
+    {
+     "w": "loans,",
+     "s": 33280,
+     "e": 33700
+    },
+    {
+     "w": "put",
+     "s": 34020,
+     "e": 34260
+    },
+    {
+     "w": "them",
+     "s": 34260,
+     "e": 34420
+    },
+    {
+     "w": "in",
+     "s": 34420,
+     "e": 34540
+    },
+    {
+     "w": "a",
+     "s": 34540,
+     "e": 34660
+    },
+    {
+     "w": "pool,",
+     "s": 34660,
+     "e": 34940
+    },
+    {
+     "w": "and",
+     "s": 35320,
+     "e": 35480
+    },
+    {
+     "w": "sell",
+     "s": 35480,
+     "e": 35700
+    },
+    {
+     "w": "shares",
+     "s": 35700,
+     "e": 36100
+    },
+    {
+     "w": "in",
+     "s": 36100,
+     "e": 36420
+    },
+    {
+     "w": "the",
+     "s": 36420,
+     "e": 36540
+    },
+    {
+     "w": "pool's",
+     "s": 36540,
+     "e": 36900
+    },
+    {
+     "w": "future",
+     "s": 36900,
+     "e": 37160
+    },
+    {
+     "w": "payments.",
+     "s": 37160,
+     "e": 37600
+    }
+   ]
+  },
+  {
+   "text": "The buyer gets a steady income, the bank gets its money back to lend again, and the risk is spread across many people instead of sitting on one balance sheet.",
+   "s": 38300,
+   "e": 47880,
+   "words": [
+    {
+     "w": "The",
+     "s": 38300,
+     "e": 38540
+    },
+    {
+     "w": "buyer",
+     "s": 38540,
+     "e": 38840
+    },
+    {
+     "w": "gets",
+     "s": 38840,
+     "e": 39100
+    },
+    {
+     "w": "a",
+     "s": 39100,
+     "e": 39280
+    },
+    {
+     "w": "steady",
+     "s": 39280,
+     "e": 39540
+    },
+    {
+     "w": "income,",
+     "s": 39540,
+     "e": 40020
+    },
+    {
+     "w": "the",
+     "s": 40540,
+     "e": 40740
+    },
+    {
+     "w": "bank",
+     "s": 40740,
+     "e": 40940
+    },
+    {
+     "w": "gets",
+     "s": 40940,
+     "e": 41220
+    },
+    {
+     "w": "its",
+     "s": 41220,
+     "e": 41420
+    },
+    {
+     "w": "money",
+     "s": 41420,
+     "e": 41640
+    },
+    {
+     "w": "back",
+     "s": 41640,
+     "e": 41940
+    },
+    {
+     "w": "to",
+     "s": 41940,
+     "e": 42180
+    },
+    {
+     "w": "lend",
+     "s": 42180,
+     "e": 42340
+    },
+    {
+     "w": "again,",
+     "s": 42340,
+     "e": 42700
+    },
+    {
+     "w": "and",
+     "s": 43140,
+     "e": 43440
+    },
+    {
+     "w": "the",
+     "s": 43440,
+     "e": 43540
+    },
+    {
+     "w": "risk",
+     "s": 43540,
+     "e": 43780
+    },
+    {
+     "w": "is",
+     "s": 43780,
+     "e": 44040
+    },
+    {
+     "w": "spread",
+     "s": 44040,
+     "e": 44380
+    },
+    {
+     "w": "across",
+     "s": 44380,
+     "e": 44780
+    },
+    {
+     "w": "many",
+     "s": 44780,
+     "e": 45160
+    },
+    {
+     "w": "people",
+     "s": 45160,
+     "e": 45600
+    },
+    {
+     "w": "instead",
+     "s": 45600,
+     "e": 46160
+    },
+    {
+     "w": "of",
+     "s": 46160,
+     "e": 46300
+    },
+    {
+     "w": "sitting",
+     "s": 46300,
+     "e": 46580
+    },
+    {
+     "w": "on",
+     "s": 46580,
+     "e": 46980
+    },
+    {
+     "w": "one",
+     "s": 46980,
+     "e": 47280
+    },
+    {
+     "w": "balance",
+     "s": 47280,
+     "e": 47580
+    },
+    {
+     "w": "sheet.",
+     "s": 47580,
+     "e": 47880
+    }
+   ]
+  },
+  {
+   "text": "In theory this is good: capital moves to where it is needed, and no single institution carries everything.",
+   "s": 48720,
+   "e": 55000,
+   "words": [
+    {
+     "w": "In",
+     "s": 48720,
+     "e": 49000
+    },
+    {
+     "w": "theory",
+     "s": 49000,
+     "e": 49280
+    },
+    {
+     "w": "this",
+     "s": 49460,
+     "e": 49640
+    },
+    {
+     "w": "is",
+     "s": 49640,
+     "e": 49800
+    },
+    {
+     "w": "good:",
+     "s": 49800,
+     "e": 50040
+    },
+    {
+     "w": "capital",
+     "s": 50940,
+     "e": 51020
+    },
+    {
+     "w": "moves",
+     "s": 51020,
+     "e": 51320
+    },
+    {
+     "w": "to",
+     "s": 51320,
+     "e": 51560
+    },
+    {
+     "w": "where",
+     "s": 51560,
+     "e": 51740
+    },
+    {
+     "w": "it",
+     "s": 51740,
+     "e": 51840
+    },
+    {
+     "w": "is",
+     "s": 51840,
+     "e": 51980
+    },
+    {
+     "w": "needed,",
+     "s": 51980,
+     "e": 52280
+    },
+    {
+     "w": "and",
+     "s": 52280,
+     "e": 52820
+    },
+    {
+     "w": "no",
+     "s": 52820,
+     "e": 52980
+    },
+    {
+     "w": "single",
+     "s": 52980,
+     "e": 53380
+    },
+    {
+     "w": "institution",
+     "s": 53380,
+     "e": 54000
+    },
+    {
+     "w": "carries",
+     "s": 54000,
+     "e": 54520
+    },
+    {
+     "w": "everything.",
+     "s": 54520,
+     "e": 55000
+    }
+   ]
+  },
+  {
+   "text": "In practice it depends entirely on one question, which is whether the buyer can see what is inside the pool.",
+   "s": 55800,
+   "e": 62240,
+   "words": [
+    {
+     "w": "In",
+     "s": 55800,
+     "e": 56020
+    },
+    {
+     "w": "practice",
+     "s": 56020,
+     "e": 56420
+    },
+    {
+     "w": "it",
+     "s": 56680,
+     "e": 56860
+    },
+    {
+     "w": "depends",
+     "s": 56860,
+     "e": 57140
+    },
+    {
+     "w": "entirely",
+     "s": 57140,
+     "e": 57640
+    },
+    {
+     "w": "on",
+     "s": 57640,
+     "e": 58060
+    },
+    {
+     "w": "one",
+     "s": 58060,
+     "e": 58340
+    },
+    {
+     "w": "question,",
+     "s": 58340,
+     "e": 58800
+    },
+    {
+     "w": "which",
+     "s": 59160,
+     "e": 59380
+    },
+    {
+     "w": "is",
+     "s": 59380,
+     "e": 59520
+    },
+    {
+     "w": "whether",
+     "s": 59520,
+     "e": 59720
+    },
+    {
+     "w": "the",
+     "s": 59720,
+     "e": 59920
+    },
+    {
+     "w": "buyer",
+     "s": 59920,
+     "e": 60260
+    },
+    {
+     "w": "can",
+     "s": 60260,
+     "e": 60520
+    },
+    {
+     "w": "see",
+     "s": 60520,
+     "e": 60820
+    },
+    {
+     "w": "what",
+     "s": 60820,
+     "e": 61040
+    },
+    {
+     "w": "is",
+     "s": 61040,
+     "e": 61180
+    },
+    {
+     "w": "inside",
+     "s": 61180,
+     "e": 61760
+    },
+    {
+     "w": "the",
+     "s": 61760,
+     "e": 62000
+    },
+    {
+     "w": "pool.",
+     "s": 62000,
+     "e": 62240
+    }
+   ]
+  },
+  {
+   "text": "When the loans are described honestly, the market works.",
+   "s": 63300,
+   "e": 66240,
+   "words": [
+    {
+     "w": "When",
+     "s": 63300,
+     "e": 63540
+    },
+    {
+     "w": "the",
+     "s": 63540,
+     "e": 63680
+    },
+    {
+     "w": "loans",
+     "s": 63680,
+     "e": 63840
+    },
+    {
+     "w": "are",
+     "s": 63840,
+     "e": 64020
+    },
+    {
+     "w": "described",
+     "s": 64020,
+     "e": 64480
+    },
+    {
+     "w": "honestly,",
+     "s": 64480,
+     "e": 64960
+    },
+    {
+     "w": "the",
+     "s": 65440,
+     "e": 65600
+    },
+    {
+     "w": "market",
+     "s": 65600,
+     "e": 65820
+    },
+    {
+     "w": "works.",
+     "s": 65820,
+     "e": 66240
+    }
+   ]
+  },
+  {
+   "text": "When they are described in a language that makes a risky loan look like a safe one, the market prices the wrong thing, and the error travels through the system at the speed of the sale.",
+   "s": 66860,
+   "e": 76440,
+   "words": [
+    {
+     "w": "When",
+     "s": 66860,
+     "e": 67060
+    },
+    {
+     "w": "they",
+     "s": 67060,
+     "e": 67200
+    },
+    {
+     "w": "are",
+     "s": 67200,
+     "e": 67280
+    },
+    {
+     "w": "described",
+     "s": 67280,
+     "e": 67700
+    },
+    {
+     "w": "in",
+     "s": 67700,
+     "e": 67920
+    },
+    {
+     "w": "a",
+     "s": 67920,
+     "e": 68020
+    },
+    {
+     "w": "language",
+     "s": 68020,
+     "e": 68260
+    },
+    {
+     "w": "that",
+     "s": 68260,
+     "e": 68600
+    },
+    {
+     "w": "makes",
+     "s": 68600,
+     "e": 68820
+    },
+    {
+     "w": "a",
+     "s": 68820,
+     "e": 68980
+    },
+    {
+     "w": "risky",
+     "s": 68980,
+     "e": 69280
+    },
+    {
+     "w": "loan",
+     "s": 69280,
+     "e": 69680
+    },
+    {
+     "w": "look",
+     "s": 69680,
+     "e": 69940
+    },
+    {
+     "w": "like",
+     "s": 69940,
+     "e": 70140
+    },
+    {
+     "w": "a",
+     "s": 70140,
+     "e": 70280
+    },
+    {
+     "w": "safe",
+     "s": 70280,
+     "e": 70480
+    },
+    {
+     "w": "one,",
+     "s": 70480,
+     "e": 70780
+    },
+    {
+     "w": "the",
+     "s": 71160,
+     "e": 71380
+    },
+    {
+     "w": "market",
+     "s": 71380,
+     "e": 71640
+    },
+    {
+     "w": "prices",
+     "s": 71640,
+     "e": 72060
+    },
+    {
+     "w": "the",
+     "s": 72060,
+     "e": 72340
+    },
+    {
+     "w": "wrong",
+     "s": 72340,
+     "e": 72600
+    },
+    {
+     "w": "thing,",
+     "s": 72600,
+     "e": 73000
+    },
+    {
+     "w": "and",
+     "s": 73160,
+     "e": 73540
+    },
+    {
+     "w": "the",
+     "s": 73540,
+     "e": 73620
+    },
+    {
+     "w": "error",
+     "s": 73620,
+     "e": 73900
+    },
+    {
+     "w": "travels",
+     "s": 73900,
+     "e": 74400
+    },
+    {
+     "w": "through",
+     "s": 74400,
+     "e": 74720
+    },
+    {
+     "w": "the",
+     "s": 74720,
+     "e": 74900
+    },
+    {
+     "w": "system",
+     "s": 74900,
+     "e": 75240
+    },
+    {
+     "w": "at",
+     "s": 75240,
+     "e": 75540
+    },
+    {
+     "w": "the",
+     "s": 75540,
+     "e": 75660
+    },
+    {
+     "w": "speed",
+     "s": 75660,
+     "e": 75900
+    },
+    {
+     "w": "of",
+     "s": 75900,
+     "e": 76040
+    },
+    {
+     "w": "the",
+     "s": 76040,
+     "e": 76160
+    },
+    {
+     "w": "sale.",
+     "s": 76160,
+     "e": 76440
+    }
+   ]
+  },
+  {
+   "text": "The lesson of the last two decades is not that securitization is dangerous.",
+   "s": 77320,
+   "e": 81840,
+   "words": [
+    {
+     "w": "The",
+     "s": 77320,
+     "e": 77880
+    },
+    {
+     "w": "lesson",
+     "s": 77880,
+     "e": 78180
+    },
+    {
+     "w": "of",
+     "s": 78180,
+     "e": 78420
+    },
+    {
+     "w": "the",
+     "s": 78420,
+     "e": 78540
+    },
+    {
+     "w": "last",
+     "s": 78540,
+     "e": 78740
+    },
+    {
+     "w": "two",
+     "s": 78740,
+     "e": 78980
+    },
+    {
+     "w": "decades",
+     "s": 78980,
+     "e": 79420
+    },
+    {
+     "w": "is",
+     "s": 79420,
+     "e": 79780
+    },
+    {
+     "w": "not",
+     "s": 79780,
+     "e": 80000
+    },
+    {
+     "w": "that",
+     "s": 80000,
+     "e": 80180
+    },
+    {
+     "w": "securitization",
+     "s": 80180,
+     "e": 81020
+    },
+    {
+     "w": "is",
+     "s": 81020,
+     "e": 81320
+    },
+    {
+     "w": "dangerous.",
+     "s": 81320,
+     "e": 81840
+    }
+   ]
+  },
+  {
+   "text": "It is that distance is dangerous.",
+   "s": 82220,
+   "e": 84360,
+   "words": [
+    {
+     "w": "It",
+     "s": 82220,
+     "e": 82560
+    },
+    {
+     "w": "is",
+     "s": 82560,
+     "e": 82740
+    },
+    {
+     "w": "that",
+     "s": 82740,
+     "e": 83000
+    },
+    {
+     "w": "distance",
+     "s": 83000,
+     "e": 83420
+    },
+    {
+     "w": "is",
+     "s": 83420,
+     "e": 83880
+    },
+    {
+     "w": "dangerous.",
+     "s": 83880,
+     "e": 84360
+    }
+   ]
+  },
+  {
+   "text": "Every step between the borrower and the person who ends up with the risk is a step where information can be lost, simplified or improved upon, and the last holder is usually the one with the least ability to check.",
+   "s": 85280,
+   "e": 97520,
+   "words": [
+    {
+     "w": "Every",
+     "s": 85280,
+     "e": 85560
+    },
+    {
+     "w": "step",
+     "s": 85560,
+     "e": 85920
+    },
+    {
+     "w": "between",
+     "s": 85920,
+     "e": 86360
+    },
+    {
+     "w": "the",
+     "s": 86360,
+     "e": 86560
+    },
+    {
+     "w": "borrower",
+     "s": 86560,
+     "e": 86900
+    },
+    {
+     "w": "and",
+     "s": 86900,
+     "e": 87240
+    },
+    {
+     "w": "the",
+     "s": 87240,
+     "e": 87380
+    },
+    {
+     "w": "person",
+     "s": 87380,
+     "e": 87680
+    },
+    {
+     "w": "who",
+     "s": 87680,
+     "e": 87900
+    },
+    {
+     "w": "ends",
+     "s": 87900,
+     "e": 88180
+    },
+    {
+     "w": "up",
+     "s": 88180,
+     "e": 88420
+    },
+    {
+     "w": "with",
+     "s": 88420,
+     "e": 88580
+    },
+    {
+     "w": "the",
+     "s": 88580,
+     "e": 88740
+    },
+    {
+     "w": "risk",
+     "s": 88740,
+     "e": 88980
+    },
+    {
+     "w": "is",
+     "s": 88980,
+     "e": 89360
+    },
+    {
+     "w": "a",
+     "s": 89360,
+     "e": 89520
+    },
+    {
+     "w": "step",
+     "s": 89520,
+     "e": 89680
+    },
+    {
+     "w": "where",
+     "s": 89680,
+     "e": 89900
+    },
+    {
+     "w": "information",
+     "s": 89900,
+     "e": 90400
+    },
+    {
+     "w": "can",
+     "s": 90400,
+     "e": 90740
+    },
+    {
+     "w": "be",
+     "s": 90740,
+     "e": 90920
+    },
+    {
+     "w": "lost,",
+     "s": 90920,
+     "e": 91300
+    },
+    {
+     "w": "simplified",
+     "s": 91760,
+     "e": 92120
+    },
+    {
+     "w": "or",
+     "s": 92580,
+     "e": 92720
+    },
+    {
+     "w": "improved",
+     "s": 92720,
+     "e": 93160
+    },
+    {
+     "w": "upon,",
+     "s": 93160,
+     "e": 93500
+    },
+    {
+     "w": "and",
+     "s": 94040,
+     "e": 94320
+    },
+    {
+     "w": "the",
+     "s": 94320,
+     "e": 94420
+    },
+    {
+     "w": "last",
+     "s": 94420,
+     "e": 94680
+    },
+    {
+     "w": "holder",
+     "s": 94680,
+     "e": 95040
+    },
+    {
+     "w": "is",
+     "s": 95040,
+     "e": 95320
+    },
+    {
+     "w": "usually",
+     "s": 95320,
+     "e": 95620
+    },
+    {
+     "w": "the",
+     "s": 95620,
+     "e": 95840
+    },
+    {
+     "w": "one",
+     "s": 95840,
+     "e": 96020
+    },
+    {
+     "w": "with",
+     "s": 96020,
+     "e": 96260
+    },
+    {
+     "w": "the",
+     "s": 96260,
+     "e": 96400
+    },
+    {
+     "w": "least",
+     "s": 96400,
+     "e": 96620
+    },
+    {
+     "w": "ability",
+     "s": 96620,
+     "e": 96900
+    },
+    {
+     "w": "to",
+     "s": 96900,
+     "e": 97240
+    },
+    {
+     "w": "check.",
+     "s": 97240,
+     "e": 97520
+    }
+   ]
+  },
+  {
+   "text": "This is why the rules that matter are boring ones: what must be disclosed, who is liable if it is not, and whether the seller keeps a piece of its own product.",
+   "s": 98360,
+   "e": 107640,
+   "words": [
+    {
+     "w": "This",
+     "s": 98360,
+     "e": 98680
+    },
+    {
+     "w": "is",
+     "s": 98680,
+     "e": 98820
+    },
+    {
+     "w": "why",
+     "s": 98820,
+     "e": 99000
+    },
+    {
+     "w": "the",
+     "s": 99000,
+     "e": 99140
+    },
+    {
+     "w": "rules",
+     "s": 99140,
+     "e": 99360
+    },
+    {
+     "w": "that",
+     "s": 99360,
+     "e": 99600
+    },
+    {
+     "w": "matter",
+     "s": 99600,
+     "e": 99880
+    },
+    {
+     "w": "are",
+     "s": 99880,
+     "e": 100220
+    },
+    {
+     "w": "boring",
+     "s": 100220,
+     "e": 100560
+    },
+    {
+     "w": "ones:",
+     "s": 100560,
+     "e": 100980
+    },
+    {
+     "w": "what",
+     "s": 100980,
+     "e": 101700
+    },
+    {
+     "w": "must",
+     "s": 101700,
+     "e": 101940
+    },
+    {
+     "w": "be",
+     "s": 101940,
+     "e": 102120
+    },
+    {
+     "w": "disclosed,",
+     "s": 102120,
+     "e": 102600
+    },
+    {
+     "w": "who",
+     "s": 103280,
+     "e": 103400
+    },
+    {
+     "w": "is",
+     "s": 103400,
+     "e": 103520
+    },
+    {
+     "w": "liable",
+     "s": 103520,
+     "e": 103920
+    },
+    {
+     "w": "if",
+     "s": 103920,
+     "e": 104180
+    },
+    {
+     "w": "it",
+     "s": 104180,
+     "e": 104280
+    },
+    {
+     "w": "is",
+     "s": 104280,
+     "e": 104400
+    },
+    {
+     "w": "not,",
+     "s": 104400,
+     "e": 104700
+    },
+    {
+     "w": "and",
+     "s": 105200,
+     "e": 105320
+    },
+    {
+     "w": "whether",
+     "s": 105320,
+     "e": 105500
+    },
+    {
+     "w": "the",
+     "s": 105500,
+     "e": 105700
+    },
+    {
+     "w": "seller",
+     "s": 105700,
+     "e": 105940
+    },
+    {
+     "w": "keeps",
+     "s": 105940,
+     "e": 106240
+    },
+    {
+     "w": "a",
+     "s": 106240,
+     "e": 106420
+    },
+    {
+     "w": "piece",
+     "s": 106420,
+     "e": 106680
+    },
+    {
+     "w": "of",
+     "s": 106680,
+     "e": 106920
+    },
+    {
+     "w": "its",
+     "s": 106920,
+     "e": 107040
+    },
+    {
+     "w": "own",
+     "s": 107040,
+     "e": 107240
+    },
+    {
+     "w": "product.",
+     "s": 107240,
+     "e": 107640
+    }
+   ]
+  },
+  {
+   "text": "A market where the seller has some skin in the deal behaves differently from one where the seller has already left.",
+   "s": 108500,
+   "e": 114100,
+   "words": [
+    {
+     "w": "A",
+     "s": 108500,
+     "e": 108660
+    },
+    {
+     "w": "market",
+     "s": 108660,
+     "e": 108860
+    },
+    {
+     "w": "where",
+     "s": 108860,
+     "e": 109120
+    },
+    {
+     "w": "the",
+     "s": 109120,
+     "e": 109300
+    },
+    {
+     "w": "seller",
+     "s": 109300,
+     "e": 109560
+    },
+    {
+     "w": "has",
+     "s": 109560,
+     "e": 109760
+    },
+    {
+     "w": "some",
+     "s": 109760,
+     "e": 109960
+    },
+    {
+     "w": "skin",
+     "s": 109960,
+     "e": 110320
+    },
+    {
+     "w": "in",
+     "s": 110320,
+     "e": 110460
+    },
+    {
+     "w": "the",
+     "s": 110460,
+     "e": 110580
+    },
+    {
+     "w": "deal",
+     "s": 110580,
+     "e": 110860
+    },
+    {
+     "w": "behaves",
+     "s": 110860,
+     "e": 111340
+    },
+    {
+     "w": "differently",
+     "s": 111340,
+     "e": 111860
+    },
+    {
+     "w": "from",
+     "s": 111860,
+     "e": 112260
+    },
+    {
+     "w": "one",
+     "s": 112260,
+     "e": 112480
+    },
+    {
+     "w": "where",
+     "s": 112480,
+     "e": 112680
+    },
+    {
+     "w": "the",
+     "s": 112680,
+     "e": 112800
+    },
+    {
+     "w": "seller",
+     "s": 112800,
+     "e": 113120
+    },
+    {
+     "w": "has",
+     "s": 113120,
+     "e": 113400
+    },
+    {
+     "w": "already",
+     "s": 113400,
+     "e": 113760
+    },
+    {
+     "w": "left.",
+     "s": 113760,
+     "e": 114100
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "securitization",
+   "en": "packaging loans into tradable investments",
+   "ar": "تحويل القروض لأوراق مالية",
+   "ex": "The mechanism is called securitization"
+  },
+  {
+   "w": "pool",
+   "en": "a group of loans or assets held together",
+   "ar": "محفظة مجمّعة",
+   "ex": "put them in a pool"
+  },
+  {
+   "w": "balance sheet",
+   "en": "the statement of what a company owns and owes",
+   "ar": "الميزانية العمومية",
+   "ex": "sitting on one balance sheet"
+  },
+  {
+   "w": "capital",
+   "en": "money available to lend or invest",
+   "ar": "رأس المال",
+   "ex": "capital moves to where it is needed"
+  },
+  {
+   "w": "institution",
+   "en": "a large organisation such as a bank",
+   "ar": "مؤسسة",
+   "ex": "no single institution carries everything"
+  },
+  {
+   "w": "mechanism",
+   "en": "the way a process works",
+   "ar": "آلية",
+   "ex": "The mechanism is called securitization"
+  },
+  {
+   "w": "simplified",
+   "en": "made simpler, sometimes losing something important",
+   "ar": "مبسّط",
+   "ex": "information can be lost, simplified or improved upon"
+  },
+  {
+   "w": "disclosed",
+   "en": "made known openly",
+   "ar": "مُفصح عنه",
+   "ex": "what must be disclosed"
+  },
+  {
+   "w": "liable",
+   "en": "legally responsible",
+   "ar": "مسؤول قانونياً",
+   "ex": "who is liable if it is not"
+  },
+  {
+   "w": "shares",
+   "en": "units of ownership in something",
+   "ar": "أسهم أو حصص",
+   "ex": "sell shares in the pool's future payments"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does a bank gain by selling a loan?",
+   "options": [
+    "a) It stops carrying the risk for thirty years",
+    "b) It charges a higher interest rate",
+    "c) It avoids paying tax"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the market depend on entirely?",
+   "options": [
+    "a) The size of the bank",
+    "b) Whether the buyer can see what is inside the pool",
+    "c) The government's guarantee"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say the real danger is?",
+   "options": [
+    "a) Securitization itself",
+    "b) High interest rates",
+    "c) Distance between the borrower and the last holder of the risk"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 900,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 114.52,
+  "word_count": 324
+ }
+}
