@@ -1,0 +1,1795 @@
+{
+ "id": "c1-the-company-that-never-grows",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Company That Never Grows",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-company-that-never-grows.mp3",
+ "duration_s": 112.4,
+ "sentences": [
+  {
+   "text": "The Company That Never Grows",
+   "s": 0,
+   "e": 2000,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Company",
+     "s": 440,
+     "e": 800
+    },
+    {
+     "w": "That",
+     "s": 800,
+     "e": 1180
+    },
+    {
+     "w": "Never",
+     "s": 1180,
+     "e": 1540
+    },
+    {
+     "w": "Grows",
+     "s": 1540,
+     "e": 2000
+    }
+   ]
+  },
+  {
+   "text": "Business writing has a bias so strong that it is rarely noticed.",
+   "s": 3400,
+   "e": 6960,
+   "words": [
+    {
+     "w": "Business",
+     "s": 3400,
+     "e": 3520
+    },
+    {
+     "w": "writing",
+     "s": 3520,
+     "e": 3920
+    },
+    {
+     "w": "has",
+     "s": 3920,
+     "e": 4220
+    },
+    {
+     "w": "a",
+     "s": 4220,
+     "e": 4380
+    },
+    {
+     "w": "bias",
+     "s": 4380,
+     "e": 4700
+    },
+    {
+     "w": "so",
+     "s": 4700,
+     "e": 5040
+    },
+    {
+     "w": "strong",
+     "s": 5040,
+     "e": 5520
+    },
+    {
+     "w": "that",
+     "s": 5520,
+     "e": 5820
+    },
+    {
+     "w": "it",
+     "s": 5820,
+     "e": 6020
+    },
+    {
+     "w": "is",
+     "s": 6020,
+     "e": 6180
+    },
+    {
+     "w": "rarely",
+     "s": 6180,
+     "e": 6460
+    },
+    {
+     "w": "noticed.",
+     "s": 6460,
+     "e": 6960
+    }
+   ]
+  },
+  {
+   "text": "The interesting company is the one that grows.",
+   "s": 7860,
+   "e": 10020,
+   "words": [
+    {
+     "w": "The",
+     "s": 7860,
+     "e": 8020
+    },
+    {
+     "w": "interesting",
+     "s": 8020,
+     "e": 8380
+    },
+    {
+     "w": "company",
+     "s": 8380,
+     "e": 8820
+    },
+    {
+     "w": "is",
+     "s": 8820,
+     "e": 9180
+    },
+    {
+     "w": "the",
+     "s": 9180,
+     "e": 9340
+    },
+    {
+     "w": "one",
+     "s": 9340,
+     "e": 9520
+    },
+    {
+     "w": "that",
+     "s": 9520,
+     "e": 9780
+    },
+    {
+     "w": "grows.",
+     "s": 9780,
+     "e": 10020
+    }
+   ]
+  },
+  {
+   "text": "Every story has the same shape: a small firm, a clever idea, an investor, and then a number that gets bigger every year.",
+   "s": 11200,
+   "e": 19620,
+   "words": [
+    {
+     "w": "Every",
+     "s": 11200,
+     "e": 11540
+    },
+    {
+     "w": "story",
+     "s": 11540,
+     "e": 11840
+    },
+    {
+     "w": "has",
+     "s": 11840,
+     "e": 12160
+    },
+    {
+     "w": "the",
+     "s": 12160,
+     "e": 12360
+    },
+    {
+     "w": "same",
+     "s": 12360,
+     "e": 12540
+    },
+    {
+     "w": "shape:",
+     "s": 12540,
+     "e": 12860
+    },
+    {
+     "w": "a",
+     "s": 13480,
+     "e": 13680
+    },
+    {
+     "w": "small",
+     "s": 13680,
+     "e": 13920
+    },
+    {
+     "w": "firm,",
+     "s": 13920,
+     "e": 14260
+    },
+    {
+     "w": "a",
+     "s": 14720,
+     "e": 14880
+    },
+    {
+     "w": "clever",
+     "s": 14880,
+     "e": 15100
+    },
+    {
+     "w": "idea,",
+     "s": 15100,
+     "e": 15600
+    },
+    {
+     "w": "an",
+     "s": 16120,
+     "e": 16260
+    },
+    {
+     "w": "investor,",
+     "s": 16260,
+     "e": 16700
+    },
+    {
+     "w": "and",
+     "s": 17280,
+     "e": 17480
+    },
+    {
+     "w": "then",
+     "s": 17480,
+     "e": 17700
+    },
+    {
+     "w": "a",
+     "s": 17700,
+     "e": 17960
+    },
+    {
+     "w": "number",
+     "s": 17960,
+     "e": 18140
+    },
+    {
+     "w": "that",
+     "s": 18140,
+     "e": 18420
+    },
+    {
+     "w": "gets",
+     "s": 18420,
+     "e": 18600
+    },
+    {
+     "w": "bigger",
+     "s": 18600,
+     "e": 18940
+    },
+    {
+     "w": "every",
+     "s": 18940,
+     "e": 19300
+    },
+    {
+     "w": "year.",
+     "s": 19300,
+     "e": 19620
+    }
+   ]
+  },
+  {
+   "text": "The firms that choose not to grow are almost invisible, even though they are the majority.",
+   "s": 20660,
+   "e": 25340,
+   "words": [
+    {
+     "w": "The",
+     "s": 20660,
+     "e": 20900
+    },
+    {
+     "w": "firms",
+     "s": 20900,
+     "e": 21160
+    },
+    {
+     "w": "that",
+     "s": 21160,
+     "e": 21400
+    },
+    {
+     "w": "choose",
+     "s": 21400,
+     "e": 21600
+    },
+    {
+     "w": "not",
+     "s": 21600,
+     "e": 21860
+    },
+    {
+     "w": "to",
+     "s": 21860,
+     "e": 22060
+    },
+    {
+     "w": "grow",
+     "s": 22060,
+     "e": 22280
+    },
+    {
+     "w": "are",
+     "s": 22280,
+     "e": 22660
+    },
+    {
+     "w": "almost",
+     "s": 22660,
+     "e": 23040
+    },
+    {
+     "w": "invisible,",
+     "s": 23040,
+     "e": 23600
+    },
+    {
+     "w": "even",
+     "s": 24180,
+     "e": 24380
+    },
+    {
+     "w": "though",
+     "s": 24380,
+     "e": 24580
+    },
+    {
+     "w": "they",
+     "s": 24580,
+     "e": 24780
+    },
+    {
+     "w": "are",
+     "s": 24780,
+     "e": 24920
+    },
+    {
+     "w": "the",
+     "s": 24920,
+     "e": 25020
+    },
+    {
+     "w": "majority.",
+     "s": 25020,
+     "e": 25340
+    }
+   ]
+  },
+  {
+   "text": "A workshop with six people, a bakery that will not open a second shop, a software company that refuses to hire a sales team: these are decisions, not failures, and they are made for reasons that a spreadsheet cannot hold.",
+   "s": 25960,
+   "e": 40040,
+   "words": [
+    {
+     "w": "A",
+     "s": 25960,
+     "e": 26540
+    },
+    {
+     "w": "workshop",
+     "s": 26540,
+     "e": 26940
+    },
+    {
+     "w": "with",
+     "s": 26940,
+     "e": 27180
+    },
+    {
+     "w": "six",
+     "s": 27180,
+     "e": 27420
+    },
+    {
+     "w": "people,",
+     "s": 27420,
+     "e": 27780
+    },
+    {
+     "w": "a",
+     "s": 28440,
+     "e": 28500
+    },
+    {
+     "w": "bakery",
+     "s": 28500,
+     "e": 28820
+    },
+    {
+     "w": "that",
+     "s": 28820,
+     "e": 29140
+    },
+    {
+     "w": "will",
+     "s": 29140,
+     "e": 29300
+    },
+    {
+     "w": "not",
+     "s": 29300,
+     "e": 29480
+    },
+    {
+     "w": "open",
+     "s": 29480,
+     "e": 29760
+    },
+    {
+     "w": "a",
+     "s": 29760,
+     "e": 29920
+    },
+    {
+     "w": "second",
+     "s": 29920,
+     "e": 30160
+    },
+    {
+     "w": "shop,",
+     "s": 30160,
+     "e": 30480
+    },
+    {
+     "w": "a",
+     "s": 31040,
+     "e": 31200
+    },
+    {
+     "w": "software",
+     "s": 31200,
+     "e": 31560
+    },
+    {
+     "w": "company",
+     "s": 31560,
+     "e": 31880
+    },
+    {
+     "w": "that",
+     "s": 31880,
+     "e": 32180
+    },
+    {
+     "w": "refuses",
+     "s": 32180,
+     "e": 32600
+    },
+    {
+     "w": "to",
+     "s": 32600,
+     "e": 32920
+    },
+    {
+     "w": "hire",
+     "s": 32920,
+     "e": 33100
+    },
+    {
+     "w": "a",
+     "s": 33100,
+     "e": 33340
+    },
+    {
+     "w": "sales",
+     "s": 33340,
+     "e": 33520
+    },
+    {
+     "w": "team:",
+     "s": 33520,
+     "e": 33820
+    },
+    {
+     "w": "these",
+     "s": 34660,
+     "e": 34880
+    },
+    {
+     "w": "are",
+     "s": 34880,
+     "e": 35060
+    },
+    {
+     "w": "decisions,",
+     "s": 35060,
+     "e": 35560
+    },
+    {
+     "w": "not",
+     "s": 35980,
+     "e": 36140
+    },
+    {
+     "w": "failures,",
+     "s": 36140,
+     "e": 36560
+    },
+    {
+     "w": "and",
+     "s": 37260,
+     "e": 37380
+    },
+    {
+     "w": "they",
+     "s": 37380,
+     "e": 37520
+    },
+    {
+     "w": "are",
+     "s": 37520,
+     "e": 37580
+    },
+    {
+     "w": "made",
+     "s": 37580,
+     "e": 37800
+    },
+    {
+     "w": "for",
+     "s": 37800,
+     "e": 38060
+    },
+    {
+     "w": "reasons",
+     "s": 38060,
+     "e": 38420
+    },
+    {
+     "w": "that",
+     "s": 38420,
+     "e": 38700
+    },
+    {
+     "w": "a",
+     "s": 38700,
+     "e": 38840
+    },
+    {
+     "w": "spreadsheet",
+     "s": 38840,
+     "e": 39200
+    },
+    {
+     "w": "cannot",
+     "s": 39200,
+     "e": 39600
+    },
+    {
+     "w": "hold.",
+     "s": 39600,
+     "e": 40040
+    }
+   ]
+  },
+  {
+   "text": "The first reason is control.",
+   "s": 41120,
+   "e": 42500,
+   "words": [
+    {
+     "w": "The",
+     "s": 41120,
+     "e": 41280
+    },
+    {
+     "w": "first",
+     "s": 41280,
+     "e": 41520
+    },
+    {
+     "w": "reason",
+     "s": 41520,
+     "e": 41820
+    },
+    {
+     "w": "is",
+     "s": 41820,
+     "e": 42120
+    },
+    {
+     "w": "control.",
+     "s": 42120,
+     "e": 42500
+    }
+   ]
+  },
+  {
+   "text": "Growth brings capital, and capital brings people who expect a say.",
+   "s": 43840,
+   "e": 47060,
+   "words": [
+    {
+     "w": "Growth",
+     "s": 43840,
+     "e": 43920
+    },
+    {
+     "w": "brings",
+     "s": 43920,
+     "e": 44120
+    },
+    {
+     "w": "capital,",
+     "s": 44120,
+     "e": 44620
+    },
+    {
+     "w": "and",
+     "s": 44900,
+     "e": 45060
+    },
+    {
+     "w": "capital",
+     "s": 45060,
+     "e": 45380
+    },
+    {
+     "w": "brings",
+     "s": 45380,
+     "e": 45700
+    },
+    {
+     "w": "people",
+     "s": 45700,
+     "e": 46080
+    },
+    {
+     "w": "who",
+     "s": 46080,
+     "e": 46340
+    },
+    {
+     "w": "expect",
+     "s": 46340,
+     "e": 46640
+    },
+    {
+     "w": "a",
+     "s": 46640,
+     "e": 46740
+    },
+    {
+     "w": "say.",
+     "s": 46840,
+     "e": 47060
+    }
+   ]
+  },
+  {
+   "text": "A founder who takes an investor has bought a colleague, and the colleague's timetable is not the founder's.",
+   "s": 47920,
+   "e": 53360,
+   "words": [
+    {
+     "w": "A",
+     "s": 47920,
+     "e": 48200
+    },
+    {
+     "w": "founder",
+     "s": 48200,
+     "e": 48460
+    },
+    {
+     "w": "who",
+     "s": 48460,
+     "e": 48700
+    },
+    {
+     "w": "takes",
+     "s": 48700,
+     "e": 48900
+    },
+    {
+     "w": "an",
+     "s": 48900,
+     "e": 49060
+    },
+    {
+     "w": "investor",
+     "s": 49060,
+     "e": 49540
+    },
+    {
+     "w": "has",
+     "s": 49540,
+     "e": 49760
+    },
+    {
+     "w": "bought",
+     "s": 49760,
+     "e": 50020
+    },
+    {
+     "w": "a",
+     "s": 50020,
+     "e": 50180
+    },
+    {
+     "w": "colleague,",
+     "s": 50180,
+     "e": 50540
+    },
+    {
+     "w": "and",
+     "s": 51020,
+     "e": 51200
+    },
+    {
+     "w": "the",
+     "s": 51200,
+     "e": 51300
+    },
+    {
+     "w": "colleague's",
+     "s": 51300,
+     "e": 51740
+    },
+    {
+     "w": "timetable",
+     "s": 51740,
+     "e": 52080
+    },
+    {
+     "w": "is",
+     "s": 52080,
+     "e": 52440
+    },
+    {
+     "w": "not",
+     "s": 52440,
+     "e": 52660
+    },
+    {
+     "w": "the",
+     "s": 52660,
+     "e": 52820
+    },
+    {
+     "w": "founder's.",
+     "s": 52820,
+     "e": 53360
+    }
+   ]
+  },
+  {
+   "text": "The second is craft.",
+   "s": 53360,
+   "e": 55320,
+   "words": [
+    {
+     "w": "The",
+     "s": 53360,
+     "e": 54420
+    },
+    {
+     "w": "second",
+     "s": 54420,
+     "e": 54680
+    },
+    {
+     "w": "is",
+     "s": 54680,
+     "e": 55020
+    },
+    {
+     "w": "craft.",
+     "s": 55020,
+     "e": 55320
+    }
+   ]
+  },
+  {
+   "text": "Some work degrades when it is divided, and the people who are good at it know exactly where the line is.",
+   "s": 56440,
+   "e": 61700,
+   "words": [
+    {
+     "w": "Some",
+     "s": 56440,
+     "e": 56520
+    },
+    {
+     "w": "work",
+     "s": 56520,
+     "e": 56780
+    },
+    {
+     "w": "degrades",
+     "s": 56780,
+     "e": 57260
+    },
+    {
+     "w": "when",
+     "s": 57260,
+     "e": 57500
+    },
+    {
+     "w": "it",
+     "s": 57500,
+     "e": 57620
+    },
+    {
+     "w": "is",
+     "s": 57620,
+     "e": 57740
+    },
+    {
+     "w": "divided,",
+     "s": 57740,
+     "e": 58100
+    },
+    {
+     "w": "and",
+     "s": 58460,
+     "e": 58780
+    },
+    {
+     "w": "the",
+     "s": 58780,
+     "e": 58880
+    },
+    {
+     "w": "people",
+     "s": 58880,
+     "e": 59120
+    },
+    {
+     "w": "who",
+     "s": 59120,
+     "e": 59280
+    },
+    {
+     "w": "are",
+     "s": 59280,
+     "e": 59420
+    },
+    {
+     "w": "good",
+     "s": 59420,
+     "e": 59600
+    },
+    {
+     "w": "at",
+     "s": 59600,
+     "e": 59800
+    },
+    {
+     "w": "it",
+     "s": 59800,
+     "e": 59960
+    },
+    {
+     "w": "know",
+     "s": 59960,
+     "e": 60260
+    },
+    {
+     "w": "exactly",
+     "s": 60260,
+     "e": 60640
+    },
+    {
+     "w": "where",
+     "s": 60640,
+     "e": 60940
+    },
+    {
+     "w": "the",
+     "s": 60940,
+     "e": 61060
+    },
+    {
+     "w": "line",
+     "s": 61060,
+     "e": 61300
+    },
+    {
+     "w": "is.",
+     "s": 61300,
+     "e": 61700
+    }
+   ]
+  },
+  {
+   "text": "A restaurant that doubles its covers usually does not double its cooking; it changes what cooking means.",
+   "s": 62280,
+   "e": 68460,
+   "words": [
+    {
+     "w": "A",
+     "s": 62280,
+     "e": 62620
+    },
+    {
+     "w": "restaurant",
+     "s": 62620,
+     "e": 62880
+    },
+    {
+     "w": "that",
+     "s": 62880,
+     "e": 63260
+    },
+    {
+     "w": "doubles",
+     "s": 63260,
+     "e": 63560
+    },
+    {
+     "w": "its",
+     "s": 63560,
+     "e": 63800
+    },
+    {
+     "w": "covers",
+     "s": 63800,
+     "e": 64260
+    },
+    {
+     "w": "usually",
+     "s": 64260,
+     "e": 64700
+    },
+    {
+     "w": "does",
+     "s": 64700,
+     "e": 65080
+    },
+    {
+     "w": "not",
+     "s": 65080,
+     "e": 65320
+    },
+    {
+     "w": "double",
+     "s": 65320,
+     "e": 65640
+    },
+    {
+     "w": "its",
+     "s": 65640,
+     "e": 65840
+    },
+    {
+     "w": "cooking;",
+     "s": 65840,
+     "e": 66160
+    },
+    {
+     "w": "it",
+     "s": 66800,
+     "e": 66980
+    },
+    {
+     "w": "changes",
+     "s": 66980,
+     "e": 67360
+    },
+    {
+     "w": "what",
+     "s": 67360,
+     "e": 67660
+    },
+    {
+     "w": "cooking",
+     "s": 67660,
+     "e": 67960
+    },
+    {
+     "w": "means.",
+     "s": 67960,
+     "e": 68460
+    }
+   ]
+  },
+  {
+   "text": "The third is arithmetic, and it is the one nobody says out loud.",
+   "s": 69460,
+   "e": 73200,
+   "words": [
+    {
+     "w": "The",
+     "s": 69460,
+     "e": 69640
+    },
+    {
+     "w": "third",
+     "s": 69640,
+     "e": 69880
+    },
+    {
+     "w": "is",
+     "s": 69880,
+     "e": 70220
+    },
+    {
+     "w": "arithmetic,",
+     "s": 70220,
+     "e": 70600
+    },
+    {
+     "w": "and",
+     "s": 71180,
+     "e": 71500
+    },
+    {
+     "w": "it",
+     "s": 71500,
+     "e": 71660
+    },
+    {
+     "w": "is",
+     "s": 71660,
+     "e": 71780
+    },
+    {
+     "w": "the",
+     "s": 71780,
+     "e": 71940
+    },
+    {
+     "w": "one",
+     "s": 71940,
+     "e": 72120
+    },
+    {
+     "w": "nobody",
+     "s": 72120,
+     "e": 72500
+    },
+    {
+     "w": "says",
+     "s": 72500,
+     "e": 72780
+    },
+    {
+     "w": "out",
+     "s": 72780,
+     "e": 73000
+    },
+    {
+     "w": "loud.",
+     "s": 73000,
+     "e": 73200
+    }
+   ]
+  },
+  {
+   "text": "A larger business is not automatically a more profitable one.",
+   "s": 74040,
+   "e": 77180,
+   "words": [
+    {
+     "w": "A",
+     "s": 74040,
+     "e": 74360
+    },
+    {
+     "w": "larger",
+     "s": 74360,
+     "e": 74580
+    },
+    {
+     "w": "business",
+     "s": 74580,
+     "e": 74960
+    },
+    {
+     "w": "is",
+     "s": 74960,
+     "e": 75240
+    },
+    {
+     "w": "not",
+     "s": 75240,
+     "e": 75480
+    },
+    {
+     "w": "automatically",
+     "s": 75480,
+     "e": 75980
+    },
+    {
+     "w": "a",
+     "s": 75980,
+     "e": 76220
+    },
+    {
+     "w": "more",
+     "s": 76220,
+     "e": 76360
+    },
+    {
+     "w": "profitable",
+     "s": 76360,
+     "e": 76740
+    },
+    {
+     "w": "one.",
+     "s": 76740,
+     "e": 77180
+    }
+   ]
+  },
+  {
+   "text": "Growth consumes cash before it produces it, and a firm that grows quickly can be poorer every year while its revenue climbs.",
+   "s": 77180,
+   "e": 84620,
+   "words": [
+    {
+     "w": "Growth",
+     "s": 77180,
+     "e": 78220
+    },
+    {
+     "w": "consumes",
+     "s": 78220,
+     "e": 78680
+    },
+    {
+     "w": "cash",
+     "s": 78680,
+     "e": 79060
+    },
+    {
+     "w": "before",
+     "s": 79060,
+     "e": 79440
+    },
+    {
+     "w": "it",
+     "s": 79440,
+     "e": 79580
+    },
+    {
+     "w": "produces",
+     "s": 79580,
+     "e": 79860
+    },
+    {
+     "w": "it,",
+     "s": 79860,
+     "e": 80200
+    },
+    {
+     "w": "and",
+     "s": 80540,
+     "e": 80780
+    },
+    {
+     "w": "a",
+     "s": 80780,
+     "e": 80900
+    },
+    {
+     "w": "firm",
+     "s": 80900,
+     "e": 81080
+    },
+    {
+     "w": "that",
+     "s": 81080,
+     "e": 81300
+    },
+    {
+     "w": "grows",
+     "s": 81300,
+     "e": 81480
+    },
+    {
+     "w": "quickly",
+     "s": 81480,
+     "e": 81900
+    },
+    {
+     "w": "can",
+     "s": 81900,
+     "e": 82160
+    },
+    {
+     "w": "be",
+     "s": 82160,
+     "e": 82300
+    },
+    {
+     "w": "poorer",
+     "s": 82300,
+     "e": 82640
+    },
+    {
+     "w": "every",
+     "s": 82640,
+     "e": 83060
+    },
+    {
+     "w": "year",
+     "s": 83060,
+     "e": 83400
+    },
+    {
+     "w": "while",
+     "s": 83400,
+     "e": 83780
+    },
+    {
+     "w": "its",
+     "s": 83780,
+     "e": 83960
+    },
+    {
+     "w": "revenue",
+     "s": 83960,
+     "e": 84240
+    },
+    {
+     "w": "climbs.",
+     "s": 84240,
+     "e": 84620
+    }
+   ]
+  },
+  {
+   "text": "None of this is an argument against ambition.",
+   "s": 85860,
+   "e": 87860,
+   "words": [
+    {
+     "w": "None",
+     "s": 85860,
+     "e": 86040
+    },
+    {
+     "w": "of",
+     "s": 86040,
+     "e": 86220
+    },
+    {
+     "w": "this",
+     "s": 86220,
+     "e": 86380
+    },
+    {
+     "w": "is",
+     "s": 86380,
+     "e": 86580
+    },
+    {
+     "w": "an",
+     "s": 86580,
+     "e": 86740
+    },
+    {
+     "w": "argument",
+     "s": 86740,
+     "e": 87040
+    },
+    {
+     "w": "against",
+     "s": 87040,
+     "e": 87420
+    },
+    {
+     "w": "ambition.",
+     "s": 87420,
+     "e": 87860
+    }
+   ]
+  },
+  {
+   "text": "It is an argument for noticing that a company's size is a decision, and that staying small is a strategy with its own risks and its own returns.",
+   "s": 88660,
+   "e": 96800,
+   "words": [
+    {
+     "w": "It",
+     "s": 88660,
+     "e": 88820
+    },
+    {
+     "w": "is",
+     "s": 88820,
+     "e": 88920
+    },
+    {
+     "w": "an",
+     "s": 88920,
+     "e": 89060
+    },
+    {
+     "w": "argument",
+     "s": 89060,
+     "e": 89400
+    },
+    {
+     "w": "for",
+     "s": 89400,
+     "e": 89660
+    },
+    {
+     "w": "noticing",
+     "s": 89660,
+     "e": 90060
+    },
+    {
+     "w": "that",
+     "s": 90060,
+     "e": 90360
+    },
+    {
+     "w": "a",
+     "s": 90360,
+     "e": 90520
+    },
+    {
+     "w": "company's",
+     "s": 90520,
+     "e": 90960
+    },
+    {
+     "w": "size",
+     "s": 90960,
+     "e": 91260
+    },
+    {
+     "w": "is",
+     "s": 91260,
+     "e": 91560
+    },
+    {
+     "w": "a",
+     "s": 91560,
+     "e": 91700
+    },
+    {
+     "w": "decision,",
+     "s": 91700,
+     "e": 92120
+    },
+    {
+     "w": "and",
+     "s": 92580,
+     "e": 92940
+    },
+    {
+     "w": "that",
+     "s": 92940,
+     "e": 93080
+    },
+    {
+     "w": "staying",
+     "s": 93080,
+     "e": 93380
+    },
+    {
+     "w": "small",
+     "s": 93380,
+     "e": 93780
+    },
+    {
+     "w": "is",
+     "s": 93780,
+     "e": 94060
+    },
+    {
+     "w": "a",
+     "s": 94060,
+     "e": 94240
+    },
+    {
+     "w": "strategy",
+     "s": 94240,
+     "e": 94560
+    },
+    {
+     "w": "with",
+     "s": 94560,
+     "e": 94860
+    },
+    {
+     "w": "its",
+     "s": 94860,
+     "e": 95020
+    },
+    {
+     "w": "own",
+     "s": 95020,
+     "e": 95300
+    },
+    {
+     "w": "risks",
+     "s": 95300,
+     "e": 95620
+    },
+    {
+     "w": "and",
+     "s": 95620,
+     "e": 96060
+    },
+    {
+     "w": "its",
+     "s": 96060,
+     "e": 96180
+    },
+    {
+     "w": "own",
+     "s": 96180,
+     "e": 96420
+    },
+    {
+     "w": "returns.",
+     "s": 96420,
+     "e": 96800
+    }
+   ]
+  },
+  {
+   "text": "The firms that never grow are also the ones that never have to explain themselves to a market.",
+   "s": 97880,
+   "e": 102520,
+   "words": [
+    {
+     "w": "The",
+     "s": 97880,
+     "e": 98140
+    },
+    {
+     "w": "firms",
+     "s": 98140,
+     "e": 98380
+    },
+    {
+     "w": "that",
+     "s": 98380,
+     "e": 98580
+    },
+    {
+     "w": "never",
+     "s": 98580,
+     "e": 98860
+    },
+    {
+     "w": "grow",
+     "s": 98860,
+     "e": 99180
+    },
+    {
+     "w": "are",
+     "s": 99180,
+     "e": 99480
+    },
+    {
+     "w": "also",
+     "s": 99480,
+     "e": 99840
+    },
+    {
+     "w": "the",
+     "s": 99840,
+     "e": 100000
+    },
+    {
+     "w": "ones",
+     "s": 100000,
+     "e": 100200
+    },
+    {
+     "w": "that",
+     "s": 100200,
+     "e": 100420
+    },
+    {
+     "w": "never",
+     "s": 100420,
+     "e": 100740
+    },
+    {
+     "w": "have",
+     "s": 100740,
+     "e": 100960
+    },
+    {
+     "w": "to",
+     "s": 100960,
+     "e": 101120
+    },
+    {
+     "w": "explain",
+     "s": 101120,
+     "e": 101460
+    },
+    {
+     "w": "themselves",
+     "s": 101460,
+     "e": 101820
+    },
+    {
+     "w": "to",
+     "s": 101820,
+     "e": 102100
+    },
+    {
+     "w": "a",
+     "s": 102100,
+     "e": 102220
+    },
+    {
+     "w": "market.",
+     "s": 102220,
+     "e": 102520
+    }
+   ]
+  },
+  {
+   "text": "They answer to customers and to a bank, and then to nobody.",
+   "s": 103200,
+   "e": 106860,
+   "words": [
+    {
+     "w": "They",
+     "s": 103200,
+     "e": 103420
+    },
+    {
+     "w": "answer",
+     "s": 103420,
+     "e": 103700
+    },
+    {
+     "w": "to",
+     "s": 103700,
+     "e": 103960
+    },
+    {
+     "w": "customers",
+     "s": 103960,
+     "e": 104380
+    },
+    {
+     "w": "and",
+     "s": 104380,
+     "e": 104940
+    },
+    {
+     "w": "to",
+     "s": 104940,
+     "e": 105060
+    },
+    {
+     "w": "a",
+     "s": 105060,
+     "e": 105200
+    },
+    {
+     "w": "bank,",
+     "s": 105200,
+     "e": 105420
+    },
+    {
+     "w": "and",
+     "s": 105420,
+     "e": 106160
+    },
+    {
+     "w": "then",
+     "s": 106160,
+     "e": 106320
+    },
+    {
+     "w": "to",
+     "s": 106320,
+     "e": 106540
+    },
+    {
+     "w": "nobody.",
+     "s": 106540,
+     "e": 106860
+    }
+   ]
+  },
+  {
+   "text": "That is a kind of freedom, and it is worth knowing that it is still for sale.",
+   "s": 107900,
+   "e": 111960,
+   "words": [
+    {
+     "w": "That",
+     "s": 107900,
+     "e": 108100
+    },
+    {
+     "w": "is",
+     "s": 108100,
+     "e": 108240
+    },
+    {
+     "w": "a",
+     "s": 108240,
+     "e": 108380
+    },
+    {
+     "w": "kind",
+     "s": 108380,
+     "e": 108600
+    },
+    {
+     "w": "of",
+     "s": 108600,
+     "e": 108780
+    },
+    {
+     "w": "freedom,",
+     "s": 108780,
+     "e": 109080
+    },
+    {
+     "w": "and",
+     "s": 109080,
+     "e": 109860
+    },
+    {
+     "w": "it",
+     "s": 109860,
+     "e": 109960
+    },
+    {
+     "w": "is",
+     "s": 109960,
+     "e": 110120
+    },
+    {
+     "w": "worth",
+     "s": 110120,
+     "e": 110300
+    },
+    {
+     "w": "knowing",
+     "s": 110300,
+     "e": 110660
+    },
+    {
+     "w": "that",
+     "s": 110660,
+     "e": 110980
+    },
+    {
+     "w": "it",
+     "s": 110980,
+     "e": 111140
+    },
+    {
+     "w": "is",
+     "s": 111140,
+     "e": 111300
+    },
+    {
+     "w": "still",
+     "s": 111300,
+     "e": 111560
+    },
+    {
+     "w": "for",
+     "s": 111560,
+     "e": 111760
+    },
+    {
+     "w": "sale.",
+     "s": 111760,
+     "e": 111960
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "bias",
+   "en": "a leaning that makes you see things one way",
+   "ar": "تحيّز",
+   "ex": "Business writing has a bias"
+  },
+  {
+   "w": "workshop",
+   "en": "a small place where things are made or repaired",
+   "ar": "ورشة",
+   "ex": "A workshop with six people"
+  },
+  {
+   "w": "founder",
+   "en": "the person who started a company",
+   "ar": "مؤسس",
+   "ex": "A founder who takes an investor"
+  },
+  {
+   "w": "investor",
+   "en": "someone who puts money into a company",
+   "ar": "مستثمر",
+   "ex": "A founder who takes an investor has bought a colleague"
+  },
+  {
+   "w": "degrades",
+   "en": "becomes worse in quality",
+   "ar": "بيلاقي مستواه",
+   "ex": "Some work degrades when it is divided"
+  },
+  {
+   "w": "covers",
+   "en": "the number of customers a restaurant serves",
+   "ar": "عدد الأكلات أو الزباين",
+   "ex": "A restaurant that doubles its covers"
+  },
+  {
+   "w": "revenue",
+   "en": "the money a business takes in",
+   "ar": "الإيرادات",
+   "ex": "while its revenue climbs"
+  },
+  {
+   "w": "ambition",
+   "en": "the strong wish to achieve something",
+   "ar": "طموح",
+   "ex": "an argument against ambition"
+  },
+  {
+   "w": "strategy",
+   "en": "a plan for reaching a goal",
+   "ar": "استراتيجية",
+   "ex": "staying small is a strategy"
+  },
+  {
+   "w": "freedom",
+   "en": "the state of being able to choose for yourself",
+   "ar": "حرية",
+   "ex": "That is a kind of freedom"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why do some firms refuse to grow?",
+   "options": [
+    "a) Because growth brings investors who expect a say",
+    "b) Because they cannot find staff",
+    "c) Because banks refuse to lend to them"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens to some work when it is divided?",
+   "options": [
+    "a) It gets cheaper",
+    "b) It degrades in quality",
+    "c) It becomes more creative"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say a company's size is?",
+   "options": [
+    "a) Luck",
+    "b) A result of the market",
+    "c) A decision"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.68,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 840,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 112.4,
+  "word_count": 308
+ }
+}
