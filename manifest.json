@@ -1021,12 +1021,26 @@
    "audio": "audio/c1-the-company-that-never-grows.mp3",
    "audioSha256": "440c9cfa319f11d286ddda0c98196fcdc0c22da0357566ca4021bba16d319114",
    "image": "images/c1-the-company-that-never-grows.jpg"
+  },
+  {
+   "id": "a1-der-fussballabend",
+   "ver": 1,
+   "level": "A1",
+   "title": "Der Fußballabend",
+   "category": "Daily Life",
+   "date": "2026-12-26",
+   "words": 102,
+   "durationS": 52.44,
+   "file": "articles/a1-der-fussballabend.json",
+   "audio": "audio/a1-der-fussballabend.mp3",
+   "audioSha256": "7cc261492c3c213650cc87749086288deb5344a0b5076e04179861da6ad0b19f",
+   "image": "images/a1-der-fussballabend.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 74,
+ "version": 75,
  "series": [
   {
    "id": "series-phrasal-verbs",
