@@ -1007,12 +1007,26 @@
    "audio": "audio/c1-the-debt-that-is-someone-elses.mp3",
    "audioSha256": "9320e26ebb2be1077fc791cb1377317bd3cfaa8654ead662764edb52243dfc2b",
    "image": "images/c1-the-debt-that-is-someone-elses.jpg"
+  },
+  {
+   "id": "c1-the-company-that-never-grows",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Company That Never Grows",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 308,
+   "durationS": 112.4,
+   "file": "articles/c1-the-company-that-never-grows.json",
+   "audio": "audio/c1-the-company-that-never-grows.mp3",
+   "audioSha256": "440c9cfa319f11d286ddda0c98196fcdc0c22da0357566ca4021bba16d319114",
+   "image": "images/c1-the-company-that-never-grows.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 73,
+ "version": 74,
  "series": [
   {
    "id": "series-phrasal-verbs",
