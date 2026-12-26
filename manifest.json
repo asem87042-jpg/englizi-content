@@ -979,12 +979,26 @@
    "audio": "audio/c1-the-bill-for-the-weather.mp3",
    "audioSha256": "17b5113568f0d36dcd91c558b846d028eeddf07f69f5b67e3e258f8f670a3c9f",
    "image": "images/c1-the-bill-for-the-weather.jpg"
+  },
+  {
+   "id": "c1-the-manager-in-the-middle",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Manager in the Middle",
+   "category": "Deep Dive",
+   "date": "2026-12-26",
+   "words": 303,
+   "durationS": 108.16,
+   "file": "articles/c1-the-manager-in-the-middle.json",
+   "audio": "audio/c1-the-manager-in-the-middle.mp3",
+   "audioSha256": "9ab21e580a76428eeb533f95516c38dc81a6e003827d40227a55a3e7a369512e",
+   "image": "images/c1-the-manager-in-the-middle.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 71,
+ "version": 72,
  "series": [
   {
    "id": "series-phrasal-verbs",
