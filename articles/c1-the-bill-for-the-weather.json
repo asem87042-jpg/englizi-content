@@ -1,0 +1,1863 @@
+{
+ "id": "c1-the-bill-for-the-weather",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Bill for the Weather",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-bill-for-the-weather.mp3",
+ "duration_s": 112.48,
+ "sentences": [
+  {
+   "text": "The Bill for the Weather",
+   "s": 0,
+   "e": 1520,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Bill",
+     "s": 380,
+     "e": 680
+    },
+    {
+     "w": "for",
+     "s": 680,
+     "e": 1080
+    },
+    {
+     "w": "the",
+     "s": 1080,
+     "e": 1220
+    },
+    {
+     "w": "Weather",
+     "s": 1220,
+     "e": 1520
+    }
+   ]
+  },
+  {
+   "text": "Insurance is the business of putting a price on things that might happen.",
+   "s": 2520,
+   "e": 6680,
+   "words": [
+    {
+     "w": "Insurance",
+     "s": 2520,
+     "e": 3120
+    },
+    {
+     "w": "is",
+     "s": 3120,
+     "e": 3660
+    },
+    {
+     "w": "the",
+     "s": 3660,
+     "e": 3820
+    },
+    {
+     "w": "business",
+     "s": 3820,
+     "e": 4140
+    },
+    {
+     "w": "of",
+     "s": 4140,
+     "e": 4440
+    },
+    {
+     "w": "putting",
+     "s": 4440,
+     "e": 4660
+    },
+    {
+     "w": "a",
+     "s": 4660,
+     "e": 4840
+    },
+    {
+     "w": "price",
+     "s": 4840,
+     "e": 5140
+    },
+    {
+     "w": "on",
+     "s": 5140,
+     "e": 5580
+    },
+    {
+     "w": "things",
+     "s": 5580,
+     "e": 5880
+    },
+    {
+     "w": "that",
+     "s": 5880,
+     "e": 6060
+    },
+    {
+     "w": "might",
+     "s": 6060,
+     "e": 6260
+    },
+    {
+     "w": "happen.",
+     "s": 6260,
+     "e": 6680
+    }
+   ]
+  },
+  {
+   "text": "For a century that price was built from history: how often a river flooded, how many roofs a storm took, what the last fifty years suggested about the next one.",
+   "s": 7500,
+   "e": 18180,
+   "words": [
+    {
+     "w": "For",
+     "s": 7500,
+     "e": 7680
+    },
+    {
+     "w": "a",
+     "s": 7680,
+     "e": 7860
+    },
+    {
+     "w": "century",
+     "s": 7860,
+     "e": 8220
+    },
+    {
+     "w": "that",
+     "s": 8600,
+     "e": 8840
+    },
+    {
+     "w": "price",
+     "s": 8840,
+     "e": 9140
+    },
+    {
+     "w": "was",
+     "s": 9140,
+     "e": 9460
+    },
+    {
+     "w": "built",
+     "s": 9460,
+     "e": 9700
+    },
+    {
+     "w": "from",
+     "s": 9700,
+     "e": 10020
+    },
+    {
+     "w": "history:",
+     "s": 10020,
+     "e": 10460
+    },
+    {
+     "w": "how",
+     "s": 11220,
+     "e": 11360
+    },
+    {
+     "w": "often",
+     "s": 11360,
+     "e": 11640
+    },
+    {
+     "w": "a",
+     "s": 11640,
+     "e": 11800
+    },
+    {
+     "w": "river",
+     "s": 11800,
+     "e": 11980
+    },
+    {
+     "w": "flooded,",
+     "s": 11980,
+     "e": 12360
+    },
+    {
+     "w": "how",
+     "s": 12920,
+     "e": 13120
+    },
+    {
+     "w": "many",
+     "s": 13120,
+     "e": 13300
+    },
+    {
+     "w": "roofs",
+     "s": 13300,
+     "e": 13620
+    },
+    {
+     "w": "a",
+     "s": 13620,
+     "e": 13900
+    },
+    {
+     "w": "storm",
+     "s": 13900,
+     "e": 14200
+    },
+    {
+     "w": "took,",
+     "s": 14200,
+     "e": 14500
+    },
+    {
+     "w": "what",
+     "s": 15040,
+     "e": 15220
+    },
+    {
+     "w": "the",
+     "s": 15220,
+     "e": 15380
+    },
+    {
+     "w": "last",
+     "s": 15380,
+     "e": 15680
+    },
+    {
+     "w": "fifty",
+     "s": 15680,
+     "e": 15850
+    },
+    {
+     "w": "years",
+     "s": 16020,
+     "e": 16440
+    },
+    {
+     "w": "suggested",
+     "s": 16440,
+     "e": 17020
+    },
+    {
+     "w": "about",
+     "s": 17020,
+     "e": 17580
+    },
+    {
+     "w": "the",
+     "s": 17580,
+     "e": 17740
+    },
+    {
+     "w": "next",
+     "s": 17740,
+     "e": 17920
+    },
+    {
+     "w": "one.",
+     "s": 17920,
+     "e": 18180
+    }
+   ]
+  },
+  {
+   "text": "The arithmetic worked because the past was a reasonable guide to the future.",
+   "s": 18960,
+   "e": 23000,
+   "words": [
+    {
+     "w": "The",
+     "s": 18960,
+     "e": 19200
+    },
+    {
+     "w": "arithmetic",
+     "s": 19200,
+     "e": 19520
+    },
+    {
+     "w": "worked",
+     "s": 19520,
+     "e": 20100
+    },
+    {
+     "w": "because",
+     "s": 20100,
+     "e": 20560
+    },
+    {
+     "w": "the",
+     "s": 20560,
+     "e": 20740
+    },
+    {
+     "w": "past",
+     "s": 20740,
+     "e": 21140
+    },
+    {
+     "w": "was",
+     "s": 21140,
+     "e": 21480
+    },
+    {
+     "w": "a",
+     "s": 21480,
+     "e": 21640
+    },
+    {
+     "w": "reasonable",
+     "s": 21640,
+     "e": 22020
+    },
+    {
+     "w": "guide",
+     "s": 22020,
+     "e": 22360
+    },
+    {
+     "w": "to",
+     "s": 22360,
+     "e": 22600
+    },
+    {
+     "w": "the",
+     "s": 22600,
+     "e": 22700
+    },
+    {
+     "w": "future.",
+     "s": 22700,
+     "e": 23000
+    }
+   ]
+  },
+  {
+   "text": "It is a worse guide now, and the industry is quietly rebuilding itself around that fact.",
+   "s": 23660,
+   "e": 28680,
+   "words": [
+    {
+     "w": "It",
+     "s": 23660,
+     "e": 23860
+    },
+    {
+     "w": "is",
+     "s": 23860,
+     "e": 23960
+    },
+    {
+     "w": "a",
+     "s": 23960,
+     "e": 24080
+    },
+    {
+     "w": "worse",
+     "s": 24080,
+     "e": 24280
+    },
+    {
+     "w": "guide",
+     "s": 24280,
+     "e": 24580
+    },
+    {
+     "w": "now,",
+     "s": 24580,
+     "e": 24940
+    },
+    {
+     "w": "and",
+     "s": 25360,
+     "e": 25480
+    },
+    {
+     "w": "the",
+     "s": 25480,
+     "e": 25580
+    },
+    {
+     "w": "industry",
+     "s": 25580,
+     "e": 26080
+    },
+    {
+     "w": "is",
+     "s": 26080,
+     "e": 26340
+    },
+    {
+     "w": "quietly",
+     "s": 26340,
+     "e": 26700
+    },
+    {
+     "w": "rebuilding",
+     "s": 26700,
+     "e": 27300
+    },
+    {
+     "w": "itself",
+     "s": 27300,
+     "e": 27720
+    },
+    {
+     "w": "around",
+     "s": 27720,
+     "e": 28160
+    },
+    {
+     "w": "that",
+     "s": 28160,
+     "e": 28400
+    },
+    {
+     "w": "fact.",
+     "s": 28400,
+     "e": 28680
+    }
+   ]
+  },
+  {
+   "text": "A model that looks backwards sees a world that no longer exists, and the gap between the two is where insurers now lose money.",
+   "s": 28680,
+   "e": 36920,
+   "words": [
+    {
+     "w": "A",
+     "s": 28680,
+     "e": 29620
+    },
+    {
+     "w": "model",
+     "s": 29620,
+     "e": 29860
+    },
+    {
+     "w": "that",
+     "s": 29860,
+     "e": 30080
+    },
+    {
+     "w": "looks",
+     "s": 30080,
+     "e": 30320
+    },
+    {
+     "w": "backwards",
+     "s": 30320,
+     "e": 30780
+    },
+    {
+     "w": "sees",
+     "s": 30780,
+     "e": 31240
+    },
+    {
+     "w": "a",
+     "s": 31240,
+     "e": 31440
+    },
+    {
+     "w": "world",
+     "s": 31440,
+     "e": 31640
+    },
+    {
+     "w": "that",
+     "s": 31640,
+     "e": 31860
+    },
+    {
+     "w": "no",
+     "s": 31860,
+     "e": 32080
+    },
+    {
+     "w": "longer",
+     "s": 32080,
+     "e": 32380
+    },
+    {
+     "w": "exists,",
+     "s": 32380,
+     "e": 32880
+    },
+    {
+     "w": "and",
+     "s": 33340,
+     "e": 33580
+    },
+    {
+     "w": "the",
+     "s": 33580,
+     "e": 33700
+    },
+    {
+     "w": "gap",
+     "s": 33700,
+     "e": 33920
+    },
+    {
+     "w": "between",
+     "s": 33920,
+     "e": 34260
+    },
+    {
+     "w": "the",
+     "s": 34260,
+     "e": 34420
+    },
+    {
+     "w": "two",
+     "s": 34420,
+     "e": 34720
+    },
+    {
+     "w": "is",
+     "s": 34720,
+     "e": 35120
+    },
+    {
+     "w": "where",
+     "s": 35120,
+     "e": 35320
+    },
+    {
+     "w": "insurers",
+     "s": 35320,
+     "e": 35840
+    },
+    {
+     "w": "now",
+     "s": 35840,
+     "e": 36280
+    },
+    {
+     "w": "lose",
+     "s": 36280,
+     "e": 36600
+    },
+    {
+     "w": "money.",
+     "s": 36600,
+     "e": 36920
+    }
+   ]
+  },
+  {
+   "text": "So the pricing is changing in three visible ways.",
+   "s": 37780,
+   "e": 40500,
+   "words": [
+    {
+     "w": "So",
+     "s": 37780,
+     "e": 37800
+    },
+    {
+     "w": "the",
+     "s": 37800,
+     "e": 37940
+    },
+    {
+     "w": "pricing",
+     "s": 37940,
+     "e": 38220
+    },
+    {
+     "w": "is",
+     "s": 38220,
+     "e": 38580
+    },
+    {
+     "w": "changing",
+     "s": 38580,
+     "e": 38960
+    },
+    {
+     "w": "in",
+     "s": 38960,
+     "e": 39360
+    },
+    {
+     "w": "three",
+     "s": 39360,
+     "e": 39660
+    },
+    {
+     "w": "visible",
+     "s": 39660,
+     "e": 40000
+    },
+    {
+     "w": "ways.",
+     "s": 40000,
+     "e": 40500
+    }
+   ]
+  },
+  {
+   "text": "Premiums in exposed places are rising faster than anywhere else, sometimes by amounts that make a mortgage unaffordable.",
+   "s": 41480,
+   "e": 48060,
+   "words": [
+    {
+     "w": "Premiums",
+     "s": 41480,
+     "e": 41800
+    },
+    {
+     "w": "in",
+     "s": 41800,
+     "e": 41900
+    },
+    {
+     "w": "exposed",
+     "s": 41900,
+     "e": 42320
+    },
+    {
+     "w": "places",
+     "s": 42320,
+     "e": 42820
+    },
+    {
+     "w": "are",
+     "s": 42820,
+     "e": 43200
+    },
+    {
+     "w": "rising",
+     "s": 43200,
+     "e": 43560
+    },
+    {
+     "w": "faster",
+     "s": 43560,
+     "e": 43960
+    },
+    {
+     "w": "than",
+     "s": 43960,
+     "e": 44280
+    },
+    {
+     "w": "anywhere",
+     "s": 44280,
+     "e": 44620
+    },
+    {
+     "w": "else,",
+     "s": 44620,
+     "e": 45060
+    },
+    {
+     "w": "sometimes",
+     "s": 45480,
+     "e": 45880
+    },
+    {
+     "w": "by",
+     "s": 45880,
+     "e": 46200
+    },
+    {
+     "w": "amounts",
+     "s": 46200,
+     "e": 46480
+    },
+    {
+     "w": "that",
+     "s": 46480,
+     "e": 46700
+    },
+    {
+     "w": "make",
+     "s": 46700,
+     "e": 46880
+    },
+    {
+     "w": "a",
+     "s": 46880,
+     "e": 47040
+    },
+    {
+     "w": "mortgage",
+     "s": 47040,
+     "e": 47420
+    },
+    {
+     "w": "unaffordable.",
+     "s": 47420,
+     "e": 48060
+    }
+   ]
+  },
+  {
+   "text": "Some places are being withdrawn from altogether, which is a polite way of saying that a company has decided a town is no longer insurable.",
+   "s": 48780,
+   "e": 56300,
+   "words": [
+    {
+     "w": "Some",
+     "s": 48780,
+     "e": 49000
+    },
+    {
+     "w": "places",
+     "s": 49000,
+     "e": 49340
+    },
+    {
+     "w": "are",
+     "s": 49340,
+     "e": 49620
+    },
+    {
+     "w": "being",
+     "s": 49620,
+     "e": 49800
+    },
+    {
+     "w": "withdrawn",
+     "s": 49800,
+     "e": 50260
+    },
+    {
+     "w": "from",
+     "s": 50260,
+     "e": 50600
+    },
+    {
+     "w": "altogether,",
+     "s": 50600,
+     "e": 51160
+    },
+    {
+     "w": "which",
+     "s": 51540,
+     "e": 51840
+    },
+    {
+     "w": "is",
+     "s": 51840,
+     "e": 51960
+    },
+    {
+     "w": "a",
+     "s": 51960,
+     "e": 52080
+    },
+    {
+     "w": "polite",
+     "s": 52080,
+     "e": 52320
+    },
+    {
+     "w": "way",
+     "s": 52320,
+     "e": 52540
+    },
+    {
+     "w": "of",
+     "s": 52540,
+     "e": 52660
+    },
+    {
+     "w": "saying",
+     "s": 52660,
+     "e": 52940
+    },
+    {
+     "w": "that",
+     "s": 52940,
+     "e": 53360
+    },
+    {
+     "w": "a",
+     "s": 53360,
+     "e": 53480
+    },
+    {
+     "w": "company",
+     "s": 53480,
+     "e": 53720
+    },
+    {
+     "w": "has",
+     "s": 53720,
+     "e": 54000
+    },
+    {
+     "w": "decided",
+     "s": 54000,
+     "e": 54440
+    },
+    {
+     "w": "a",
+     "s": 54440,
+     "e": 54700
+    },
+    {
+     "w": "town",
+     "s": 54700,
+     "e": 54960
+    },
+    {
+     "w": "is",
+     "s": 54960,
+     "e": 55240
+    },
+    {
+     "w": "no",
+     "s": 55240,
+     "e": 55440
+    },
+    {
+     "w": "longer",
+     "s": 55440,
+     "e": 55800
+    },
+    {
+     "w": "insurable.",
+     "s": 55800,
+     "e": 56300
+    }
+   ]
+  },
+  {
+   "text": "And the contract itself is getting narrower: what counts as a flood, how a storm is measured, whether a wall is a defense or a liability.",
+   "s": 56300,
+   "e": 65420,
+   "words": [
+    {
+     "w": "And",
+     "s": 56300,
+     "e": 57220
+    },
+    {
+     "w": "the",
+     "s": 57220,
+     "e": 57300
+    },
+    {
+     "w": "contract",
+     "s": 57300,
+     "e": 57740
+    },
+    {
+     "w": "itself",
+     "s": 57740,
+     "e": 58200
+    },
+    {
+     "w": "is",
+     "s": 58200,
+     "e": 58560
+    },
+    {
+     "w": "getting",
+     "s": 58560,
+     "e": 58780
+    },
+    {
+     "w": "narrower:",
+     "s": 58780,
+     "e": 59220
+    },
+    {
+     "w": "what",
+     "s": 59860,
+     "e": 60060
+    },
+    {
+     "w": "counts",
+     "s": 60060,
+     "e": 60280
+    },
+    {
+     "w": "as",
+     "s": 60280,
+     "e": 60520
+    },
+    {
+     "w": "a",
+     "s": 60520,
+     "e": 60820
+    },
+    {
+     "w": "flood,",
+     "s": 60820,
+     "e": 60880
+    },
+    {
+     "w": "how",
+     "s": 61320,
+     "e": 61500
+    },
+    {
+     "w": "a",
+     "s": 61500,
+     "e": 61640
+    },
+    {
+     "w": "storm",
+     "s": 61640,
+     "e": 61920
+    },
+    {
+     "w": "is",
+     "s": 61920,
+     "e": 62120
+    },
+    {
+     "w": "measured,",
+     "s": 62120,
+     "e": 62460
+    },
+    {
+     "w": "whether",
+     "s": 62880,
+     "e": 63060
+    },
+    {
+     "w": "a",
+     "s": 63060,
+     "e": 63300
+    },
+    {
+     "w": "wall",
+     "s": 63300,
+     "e": 63560
+    },
+    {
+     "w": "is",
+     "s": 63560,
+     "e": 63860
+    },
+    {
+     "w": "a",
+     "s": 63860,
+     "e": 64000
+    },
+    {
+     "w": "defense",
+     "s": 64000,
+     "e": 64340
+    },
+    {
+     "w": "or",
+     "s": 64340,
+     "e": 64820
+    },
+    {
+     "w": "a",
+     "s": 64820,
+     "e": 64940
+    },
+    {
+     "w": "liability.",
+     "s": 64940,
+     "e": 65420
+    }
+   ]
+  },
+  {
+   "text": "None of this is a conspiracy.",
+   "s": 66340,
+   "e": 67640,
+   "words": [
+    {
+     "w": "None",
+     "s": 66340,
+     "e": 66440
+    },
+    {
+     "w": "of",
+     "s": 66440,
+     "e": 66600
+    },
+    {
+     "w": "this",
+     "s": 66600,
+     "e": 66800
+    },
+    {
+     "w": "is",
+     "s": 66800,
+     "e": 67020
+    },
+    {
+     "w": "a",
+     "s": 67020,
+     "e": 67180
+    },
+    {
+     "w": "conspiracy.",
+     "s": 67180,
+     "e": 67640
+    }
+   ]
+  },
+  {
+   "text": "An insurer that prices risk below its cost does not survive, and a market that cannot price a risk cannot cover it.",
+   "s": 68360,
+   "e": 75240,
+   "words": [
+    {
+     "w": "An",
+     "s": 68360,
+     "e": 68480
+    },
+    {
+     "w": "insurer",
+     "s": 68480,
+     "e": 68820
+    },
+    {
+     "w": "that",
+     "s": 68820,
+     "e": 69100
+    },
+    {
+     "w": "prices",
+     "s": 69100,
+     "e": 69460
+    },
+    {
+     "w": "risk",
+     "s": 69460,
+     "e": 69840
+    },
+    {
+     "w": "below",
+     "s": 69840,
+     "e": 70200
+    },
+    {
+     "w": "its",
+     "s": 70200,
+     "e": 70400
+    },
+    {
+     "w": "cost",
+     "s": 70400,
+     "e": 70760
+    },
+    {
+     "w": "does",
+     "s": 70760,
+     "e": 71180
+    },
+    {
+     "w": "not",
+     "s": 71180,
+     "e": 71380
+    },
+    {
+     "w": "survive,",
+     "s": 71380,
+     "e": 71820
+    },
+    {
+     "w": "and",
+     "s": 72120,
+     "e": 72480
+    },
+    {
+     "w": "a",
+     "s": 72480,
+     "e": 72600
+    },
+    {
+     "w": "market",
+     "s": 72600,
+     "e": 72800
+    },
+    {
+     "w": "that",
+     "s": 72800,
+     "e": 73120
+    },
+    {
+     "w": "cannot",
+     "s": 73120,
+     "e": 73320
+    },
+    {
+     "w": "price",
+     "s": 73320,
+     "e": 73680
+    },
+    {
+     "w": "a",
+     "s": 73680,
+     "e": 73840
+    },
+    {
+     "w": "risk",
+     "s": 73840,
+     "e": 74120
+    },
+    {
+     "w": "cannot",
+     "s": 74120,
+     "e": 74500
+    },
+    {
+     "w": "cover",
+     "s": 74500,
+     "e": 74880
+    },
+    {
+     "w": "it.",
+     "s": 74880,
+     "e": 75240
+    }
+   ]
+  },
+  {
+   "text": "But the consequence is political, because insurance is one of the few prices that everybody eventually has to pay.",
+   "s": 75620,
+   "e": 81920,
+   "words": [
+    {
+     "w": "But",
+     "s": 75620,
+     "e": 75840
+    },
+    {
+     "w": "the",
+     "s": 75840,
+     "e": 75960
+    },
+    {
+     "w": "consequence",
+     "s": 75960,
+     "e": 76440
+    },
+    {
+     "w": "is",
+     "s": 76440,
+     "e": 76820
+    },
+    {
+     "w": "political,",
+     "s": 76820,
+     "e": 77260
+    },
+    {
+     "w": "because",
+     "s": 77640,
+     "e": 78080
+    },
+    {
+     "w": "insurance",
+     "s": 78080,
+     "e": 78540
+    },
+    {
+     "w": "is",
+     "s": 78540,
+     "e": 78860
+    },
+    {
+     "w": "one",
+     "s": 78860,
+     "e": 79020
+    },
+    {
+     "w": "of",
+     "s": 79020,
+     "e": 79140
+    },
+    {
+     "w": "the",
+     "s": 79140,
+     "e": 79220
+    },
+    {
+     "w": "few",
+     "s": 79220,
+     "e": 79440
+    },
+    {
+     "w": "prices",
+     "s": 79440,
+     "e": 79840
+    },
+    {
+     "w": "that",
+     "s": 79840,
+     "e": 80080
+    },
+    {
+     "w": "everybody",
+     "s": 80080,
+     "e": 80520
+    },
+    {
+     "w": "eventually",
+     "s": 80520,
+     "e": 81140
+    },
+    {
+     "w": "has",
+     "s": 81140,
+     "e": 81500
+    },
+    {
+     "w": "to",
+     "s": 81500,
+     "e": 81720
+    },
+    {
+     "w": "pay.",
+     "s": 81720,
+     "e": 81920
+    }
+   ]
+  },
+  {
+   "text": "When a coast becomes expensive to insure, the cost does not disappear.",
+   "s": 81920,
+   "e": 86300,
+   "words": [
+    {
+     "w": "When",
+     "s": 81920,
+     "e": 82720
+    },
+    {
+     "w": "a",
+     "s": 82720,
+     "e": 82860
+    },
+    {
+     "w": "coast",
+     "s": 82860,
+     "e": 83080
+    },
+    {
+     "w": "becomes",
+     "s": 83080,
+     "e": 83480
+    },
+    {
+     "w": "expensive",
+     "s": 83480,
+     "e": 84000
+    },
+    {
+     "w": "to",
+     "s": 84000,
+     "e": 84260
+    },
+    {
+     "w": "insure,",
+     "s": 84260,
+     "e": 84660
+    },
+    {
+     "w": "the",
+     "s": 85060,
+     "e": 85160
+    },
+    {
+     "w": "cost",
+     "s": 85160,
+     "e": 85400
+    },
+    {
+     "w": "does",
+     "s": 85400,
+     "e": 85620
+    },
+    {
+     "w": "not",
+     "s": 85620,
+     "e": 85880
+    },
+    {
+     "w": "disappear.",
+     "s": 85880,
+     "e": 86300
+    }
+   ]
+  },
+  {
+   "text": "It moves to the owner, then to the buyer, then to the local tax base, and finally to whoever is left holding the property when nobody will buy it.",
+   "s": 86940,
+   "e": 95540,
+   "words": [
+    {
+     "w": "It",
+     "s": 86940,
+     "e": 87100
+    },
+    {
+     "w": "moves",
+     "s": 87100,
+     "e": 87320
+    },
+    {
+     "w": "to",
+     "s": 87320,
+     "e": 87540
+    },
+    {
+     "w": "the",
+     "s": 87540,
+     "e": 87660
+    },
+    {
+     "w": "owner,",
+     "s": 87660,
+     "e": 87980
+    },
+    {
+     "w": "then",
+     "s": 88420,
+     "e": 88620
+    },
+    {
+     "w": "to",
+     "s": 88620,
+     "e": 88800
+    },
+    {
+     "w": "the",
+     "s": 88800,
+     "e": 88920
+    },
+    {
+     "w": "buyer,",
+     "s": 88920,
+     "e": 89200
+    },
+    {
+     "w": "then",
+     "s": 89760,
+     "e": 89960
+    },
+    {
+     "w": "to",
+     "s": 89960,
+     "e": 90140
+    },
+    {
+     "w": "the",
+     "s": 90140,
+     "e": 90260
+    },
+    {
+     "w": "local",
+     "s": 90260,
+     "e": 90540
+    },
+    {
+     "w": "tax",
+     "s": 90540,
+     "e": 90820
+    },
+    {
+     "w": "base,",
+     "s": 90820,
+     "e": 91140
+    },
+    {
+     "w": "and",
+     "s": 91600,
+     "e": 91780
+    },
+    {
+     "w": "finally",
+     "s": 91780,
+     "e": 92100
+    },
+    {
+     "w": "to",
+     "s": 92100,
+     "e": 92600
+    },
+    {
+     "w": "whoever",
+     "s": 92600,
+     "e": 92800
+    },
+    {
+     "w": "is",
+     "s": 92800,
+     "e": 93120
+    },
+    {
+     "w": "left",
+     "s": 93120,
+     "e": 93340
+    },
+    {
+     "w": "holding",
+     "s": 93340,
+     "e": 93660
+    },
+    {
+     "w": "the",
+     "s": 93660,
+     "e": 93860
+    },
+    {
+     "w": "property",
+     "s": 93860,
+     "e": 94220
+    },
+    {
+     "w": "when",
+     "s": 94220,
+     "e": 94540
+    },
+    {
+     "w": "nobody",
+     "s": 94540,
+     "e": 94860
+    },
+    {
+     "w": "will",
+     "s": 94860,
+     "e": 95120
+    },
+    {
+     "w": "buy",
+     "s": 95120,
+     "e": 95300
+    },
+    {
+     "w": "it.",
+     "s": 95300,
+     "e": 95540
+    }
+   ]
+  },
+  {
+   "text": "The uncomfortable truth is that the industry is doing its job.",
+   "s": 96040,
+   "e": 99380,
+   "words": [
+    {
+     "w": "The",
+     "s": 96040,
+     "e": 96360
+    },
+    {
+     "w": "uncomfortable",
+     "s": 96360,
+     "e": 96740
+    },
+    {
+     "w": "truth",
+     "s": 96740,
+     "e": 97200
+    },
+    {
+     "w": "is",
+     "s": 97200,
+     "e": 97640
+    },
+    {
+     "w": "that",
+     "s": 97640,
+     "e": 97780
+    },
+    {
+     "w": "the",
+     "s": 97780,
+     "e": 97920
+    },
+    {
+     "w": "industry",
+     "s": 97920,
+     "e": 98300
+    },
+    {
+     "w": "is",
+     "s": 98300,
+     "e": 98640
+    },
+    {
+     "w": "doing",
+     "s": 98640,
+     "e": 98860
+    },
+    {
+     "w": "its",
+     "s": 98860,
+     "e": 99080
+    },
+    {
+     "w": "job.",
+     "s": 99080,
+     "e": 99380
+    }
+   ]
+  },
+  {
+   "text": "It is telling the world, in the only language it has, that some places are becoming dangerous to live in.",
+   "s": 100000,
+   "e": 105200,
+   "words": [
+    {
+     "w": "It",
+     "s": 100000,
+     "e": 100140
+    },
+    {
+     "w": "is",
+     "s": 100140,
+     "e": 100260
+    },
+    {
+     "w": "telling",
+     "s": 100260,
+     "e": 100520
+    },
+    {
+     "w": "the",
+     "s": 100520,
+     "e": 100720
+    },
+    {
+     "w": "world,",
+     "s": 100720,
+     "e": 100920
+    },
+    {
+     "w": "in",
+     "s": 100980,
+     "e": 101300
+    },
+    {
+     "w": "the",
+     "s": 101300,
+     "e": 101400
+    },
+    {
+     "w": "only",
+     "s": 101400,
+     "e": 101660
+    },
+    {
+     "w": "language",
+     "s": 101660,
+     "e": 101960
+    },
+    {
+     "w": "it",
+     "s": 101960,
+     "e": 102180
+    },
+    {
+     "w": "has,",
+     "s": 102180,
+     "e": 102500
+    },
+    {
+     "w": "that",
+     "s": 102800,
+     "e": 102940
+    },
+    {
+     "w": "some",
+     "s": 102940,
+     "e": 103200
+    },
+    {
+     "w": "places",
+     "s": 103200,
+     "e": 103500
+    },
+    {
+     "w": "are",
+     "s": 103500,
+     "e": 103760
+    },
+    {
+     "w": "becoming",
+     "s": 103760,
+     "e": 104080
+    },
+    {
+     "w": "dangerous",
+     "s": 104080,
+     "e": 104540
+    },
+    {
+     "w": "to",
+     "s": 104540,
+     "e": 104780
+    },
+    {
+     "w": "live",
+     "s": 104780,
+     "e": 104940
+    },
+    {
+     "w": "in.",
+     "s": 104940,
+     "e": 105200
+    }
+   ]
+  },
+  {
+   "text": "The failure is not that the message is being sent.",
+   "s": 105200,
+   "e": 108020,
+   "words": [
+    {
+     "w": "The",
+     "s": 105200,
+     "e": 105860
+    },
+    {
+     "w": "failure",
+     "s": 105860,
+     "e": 106180
+    },
+    {
+     "w": "is",
+     "s": 106180,
+     "e": 106500
+    },
+    {
+     "w": "not",
+     "s": 106500,
+     "e": 106680
+    },
+    {
+     "w": "that",
+     "s": 106680,
+     "e": 106820
+    },
+    {
+     "w": "the",
+     "s": 106820,
+     "e": 106960
+    },
+    {
+     "w": "message",
+     "s": 106960,
+     "e": 107220
+    },
+    {
+     "w": "is",
+     "s": 107220,
+     "e": 107460
+    },
+    {
+     "w": "being",
+     "s": 107460,
+     "e": 107640
+    },
+    {
+     "w": "sent.",
+     "s": 107640,
+     "e": 108020
+    }
+   ]
+  },
+  {
+   "text": "It is that nobody has built a way to hear it before the bill arrives.",
+   "s": 108640,
+   "e": 111940,
+   "words": [
+    {
+     "w": "It",
+     "s": 108640,
+     "e": 108720
+    },
+    {
+     "w": "is",
+     "s": 108720,
+     "e": 108820
+    },
+    {
+     "w": "that",
+     "s": 108820,
+     "e": 108960
+    },
+    {
+     "w": "nobody",
+     "s": 108960,
+     "e": 109340
+    },
+    {
+     "w": "has",
+     "s": 109340,
+     "e": 109640
+    },
+    {
+     "w": "built",
+     "s": 109640,
+     "e": 109860
+    },
+    {
+     "w": "a",
+     "s": 109860,
+     "e": 110060
+    },
+    {
+     "w": "way",
+     "s": 110060,
+     "e": 110260
+    },
+    {
+     "w": "to",
+     "s": 110260,
+     "e": 110440
+    },
+    {
+     "w": "hear",
+     "s": 110440,
+     "e": 110680
+    },
+    {
+     "w": "it",
+     "s": 110680,
+     "e": 110880
+    },
+    {
+     "w": "before",
+     "s": 110880,
+     "e": 111280
+    },
+    {
+     "w": "the",
+     "s": 111280,
+     "e": 111440
+    },
+    {
+     "w": "bill",
+     "s": 111440,
+     "e": 111580
+    },
+    {
+     "w": "arrives.",
+     "s": 111580,
+     "e": 111940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "premiums",
+   "en": "the amounts paid regularly for insurance cover",
+   "ar": "أقساط التأمين",
+   "ex": "Premiums in exposed places are rising faster than anywhere else"
+  },
+  {
+   "w": "exposed",
+   "en": "open to danger or damage",
+   "ar": "مكشوف ومعرّض",
+   "ex": "Premiums in exposed places"
+  },
+  {
+   "w": "insurable",
+   "en": "able to be covered by insurance",
+   "ar": "ينفع يتأمّن عليه",
+   "ex": "a town is no longer insurable"
+  },
+  {
+   "w": "withdrawn",
+   "en": "pulled back or taken away",
+   "ar": "اتسحب منه",
+   "ex": "Some places are being withdrawn from altogether"
+  },
+  {
+   "w": "narrower",
+   "en": "covering less than before",
+   "ar": "أضيق وأقل شمولاً",
+   "ex": "the contract itself is getting narrower"
+  },
+  {
+   "w": "defense",
+   "en": "something that protects you from harm",
+   "ar": "حماية ودفاع",
+   "ex": "whether a wall is a defense or a liability"
+  },
+  {
+   "w": "liability",
+   "en": "a responsibility that costs you money",
+   "ar": "مسؤولية أو عبء",
+   "ex": "whether a wall is a defense or a liability"
+  },
+  {
+   "w": "conspiracy",
+   "en": "a secret plan by several people to do something wrong",
+   "ar": "مؤامرة",
+   "ex": "None of this is a conspiracy."
+  },
+  {
+   "w": "consequence",
+   "en": "a result that follows from something",
+   "ar": "نتيجة أو تبعية",
+   "ex": "the consequence is political"
+  },
+  {
+   "w": "mortgage",
+   "en": "a loan taken to buy a property",
+   "ar": "قرض عقاري",
+   "ex": "amounts that make a mortgage unaffordable"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why is the old pricing model failing?",
+   "options": [
+    "a) Because it looks backwards at a world that no longer exists",
+    "b) Because insurers are careless",
+    "c) Because customers lie about their homes"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happens when a coast becomes expensive to insure?",
+   "options": [
+    "a) The risk disappears",
+    "b) The cost moves to the owner, then the buyer, then the local tax base",
+    "c) The government pays for everything"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say the real failure is?",
+   "options": [
+    "a) That the industry is overcharging",
+    "b) That the message is wrong",
+    "c) That nobody has built a way to hear the message before the bill arrives"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.69,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 760,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 112.48,
+  "word_count": 323
+ }
+}
