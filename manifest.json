@@ -1035,12 +1035,26 @@
    "audio": "audio/a1-der-fussballabend.mp3",
    "audioSha256": "7cc261492c3c213650cc87749086288deb5344a0b5076e04179861da6ad0b19f",
    "image": "images/a1-der-fussballabend.jpg"
+  },
+  {
+   "id": "a1-im-kino",
+   "ver": 1,
+   "level": "A1",
+   "title": "Im Kino",
+   "category": "Daily Life",
+   "date": "2026-12-26",
+   "words": 94,
+   "durationS": 43.68,
+   "file": "articles/a1-im-kino.json",
+   "audio": "audio/a1-im-kino.mp3",
+   "audioSha256": "23076461a5df3facec053353c480ea258cdf4e0493350495c65b1d9062fecd76",
+   "image": "images/a1-im-kino.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-26",
- "version": 75,
+ "version": 76,
  "series": [
   {
    "id": "series-phrasal-verbs",
