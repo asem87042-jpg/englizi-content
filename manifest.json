@@ -1063,12 +1063,26 @@
    "audio": "audio/c1-marketing-capsule-ep10.mp3",
    "audioSha256": "9b8c5862cbe1b68ac098fcf4b1041d182df77879bf74e218cefcbd8b152d3471",
    "image": "images/c1-marketing-capsule-ep10.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep11",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 11: The Sale That Never Ended",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 1777,
+   "durationS": 762.9,
+   "file": "articles/c1-marketing-capsule-ep11.json",
+   "audio": "audio/c1-marketing-capsule-ep11.mp3",
+   "audioSha256": "032ff31051005ec7afd86bc00d45a2e2709a0e86f9861aa92541fd874ebbda25",
+   "image": "images/c1-marketing-capsule-ep11.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-26",
- "version": 77,
+ "updatedAt": "2026-12-27",
+ "version": 78,
  "series": [
   {
    "id": "series-phrasal-verbs",
