@@ -1133,12 +1133,26 @@
    "audio": "audio/c1-the-refund-that-sells.mp3",
    "audioSha256": "0605c14eccbce88bc36a018598e800fa00fb8ef0ec9d3b0fb97e893995da9e9e",
    "image": "images/c1-the-refund-that-sells.jpg"
+  },
+  {
+   "id": "c1-the-supplier-in-the-margin",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Supplier in the Margin",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 331,
+   "durationS": 107.8,
+   "file": "articles/c1-the-supplier-in-the-margin.json",
+   "audio": "audio/c1-the-supplier-in-the-margin.mp3",
+   "audioSha256": "92676aa91431dbe76ea56ac0120969a23bdf000d1ba712a2cce99bb8f3d5575d",
+   "image": "images/c1-the-supplier-in-the-margin.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 82,
+ "version": 83,
  "series": [
   {
    "id": "series-phrasal-verbs",
