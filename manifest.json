@@ -1147,12 +1147,26 @@
    "audio": "audio/c1-the-supplier-in-the-margin.mp3",
    "audioSha256": "92676aa91431dbe76ea56ac0120969a23bdf000d1ba712a2cce99bb8f3d5575d",
    "image": "images/c1-the-supplier-in-the-margin.jpg"
+  },
+  {
+   "id": "a1-das-paket",
+   "ver": 1,
+   "level": "A1",
+   "title": "Das Paket",
+   "category": "Daily Life",
+   "date": "2026-12-27",
+   "words": 95,
+   "durationS": 44.0,
+   "file": "articles/a1-das-paket.json",
+   "audio": "audio/a1-das-paket.mp3",
+   "audioSha256": "e120a794a7f31cb1d2a085488ff524e1ffdb11a31ae89d99530a8b898b630c88",
+   "image": "images/a1-das-paket.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 83,
+ "version": 84,
  "series": [
   {
    "id": "series-phrasal-verbs",
