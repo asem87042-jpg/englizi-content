@@ -1,0 +1,1953 @@
+{
+ "id": "c1-the-price-that-only-exists-in-a-bundle",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Price That Only Exists in a Bundle",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-price-that-only-exists-in-a-bundle.mp3",
+ "duration_s": 112.8,
+ "sentences": [
+  {
+   "text": "The Price That Only Exists in a Bundle",
+   "s": 0,
+   "e": 2520,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Price",
+     "s": 420,
+     "e": 720
+    },
+    {
+     "w": "That",
+     "s": 720,
+     "e": 960
+    },
+    {
+     "w": "Only",
+     "s": 960,
+     "e": 1300
+    },
+    {
+     "w": "Exists",
+     "s": 1300,
+     "e": 1800
+    },
+    {
+     "w": "in",
+     "s": 1800,
+     "e": 2100
+    },
+    {
+     "w": "a",
+     "s": 2100,
+     "e": 2280
+    },
+    {
+     "w": "Bundle",
+     "s": 2280,
+     "e": 2520
+    }
+   ]
+  },
+  {
+   "text": "A bundle is a price that cannot be compared to anything.",
+   "s": 3200,
+   "e": 6240,
+   "words": [
+    {
+     "w": "A",
+     "s": 3200,
+     "e": 3360
+    },
+    {
+     "w": "bundle",
+     "s": 3360,
+     "e": 3660
+    },
+    {
+     "w": "is",
+     "s": 3660,
+     "e": 3960
+    },
+    {
+     "w": "a",
+     "s": 3960,
+     "e": 4140
+    },
+    {
+     "w": "price",
+     "s": 4140,
+     "e": 4360
+    },
+    {
+     "w": "that",
+     "s": 4360,
+     "e": 4620
+    },
+    {
+     "w": "cannot",
+     "s": 4620,
+     "e": 4940
+    },
+    {
+     "w": "be",
+     "s": 4940,
+     "e": 5220
+    },
+    {
+     "w": "compared",
+     "s": 5220,
+     "e": 5600
+    },
+    {
+     "w": "to",
+     "s": 5600,
+     "e": 5860
+    },
+    {
+     "w": "anything.",
+     "s": 5860,
+     "e": 6240
+    }
+   ]
+  },
+  {
+   "text": "That is not a side effect of bundling.",
+   "s": 6900,
+   "e": 8640,
+   "words": [
+    {
+     "w": "That",
+     "s": 6900,
+     "e": 7160
+    },
+    {
+     "w": "is",
+     "s": 7160,
+     "e": 7240
+    },
+    {
+     "w": "not",
+     "s": 7240,
+     "e": 7400
+    },
+    {
+     "w": "a",
+     "s": 7400,
+     "e": 7560
+    },
+    {
+     "w": "side",
+     "s": 7560,
+     "e": 7820
+    },
+    {
+     "w": "effect",
+     "s": 7820,
+     "e": 8040
+    },
+    {
+     "w": "of",
+     "s": 8040,
+     "e": 8300
+    },
+    {
+     "w": "bundling.",
+     "s": 8300,
+     "e": 8640
+    }
+   ]
+  },
+  {
+   "text": "It is the reason for it.",
+   "s": 8880,
+   "e": 10440,
+   "words": [
+    {
+     "w": "It",
+     "s": 8880,
+     "e": 9160
+    },
+    {
+     "w": "is",
+     "s": 9160,
+     "e": 9300
+    },
+    {
+     "w": "the",
+     "s": 9300,
+     "e": 9480
+    },
+    {
+     "w": "reason",
+     "s": 9480,
+     "e": 9780
+    },
+    {
+     "w": "for",
+     "s": 9780,
+     "e": 10140
+    },
+    {
+     "w": "it.",
+     "s": 10140,
+     "e": 10440
+    }
+   ]
+  },
+  {
+   "text": "When a customer can buy the parts separately, every part has a price that a competitor can beat.",
+   "s": 11160,
+   "e": 16020,
+   "words": [
+    {
+     "w": "When",
+     "s": 11160,
+     "e": 11320
+    },
+    {
+     "w": "a",
+     "s": 11320,
+     "e": 11480
+    },
+    {
+     "w": "customer",
+     "s": 11480,
+     "e": 11700
+    },
+    {
+     "w": "can",
+     "s": 11700,
+     "e": 11960
+    },
+    {
+     "w": "buy",
+     "s": 11960,
+     "e": 12180
+    },
+    {
+     "w": "the",
+     "s": 12180,
+     "e": 12320
+    },
+    {
+     "w": "parts",
+     "s": 12320,
+     "e": 12520
+    },
+    {
+     "w": "separately,",
+     "s": 12520,
+     "e": 13100
+    },
+    {
+     "w": "every",
+     "s": 13560,
+     "e": 13800
+    },
+    {
+     "w": "part",
+     "s": 13800,
+     "e": 14100
+    },
+    {
+     "w": "has",
+     "s": 14100,
+     "e": 14340
+    },
+    {
+     "w": "a",
+     "s": 14340,
+     "e": 14500
+    },
+    {
+     "w": "price",
+     "s": 14500,
+     "e": 14740
+    },
+    {
+     "w": "that",
+     "s": 14740,
+     "e": 15020
+    },
+    {
+     "w": "a",
+     "s": 15020,
+     "e": 15120
+    },
+    {
+     "w": "competitor",
+     "s": 15120,
+     "e": 15480
+    },
+    {
+     "w": "can",
+     "s": 15480,
+     "e": 15780
+    },
+    {
+     "w": "beat.",
+     "s": 15780,
+     "e": 16020
+    }
+   ]
+  },
+  {
+   "text": "When the parts arrive together, at one number, the comparison has no second column to sit in, and the argument moves from what a thing costs to what the whole thing is worth.",
+   "s": 16980,
+   "e": 26280,
+   "words": [
+    {
+     "w": "When",
+     "s": 16980,
+     "e": 17120
+    },
+    {
+     "w": "the",
+     "s": 17120,
+     "e": 17240
+    },
+    {
+     "w": "parts",
+     "s": 17240,
+     "e": 17440
+    },
+    {
+     "w": "arrive",
+     "s": 17440,
+     "e": 17760
+    },
+    {
+     "w": "together,",
+     "s": 17760,
+     "e": 18120
+    },
+    {
+     "w": "at",
+     "s": 18380,
+     "e": 18520
+    },
+    {
+     "w": "one",
+     "s": 18520,
+     "e": 18760
+    },
+    {
+     "w": "number,",
+     "s": 18760,
+     "e": 19100
+    },
+    {
+     "w": "the",
+     "s": 19420,
+     "e": 19620
+    },
+    {
+     "w": "comparison",
+     "s": 19620,
+     "e": 19960
+    },
+    {
+     "w": "has",
+     "s": 19960,
+     "e": 20280
+    },
+    {
+     "w": "no",
+     "s": 20280,
+     "e": 20580
+    },
+    {
+     "w": "second",
+     "s": 20580,
+     "e": 20940
+    },
+    {
+     "w": "column",
+     "s": 20940,
+     "e": 21300
+    },
+    {
+     "w": "to",
+     "s": 21300,
+     "e": 21560
+    },
+    {
+     "w": "sit",
+     "s": 21560,
+     "e": 21740
+    },
+    {
+     "w": "in,",
+     "s": 21740,
+     "e": 21980
+    },
+    {
+     "w": "and",
+     "s": 22340,
+     "e": 22600
+    },
+    {
+     "w": "the",
+     "s": 22600,
+     "e": 22700
+    },
+    {
+     "w": "argument",
+     "s": 22700,
+     "e": 22980
+    },
+    {
+     "w": "moves",
+     "s": 22980,
+     "e": 23320
+    },
+    {
+     "w": "from",
+     "s": 23320,
+     "e": 23540
+    },
+    {
+     "w": "what",
+     "s": 23540,
+     "e": 23680
+    },
+    {
+     "w": "a",
+     "s": 23680,
+     "e": 23800
+    },
+    {
+     "w": "thing",
+     "s": 23800,
+     "e": 23940
+    },
+    {
+     "w": "costs",
+     "s": 23940,
+     "e": 24340
+    },
+    {
+     "w": "to",
+     "s": 24340,
+     "e": 24920
+    },
+    {
+     "w": "what",
+     "s": 24920,
+     "e": 25040
+    },
+    {
+     "w": "the",
+     "s": 25040,
+     "e": 25180
+    },
+    {
+     "w": "whole",
+     "s": 25180,
+     "e": 25420
+    },
+    {
+     "w": "thing",
+     "s": 25420,
+     "e": 25700
+    },
+    {
+     "w": "is",
+     "s": 25700,
+     "e": 25980
+    },
+    {
+     "w": "worth.",
+     "s": 25980,
+     "e": 26280
+    }
+   ]
+  },
+  {
+   "text": "The economics of this are older than software.",
+   "s": 26900,
+   "e": 29540,
+   "words": [
+    {
+     "w": "The",
+     "s": 26900,
+     "e": 27460
+    },
+    {
+     "w": "economics",
+     "s": 27460,
+     "e": 27800
+    },
+    {
+     "w": "of",
+     "s": 27800,
+     "e": 28080
+    },
+    {
+     "w": "this",
+     "s": 28080,
+     "e": 28200
+    },
+    {
+     "w": "are",
+     "s": 28200,
+     "e": 28460
+    },
+    {
+     "w": "older",
+     "s": 28460,
+     "e": 28820
+    },
+    {
+     "w": "than",
+     "s": 28820,
+     "e": 29060
+    },
+    {
+     "w": "software.",
+     "s": 29060,
+     "e": 29540
+    }
+   ]
+  },
+  {
+   "text": "A newspaper bundled news, advertising and classifieds for a century, and when the classifieds left for the internet the newsroom discovered that it had been subsidising journalism with a market it did not own.",
+   "s": 30420,
+   "e": 41580,
+   "words": [
+    {
+     "w": "A",
+     "s": 30420,
+     "e": 30440
+    },
+    {
+     "w": "newspaper",
+     "s": 30440,
+     "e": 30800
+    },
+    {
+     "w": "bundled",
+     "s": 30800,
+     "e": 31260
+    },
+    {
+     "w": "news,",
+     "s": 31260,
+     "e": 31700
+    },
+    {
+     "w": "advertising",
+     "s": 32200,
+     "e": 32540
+    },
+    {
+     "w": "and",
+     "s": 32860,
+     "e": 33060
+    },
+    {
+     "w": "classifieds",
+     "s": 33060,
+     "e": 33620
+    },
+    {
+     "w": "for",
+     "s": 33620,
+     "e": 33720
+    },
+    {
+     "w": "a",
+     "s": 33720,
+     "e": 33900
+    },
+    {
+     "w": "century,",
+     "s": 33900,
+     "e": 34180
+    },
+    {
+     "w": "and",
+     "s": 34860,
+     "e": 34980
+    },
+    {
+     "w": "when",
+     "s": 34980,
+     "e": 35080
+    },
+    {
+     "w": "the",
+     "s": 35080,
+     "e": 35260
+    },
+    {
+     "w": "classifieds",
+     "s": 35260,
+     "e": 35880
+    },
+    {
+     "w": "left",
+     "s": 35880,
+     "e": 36040
+    },
+    {
+     "w": "for",
+     "s": 36040,
+     "e": 36220
+    },
+    {
+     "w": "the",
+     "s": 36220,
+     "e": 36360
+    },
+    {
+     "w": "internet",
+     "s": 36360,
+     "e": 36620
+    },
+    {
+     "w": "the",
+     "s": 37180,
+     "e": 37220
+    },
+    {
+     "w": "newsroom",
+     "s": 37220,
+     "e": 37660
+    },
+    {
+     "w": "discovered",
+     "s": 37660,
+     "e": 38060
+    },
+    {
+     "w": "that",
+     "s": 38060,
+     "e": 38300
+    },
+    {
+     "w": "it",
+     "s": 38300,
+     "e": 38420
+    },
+    {
+     "w": "had",
+     "s": 38420,
+     "e": 38540
+    },
+    {
+     "w": "been",
+     "s": 38540,
+     "e": 38720
+    },
+    {
+     "w": "subsidising",
+     "s": 38720,
+     "e": 39090
+    },
+    {
+     "w": "journalism",
+     "s": 39460,
+     "e": 39940
+    },
+    {
+     "w": "with",
+     "s": 39940,
+     "e": 40300
+    },
+    {
+     "w": "a",
+     "s": 40300,
+     "e": 40440
+    },
+    {
+     "w": "market",
+     "s": 40440,
+     "e": 40660
+    },
+    {
+     "w": "it",
+     "s": 40660,
+     "e": 40940
+    },
+    {
+     "w": "did",
+     "s": 40940,
+     "e": 41100
+    },
+    {
+     "w": "not",
+     "s": 41100,
+     "e": 41300
+    },
+    {
+     "w": "own.",
+     "s": 41300,
+     "e": 41580
+    }
+   ]
+  },
+  {
+   "text": "A cable package bundled the channels people wanted with the ones nobody watched, and the moment streaming let people buy only what they wanted, the bundle's price became visible for the first time.",
+   "s": 42400,
+   "e": 52540,
+   "words": [
+    {
+     "w": "A",
+     "s": 42400,
+     "e": 42600
+    },
+    {
+     "w": "cable",
+     "s": 42600,
+     "e": 42880
+    },
+    {
+     "w": "package",
+     "s": 42880,
+     "e": 43300
+    },
+    {
+     "w": "bundled",
+     "s": 43300,
+     "e": 43620
+    },
+    {
+     "w": "the",
+     "s": 43620,
+     "e": 43880
+    },
+    {
+     "w": "channels",
+     "s": 43880,
+     "e": 44140
+    },
+    {
+     "w": "people",
+     "s": 44140,
+     "e": 44400
+    },
+    {
+     "w": "wanted",
+     "s": 44400,
+     "e": 44880
+    },
+    {
+     "w": "with",
+     "s": 44880,
+     "e": 45220
+    },
+    {
+     "w": "the",
+     "s": 45220,
+     "e": 45340
+    },
+    {
+     "w": "ones",
+     "s": 45340,
+     "e": 45580
+    },
+    {
+     "w": "nobody",
+     "s": 45580,
+     "e": 45880
+    },
+    {
+     "w": "watched,",
+     "s": 45880,
+     "e": 46300
+    },
+    {
+     "w": "and",
+     "s": 46700,
+     "e": 46960
+    },
+    {
+     "w": "the",
+     "s": 46960,
+     "e": 47080
+    },
+    {
+     "w": "moment",
+     "s": 47080,
+     "e": 47260
+    },
+    {
+     "w": "streaming",
+     "s": 47260,
+     "e": 47700
+    },
+    {
+     "w": "let",
+     "s": 47700,
+     "e": 47980
+    },
+    {
+     "w": "people",
+     "s": 47980,
+     "e": 48240
+    },
+    {
+     "w": "buy",
+     "s": 48240,
+     "e": 48540
+    },
+    {
+     "w": "only",
+     "s": 48540,
+     "e": 48900
+    },
+    {
+     "w": "what",
+     "s": 48900,
+     "e": 49140
+    },
+    {
+     "w": "they",
+     "s": 49140,
+     "e": 49280
+    },
+    {
+     "w": "wanted,",
+     "s": 49280,
+     "e": 49660
+    },
+    {
+     "w": "the",
+     "s": 50060,
+     "e": 50160
+    },
+    {
+     "w": "bundle's",
+     "s": 50160,
+     "e": 50580
+    },
+    {
+     "w": "price",
+     "s": 50580,
+     "e": 50800
+    },
+    {
+     "w": "became",
+     "s": 50800,
+     "e": 51140
+    },
+    {
+     "w": "visible",
+     "s": 51140,
+     "e": 51580
+    },
+    {
+     "w": "for",
+     "s": 51580,
+     "e": 51820
+    },
+    {
+     "w": "the",
+     "s": 51820,
+     "e": 51960
+    },
+    {
+     "w": "first",
+     "s": 51960,
+     "e": 52160
+    },
+    {
+     "w": "time.",
+     "s": 52160,
+     "e": 52540
+    }
+   ]
+  },
+  {
+   "text": "None of this means bundling is a trick.",
+   "s": 53460,
+   "e": 55220,
+   "words": [
+    {
+     "w": "None",
+     "s": 53460,
+     "e": 53620
+    },
+    {
+     "w": "of",
+     "s": 53620,
+     "e": 53760
+    },
+    {
+     "w": "this",
+     "s": 53760,
+     "e": 53920
+    },
+    {
+     "w": "means",
+     "s": 53920,
+     "e": 54200
+    },
+    {
+     "w": "bundling",
+     "s": 54200,
+     "e": 54620
+    },
+    {
+     "w": "is",
+     "s": 54620,
+     "e": 54820
+    },
+    {
+     "w": "a",
+     "s": 54820,
+     "e": 54960
+    },
+    {
+     "w": "trick.",
+     "s": 54960,
+     "e": 55220
+    }
+   ]
+  },
+  {
+   "text": "Some bundles are genuinely efficient, because the parts share something expensive: a billing system, a delivery network, a support desk, a brand that took decades to build.",
+   "s": 56000,
+   "e": 65840,
+   "words": [
+    {
+     "w": "Some",
+     "s": 56000,
+     "e": 56140
+    },
+    {
+     "w": "bundles",
+     "s": 56140,
+     "e": 56440
+    },
+    {
+     "w": "are",
+     "s": 56440,
+     "e": 56700
+    },
+    {
+     "w": "genuinely",
+     "s": 56700,
+     "e": 57180
+    },
+    {
+     "w": "efficient,",
+     "s": 57180,
+     "e": 57700
+    },
+    {
+     "w": "because",
+     "s": 57700,
+     "e": 58340
+    },
+    {
+     "w": "the",
+     "s": 58340,
+     "e": 58520
+    },
+    {
+     "w": "parts",
+     "s": 58520,
+     "e": 58740
+    },
+    {
+     "w": "share",
+     "s": 58740,
+     "e": 59080
+    },
+    {
+     "w": "something",
+     "s": 59080,
+     "e": 59460
+    },
+    {
+     "w": "expensive:",
+     "s": 59460,
+     "e": 60040
+    },
+    {
+     "w": "a",
+     "s": 60600,
+     "e": 60760
+    },
+    {
+     "w": "billing",
+     "s": 60760,
+     "e": 60980
+    },
+    {
+     "w": "system,",
+     "s": 60980,
+     "e": 61380
+    },
+    {
+     "w": "a",
+     "s": 61760,
+     "e": 61860
+    },
+    {
+     "w": "delivery",
+     "s": 61860,
+     "e": 62180
+    },
+    {
+     "w": "network,",
+     "s": 62180,
+     "e": 62600
+    },
+    {
+     "w": "a",
+     "s": 62920,
+     "e": 63060
+    },
+    {
+     "w": "support",
+     "s": 63060,
+     "e": 63380
+    },
+    {
+     "w": "desk,",
+     "s": 63380,
+     "e": 63700
+    },
+    {
+     "w": "a",
+     "s": 64060,
+     "e": 64240
+    },
+    {
+     "w": "brand",
+     "s": 64240,
+     "e": 64520
+    },
+    {
+     "w": "that",
+     "s": 64520,
+     "e": 64760
+    },
+    {
+     "w": "took",
+     "s": 64760,
+     "e": 64920
+    },
+    {
+     "w": "decades",
+     "s": 64920,
+     "e": 65320
+    },
+    {
+     "w": "to",
+     "s": 65320,
+     "e": 65600
+    },
+    {
+     "w": "build.",
+     "s": 65600,
+     "e": 65840
+    }
+   ]
+  },
+  {
+   "text": "When the sharing is real, the bundle can be cheaper than the sum of its parts and honest at the same time.",
+   "s": 66620,
+   "e": 72540,
+   "words": [
+    {
+     "w": "When",
+     "s": 66620,
+     "e": 66780
+    },
+    {
+     "w": "the",
+     "s": 66780,
+     "e": 66920
+    },
+    {
+     "w": "sharing",
+     "s": 66920,
+     "e": 67200
+    },
+    {
+     "w": "is",
+     "s": 67200,
+     "e": 67460
+    },
+    {
+     "w": "real,",
+     "s": 67460,
+     "e": 67820
+    },
+    {
+     "w": "the",
+     "s": 68300,
+     "e": 68380
+    },
+    {
+     "w": "bundle",
+     "s": 68380,
+     "e": 68600
+    },
+    {
+     "w": "can",
+     "s": 68600,
+     "e": 68820
+    },
+    {
+     "w": "be",
+     "s": 68820,
+     "e": 68960
+    },
+    {
+     "w": "cheaper",
+     "s": 68960,
+     "e": 69240
+    },
+    {
+     "w": "than",
+     "s": 69240,
+     "e": 69480
+    },
+    {
+     "w": "the",
+     "s": 69480,
+     "e": 69620
+    },
+    {
+     "w": "sum",
+     "s": 69620,
+     "e": 69780
+    },
+    {
+     "w": "of",
+     "s": 69780,
+     "e": 69900
+    },
+    {
+     "w": "its",
+     "s": 69900,
+     "e": 70020
+    },
+    {
+     "w": "parts",
+     "s": 70020,
+     "e": 70340
+    },
+    {
+     "w": "and",
+     "s": 70840,
+     "e": 71100
+    },
+    {
+     "w": "honest",
+     "s": 71100,
+     "e": 71560
+    },
+    {
+     "w": "at",
+     "s": 71560,
+     "e": 71760
+    },
+    {
+     "w": "the",
+     "s": 71760,
+     "e": 71880
+    },
+    {
+     "w": "same",
+     "s": 71880,
+     "e": 72040
+    },
+    {
+     "w": "time.",
+     "s": 72040,
+     "e": 72540
+    }
+   ]
+  },
+  {
+   "text": "The test is not whether the parts are sold together.",
+   "s": 73100,
+   "e": 75540,
+   "words": [
+    {
+     "w": "The",
+     "s": 73100,
+     "e": 73240
+    },
+    {
+     "w": "test",
+     "s": 73240,
+     "e": 73460
+    },
+    {
+     "w": "is",
+     "s": 73460,
+     "e": 73700
+    },
+    {
+     "w": "not",
+     "s": 73700,
+     "e": 73960
+    },
+    {
+     "w": "whether",
+     "s": 73960,
+     "e": 74200
+    },
+    {
+     "w": "the",
+     "s": 74200,
+     "e": 74400
+    },
+    {
+     "w": "parts",
+     "s": 74400,
+     "e": 74620
+    },
+    {
+     "w": "are",
+     "s": 74620,
+     "e": 74880
+    },
+    {
+     "w": "sold",
+     "s": 74880,
+     "e": 75120
+    },
+    {
+     "w": "together.",
+     "s": 75120,
+     "e": 75540
+    }
+   ]
+  },
+  {
+   "text": "It is whether a customer who wants only one part is paying for the others, and whether anyone can tell.",
+   "s": 76120,
+   "e": 81600,
+   "words": [
+    {
+     "w": "It",
+     "s": 76120,
+     "e": 76360
+    },
+    {
+     "w": "is",
+     "s": 76360,
+     "e": 76480
+    },
+    {
+     "w": "whether",
+     "s": 76480,
+     "e": 76700
+    },
+    {
+     "w": "a",
+     "s": 76700,
+     "e": 76960
+    },
+    {
+     "w": "customer",
+     "s": 76960,
+     "e": 77220
+    },
+    {
+     "w": "who",
+     "s": 77220,
+     "e": 77480
+    },
+    {
+     "w": "wants",
+     "s": 77480,
+     "e": 77680
+    },
+    {
+     "w": "only",
+     "s": 77680,
+     "e": 78080
+    },
+    {
+     "w": "one",
+     "s": 78080,
+     "e": 78400
+    },
+    {
+     "w": "part",
+     "s": 78400,
+     "e": 78760
+    },
+    {
+     "w": "is",
+     "s": 78760,
+     "e": 79020
+    },
+    {
+     "w": "paying",
+     "s": 79020,
+     "e": 79320
+    },
+    {
+     "w": "for",
+     "s": 79320,
+     "e": 79540
+    },
+    {
+     "w": "the",
+     "s": 79540,
+     "e": 79680
+    },
+    {
+     "w": "others,",
+     "s": 79680,
+     "e": 79980
+    },
+    {
+     "w": "and",
+     "s": 80280,
+     "e": 80500
+    },
+    {
+     "w": "whether",
+     "s": 80500,
+     "e": 80740
+    },
+    {
+     "w": "anyone",
+     "s": 80740,
+     "e": 81060
+    },
+    {
+     "w": "can",
+     "s": 81060,
+     "e": 81380
+    },
+    {
+     "w": "tell.",
+     "s": 81380,
+     "e": 81600
+    }
+   ]
+  },
+  {
+   "text": "That is why the strongest attack on an incumbent is rarely a better product.",
+   "s": 82300,
+   "e": 86400,
+   "words": [
+    {
+     "w": "That",
+     "s": 82300,
+     "e": 82660
+    },
+    {
+     "w": "is",
+     "s": 82660,
+     "e": 82840
+    },
+    {
+     "w": "why",
+     "s": 82840,
+     "e": 83040
+    },
+    {
+     "w": "the",
+     "s": 83040,
+     "e": 83160
+    },
+    {
+     "w": "strongest",
+     "s": 83160,
+     "e": 83580
+    },
+    {
+     "w": "attack",
+     "s": 83580,
+     "e": 84000
+    },
+    {
+     "w": "on",
+     "s": 84000,
+     "e": 84300
+    },
+    {
+     "w": "an",
+     "s": 84300,
+     "e": 84420
+    },
+    {
+     "w": "incumbent",
+     "s": 84420,
+     "e": 84820
+    },
+    {
+     "w": "is",
+     "s": 84820,
+     "e": 85140
+    },
+    {
+     "w": "rarely",
+     "s": 85140,
+     "e": 85500
+    },
+    {
+     "w": "a",
+     "s": 85500,
+     "e": 85780
+    },
+    {
+     "w": "better",
+     "s": 85780,
+     "e": 85980
+    },
+    {
+     "w": "product.",
+     "s": 85980,
+     "e": 86400
+    }
+   ]
+  },
+  {
+   "text": "It is unbundling: take the one part that carries the most value, sell it alone at a price that looks like a bargain, and let the incumbent defend a package whose price has suddenly become a subject of conversation.",
+   "s": 87000,
+   "e": 98960,
+   "words": [
+    {
+     "w": "It",
+     "s": 87000,
+     "e": 87140
+    },
+    {
+     "w": "is",
+     "s": 87140,
+     "e": 87300
+    },
+    {
+     "w": "unbundling:",
+     "s": 87300,
+     "e": 88080
+    },
+    {
+     "w": "take",
+     "s": 88720,
+     "e": 88880
+    },
+    {
+     "w": "the",
+     "s": 88880,
+     "e": 89060
+    },
+    {
+     "w": "one",
+     "s": 89060,
+     "e": 89320
+    },
+    {
+     "w": "part",
+     "s": 89320,
+     "e": 89560
+    },
+    {
+     "w": "that",
+     "s": 89560,
+     "e": 89760
+    },
+    {
+     "w": "carries",
+     "s": 89760,
+     "e": 90020
+    },
+    {
+     "w": "the",
+     "s": 90020,
+     "e": 90220
+    },
+    {
+     "w": "most",
+     "s": 90220,
+     "e": 90460
+    },
+    {
+     "w": "value,",
+     "s": 90460,
+     "e": 90940
+    },
+    {
+     "w": "sell",
+     "s": 91340,
+     "e": 91600
+    },
+    {
+     "w": "it",
+     "s": 91600,
+     "e": 91740
+    },
+    {
+     "w": "alone",
+     "s": 91740,
+     "e": 92120
+    },
+    {
+     "w": "at",
+     "s": 92120,
+     "e": 92380
+    },
+    {
+     "w": "a",
+     "s": 92380,
+     "e": 92480
+    },
+    {
+     "w": "price",
+     "s": 92480,
+     "e": 92680
+    },
+    {
+     "w": "that",
+     "s": 92680,
+     "e": 92860
+    },
+    {
+     "w": "looks",
+     "s": 92860,
+     "e": 93120
+    },
+    {
+     "w": "like",
+     "s": 93120,
+     "e": 93340
+    },
+    {
+     "w": "a",
+     "s": 93340,
+     "e": 93440
+    },
+    {
+     "w": "bargain,",
+     "s": 93440,
+     "e": 93740
+    },
+    {
+     "w": "and",
+     "s": 94040,
+     "e": 94360
+    },
+    {
+     "w": "let",
+     "s": 94360,
+     "e": 94520
+    },
+    {
+     "w": "the",
+     "s": 94520,
+     "e": 94660
+    },
+    {
+     "w": "incumbent",
+     "s": 94660,
+     "e": 95080
+    },
+    {
+     "w": "defend",
+     "s": 95080,
+     "e": 95480
+    },
+    {
+     "w": "a",
+     "s": 95480,
+     "e": 95660
+    },
+    {
+     "w": "package",
+     "s": 95660,
+     "e": 96040
+    },
+    {
+     "w": "whose",
+     "s": 96040,
+     "e": 96320
+    },
+    {
+     "w": "price",
+     "s": 96320,
+     "e": 96680
+    },
+    {
+     "w": "has",
+     "s": 96680,
+     "e": 96900
+    },
+    {
+     "w": "suddenly",
+     "s": 96900,
+     "e": 97260
+    },
+    {
+     "w": "become",
+     "s": 97260,
+     "e": 97680
+    },
+    {
+     "w": "a",
+     "s": 97680,
+     "e": 97940
+    },
+    {
+     "w": "subject",
+     "s": 97940,
+     "e": 98260
+    },
+    {
+     "w": "of",
+     "s": 98260,
+     "e": 98500
+    },
+    {
+     "w": "conversation.",
+     "s": 98500,
+     "e": 98960
+    }
+   ]
+  },
+  {
+   "text": "The incumbent's usual answer is to add more parts.",
+   "s": 99740,
+   "e": 102180,
+   "words": [
+    {
+     "w": "The",
+     "s": 99740,
+     "e": 99900
+    },
+    {
+     "w": "incumbent's",
+     "s": 99900,
+     "e": 100400
+    },
+    {
+     "w": "usual",
+     "s": 100400,
+     "e": 100680
+    },
+    {
+     "w": "answer",
+     "s": 100680,
+     "e": 101000
+    },
+    {
+     "w": "is",
+     "s": 101000,
+     "e": 101300
+    },
+    {
+     "w": "to",
+     "s": 101300,
+     "e": 101440
+    },
+    {
+     "w": "add",
+     "s": 101440,
+     "e": 101620
+    },
+    {
+     "w": "more",
+     "s": 101620,
+     "e": 101840
+    },
+    {
+     "w": "parts.",
+     "s": 101840,
+     "e": 102180
+    }
+   ]
+  },
+  {
+   "text": "It rarely works, because the customer was never buying the parts.",
+   "s": 102720,
+   "e": 105860,
+   "words": [
+    {
+     "w": "It",
+     "s": 102720,
+     "e": 102920
+    },
+    {
+     "w": "rarely",
+     "s": 102920,
+     "e": 103180
+    },
+    {
+     "w": "works,",
+     "s": 103180,
+     "e": 103560
+    },
+    {
+     "w": "because",
+     "s": 103560,
+     "e": 104060
+    },
+    {
+     "w": "the",
+     "s": 104060,
+     "e": 104240
+    },
+    {
+     "w": "customer",
+     "s": 104240,
+     "e": 104520
+    },
+    {
+     "w": "was",
+     "s": 104520,
+     "e": 104740
+    },
+    {
+     "w": "never",
+     "s": 104740,
+     "e": 105080
+    },
+    {
+     "w": "buying",
+     "s": 105080,
+     "e": 105400
+    },
+    {
+     "w": "the",
+     "s": 105400,
+     "e": 105560
+    },
+    {
+     "w": "parts.",
+     "s": 105560,
+     "e": 105860
+    }
+   ]
+  },
+  {
+   "text": "They were buying the one thing, and the rest was a story about value that only made sense while nobody could check.",
+   "s": 106500,
+   "e": 112360,
+   "words": [
+    {
+     "w": "They",
+     "s": 106500,
+     "e": 106720
+    },
+    {
+     "w": "were",
+     "s": 106720,
+     "e": 106820
+    },
+    {
+     "w": "buying",
+     "s": 106820,
+     "e": 107060
+    },
+    {
+     "w": "the",
+     "s": 107060,
+     "e": 107220
+    },
+    {
+     "w": "one",
+     "s": 107220,
+     "e": 107460
+    },
+    {
+     "w": "thing,",
+     "s": 107460,
+     "e": 107780
+    },
+    {
+     "w": "and",
+     "s": 107780,
+     "e": 108260
+    },
+    {
+     "w": "the",
+     "s": 108260,
+     "e": 108360
+    },
+    {
+     "w": "rest",
+     "s": 108360,
+     "e": 108560
+    },
+    {
+     "w": "was",
+     "s": 108560,
+     "e": 108780
+    },
+    {
+     "w": "a",
+     "s": 108780,
+     "e": 108940
+    },
+    {
+     "w": "story",
+     "s": 108940,
+     "e": 109200
+    },
+    {
+     "w": "about",
+     "s": 109200,
+     "e": 109480
+    },
+    {
+     "w": "value",
+     "s": 109480,
+     "e": 109900
+    },
+    {
+     "w": "that",
+     "s": 109900,
+     "e": 110300
+    },
+    {
+     "w": "only",
+     "s": 110300,
+     "e": 110620
+    },
+    {
+     "w": "made",
+     "s": 110620,
+     "e": 110900
+    },
+    {
+     "w": "sense",
+     "s": 110900,
+     "e": 111200
+    },
+    {
+     "w": "while",
+     "s": 111200,
+     "e": 111500
+    },
+    {
+     "w": "nobody",
+     "s": 111500,
+     "e": 111840
+    },
+    {
+     "w": "could",
+     "s": 111840,
+     "e": 112080
+    },
+    {
+     "w": "check.",
+     "s": 112080,
+     "e": 112360
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "bundle",
+   "en": "several products sold together at one price",
+   "ar": "باكدج",
+   "ex": "A bundle is a price that cannot be compared"
+  },
+  {
+   "w": "comparison",
+   "en": "judging one thing against another",
+   "ar": "مقارنة",
+   "ex": "the comparison has no second column"
+  },
+  {
+   "w": "subsidising",
+   "en": "paying for one thing with the profits of another",
+   "ar": "بيدعم",
+   "ex": "subsidising journalism with a market it did not own"
+  },
+  {
+   "w": "classifieds",
+   "en": "small advertisements, once a newspaper's profit engine",
+   "ar": "إعلانات مبوبة",
+   "ex": "the classifieds left for the internet"
+  },
+  {
+   "w": "efficient",
+   "en": "working well without wasted effort or cost",
+   "ar": "كفء",
+   "ex": "Some bundles are genuinely efficient"
+  },
+  {
+   "w": "incumbent",
+   "en": "the established company already in the market",
+   "ar": "اللاعب الكبير",
+   "ex": "the strongest attack on an incumbent"
+  },
+  {
+   "w": "unbundling",
+   "en": "separating parts that used to be sold together",
+   "ar": "فك الباكدج",
+   "ex": "It is unbundling"
+  },
+  {
+   "w": "defend",
+   "en": "to protect something against attack",
+   "ar": "يدافع عن",
+   "ex": "let the incumbent defend a package"
+  },
+  {
+   "w": "bargain",
+   "en": "something bought for less than it seems worth",
+   "ar": "صفقة رخيصة",
+   "ex": "a price that looks like a bargain"
+  },
+  {
+   "w": "conversation",
+   "en": "the public discussion around a subject",
+   "ar": "حديث الناس",
+   "ex": "a subject of conversation"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does the piece say a bundle is hard to compare?",
+   "options": [
+    "a) Because the parts cannot be bought separately, so the comparison has no second column",
+    "b) Because bundles are always cheaper",
+    "c) Because prices change every month"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the test of an honest bundle?",
+   "options": [
+    "a) Whether it is sold by a large company",
+    "b) Whether a customer who wants one part is quietly paying for the others",
+    "c) Whether the price ends in a round number"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece call the strongest attack on an incumbent?",
+   "options": [
+    "a) Adding more parts to the package",
+    "b) Lowering the bundle price",
+    "c) Unbundling: selling the one valuable part alone at a bargain price"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.71,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 112.8,
+  "word_count": 341
+ }
+}
