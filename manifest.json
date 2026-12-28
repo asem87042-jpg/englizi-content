@@ -1217,12 +1217,26 @@
    "audio": "audio/c1-the-contract-that-renews-itself.mp3",
    "audioSha256": "3a90a02d8b47dedd932804fcd274c06a82867de39ea43ce646a974aa00c55513",
    "image": "images/c1-the-contract-that-renews-itself.jpg"
+  },
+  {
+   "id": "c1-the-price-that-only-exists-in-a-bundle",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Price That Only Exists in a Bundle",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 341,
+   "durationS": 112.8,
+   "file": "articles/c1-the-price-that-only-exists-in-a-bundle.json",
+   "audio": "audio/c1-the-price-that-only-exists-in-a-bundle.mp3",
+   "audioSha256": "3d21d2b101d3eda991493e3a0aa92ee704bd78e02727f894b596e50a4fed1e6f",
+   "image": "images/c1-the-price-that-only-exists-in-a-bundle.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 88,
+ "version": 89,
  "series": [
   {
    "id": "series-phrasal-verbs",
