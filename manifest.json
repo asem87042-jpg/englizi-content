@@ -1259,12 +1259,26 @@
    "audio": "audio/a1-im-bus.mp3",
    "audioSha256": "014cfd2a3805b66fbc9aae7a0cb3ff9b155ebe4da27c4c5308dffefdd1705473",
    "image": "images/a1-im-bus.jpg"
+  },
+  {
+   "id": "a1-beim-friseur",
+   "ver": 1,
+   "level": "A1",
+   "title": "Beim Friseur",
+   "category": "Daily Life",
+   "date": "2026-12-28",
+   "words": 96,
+   "durationS": 44.72,
+   "file": "articles/a1-beim-friseur.json",
+   "audio": "audio/a1-beim-friseur.mp3",
+   "audioSha256": "8ba71d2b0985b040f654160391b9480fb8d413b03184ce2f0220fb226708cc92",
+   "image": "images/a1-beim-friseur.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 91,
+ "version": 92,
  "series": [
   {
    "id": "series-phrasal-verbs",
