@@ -1245,12 +1245,26 @@
    "audio": "audio/c1-the-review-that-cannot-be-bought.mp3",
    "audioSha256": "10e9c585307e9076784d93cf829f3ae970626fe9316343c42fa14d799ec132f6",
    "image": "images/c1-the-review-that-cannot-be-bought.jpg"
+  },
+  {
+   "id": "a1-im-bus",
+   "ver": 1,
+   "level": "A1",
+   "title": "Im Bus",
+   "category": "Daily Life",
+   "date": "2026-12-28",
+   "words": 98,
+   "durationS": 43.88,
+   "file": "articles/a1-im-bus.json",
+   "audio": "audio/a1-im-bus.mp3",
+   "audioSha256": "014cfd2a3805b66fbc9aae7a0cb3ff9b155ebe4da27c4c5308dffefdd1705473",
+   "image": "images/a1-im-bus.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 90,
+ "version": 91,
  "series": [
   {
    "id": "series-phrasal-verbs",
