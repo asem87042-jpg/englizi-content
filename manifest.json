@@ -1203,12 +1203,26 @@
    "audio": "audio/c1-the-desk-that-disappears.mp3",
    "audioSha256": "92f844de2cab10898de5ca19fa6c6823131562ae64b494cc336a43da557e69f0",
    "image": "images/c1-the-desk-that-disappears.jpg"
+  },
+  {
+   "id": "c1-the-contract-that-renews-itself",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Contract That Renews Itself",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 333,
+   "durationS": 112.12,
+   "file": "articles/c1-the-contract-that-renews-itself.json",
+   "audio": "audio/c1-the-contract-that-renews-itself.mp3",
+   "audioSha256": "3a90a02d8b47dedd932804fcd274c06a82867de39ea43ce646a974aa00c55513",
+   "image": "images/c1-the-contract-that-renews-itself.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 87,
+ "version": 88,
  "series": [
   {
    "id": "series-phrasal-verbs",
