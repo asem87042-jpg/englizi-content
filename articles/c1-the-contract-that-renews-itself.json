@@ -1,0 +1,1920 @@
+{
+ "id": "c1-the-contract-that-renews-itself",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Contract That Renews Itself",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-contract-that-renews-itself.mp3",
+ "duration_s": 112.12,
+ "sentences": [
+  {
+   "text": "The Contract That Renews Itself",
+   "s": 0,
+   "e": 2100,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Contract",
+     "s": 380,
+     "e": 880
+    },
+    {
+     "w": "That",
+     "s": 880,
+     "e": 1200
+    },
+    {
+     "w": "Renews",
+     "s": 1200,
+     "e": 1700
+    },
+    {
+     "w": "Itself",
+     "s": 1700,
+     "e": 2100
+    }
+   ]
+  },
+  {
+   "text": "There is a kind of contract that is signed once and renewed by silence.",
+   "s": 3640,
+   "e": 7340,
+   "words": [
+    {
+     "w": "There",
+     "s": 3640,
+     "e": 3720
+    },
+    {
+     "w": "is",
+     "s": 3720,
+     "e": 3760
+    },
+    {
+     "w": "a",
+     "s": 3760,
+     "e": 3840
+    },
+    {
+     "w": "kind",
+     "s": 3840,
+     "e": 4020
+    },
+    {
+     "w": "of",
+     "s": 4020,
+     "e": 4200
+    },
+    {
+     "w": "contract",
+     "s": 4200,
+     "e": 4640
+    },
+    {
+     "w": "that",
+     "s": 4640,
+     "e": 4940
+    },
+    {
+     "w": "is",
+     "s": 4940,
+     "e": 5100
+    },
+    {
+     "w": "signed",
+     "s": 5100,
+     "e": 5360
+    },
+    {
+     "w": "once",
+     "s": 5360,
+     "e": 5740
+    },
+    {
+     "w": "and",
+     "s": 5740,
+     "e": 6340
+    },
+    {
+     "w": "renewed",
+     "s": 6340,
+     "e": 6660
+    },
+    {
+     "w": "by",
+     "s": 6660,
+     "e": 6960
+    },
+    {
+     "w": "silence.",
+     "s": 6960,
+     "e": 7340
+    }
+   ]
+  },
+  {
+   "text": "It is the most profitable document in the consumer economy, and it is built almost entirely out of forgetting.",
+   "s": 8260,
+   "e": 13780,
+   "words": [
+    {
+     "w": "It",
+     "s": 8260,
+     "e": 8360
+    },
+    {
+     "w": "is",
+     "s": 8360,
+     "e": 8460
+    },
+    {
+     "w": "the",
+     "s": 8460,
+     "e": 8600
+    },
+    {
+     "w": "most",
+     "s": 8600,
+     "e": 8760
+    },
+    {
+     "w": "profitable",
+     "s": 8760,
+     "e": 9240
+    },
+    {
+     "w": "document",
+     "s": 9240,
+     "e": 9700
+    },
+    {
+     "w": "in",
+     "s": 9700,
+     "e": 10000
+    },
+    {
+     "w": "the",
+     "s": 10000,
+     "e": 10120
+    },
+    {
+     "w": "consumer",
+     "s": 10120,
+     "e": 10400
+    },
+    {
+     "w": "economy,",
+     "s": 10400,
+     "e": 10980
+    },
+    {
+     "w": "and",
+     "s": 11580,
+     "e": 11660
+    },
+    {
+     "w": "it",
+     "s": 11660,
+     "e": 11780
+    },
+    {
+     "w": "is",
+     "s": 11780,
+     "e": 11920
+    },
+    {
+     "w": "built",
+     "s": 11920,
+     "e": 12140
+    },
+    {
+     "w": "almost",
+     "s": 12140,
+     "e": 12500
+    },
+    {
+     "w": "entirely",
+     "s": 12500,
+     "e": 12940
+    },
+    {
+     "w": "out",
+     "s": 12940,
+     "e": 13340
+    },
+    {
+     "w": "of",
+     "s": 13340,
+     "e": 13480
+    },
+    {
+     "w": "forgetting.",
+     "s": 13480,
+     "e": 13780
+    }
+   ]
+  },
+  {
+   "text": "The mechanics are unglamorous.",
+   "s": 14860,
+   "e": 16220,
+   "words": [
+    {
+     "w": "The",
+     "s": 14860,
+     "e": 14980
+    },
+    {
+     "w": "mechanics",
+     "s": 14980,
+     "e": 15300
+    },
+    {
+     "w": "are",
+     "s": 15300,
+     "e": 15560
+    },
+    {
+     "w": "unglamorous.",
+     "s": 15560,
+     "e": 16220
+    }
+   ]
+  },
+  {
+   "text": "A trial becomes a subscription because nobody cancels in time.",
+   "s": 16820,
+   "e": 20040,
+   "words": [
+    {
+     "w": "A",
+     "s": 16820,
+     "e": 17000
+    },
+    {
+     "w": "trial",
+     "s": 17000,
+     "e": 17240
+    },
+    {
+     "w": "becomes",
+     "s": 17240,
+     "e": 17640
+    },
+    {
+     "w": "a",
+     "s": 17640,
+     "e": 17900
+    },
+    {
+     "w": "subscription",
+     "s": 17900,
+     "e": 18280
+    },
+    {
+     "w": "because",
+     "s": 18280,
+     "e": 18780
+    },
+    {
+     "w": "nobody",
+     "s": 18780,
+     "e": 19120
+    },
+    {
+     "w": "cancels",
+     "s": 19120,
+     "e": 19660
+    },
+    {
+     "w": "in",
+     "s": 19660,
+     "e": 19780
+    },
+    {
+     "w": "time.",
+     "s": 19780,
+     "e": 20040
+    }
+   ]
+  },
+  {
+   "text": "A notice period of thirty days means the customer who remembers on the twenty-ninth day pays for another year.",
+   "s": 20800,
+   "e": 26340,
+   "words": [
+    {
+     "w": "A",
+     "s": 20800,
+     "e": 20900
+    },
+    {
+     "w": "notice",
+     "s": 20900,
+     "e": 21180
+    },
+    {
+     "w": "period",
+     "s": 21180,
+     "e": 21560
+    },
+    {
+     "w": "of",
+     "s": 21560,
+     "e": 21780
+    },
+    {
+     "w": "thirty",
+     "s": 21780,
+     "e": 21930
+    },
+    {
+     "w": "days",
+     "s": 22080,
+     "e": 22380
+    },
+    {
+     "w": "means",
+     "s": 22380,
+     "e": 22660
+    },
+    {
+     "w": "the",
+     "s": 22660,
+     "e": 22920
+    },
+    {
+     "w": "customer",
+     "s": 22920,
+     "e": 23240
+    },
+    {
+     "w": "who",
+     "s": 23240,
+     "e": 23520
+    },
+    {
+     "w": "remembers",
+     "s": 23520,
+     "e": 23880
+    },
+    {
+     "w": "on",
+     "s": 23880,
+     "e": 24180
+    },
+    {
+     "w": "the",
+     "s": 24180,
+     "e": 24300
+    },
+    {
+     "w": "twenty-ninth",
+     "s": 24300,
+     "e": 24600
+    },
+    {
+     "w": "day",
+     "s": 24900,
+     "e": 25120
+    },
+    {
+     "w": "pays",
+     "s": 25120,
+     "e": 25520
+    },
+    {
+     "w": "for",
+     "s": 25520,
+     "e": 25780
+    },
+    {
+     "w": "another",
+     "s": 25780,
+     "e": 25980
+    },
+    {
+     "w": "year.",
+     "s": 25980,
+     "e": 26340
+    }
+   ]
+  },
+  {
+   "text": "A price rises quietly in a letter that looks like a receipt.",
+   "s": 26340,
+   "e": 30320,
+   "words": [
+    {
+     "w": "A",
+     "s": 26340,
+     "e": 27380
+    },
+    {
+     "w": "price",
+     "s": 27380,
+     "e": 27680
+    },
+    {
+     "w": "rises",
+     "s": 27680,
+     "e": 28160
+    },
+    {
+     "w": "quietly",
+     "s": 28160,
+     "e": 28560
+    },
+    {
+     "w": "in",
+     "s": 28560,
+     "e": 28920
+    },
+    {
+     "w": "a",
+     "s": 28920,
+     "e": 29040
+    },
+    {
+     "w": "letter",
+     "s": 29040,
+     "e": 29200
+    },
+    {
+     "w": "that",
+     "s": 29200,
+     "e": 29420
+    },
+    {
+     "w": "looks",
+     "s": 29420,
+     "e": 29620
+    },
+    {
+     "w": "like",
+     "s": 29620,
+     "e": 29880
+    },
+    {
+     "w": "a",
+     "s": 29880,
+     "e": 29980
+    },
+    {
+     "w": "receipt.",
+     "s": 29980,
+     "e": 30320
+    }
+   ]
+  },
+  {
+   "text": "None of these clauses is dishonest on its own.",
+   "s": 31420,
+   "e": 33560,
+   "words": [
+    {
+     "w": "None",
+     "s": 31420,
+     "e": 31480
+    },
+    {
+     "w": "of",
+     "s": 31480,
+     "e": 31620
+    },
+    {
+     "w": "these",
+     "s": 31620,
+     "e": 31780
+    },
+    {
+     "w": "clauses",
+     "s": 31780,
+     "e": 32080
+    },
+    {
+     "w": "is",
+     "s": 32080,
+     "e": 32360
+    },
+    {
+     "w": "dishonest",
+     "s": 32360,
+     "e": 32820
+    },
+    {
+     "w": "on",
+     "s": 32820,
+     "e": 33120
+    },
+    {
+     "w": "its",
+     "s": 33120,
+     "e": 33280
+    },
+    {
+     "w": "own.",
+     "s": 33280,
+     "e": 33560
+    }
+   ]
+  },
+  {
+   "text": "Together they turn a decision the customer makes once into a decision the company makes every month, and that asymmetry is the product.",
+   "s": 34320,
+   "e": 41780,
+   "words": [
+    {
+     "w": "Together",
+     "s": 34320,
+     "e": 34580
+    },
+    {
+     "w": "they",
+     "s": 34860,
+     "e": 35060
+    },
+    {
+     "w": "turn",
+     "s": 35060,
+     "e": 35240
+    },
+    {
+     "w": "a",
+     "s": 35240,
+     "e": 35740
+    },
+    {
+     "w": "decision",
+     "s": 35740,
+     "e": 35820
+    },
+    {
+     "w": "the",
+     "s": 35820,
+     "e": 35900
+    },
+    {
+     "w": "customer",
+     "s": 35900,
+     "e": 36220
+    },
+    {
+     "w": "makes",
+     "s": 36220,
+     "e": 36440
+    },
+    {
+     "w": "once",
+     "s": 36440,
+     "e": 36800
+    },
+    {
+     "w": "into",
+     "s": 36800,
+     "e": 37300
+    },
+    {
+     "w": "a",
+     "s": 37300,
+     "e": 37480
+    },
+    {
+     "w": "decision",
+     "s": 37480,
+     "e": 37760
+    },
+    {
+     "w": "the",
+     "s": 37760,
+     "e": 38000
+    },
+    {
+     "w": "company",
+     "s": 38000,
+     "e": 38320
+    },
+    {
+     "w": "makes",
+     "s": 38320,
+     "e": 38640
+    },
+    {
+     "w": "every",
+     "s": 38640,
+     "e": 39020
+    },
+    {
+     "w": "month,",
+     "s": 39020,
+     "e": 39320
+    },
+    {
+     "w": "and",
+     "s": 39800,
+     "e": 40060
+    },
+    {
+     "w": "that",
+     "s": 40060,
+     "e": 40220
+    },
+    {
+     "w": "asymmetry",
+     "s": 40220,
+     "e": 40820
+    },
+    {
+     "w": "is",
+     "s": 40820,
+     "e": 41260
+    },
+    {
+     "w": "the",
+     "s": 41260,
+     "e": 41460
+    },
+    {
+     "w": "product.",
+     "s": 41460,
+     "e": 41780
+    }
+   ]
+  },
+  {
+   "text": "You can see it in how the businesses are valued.",
+   "s": 42720,
+   "e": 44840,
+   "words": [
+    {
+     "w": "You",
+     "s": 42720,
+     "e": 42940
+    },
+    {
+     "w": "can",
+     "s": 42940,
+     "e": 43120
+    },
+    {
+     "w": "see",
+     "s": 43120,
+     "e": 43320
+    },
+    {
+     "w": "it",
+     "s": 43320,
+     "e": 43420
+    },
+    {
+     "w": "in",
+     "s": 43420,
+     "e": 43600
+    },
+    {
+     "w": "how",
+     "s": 43600,
+     "e": 43780
+    },
+    {
+     "w": "the",
+     "s": 43780,
+     "e": 43920
+    },
+    {
+     "w": "businesses",
+     "s": 43920,
+     "e": 44220
+    },
+    {
+     "w": "are",
+     "s": 44220,
+     "e": 44480
+    },
+    {
+     "w": "valued.",
+     "s": 44480,
+     "e": 44840
+    }
+   ]
+  },
+  {
+   "text": "A subscription with a low cancellation rate is worth several times one with a high rate, even when both sell the same thing at the same price, because the first has already been paid for the customer's attention.",
+   "s": 45660,
+   "e": 56680,
+   "words": [
+    {
+     "w": "A",
+     "s": 45660,
+     "e": 45820
+    },
+    {
+     "w": "subscription",
+     "s": 45820,
+     "e": 46140
+    },
+    {
+     "w": "with",
+     "s": 46140,
+     "e": 46500
+    },
+    {
+     "w": "a",
+     "s": 46500,
+     "e": 46660
+    },
+    {
+     "w": "low",
+     "s": 46660,
+     "e": 46860
+    },
+    {
+     "w": "cancellation",
+     "s": 46860,
+     "e": 47280
+    },
+    {
+     "w": "rate",
+     "s": 47280,
+     "e": 47740
+    },
+    {
+     "w": "is",
+     "s": 47740,
+     "e": 48100
+    },
+    {
+     "w": "worth",
+     "s": 48100,
+     "e": 48320
+    },
+    {
+     "w": "several",
+     "s": 48320,
+     "e": 48720
+    },
+    {
+     "w": "times",
+     "s": 48720,
+     "e": 49100
+    },
+    {
+     "w": "one",
+     "s": 49100,
+     "e": 49440
+    },
+    {
+     "w": "with",
+     "s": 49440,
+     "e": 49620
+    },
+    {
+     "w": "a",
+     "s": 49620,
+     "e": 49720
+    },
+    {
+     "w": "high",
+     "s": 49720,
+     "e": 49920
+    },
+    {
+     "w": "rate,",
+     "s": 49920,
+     "e": 50200
+    },
+    {
+     "w": "even",
+     "s": 50680,
+     "e": 50860
+    },
+    {
+     "w": "when",
+     "s": 50860,
+     "e": 51080
+    },
+    {
+     "w": "both",
+     "s": 51080,
+     "e": 51260
+    },
+    {
+     "w": "sell",
+     "s": 51260,
+     "e": 51520
+    },
+    {
+     "w": "the",
+     "s": 51520,
+     "e": 51700
+    },
+    {
+     "w": "same",
+     "s": 51700,
+     "e": 51940
+    },
+    {
+     "w": "thing",
+     "s": 51940,
+     "e": 52180
+    },
+    {
+     "w": "at",
+     "s": 52180,
+     "e": 52340
+    },
+    {
+     "w": "the",
+     "s": 52340,
+     "e": 52460
+    },
+    {
+     "w": "same",
+     "s": 52460,
+     "e": 52660
+    },
+    {
+     "w": "price,",
+     "s": 52660,
+     "e": 53020
+    },
+    {
+     "w": "because",
+     "s": 53420,
+     "e": 53920
+    },
+    {
+     "w": "the",
+     "s": 53920,
+     "e": 54120
+    },
+    {
+     "w": "first",
+     "s": 54120,
+     "e": 54320
+    },
+    {
+     "w": "has",
+     "s": 54320,
+     "e": 54580
+    },
+    {
+     "w": "already",
+     "s": 54580,
+     "e": 54980
+    },
+    {
+     "w": "been",
+     "s": 54980,
+     "e": 55180
+    },
+    {
+     "w": "paid",
+     "s": 55180,
+     "e": 55500
+    },
+    {
+     "w": "for",
+     "s": 55500,
+     "e": 55740
+    },
+    {
+     "w": "the",
+     "s": 55740,
+     "e": 55880
+    },
+    {
+     "w": "customer's",
+     "s": 55880,
+     "e": 56320
+    },
+    {
+     "w": "attention.",
+     "s": 56320,
+     "e": 56680
+    }
+   ]
+  },
+  {
+   "text": "Which is why the argument about cancellation buttons is not a small argument about design.",
+   "s": 57680,
+   "e": 62000,
+   "words": [
+    {
+     "w": "Which",
+     "s": 57680,
+     "e": 57880
+    },
+    {
+     "w": "is",
+     "s": 57880,
+     "e": 58000
+    },
+    {
+     "w": "why",
+     "s": 58000,
+     "e": 58200
+    },
+    {
+     "w": "the",
+     "s": 58200,
+     "e": 58380
+    },
+    {
+     "w": "argument",
+     "s": 58380,
+     "e": 58700
+    },
+    {
+     "w": "about",
+     "s": 58700,
+     "e": 59000
+    },
+    {
+     "w": "cancellation",
+     "s": 59000,
+     "e": 59440
+    },
+    {
+     "w": "buttons",
+     "s": 59440,
+     "e": 59900
+    },
+    {
+     "w": "is",
+     "s": 59900,
+     "e": 60200
+    },
+    {
+     "w": "not",
+     "s": 60200,
+     "e": 60420
+    },
+    {
+     "w": "a",
+     "s": 60420,
+     "e": 60580
+    },
+    {
+     "w": "small",
+     "s": 60580,
+     "e": 60860
+    },
+    {
+     "w": "argument",
+     "s": 60860,
+     "e": 61300
+    },
+    {
+     "w": "about",
+     "s": 61300,
+     "e": 61560
+    },
+    {
+     "w": "design.",
+     "s": 61560,
+     "e": 62000
+    }
+   ]
+  },
+  {
+   "text": "A cancel button that takes three clicks, one phone call and a conversation with a retention agent is a different price from one that takes a click.",
+   "s": 62940,
+   "e": 70420,
+   "words": [
+    {
+     "w": "A",
+     "s": 62940,
+     "e": 63160
+    },
+    {
+     "w": "cancel",
+     "s": 63160,
+     "e": 63440
+    },
+    {
+     "w": "button",
+     "s": 63440,
+     "e": 63700
+    },
+    {
+     "w": "that",
+     "s": 63700,
+     "e": 63920
+    },
+    {
+     "w": "takes",
+     "s": 63920,
+     "e": 64140
+    },
+    {
+     "w": "three",
+     "s": 64140,
+     "e": 64500
+    },
+    {
+     "w": "clicks,",
+     "s": 64500,
+     "e": 64760
+    },
+    {
+     "w": "one",
+     "s": 65080,
+     "e": 65240
+    },
+    {
+     "w": "phone",
+     "s": 65240,
+     "e": 65500
+    },
+    {
+     "w": "call",
+     "s": 65500,
+     "e": 65800
+    },
+    {
+     "w": "and",
+     "s": 65980,
+     "e": 66060
+    },
+    {
+     "w": "a",
+     "s": 66060,
+     "e": 66220
+    },
+    {
+     "w": "conversation",
+     "s": 66220,
+     "e": 66520
+    },
+    {
+     "w": "with",
+     "s": 66520,
+     "e": 66900
+    },
+    {
+     "w": "a",
+     "s": 66900,
+     "e": 67020
+    },
+    {
+     "w": "retention",
+     "s": 67020,
+     "e": 67360
+    },
+    {
+     "w": "agent",
+     "s": 67360,
+     "e": 67780
+    },
+    {
+     "w": "is",
+     "s": 67780,
+     "e": 68220
+    },
+    {
+     "w": "a",
+     "s": 68220,
+     "e": 68380
+    },
+    {
+     "w": "different",
+     "s": 68380,
+     "e": 68660
+    },
+    {
+     "w": "price",
+     "s": 68660,
+     "e": 69040
+    },
+    {
+     "w": "from",
+     "s": 69040,
+     "e": 69360
+    },
+    {
+     "w": "one",
+     "s": 69360,
+     "e": 69560
+    },
+    {
+     "w": "that",
+     "s": 69560,
+     "e": 69700
+    },
+    {
+     "w": "takes",
+     "s": 69700,
+     "e": 69920
+    },
+    {
+     "w": "a",
+     "s": 69920,
+     "e": 70160
+    },
+    {
+     "w": "click.",
+     "s": 70160,
+     "e": 70420
+    }
+   ]
+  },
+  {
+   "text": "Regulators have started to notice, and the honest framing is not that renewal is wrong.",
+   "s": 71440,
+   "e": 75860,
+   "words": [
+    {
+     "w": "Regulators",
+     "s": 71440,
+     "e": 71760
+    },
+    {
+     "w": "have",
+     "s": 71760,
+     "e": 72020
+    },
+    {
+     "w": "started",
+     "s": 72020,
+     "e": 72280
+    },
+    {
+     "w": "to",
+     "s": 72280,
+     "e": 72520
+    },
+    {
+     "w": "notice,",
+     "s": 72520,
+     "e": 72780
+    },
+    {
+     "w": "and",
+     "s": 73160,
+     "e": 73380
+    },
+    {
+     "w": "the",
+     "s": 73380,
+     "e": 73460
+    },
+    {
+     "w": "honest",
+     "s": 73460,
+     "e": 73800
+    },
+    {
+     "w": "framing",
+     "s": 73800,
+     "e": 74140
+    },
+    {
+     "w": "is",
+     "s": 74140,
+     "e": 74420
+    },
+    {
+     "w": "not",
+     "s": 74420,
+     "e": 74640
+    },
+    {
+     "w": "that",
+     "s": 74640,
+     "e": 74860
+    },
+    {
+     "w": "renewal",
+     "s": 74860,
+     "e": 75260
+    },
+    {
+     "w": "is",
+     "s": 75260,
+     "e": 75500
+    },
+    {
+     "w": "wrong.",
+     "s": 75500,
+     "e": 75860
+    }
+   ]
+  },
+  {
+   "text": "It is that consent should be as easy to withdraw as it was to give.",
+   "s": 76180,
+   "e": 79760,
+   "words": [
+    {
+     "w": "It",
+     "s": 76180,
+     "e": 76540
+    },
+    {
+     "w": "is",
+     "s": 76540,
+     "e": 76640
+    },
+    {
+     "w": "that",
+     "s": 76640,
+     "e": 76840
+    },
+    {
+     "w": "consent",
+     "s": 76840,
+     "e": 77180
+    },
+    {
+     "w": "should",
+     "s": 77180,
+     "e": 77420
+    },
+    {
+     "w": "be",
+     "s": 77420,
+     "e": 77580
+    },
+    {
+     "w": "as",
+     "s": 77580,
+     "e": 77760
+    },
+    {
+     "w": "easy",
+     "s": 77760,
+     "e": 78060
+    },
+    {
+     "w": "to",
+     "s": 78060,
+     "e": 78300
+    },
+    {
+     "w": "withdraw",
+     "s": 78300,
+     "e": 78660
+    },
+    {
+     "w": "as",
+     "s": 78660,
+     "e": 79080
+    },
+    {
+     "w": "it",
+     "s": 79080,
+     "e": 79180
+    },
+    {
+     "w": "was",
+     "s": 79180,
+     "e": 79340
+    },
+    {
+     "w": "to",
+     "s": 79340,
+     "e": 79540
+    },
+    {
+     "w": "give.",
+     "s": 79540,
+     "e": 79760
+    }
+   ]
+  },
+  {
+   "text": "The businesses that survive that rule are the ones where renewal means something: the service improved, the price held, the customer would have said yes again if you had asked out loud.",
+   "s": 80440,
+   "e": 90520,
+   "words": [
+    {
+     "w": "The",
+     "s": 80440,
+     "e": 80920
+    },
+    {
+     "w": "businesses",
+     "s": 80920,
+     "e": 81240
+    },
+    {
+     "w": "that",
+     "s": 81240,
+     "e": 81600
+    },
+    {
+     "w": "survive",
+     "s": 81600,
+     "e": 81810
+    },
+    {
+     "w": "that",
+     "s": 82020,
+     "e": 82240
+    },
+    {
+     "w": "rule",
+     "s": 82240,
+     "e": 82480
+    },
+    {
+     "w": "are",
+     "s": 82480,
+     "e": 82720
+    },
+    {
+     "w": "the",
+     "s": 82720,
+     "e": 82840
+    },
+    {
+     "w": "ones",
+     "s": 82840,
+     "e": 83080
+    },
+    {
+     "w": "where",
+     "s": 83080,
+     "e": 83340
+    },
+    {
+     "w": "renewal",
+     "s": 83340,
+     "e": 83660
+    },
+    {
+     "w": "means",
+     "s": 83660,
+     "e": 84000
+    },
+    {
+     "w": "something:",
+     "s": 84000,
+     "e": 84420
+    },
+    {
+     "w": "the",
+     "s": 85200,
+     "e": 85260
+    },
+    {
+     "w": "service",
+     "s": 85260,
+     "e": 85540
+    },
+    {
+     "w": "improved,",
+     "s": 85540,
+     "e": 86080
+    },
+    {
+     "w": "the",
+     "s": 86360,
+     "e": 86440
+    },
+    {
+     "w": "price",
+     "s": 86440,
+     "e": 86700
+    },
+    {
+     "w": "held,",
+     "s": 86700,
+     "e": 87040
+    },
+    {
+     "w": "the",
+     "s": 87420,
+     "e": 87640
+    },
+    {
+     "w": "customer",
+     "s": 87640,
+     "e": 88020
+    },
+    {
+     "w": "would",
+     "s": 88020,
+     "e": 88240
+    },
+    {
+     "w": "have",
+     "s": 88240,
+     "e": 88360
+    },
+    {
+     "w": "said",
+     "s": 88360,
+     "e": 88540
+    },
+    {
+     "w": "yes",
+     "s": 88540,
+     "e": 88780
+    },
+    {
+     "w": "again",
+     "s": 88780,
+     "e": 89100
+    },
+    {
+     "w": "if",
+     "s": 89100,
+     "e": 89340
+    },
+    {
+     "w": "you",
+     "s": 89340,
+     "e": 89500
+    },
+    {
+     "w": "had",
+     "s": 89500,
+     "e": 89660
+    },
+    {
+     "w": "asked",
+     "s": 89660,
+     "e": 90040
+    },
+    {
+     "w": "out",
+     "s": 90040,
+     "e": 90240
+    },
+    {
+     "w": "loud.",
+     "s": 90240,
+     "e": 90520
+    }
+   ]
+  },
+  {
+   "text": "Everything else is a bet on inattention, and inattention is a resource that runs out.",
+   "s": 91360,
+   "e": 95980,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 91360,
+     "e": 91700
+    },
+    {
+     "w": "else",
+     "s": 91700,
+     "e": 91920
+    },
+    {
+     "w": "is",
+     "s": 91920,
+     "e": 92140
+    },
+    {
+     "w": "a",
+     "s": 92140,
+     "e": 92300
+    },
+    {
+     "w": "bet",
+     "s": 92300,
+     "e": 92420
+    },
+    {
+     "w": "on",
+     "s": 92420,
+     "e": 92680
+    },
+    {
+     "w": "inattention,",
+     "s": 92680,
+     "e": 93240
+    },
+    {
+     "w": "and",
+     "s": 93700,
+     "e": 93880
+    },
+    {
+     "w": "inattention",
+     "s": 93880,
+     "e": 94420
+    },
+    {
+     "w": "is",
+     "s": 94420,
+     "e": 94760
+    },
+    {
+     "w": "a",
+     "s": 94760,
+     "e": 94900
+    },
+    {
+     "w": "resource",
+     "s": 94900,
+     "e": 95220
+    },
+    {
+     "w": "that",
+     "s": 95220,
+     "e": 95460
+    },
+    {
+     "w": "runs",
+     "s": 95460,
+     "e": 95660
+    },
+    {
+     "w": "out.",
+     "s": 95660,
+     "e": 95980
+    }
+   ]
+  },
+  {
+   "text": "The question to ask about any renewal clause is simple and slightly cruel.",
+   "s": 96800,
+   "e": 100760,
+   "words": [
+    {
+     "w": "The",
+     "s": 96800,
+     "e": 97180
+    },
+    {
+     "w": "question",
+     "s": 97180,
+     "e": 97420
+    },
+    {
+     "w": "to",
+     "s": 97420,
+     "e": 97680
+    },
+    {
+     "w": "ask",
+     "s": 97680,
+     "e": 97920
+    },
+    {
+     "w": "about",
+     "s": 97920,
+     "e": 98140
+    },
+    {
+     "w": "any",
+     "s": 98140,
+     "e": 98440
+    },
+    {
+     "w": "renewal",
+     "s": 98440,
+     "e": 98760
+    },
+    {
+     "w": "clause",
+     "s": 98760,
+     "e": 99120
+    },
+    {
+     "w": "is",
+     "s": 99120,
+     "e": 99360
+    },
+    {
+     "w": "simple",
+     "s": 99360,
+     "e": 99740
+    },
+    {
+     "w": "and",
+     "s": 99740,
+     "e": 100040
+    },
+    {
+     "w": "slightly",
+     "s": 100040,
+     "e": 100360
+    },
+    {
+     "w": "cruel.",
+     "s": 100360,
+     "e": 100760
+    }
+   ]
+  },
+  {
+   "text": "If every customer had to say yes again, on the day, in a sentence, how much of this year's revenue would still be there.",
+   "s": 101500,
+   "e": 107580,
+   "words": [
+    {
+     "w": "If",
+     "s": 101500,
+     "e": 101700
+    },
+    {
+     "w": "every",
+     "s": 101700,
+     "e": 102040
+    },
+    {
+     "w": "customer",
+     "s": 102040,
+     "e": 102380
+    },
+    {
+     "w": "had",
+     "s": 102380,
+     "e": 102600
+    },
+    {
+     "w": "to",
+     "s": 102600,
+     "e": 102760
+    },
+    {
+     "w": "say",
+     "s": 102760,
+     "e": 102900
+    },
+    {
+     "w": "yes",
+     "s": 102900,
+     "e": 103140
+    },
+    {
+     "w": "again,",
+     "s": 103140,
+     "e": 103480
+    },
+    {
+     "w": "on",
+     "s": 103700,
+     "e": 103920
+    },
+    {
+     "w": "the",
+     "s": 103920,
+     "e": 104060
+    },
+    {
+     "w": "day,",
+     "s": 104060,
+     "e": 104260
+    },
+    {
+     "w": "in",
+     "s": 104400,
+     "e": 104540
+    },
+    {
+     "w": "a",
+     "s": 104540,
+     "e": 104680
+    },
+    {
+     "w": "sentence,",
+     "s": 104680,
+     "e": 105020
+    },
+    {
+     "w": "how",
+     "s": 105500,
+     "e": 105700
+    },
+    {
+     "w": "much",
+     "s": 105700,
+     "e": 105900
+    },
+    {
+     "w": "of",
+     "s": 105900,
+     "e": 106040
+    },
+    {
+     "w": "this",
+     "s": 106040,
+     "e": 106200
+    },
+    {
+     "w": "year's",
+     "s": 106200,
+     "e": 106480
+    },
+    {
+     "w": "revenue",
+     "s": 106480,
+     "e": 106740
+    },
+    {
+     "w": "would",
+     "s": 106740,
+     "e": 106940
+    },
+    {
+     "w": "still",
+     "s": 106940,
+     "e": 107180
+    },
+    {
+     "w": "be",
+     "s": 107180,
+     "e": 107340
+    },
+    {
+     "w": "there.",
+     "s": 107340,
+     "e": 107580
+    }
+   ]
+  },
+  {
+   "text": "The companies that dislike that question are telling you where their growth came from.",
+   "s": 108080,
+   "e": 111800,
+   "words": [
+    {
+     "w": "The",
+     "s": 108080,
+     "e": 108560
+    },
+    {
+     "w": "companies",
+     "s": 108560,
+     "e": 108880
+    },
+    {
+     "w": "that",
+     "s": 108880,
+     "e": 109120
+    },
+    {
+     "w": "dislike",
+     "s": 109120,
+     "e": 109420
+    },
+    {
+     "w": "that",
+     "s": 109420,
+     "e": 109660
+    },
+    {
+     "w": "question",
+     "s": 109660,
+     "e": 110000
+    },
+    {
+     "w": "are",
+     "s": 110000,
+     "e": 110400
+    },
+    {
+     "w": "telling",
+     "s": 110400,
+     "e": 110620
+    },
+    {
+     "w": "you",
+     "s": 110620,
+     "e": 110820
+    },
+    {
+     "w": "where",
+     "s": 110820,
+     "e": 110960
+    },
+    {
+     "w": "their",
+     "s": 110960,
+     "e": 111120
+    },
+    {
+     "w": "growth",
+     "s": 111120,
+     "e": 111340
+    },
+    {
+     "w": "came",
+     "s": 111340,
+     "e": 111560
+    },
+    {
+     "w": "from.",
+     "s": 111560,
+     "e": 111800
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "renewed",
+   "en": "extended for another period",
+   "ar": "اتجدد",
+   "ex": "renewed by silence"
+  },
+  {
+   "w": "trial",
+   "en": "a free or cheap period before a paid subscription starts",
+   "ar": "فترة تجريبية",
+   "ex": "A trial becomes a subscription"
+  },
+  {
+   "w": "notice period",
+   "en": "the time you must give before ending an agreement",
+   "ar": "مدة الإخطار",
+   "ex": "A notice period of thirty days"
+  },
+  {
+   "w": "clause",
+   "en": "one section of a contract",
+   "ar": "بند",
+   "ex": "None of these clauses is dishonest"
+  },
+  {
+   "w": "asymmetry",
+   "en": "a difference in power or position between two sides",
+   "ar": "عدم توازن",
+   "ex": "that asymmetry is the product"
+  },
+  {
+   "w": "retention",
+   "en": "keeping customers from leaving",
+   "ar": "الاحتفاظ بالعميل",
+   "ex": "a conversation with a retention agent"
+  },
+  {
+   "w": "withdraw",
+   "en": "to take back something you gave",
+   "ar": "يسحب",
+   "ex": "as easy to withdraw as it was to give"
+  },
+  {
+   "w": "inattention",
+   "en": "not paying attention",
+   "ar": "عدم الانتباه",
+   "ex": "a bet on inattention"
+  },
+  {
+   "w": "revenue",
+   "en": "the money a business takes in",
+   "ar": "إيرادات",
+   "ex": "how much of this year's revenue"
+  },
+  {
+   "w": "cruel",
+   "en": "causing pain on purpose",
+   "ar": "قاسي",
+   "ex": "simple and slightly cruel"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How does the piece describe the most profitable kind of contract?",
+   "options": [
+    "a) One that is signed once and renewed by silence",
+    "b) One that is renegotiated every month",
+    "c) One that is paid in cash up front"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why is a subscription with a low cancellation rate worth more?",
+   "options": [
+    "a) Because it costs less to run",
+    "b) Because it has already been paid for the customer's attention",
+    "c) Because its price is higher"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What question does the piece say separates an honest renewal from a bet on inattention?",
+   "options": [
+    "a) How long is the contract?",
+    "b) How many customers are there?",
+    "c) If every customer had to say yes again on the day, how much revenue would remain?"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.4,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 780,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 112.12,
+  "word_count": 333
+ }
+}
