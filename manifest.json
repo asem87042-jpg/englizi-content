@@ -1231,12 +1231,26 @@
    "audio": "audio/c1-the-price-that-only-exists-in-a-bundle.mp3",
    "audioSha256": "3d21d2b101d3eda991493e3a0aa92ee704bd78e02727f894b596e50a4fed1e6f",
    "image": "images/c1-the-price-that-only-exists-in-a-bundle.jpg"
+  },
+  {
+   "id": "c1-the-review-that-cannot-be-bought",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Review That Cannot Be Bought",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 345,
+   "durationS": 131.16,
+   "file": "articles/c1-the-review-that-cannot-be-bought.json",
+   "audio": "audio/c1-the-review-that-cannot-be-bought.mp3",
+   "audioSha256": "10e9c585307e9076784d93cf829f3ae970626fe9316343c42fa14d799ec132f6",
+   "image": "images/c1-the-review-that-cannot-be-bought.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 89,
+ "version": 90,
  "series": [
   {
    "id": "series-phrasal-verbs",
