@@ -1,0 +1,701 @@
+{
+ "id": "a1-der-regentag",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Der Regentag",
+ "voice": "male (DE)",
+ "audio": "audio/a1-der-regentag.mp3",
+ "duration_s": 40.88,
+ "sentences": [
+  {
+   "text": "Der Regentag",
+   "s": 0,
+   "e": 1300,
+   "words": [
+    {
+     "w": "Der",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Regentag",
+     "s": 460,
+     "e": 1300
+    }
+   ]
+  },
+  {
+   "text": "Heute ist Sonntag und es regnet.",
+   "s": 2580,
+   "e": 4760,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 2580,
+     "e": 2860
+    },
+    {
+     "w": "ist",
+     "s": 2860,
+     "e": 3180
+    },
+    {
+     "w": "Sonntag",
+     "s": 3180,
+     "e": 3760
+    },
+    {
+     "w": "und",
+     "s": 3760,
+     "e": 4040
+    },
+    {
+     "w": "es",
+     "s": 4040,
+     "e": 4300
+    },
+    {
+     "w": "regnet.",
+     "s": 4300,
+     "e": 4760
+    }
+   ]
+  },
+  {
+   "text": "Ich will in den Park gehen, aber ich habe keinen Schirm.",
+   "s": 5640,
+   "e": 8740,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 5640,
+     "e": 5800
+    },
+    {
+     "w": "will",
+     "s": 5800,
+     "e": 5940
+    },
+    {
+     "w": "in",
+     "s": 5940,
+     "e": 6120
+    },
+    {
+     "w": "den",
+     "s": 6120,
+     "e": 6240
+    },
+    {
+     "w": "Park",
+     "s": 6240,
+     "e": 6520
+    },
+    {
+     "w": "gehen,",
+     "s": 6520,
+     "e": 6820
+    },
+    {
+     "w": "aber",
+     "s": 7200,
+     "e": 7600
+    },
+    {
+     "w": "ich",
+     "s": 7600,
+     "e": 7940
+    },
+    {
+     "w": "habe",
+     "s": 7940,
+     "e": 8120
+    },
+    {
+     "w": "keinen",
+     "s": 8120,
+     "e": 8420
+    },
+    {
+     "w": "Schirm.",
+     "s": 8420,
+     "e": 8740
+    }
+   ]
+  },
+  {
+   "text": "Deshalb bleibe ich zu Hause.",
+   "s": 9560,
+   "e": 10800,
+   "words": [
+    {
+     "w": "Deshalb",
+     "s": 9560,
+     "e": 9900
+    },
+    {
+     "w": "bleibe",
+     "s": 9900,
+     "e": 10260
+    },
+    {
+     "w": "ich",
+     "s": 10260,
+     "e": 10400
+    },
+    {
+     "w": "zu",
+     "s": 10400,
+     "e": 10560
+    },
+    {
+     "w": "Hause.",
+     "s": 10560,
+     "e": 10800
+    }
+   ]
+  },
+  {
+   "text": "Am Morgen trinke ich Tee und lese ein Buch.",
+   "s": 11640,
+   "e": 14040,
+   "words": [
+    {
+     "w": "Am",
+     "s": 11640,
+     "e": 11780
+    },
+    {
+     "w": "Morgen",
+     "s": 11780,
+     "e": 12140
+    },
+    {
+     "w": "trinke",
+     "s": 12140,
+     "e": 12580
+    },
+    {
+     "w": "ich",
+     "s": 12580,
+     "e": 12740
+    },
+    {
+     "w": "Tee",
+     "s": 12740,
+     "e": 13080
+    },
+    {
+     "w": "und",
+     "s": 13080,
+     "e": 13320
+    },
+    {
+     "w": "lese",
+     "s": 13320,
+     "e": 13620
+    },
+    {
+     "w": "ein",
+     "s": 13620,
+     "e": 13840
+    },
+    {
+     "w": "Buch.",
+     "s": 13840,
+     "e": 14040
+    }
+   ]
+  },
+  {
+   "text": "Am Mittag koche ich eine Suppe mit Kartoffeln und Gemüse.",
+   "s": 14960,
+   "e": 17880,
+   "words": [
+    {
+     "w": "Am",
+     "s": 14960,
+     "e": 15100
+    },
+    {
+     "w": "Mittag",
+     "s": 15100,
+     "e": 15560
+    },
+    {
+     "w": "koche",
+     "s": 15560,
+     "e": 15920
+    },
+    {
+     "w": "ich",
+     "s": 15920,
+     "e": 16040
+    },
+    {
+     "w": "eine",
+     "s": 16040,
+     "e": 16180
+    },
+    {
+     "w": "Suppe",
+     "s": 16180,
+     "e": 16540
+    },
+    {
+     "w": "mit",
+     "s": 16540,
+     "e": 16720
+    },
+    {
+     "w": "Kartoffeln",
+     "s": 16720,
+     "e": 17260
+    },
+    {
+     "w": "und",
+     "s": 17260,
+     "e": 17440
+    },
+    {
+     "w": "Gemüse.",
+     "s": 17440,
+     "e": 17880
+    }
+   ]
+  },
+  {
+   "text": "Am Nachmittag ruft mein Freund an.",
+   "s": 18880,
+   "e": 21060,
+   "words": [
+    {
+     "w": "Am",
+     "s": 18880,
+     "e": 19360
+    },
+    {
+     "w": "Nachmittag",
+     "s": 19360,
+     "e": 20020
+    },
+    {
+     "w": "ruft",
+     "s": 20020,
+     "e": 20300
+    },
+    {
+     "w": "mein",
+     "s": 20300,
+     "e": 20500
+    },
+    {
+     "w": "Freund",
+     "s": 20500,
+     "e": 20760
+    },
+    {
+     "w": "an.",
+     "s": 20760,
+     "e": 21060
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Kommst du später? Wir können zusammen essen.“",
+   "s": 21720,
+   "e": 24800,
+   "words": [
+    {
+     "w": "Er",
+     "s": 21720,
+     "e": 21860
+    },
+    {
+     "w": "sagt:",
+     "s": 21860,
+     "e": 22040
+    },
+    {
+     "w": "„Kommst",
+     "s": 22680,
+     "e": 23000
+    },
+    {
+     "w": "du",
+     "s": 23000,
+     "e": 23080
+    },
+    {
+     "w": "später?",
+     "s": 23080,
+     "e": 23420
+    },
+    {
+     "w": "Wir",
+     "s": 23900,
+     "e": 24020
+    },
+    {
+     "w": "können",
+     "s": 24020,
+     "e": 24220
+    },
+    {
+     "w": "zusammen",
+     "s": 24220,
+     "e": 24540
+    },
+    {
+     "w": "essen.“",
+     "s": 24540,
+     "e": 24800
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Gern! Aber ich habe keinen Schirm.“",
+   "s": 25640,
+   "e": 28320,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 25640,
+     "e": 25920
+    },
+    {
+     "w": "sage:",
+     "s": 25920,
+     "e": 26180
+    },
+    {
+     "w": "„Gern!",
+     "s": 26500,
+     "e": 26700
+    },
+    {
+     "w": "Aber",
+     "s": 27260,
+     "e": 27480
+    },
+    {
+     "w": "ich",
+     "s": 27480,
+     "e": 27640
+    },
+    {
+     "w": "habe",
+     "s": 27640,
+     "e": 27780
+    },
+    {
+     "w": "keinen",
+     "s": 27780,
+     "e": 28040
+    },
+    {
+     "w": "Schirm.“",
+     "s": 28040,
+     "e": 28320
+    }
+   ]
+  },
+  {
+   "text": "Er lacht und sagt: „Ich habe zwei Schirme. Ich hole dich ab.“",
+   "s": 28900,
+   "e": 32720,
+   "words": [
+    {
+     "w": "Er",
+     "s": 28900,
+     "e": 29460
+    },
+    {
+     "w": "lacht",
+     "s": 29460,
+     "e": 29780
+    },
+    {
+     "w": "und",
+     "s": 29780,
+     "e": 29940
+    },
+    {
+     "w": "sagt:",
+     "s": 29940,
+     "e": 30160
+    },
+    {
+     "w": "„Ich",
+     "s": 30760,
+     "e": 30940
+    },
+    {
+     "w": "habe",
+     "s": 30940,
+     "e": 31140
+    },
+    {
+     "w": "zwei",
+     "s": 31140,
+     "e": 31440
+    },
+    {
+     "w": "Schirme.",
+     "s": 31440,
+     "e": 31820
+    },
+    {
+     "w": "Ich",
+     "s": 32160,
+     "e": 32280
+    },
+    {
+     "w": "hole",
+     "s": 32280,
+     "e": 32350
+    },
+    {
+     "w": "dich",
+     "s": 32420,
+     "e": 32520
+    },
+    {
+     "w": "ab.“",
+     "s": 32520,
+     "e": 32720
+    }
+   ]
+  },
+  {
+   "text": "Um sechs Uhr kommt er mit dem Schirm.",
+   "s": 33840,
+   "e": 35600,
+   "words": [
+    {
+     "w": "Um",
+     "s": 33840,
+     "e": 34000
+    },
+    {
+     "w": "sechs",
+     "s": 34000,
+     "e": 34240
+    },
+    {
+     "w": "Uhr",
+     "s": 34240,
+     "e": 34520
+    },
+    {
+     "w": "kommt",
+     "s": 34520,
+     "e": 34820
+    },
+    {
+     "w": "er",
+     "s": 34820,
+     "e": 35020
+    },
+    {
+     "w": "mit",
+     "s": 35020,
+     "e": 35200
+    },
+    {
+     "w": "dem",
+     "s": 35200,
+     "e": 35320
+    },
+    {
+     "w": "Schirm.",
+     "s": 35320,
+     "e": 35600
+    }
+   ]
+  },
+  {
+   "text": "Wir gehen zu ihm und essen zusammen.",
+   "s": 36080,
+   "e": 37900,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 36080,
+     "e": 36240
+    },
+    {
+     "w": "gehen",
+     "s": 36240,
+     "e": 36440
+    },
+    {
+     "w": "zu",
+     "s": 36440,
+     "e": 36600
+    },
+    {
+     "w": "ihm",
+     "s": 36600,
+     "e": 36820
+    },
+    {
+     "w": "und",
+     "s": 36820,
+     "e": 37280
+    },
+    {
+     "w": "essen",
+     "s": 37280,
+     "e": 37560
+    },
+    {
+     "w": "zusammen.",
+     "s": 37560,
+     "e": 37900
+    }
+   ]
+  },
+  {
+   "text": "Der Regen ist nicht mehr wichtig.",
+   "s": 38820,
+   "e": 40500,
+   "words": [
+    {
+     "w": "Der",
+     "s": 38820,
+     "e": 38940
+    },
+    {
+     "w": "Regen",
+     "s": 38940,
+     "e": 39320
+    },
+    {
+     "w": "ist",
+     "s": 39320,
+     "e": 39620
+    },
+    {
+     "w": "nicht",
+     "s": 39620,
+     "e": 39960
+    },
+    {
+     "w": "mehr",
+     "s": 39960,
+     "e": 40200
+    },
+    {
+     "w": "wichtig.",
+     "s": 40200,
+     "e": 40500
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Sonntag",
+   "en": "Sunday",
+   "ar": "الحد",
+   "ex": "Heute ist Sonntag und es regnet."
+  },
+  {
+   "w": "Schirm",
+   "en": "umbrella",
+   "ar": "شمسية",
+   "ex": "ich habe keinen Schirm"
+  },
+  {
+   "w": "Tee",
+   "en": "tea",
+   "ar": "شاي",
+   "ex": "Am Morgen trinke ich Tee"
+  },
+  {
+   "w": "Suppe",
+   "en": "soup",
+   "ar": "شوربة",
+   "ex": "koche ich eine Suppe"
+  },
+  {
+   "w": "Kartoffeln",
+   "en": "potatoes",
+   "ar": "بطاطس",
+   "ex": "eine Suppe mit Kartoffeln und Gemüse"
+  },
+  {
+   "w": "Gemüse",
+   "en": "vegetables",
+   "ar": "خضار",
+   "ex": "mit Kartoffeln und Gemüse"
+  },
+  {
+   "w": "Nachmittag",
+   "en": "afternoon",
+   "ar": "بعد الضهر",
+   "ex": "Am Nachmittag ruft mein Freund an."
+  },
+  {
+   "w": "Regen",
+   "en": "rain",
+   "ar": "مطر",
+   "ex": "Der Regen ist nicht mehr wichtig."
+  },
+  {
+   "w": "wichtig",
+   "en": "important",
+   "ar": "مهم",
+   "ex": "nicht mehr wichtig"
+  },
+  {
+   "w": "zusammen",
+   "en": "together",
+   "ar": "مع بعض",
+   "ex": "Wir können zusammen essen."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Warum bleibt die Person zu Hause?",
+   "options": [
+    "a) Sie hat keinen Schirm",
+    "b) Sie ist krank",
+    "c) Sie hat keine Zeit"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was kocht die Person am Mittag?",
+   "options": [
+    "a) Pizza",
+    "b) Eine Suppe",
+    "c) Nudeln"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was macht der Freund am Abend?",
+   "options": [
+    "a) Er bleibt zu Hause",
+    "b) Er geht in den Park",
+    "c) Er kommt mit einem Schirm"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.99,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 640,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 40.88,
+  "word_count": 99
+ }
+}
