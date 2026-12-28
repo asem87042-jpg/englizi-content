@@ -1091,12 +1091,26 @@
    "audio": "audio/c1-the-keys-and-the-locks.mp3",
    "audioSha256": "6ac1581d656dd12901fec8a8cc56c6672b10025f686c43ca31c42f087548ce36",
    "image": "images/c1-the-keys-and-the-locks.jpg"
+  },
+  {
+   "id": "c1-the-blame-nobody-will-hold",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Blame Nobody Will Hold",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 366,
+   "durationS": 129.4,
+   "file": "articles/c1-the-blame-nobody-will-hold.json",
+   "audio": "audio/c1-the-blame-nobody-will-hold.mp3",
+   "audioSha256": "d2c329260fee3d12bd95c4816d54a175275497185518e39836bcf5a81b6cd435",
+   "image": "images/c1-the-blame-nobody-will-hold.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 79,
+ "version": 80,
  "series": [
   {
    "id": "series-phrasal-verbs",
