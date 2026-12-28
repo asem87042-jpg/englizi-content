@@ -1189,12 +1189,26 @@
    "audio": "audio/c1-the-licence-as-a-weapon.mp3",
    "audioSha256": "0f6c5254b336f8eb499a06d77b9801cfe7f2890fdae86f1406c09001f9b97dfd",
    "image": "images/c1-the-licence-as-a-weapon.jpg"
+  },
+  {
+   "id": "c1-the-desk-that-disappears",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Desk That Disappears",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 387,
+   "durationS": 133.88,
+   "file": "articles/c1-the-desk-that-disappears.json",
+   "audio": "audio/c1-the-desk-that-disappears.mp3",
+   "audioSha256": "92f844de2cab10898de5ca19fa6c6823131562ae64b494cc336a43da557e69f0",
+   "image": "images/c1-the-desk-that-disappears.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 86,
+ "version": 87,
  "series": [
   {
    "id": "series-phrasal-verbs",
