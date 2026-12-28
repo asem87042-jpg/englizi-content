@@ -1,0 +1,1921 @@
+{
+ "id": "c1-the-licence-as-a-weapon",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Licence as a Weapon",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-licence-as-a-weapon.mp3",
+ "duration_s": 116.32,
+ "sentences": [
+  {
+   "text": "The Licence as a Weapon",
+   "s": 0,
+   "e": 1660,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Licence",
+     "s": 400,
+     "e": 630
+    },
+    {
+     "w": "as",
+     "s": 860,
+     "e": 1240
+    },
+    {
+     "w": "a",
+     "s": 1240,
+     "e": 1400
+    },
+    {
+     "w": "Weapon",
+     "s": 1400,
+     "e": 1660
+    }
+   ]
+  },
+  {
+   "text": "A software licence is normally the least read document in the building.",
+   "s": 2780,
+   "e": 6680,
+   "words": [
+    {
+     "w": "A",
+     "s": 2780,
+     "e": 3100
+    },
+    {
+     "w": "software",
+     "s": 3100,
+     "e": 3540
+    },
+    {
+     "w": "licence",
+     "s": 3540,
+     "e": 3750
+    },
+    {
+     "w": "is",
+     "s": 3960,
+     "e": 4300
+    },
+    {
+     "w": "normally",
+     "s": 4300,
+     "e": 4620
+    },
+    {
+     "w": "the",
+     "s": 4620,
+     "e": 4880
+    },
+    {
+     "w": "least",
+     "s": 4880,
+     "e": 5160
+    },
+    {
+     "w": "read",
+     "s": 5160,
+     "e": 5520
+    },
+    {
+     "w": "document",
+     "s": 5520,
+     "e": 5960
+    },
+    {
+     "w": "in",
+     "s": 5960,
+     "e": 6280
+    },
+    {
+     "w": "the",
+     "s": 6280,
+     "e": 6380
+    },
+    {
+     "w": "building.",
+     "s": 6380,
+     "e": 6680
+    }
+   ]
+  },
+  {
+   "text": "This month it became the fastest moving one.",
+   "s": 7360,
+   "e": 9780,
+   "words": [
+    {
+     "w": "This",
+     "s": 7360,
+     "e": 7620
+    },
+    {
+     "w": "month",
+     "s": 7620,
+     "e": 7860
+    },
+    {
+     "w": "it",
+     "s": 8020,
+     "e": 8200
+    },
+    {
+     "w": "became",
+     "s": 8200,
+     "e": 8440
+    },
+    {
+     "w": "the",
+     "s": 8440,
+     "e": 8660
+    },
+    {
+     "w": "fastest",
+     "s": 8660,
+     "e": 9060
+    },
+    {
+     "w": "moving",
+     "s": 9060,
+     "e": 9380
+    },
+    {
+     "w": "one.",
+     "s": 9380,
+     "e": 9780
+    }
+   ]
+  },
+  {
+   "text": "The sequence began on a Friday, when a model company explained that its next generation would decline to help customers train a language model from scratch.",
+   "s": 10880,
+   "e": 19060,
+   "words": [
+    {
+     "w": "The",
+     "s": 10880,
+     "e": 11080
+    },
+    {
+     "w": "sequence",
+     "s": 11080,
+     "e": 11380
+    },
+    {
+     "w": "began",
+     "s": 11380,
+     "e": 11780
+    },
+    {
+     "w": "on",
+     "s": 11780,
+     "e": 12000
+    },
+    {
+     "w": "a",
+     "s": 12000,
+     "e": 12160
+    },
+    {
+     "w": "Friday,",
+     "s": 12160,
+     "e": 12480
+    },
+    {
+     "w": "when",
+     "s": 12920,
+     "e": 13080
+    },
+    {
+     "w": "a",
+     "s": 13080,
+     "e": 13200
+    },
+    {
+     "w": "model",
+     "s": 13200,
+     "e": 13460
+    },
+    {
+     "w": "company",
+     "s": 13460,
+     "e": 13900
+    },
+    {
+     "w": "explained",
+     "s": 13900,
+     "e": 14380
+    },
+    {
+     "w": "that",
+     "s": 14380,
+     "e": 14600
+    },
+    {
+     "w": "its",
+     "s": 14600,
+     "e": 14760
+    },
+    {
+     "w": "next",
+     "s": 14760,
+     "e": 15060
+    },
+    {
+     "w": "generation",
+     "s": 15060,
+     "e": 15540
+    },
+    {
+     "w": "would",
+     "s": 15540,
+     "e": 16000
+    },
+    {
+     "w": "decline",
+     "s": 16000,
+     "e": 16480
+    },
+    {
+     "w": "to",
+     "s": 16480,
+     "e": 16720
+    },
+    {
+     "w": "help",
+     "s": 16720,
+     "e": 16920
+    },
+    {
+     "w": "customers",
+     "s": 16920,
+     "e": 17420
+    },
+    {
+     "w": "train",
+     "s": 17420,
+     "e": 17720
+    },
+    {
+     "w": "a",
+     "s": 17720,
+     "e": 17880
+    },
+    {
+     "w": "language",
+     "s": 17880,
+     "e": 18120
+    },
+    {
+     "w": "model",
+     "s": 18120,
+     "e": 18480
+    },
+    {
+     "w": "from",
+     "s": 18480,
+     "e": 18740
+    },
+    {
+     "w": "scratch.",
+     "s": 18740,
+     "e": 19060
+    }
+   ]
+  },
+  {
+   "text": "Its argument was that a discovery which halved the number of chips needed could reach a badly guarded laboratory within hours.",
+   "s": 20040,
+   "e": 26880,
+   "words": [
+    {
+     "w": "Its",
+     "s": 20040,
+     "e": 20200
+    },
+    {
+     "w": "argument",
+     "s": 20200,
+     "e": 20520
+    },
+    {
+     "w": "was",
+     "s": 20520,
+     "e": 20860
+    },
+    {
+     "w": "that",
+     "s": 20860,
+     "e": 21040
+    },
+    {
+     "w": "a",
+     "s": 21040,
+     "e": 21160
+    },
+    {
+     "w": "discovery",
+     "s": 21160,
+     "e": 21580
+    },
+    {
+     "w": "which",
+     "s": 21580,
+     "e": 21940
+    },
+    {
+     "w": "halved",
+     "s": 21940,
+     "e": 22420
+    },
+    {
+     "w": "the",
+     "s": 22420,
+     "e": 22620
+    },
+    {
+     "w": "number",
+     "s": 22620,
+     "e": 22800
+    },
+    {
+     "w": "of",
+     "s": 22800,
+     "e": 23020
+    },
+    {
+     "w": "chips",
+     "s": 23020,
+     "e": 23280
+    },
+    {
+     "w": "needed",
+     "s": 23280,
+     "e": 23780
+    },
+    {
+     "w": "could",
+     "s": 23780,
+     "e": 24280
+    },
+    {
+     "w": "reach",
+     "s": 24280,
+     "e": 24500
+    },
+    {
+     "w": "a",
+     "s": 24500,
+     "e": 24740
+    },
+    {
+     "w": "badly",
+     "s": 24740,
+     "e": 25080
+    },
+    {
+     "w": "guarded",
+     "s": 25080,
+     "e": 25420
+    },
+    {
+     "w": "laboratory",
+     "s": 25420,
+     "e": 26060
+    },
+    {
+     "w": "within",
+     "s": 26060,
+     "e": 26440
+    },
+    {
+     "w": "hours.",
+     "s": 26440,
+     "e": 26880
+    }
+   ]
+  },
+  {
+   "text": "Researchers heard a restriction on their work, and within two days a licence had appeared that said something new.",
+   "s": 27600,
+   "e": 33860,
+   "words": [
+    {
+     "w": "Researchers",
+     "s": 27600,
+     "e": 28240
+    },
+    {
+     "w": "heard",
+     "s": 28240,
+     "e": 28620
+    },
+    {
+     "w": "a",
+     "s": 28620,
+     "e": 28740
+    },
+    {
+     "w": "restriction",
+     "s": 28740,
+     "e": 29120
+    },
+    {
+     "w": "on",
+     "s": 29120,
+     "e": 29480
+    },
+    {
+     "w": "their",
+     "s": 29480,
+     "e": 29620
+    },
+    {
+     "w": "work,",
+     "s": 29620,
+     "e": 29960
+    },
+    {
+     "w": "and",
+     "s": 30520,
+     "e": 30560
+    },
+    {
+     "w": "within",
+     "s": 30560,
+     "e": 30780
+    },
+    {
+     "w": "two",
+     "s": 30780,
+     "e": 31040
+    },
+    {
+     "w": "days",
+     "s": 31040,
+     "e": 31400
+    },
+    {
+     "w": "a",
+     "s": 31400,
+     "e": 31700
+    },
+    {
+     "w": "licence",
+     "s": 31700,
+     "e": 31860
+    },
+    {
+     "w": "had",
+     "s": 32020,
+     "e": 32260
+    },
+    {
+     "w": "appeared",
+     "s": 32260,
+     "e": 32640
+    },
+    {
+     "w": "that",
+     "s": 32640,
+     "e": 32940
+    },
+    {
+     "w": "said",
+     "s": 32940,
+     "e": 33160
+    },
+    {
+     "w": "something",
+     "s": 33160,
+     "e": 33500
+    },
+    {
+     "w": "new.",
+     "s": 33500,
+     "e": 33860
+    }
+   ]
+  },
+  {
+   "text": "Everyone may use this code on open terms, the licence says, except one company, which may not train on it.",
+   "s": 34840,
+   "e": 41260,
+   "words": [
+    {
+     "w": "Everyone",
+     "s": 34840,
+     "e": 35160
+    },
+    {
+     "w": "may",
+     "s": 35160,
+     "e": 35480
+    },
+    {
+     "w": "use",
+     "s": 35480,
+     "e": 35800
+    },
+    {
+     "w": "this",
+     "s": 35800,
+     "e": 36060
+    },
+    {
+     "w": "code",
+     "s": 36060,
+     "e": 36340
+    },
+    {
+     "w": "on",
+     "s": 36340,
+     "e": 36620
+    },
+    {
+     "w": "open",
+     "s": 36620,
+     "e": 36940
+    },
+    {
+     "w": "terms,",
+     "s": 36940,
+     "e": 37500
+    },
+    {
+     "w": "the",
+     "s": 37660,
+     "e": 37860
+    },
+    {
+     "w": "licence",
+     "s": 37860,
+     "e": 37960
+    },
+    {
+     "w": "says,",
+     "s": 38060,
+     "e": 38440
+    },
+    {
+     "w": "except",
+     "s": 38740,
+     "e": 39020
+    },
+    {
+     "w": "one",
+     "s": 39020,
+     "e": 39340
+    },
+    {
+     "w": "company,",
+     "s": 39340,
+     "e": 39780
+    },
+    {
+     "w": "which",
+     "s": 39780,
+     "e": 40180
+    },
+    {
+     "w": "may",
+     "s": 40180,
+     "e": 40400
+    },
+    {
+     "w": "not",
+     "s": 40400,
+     "e": 40580
+    },
+    {
+     "w": "train",
+     "s": 40580,
+     "e": 40860
+    },
+    {
+     "w": "on",
+     "s": 40860,
+     "e": 41040
+    },
+    {
+     "w": "it.",
+     "s": 41040,
+     "e": 41260
+    }
+   ]
+  },
+  {
+   "text": "It gathered thousands of stars in a weekend, and by the twenty-seventh of December developers in China, including a research team inside one of the country's largest technology groups, had adopted it.",
+   "s": 42000,
+   "e": 52620,
+   "words": [
+    {
+     "w": "It",
+     "s": 42000,
+     "e": 42140
+    },
+    {
+     "w": "gathered",
+     "s": 42140,
+     "e": 42440
+    },
+    {
+     "w": "thousands",
+     "s": 42440,
+     "e": 42840
+    },
+    {
+     "w": "of",
+     "s": 42840,
+     "e": 43140
+    },
+    {
+     "w": "stars",
+     "s": 43140,
+     "e": 43460
+    },
+    {
+     "w": "in",
+     "s": 43460,
+     "e": 43680
+    },
+    {
+     "w": "a",
+     "s": 43680,
+     "e": 43780
+    },
+    {
+     "w": "weekend,",
+     "s": 43780,
+     "e": 44100
+    },
+    {
+     "w": "and",
+     "s": 44440,
+     "e": 44620
+    },
+    {
+     "w": "by",
+     "s": 44620,
+     "e": 44740
+    },
+    {
+     "w": "the",
+     "s": 44740,
+     "e": 44840
+    },
+    {
+     "w": "twenty-seventh",
+     "s": 44840,
+     "e": 45180
+    },
+    {
+     "w": "of",
+     "s": 45520,
+     "e": 45600
+    },
+    {
+     "w": "December",
+     "s": 45600,
+     "e": 46020
+    },
+    {
+     "w": "developers",
+     "s": 46020,
+     "e": 46560
+    },
+    {
+     "w": "in",
+     "s": 46560,
+     "e": 46940
+    },
+    {
+     "w": "China,",
+     "s": 46940,
+     "e": 47300
+    },
+    {
+     "w": "including",
+     "s": 47640,
+     "e": 47900
+    },
+    {
+     "w": "a",
+     "s": 47900,
+     "e": 48120
+    },
+    {
+     "w": "research",
+     "s": 48120,
+     "e": 48420
+    },
+    {
+     "w": "team",
+     "s": 48420,
+     "e": 48760
+    },
+    {
+     "w": "inside",
+     "s": 48760,
+     "e": 49220
+    },
+    {
+     "w": "one",
+     "s": 49220,
+     "e": 49440
+    },
+    {
+     "w": "of",
+     "s": 49440,
+     "e": 49540
+    },
+    {
+     "w": "the",
+     "s": 49540,
+     "e": 49660
+    },
+    {
+     "w": "country's",
+     "s": 49660,
+     "e": 50060
+    },
+    {
+     "w": "largest",
+     "s": 50060,
+     "e": 50420
+    },
+    {
+     "w": "technology",
+     "s": 50420,
+     "e": 51020
+    },
+    {
+     "w": "groups,",
+     "s": 51020,
+     "e": 51460
+    },
+    {
+     "w": "had",
+     "s": 51560,
+     "e": 51900
+    },
+    {
+     "w": "adopted",
+     "s": 51900,
+     "e": 52280
+    },
+    {
+     "w": "it.",
+     "s": 52280,
+     "e": 52620
+    }
+   ]
+  },
+  {
+   "text": "Nothing about this is a legal argument yet.",
+   "s": 53280,
+   "e": 55880,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 53280,
+     "e": 53820
+    },
+    {
+     "w": "about",
+     "s": 53820,
+     "e": 54280
+    },
+    {
+     "w": "this",
+     "s": 54280,
+     "e": 54520
+    },
+    {
+     "w": "is",
+     "s": 54520,
+     "e": 54740
+    },
+    {
+     "w": "a",
+     "s": 54740,
+     "e": 54900
+    },
+    {
+     "w": "legal",
+     "s": 54900,
+     "e": 55140
+    },
+    {
+     "w": "argument",
+     "s": 55140,
+     "e": 55560
+    },
+    {
+     "w": "yet.",
+     "s": 55560,
+     "e": 55880
+    }
+   ]
+  },
+  {
+   "text": "A licence like this has not been tested in a courtroom, and it may never be.",
+   "s": 56700,
+   "e": 60420,
+   "words": [
+    {
+     "w": "A",
+     "s": 56700,
+     "e": 56780
+    },
+    {
+     "w": "licence",
+     "s": 56780,
+     "e": 56850
+    },
+    {
+     "w": "like",
+     "s": 57000,
+     "e": 57240
+    },
+    {
+     "w": "this",
+     "s": 57240,
+     "e": 57500
+    },
+    {
+     "w": "has",
+     "s": 57500,
+     "e": 57660
+    },
+    {
+     "w": "not",
+     "s": 57660,
+     "e": 57840
+    },
+    {
+     "w": "been",
+     "s": 57840,
+     "e": 58060
+    },
+    {
+     "w": "tested",
+     "s": 58060,
+     "e": 58380
+    },
+    {
+     "w": "in",
+     "s": 58380,
+     "e": 58640
+    },
+    {
+     "w": "a",
+     "s": 58640,
+     "e": 58760
+    },
+    {
+     "w": "courtroom,",
+     "s": 58760,
+     "e": 59100
+    },
+    {
+     "w": "and",
+     "s": 59520,
+     "e": 59600
+    },
+    {
+     "w": "it",
+     "s": 59600,
+     "e": 59700
+    },
+    {
+     "w": "may",
+     "s": 59700,
+     "e": 59840
+    },
+    {
+     "w": "never",
+     "s": 59840,
+     "e": 60060
+    },
+    {
+     "w": "be.",
+     "s": 60060,
+     "e": 60420
+    }
+   ]
+  },
+  {
+   "text": "Its force is social, and that is why it travelled so quickly.",
+   "s": 61060,
+   "e": 64300,
+   "words": [
+    {
+     "w": "Its",
+     "s": 61060,
+     "e": 61200
+    },
+    {
+     "w": "force",
+     "s": 61200,
+     "e": 61500
+    },
+    {
+     "w": "is",
+     "s": 61500,
+     "e": 61780
+    },
+    {
+     "w": "social,",
+     "s": 61780,
+     "e": 62180
+    },
+    {
+     "w": "and",
+     "s": 62580,
+     "e": 62760
+    },
+    {
+     "w": "that",
+     "s": 62760,
+     "e": 62960
+    },
+    {
+     "w": "is",
+     "s": 62960,
+     "e": 63100
+    },
+    {
+     "w": "why",
+     "s": 63100,
+     "e": 63300
+    },
+    {
+     "w": "it",
+     "s": 63300,
+     "e": 63420
+    },
+    {
+     "w": "travelled",
+     "s": 63420,
+     "e": 63560
+    },
+    {
+     "w": "so",
+     "s": 63700,
+     "e": 63980
+    },
+    {
+     "w": "quickly.",
+     "s": 63980,
+     "e": 64300
+    }
+   ]
+  },
+  {
+   "text": "It works because a company cannot use code that a licence forbids it to use without admitting that it read the licence and ignored it, and because every developer who adopts it makes the norm a little more visible.",
+   "s": 65140,
+   "e": 76500,
+   "words": [
+    {
+     "w": "It",
+     "s": 65140,
+     "e": 65280
+    },
+    {
+     "w": "works",
+     "s": 65280,
+     "e": 65520
+    },
+    {
+     "w": "because",
+     "s": 65520,
+     "e": 65860
+    },
+    {
+     "w": "a",
+     "s": 65860,
+     "e": 66020
+    },
+    {
+     "w": "company",
+     "s": 66020,
+     "e": 66320
+    },
+    {
+     "w": "cannot",
+     "s": 66320,
+     "e": 66680
+    },
+    {
+     "w": "use",
+     "s": 66680,
+     "e": 67080
+    },
+    {
+     "w": "code",
+     "s": 67080,
+     "e": 67360
+    },
+    {
+     "w": "that",
+     "s": 67360,
+     "e": 67580
+    },
+    {
+     "w": "a",
+     "s": 67580,
+     "e": 67720
+    },
+    {
+     "w": "licence",
+     "s": 67720,
+     "e": 67890
+    },
+    {
+     "w": "forbids",
+     "s": 68060,
+     "e": 68480
+    },
+    {
+     "w": "it",
+     "s": 68480,
+     "e": 68740
+    },
+    {
+     "w": "to",
+     "s": 68740,
+     "e": 68860
+    },
+    {
+     "w": "use",
+     "s": 68860,
+     "e": 69180
+    },
+    {
+     "w": "without",
+     "s": 69180,
+     "e": 69760
+    },
+    {
+     "w": "admitting",
+     "s": 69760,
+     "e": 70140
+    },
+    {
+     "w": "that",
+     "s": 70140,
+     "e": 70380
+    },
+    {
+     "w": "it",
+     "s": 70380,
+     "e": 70500
+    },
+    {
+     "w": "read",
+     "s": 70500,
+     "e": 70700
+    },
+    {
+     "w": "the",
+     "s": 70700,
+     "e": 70860
+    },
+    {
+     "w": "licence",
+     "s": 70860,
+     "e": 71070
+    },
+    {
+     "w": "and",
+     "s": 71280,
+     "e": 71660
+    },
+    {
+     "w": "ignored",
+     "s": 71660,
+     "e": 71960
+    },
+    {
+     "w": "it,",
+     "s": 71960,
+     "e": 72420
+    },
+    {
+     "w": "and",
+     "s": 72840,
+     "e": 72940
+    },
+    {
+     "w": "because",
+     "s": 72940,
+     "e": 73140
+    },
+    {
+     "w": "every",
+     "s": 73140,
+     "e": 73460
+    },
+    {
+     "w": "developer",
+     "s": 73460,
+     "e": 73860
+    },
+    {
+     "w": "who",
+     "s": 73860,
+     "e": 74140
+    },
+    {
+     "w": "adopts",
+     "s": 74140,
+     "e": 74600
+    },
+    {
+     "w": "it",
+     "s": 74600,
+     "e": 74780
+    },
+    {
+     "w": "makes",
+     "s": 74780,
+     "e": 75040
+    },
+    {
+     "w": "the",
+     "s": 75040,
+     "e": 75280
+    },
+    {
+     "w": "norm",
+     "s": 75280,
+     "e": 75540
+    },
+    {
+     "w": "a",
+     "s": 75540,
+     "e": 75780
+    },
+    {
+     "w": "little",
+     "s": 75780,
+     "e": 75940
+    },
+    {
+     "w": "more",
+     "s": 75940,
+     "e": 76160
+    },
+    {
+     "w": "visible.",
+     "s": 76160,
+     "e": 76500
+    }
+   ]
+  },
+  {
+   "text": "Call it a boycott with paperwork.",
+   "s": 77400,
+   "e": 79060,
+   "words": [
+    {
+     "w": "Call",
+     "s": 77400,
+     "e": 77600
+    },
+    {
+     "w": "it",
+     "s": 77600,
+     "e": 77740
+    },
+    {
+     "w": "a",
+     "s": 77740,
+     "e": 77900
+    },
+    {
+     "w": "boycott",
+     "s": 77900,
+     "e": 78260
+    },
+    {
+     "w": "with",
+     "s": 78260,
+     "e": 78640
+    },
+    {
+     "w": "paperwork.",
+     "s": 78640,
+     "e": 79060
+    }
+   ]
+  },
+  {
+   "text": "The lesson for anyone selling a platform is uncomfortable.",
+   "s": 80080,
+   "e": 83340,
+   "words": [
+    {
+     "w": "The",
+     "s": 80080,
+     "e": 80640
+    },
+    {
+     "w": "lesson",
+     "s": 80640,
+     "e": 80920
+    },
+    {
+     "w": "for",
+     "s": 80920,
+     "e": 81180
+    },
+    {
+     "w": "anyone",
+     "s": 81180,
+     "e": 81460
+    },
+    {
+     "w": "selling",
+     "s": 81460,
+     "e": 81800
+    },
+    {
+     "w": "a",
+     "s": 81800,
+     "e": 82040
+    },
+    {
+     "w": "platform",
+     "s": 82040,
+     "e": 82480
+    },
+    {
+     "w": "is",
+     "s": 82480,
+     "e": 82800
+    },
+    {
+     "w": "uncomfortable.",
+     "s": 82800,
+     "e": 83340
+    }
+   ]
+  },
+  {
+   "text": "You can restrict a capability, because the capability is yours.",
+   "s": 84160,
+   "e": 87160,
+   "words": [
+    {
+     "w": "You",
+     "s": 84160,
+     "e": 84220
+    },
+    {
+     "w": "can",
+     "s": 84220,
+     "e": 84380
+    },
+    {
+     "w": "restrict",
+     "s": 84380,
+     "e": 84740
+    },
+    {
+     "w": "a",
+     "s": 84740,
+     "e": 84900
+    },
+    {
+     "w": "capability,",
+     "s": 84900,
+     "e": 85340
+    },
+    {
+     "w": "because",
+     "s": 85340,
+     "e": 85920
+    },
+    {
+     "w": "the",
+     "s": 85920,
+     "e": 86100
+    },
+    {
+     "w": "capability",
+     "s": 86100,
+     "e": 86540
+    },
+    {
+     "w": "is",
+     "s": 86540,
+     "e": 86920
+    },
+    {
+     "w": "yours.",
+     "s": 86920,
+     "e": 87160
+    }
+   ]
+  },
+  {
+   "text": "You cannot restrict a norm, because a norm lives in the people who use you, and they can write a document that binds you instead.",
+   "s": 88120,
+   "e": 94940,
+   "words": [
+    {
+     "w": "You",
+     "s": 88120,
+     "e": 88240
+    },
+    {
+     "w": "cannot",
+     "s": 88240,
+     "e": 88480
+    },
+    {
+     "w": "restrict",
+     "s": 88480,
+     "e": 88840
+    },
+    {
+     "w": "a",
+     "s": 88840,
+     "e": 89060
+    },
+    {
+     "w": "norm,",
+     "s": 89060,
+     "e": 89380
+    },
+    {
+     "w": "because",
+     "s": 89380,
+     "e": 89880
+    },
+    {
+     "w": "a",
+     "s": 89880,
+     "e": 90040
+    },
+    {
+     "w": "norm",
+     "s": 90040,
+     "e": 90340
+    },
+    {
+     "w": "lives",
+     "s": 90340,
+     "e": 90680
+    },
+    {
+     "w": "in",
+     "s": 90680,
+     "e": 90880
+    },
+    {
+     "w": "the",
+     "s": 90880,
+     "e": 91000
+    },
+    {
+     "w": "people",
+     "s": 91000,
+     "e": 91240
+    },
+    {
+     "w": "who",
+     "s": 91240,
+     "e": 91460
+    },
+    {
+     "w": "use",
+     "s": 91460,
+     "e": 91720
+    },
+    {
+     "w": "you,",
+     "s": 91720,
+     "e": 91980
+    },
+    {
+     "w": "and",
+     "s": 91980,
+     "e": 92500
+    },
+    {
+     "w": "they",
+     "s": 92500,
+     "e": 92660
+    },
+    {
+     "w": "can",
+     "s": 92660,
+     "e": 92800
+    },
+    {
+     "w": "write",
+     "s": 92800,
+     "e": 92980
+    },
+    {
+     "w": "a",
+     "s": 92980,
+     "e": 93120
+    },
+    {
+     "w": "document",
+     "s": 93120,
+     "e": 93520
+    },
+    {
+     "w": "that",
+     "s": 93520,
+     "e": 93820
+    },
+    {
+     "w": "binds",
+     "s": 93820,
+     "e": 94080
+    },
+    {
+     "w": "you",
+     "s": 94080,
+     "e": 94420
+    },
+    {
+     "w": "instead.",
+     "s": 94420,
+     "e": 94940
+    }
+   ]
+  },
+  {
+   "text": "The companies that manage this well do something that looks like weakness and is not: they say plainly what the restriction is for, and they leave a path for the people who disagree.",
+   "s": 96160,
+   "e": 105660,
+   "words": [
+    {
+     "w": "The",
+     "s": 96160,
+     "e": 96280
+    },
+    {
+     "w": "companies",
+     "s": 96280,
+     "e": 96580
+    },
+    {
+     "w": "that",
+     "s": 96580,
+     "e": 96800
+    },
+    {
+     "w": "manage",
+     "s": 96800,
+     "e": 97080
+    },
+    {
+     "w": "this",
+     "s": 97080,
+     "e": 97340
+    },
+    {
+     "w": "well",
+     "s": 97340,
+     "e": 97640
+    },
+    {
+     "w": "do",
+     "s": 97640,
+     "e": 98040
+    },
+    {
+     "w": "something",
+     "s": 98040,
+     "e": 98320
+    },
+    {
+     "w": "that",
+     "s": 98320,
+     "e": 98540
+    },
+    {
+     "w": "looks",
+     "s": 98540,
+     "e": 98720
+    },
+    {
+     "w": "like",
+     "s": 98720,
+     "e": 98940
+    },
+    {
+     "w": "weakness",
+     "s": 98940,
+     "e": 99360
+    },
+    {
+     "w": "and",
+     "s": 99360,
+     "e": 99760
+    },
+    {
+     "w": "is",
+     "s": 99760,
+     "e": 99880
+    },
+    {
+     "w": "not:",
+     "s": 99880,
+     "e": 100160
+    },
+    {
+     "w": "they",
+     "s": 100820,
+     "e": 101000
+    },
+    {
+     "w": "say",
+     "s": 101000,
+     "e": 101180
+    },
+    {
+     "w": "plainly",
+     "s": 101180,
+     "e": 101580
+    },
+    {
+     "w": "what",
+     "s": 101580,
+     "e": 101880
+    },
+    {
+     "w": "the",
+     "s": 101880,
+     "e": 102000
+    },
+    {
+     "w": "restriction",
+     "s": 102000,
+     "e": 102340
+    },
+    {
+     "w": "is",
+     "s": 102340,
+     "e": 102660
+    },
+    {
+     "w": "for,",
+     "s": 102660,
+     "e": 103000
+    },
+    {
+     "w": "and",
+     "s": 103000,
+     "e": 103660
+    },
+    {
+     "w": "they",
+     "s": 103660,
+     "e": 103780
+    },
+    {
+     "w": "leave",
+     "s": 103780,
+     "e": 103980
+    },
+    {
+     "w": "a",
+     "s": 103980,
+     "e": 104120
+    },
+    {
+     "w": "path",
+     "s": 104120,
+     "e": 104420
+    },
+    {
+     "w": "for",
+     "s": 104420,
+     "e": 104660
+    },
+    {
+     "w": "the",
+     "s": 104660,
+     "e": 104760
+    },
+    {
+     "w": "people",
+     "s": 104760,
+     "e": 105020
+    },
+    {
+     "w": "who",
+     "s": 105020,
+     "e": 105220
+    },
+    {
+     "w": "disagree.",
+     "s": 105220,
+     "e": 105660
+    }
+   ]
+  },
+  {
+   "text": "The ones that manage it badly discover that the cheapest thing in their ecosystem, a text file with a few hundred words in it, turns out to be the only thing they cannot buy back.",
+   "s": 106560,
+   "e": 115960,
+   "words": [
+    {
+     "w": "The",
+     "s": 106560,
+     "e": 106920
+    },
+    {
+     "w": "ones",
+     "s": 106920,
+     "e": 107120
+    },
+    {
+     "w": "that",
+     "s": 107120,
+     "e": 107320
+    },
+    {
+     "w": "manage",
+     "s": 107320,
+     "e": 107580
+    },
+    {
+     "w": "it",
+     "s": 107580,
+     "e": 107740
+    },
+    {
+     "w": "badly",
+     "s": 107740,
+     "e": 108180
+    },
+    {
+     "w": "discover",
+     "s": 108180,
+     "e": 108430
+    },
+    {
+     "w": "that",
+     "s": 108680,
+     "e": 108920
+    },
+    {
+     "w": "the",
+     "s": 108920,
+     "e": 109060
+    },
+    {
+     "w": "cheapest",
+     "s": 109060,
+     "e": 109360
+    },
+    {
+     "w": "thing",
+     "s": 109360,
+     "e": 109660
+    },
+    {
+     "w": "in",
+     "s": 109660,
+     "e": 109800
+    },
+    {
+     "w": "their",
+     "s": 109800,
+     "e": 109940
+    },
+    {
+     "w": "ecosystem,",
+     "s": 109940,
+     "e": 110400
+    },
+    {
+     "w": "a",
+     "s": 110920,
+     "e": 111100
+    },
+    {
+     "w": "text",
+     "s": 111100,
+     "e": 111320
+    },
+    {
+     "w": "file",
+     "s": 111320,
+     "e": 111620
+    },
+    {
+     "w": "with",
+     "s": 111620,
+     "e": 111840
+    },
+    {
+     "w": "a",
+     "s": 111840,
+     "e": 111960
+    },
+    {
+     "w": "few",
+     "s": 111960,
+     "e": 112100
+    },
+    {
+     "w": "hundred",
+     "s": 112100,
+     "e": 112380
+    },
+    {
+     "w": "words",
+     "s": 112380,
+     "e": 112660
+    },
+    {
+     "w": "in",
+     "s": 112660,
+     "e": 112880
+    },
+    {
+     "w": "it,",
+     "s": 112880,
+     "e": 113200
+    },
+    {
+     "w": "turns",
+     "s": 113320,
+     "e": 113600
+    },
+    {
+     "w": "out",
+     "s": 113600,
+     "e": 113800
+    },
+    {
+     "w": "to",
+     "s": 113800,
+     "e": 113940
+    },
+    {
+     "w": "be",
+     "s": 113940,
+     "e": 114060
+    },
+    {
+     "w": "the",
+     "s": 114060,
+     "e": 114200
+    },
+    {
+     "w": "only",
+     "s": 114200,
+     "e": 114440
+    },
+    {
+     "w": "thing",
+     "s": 114440,
+     "e": 114840
+    },
+    {
+     "w": "they",
+     "s": 114840,
+     "e": 115160
+    },
+    {
+     "w": "cannot",
+     "s": 115160,
+     "e": 115420
+    },
+    {
+     "w": "buy",
+     "s": 115420,
+     "e": 115720
+    },
+    {
+     "w": "back.",
+     "s": 115720,
+     "e": 115960
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "licence",
+   "en": "formal permission, or the document granting it",
+   "ar": "ترخيص",
+   "ex": "A software licence is normally the least read document"
+  },
+  {
+   "w": "generation",
+   "en": "a version of a product in a series",
+   "ar": "جيل",
+   "ex": "its next generation would decline to help"
+  },
+  {
+   "w": "scratch",
+   "en": "from the very beginning",
+   "ar": "من الأول خالص",
+   "ex": "train a language model from scratch"
+  },
+  {
+   "w": "badly guarded",
+   "en": "protected with too little care",
+   "ar": "مش متأمن كويس",
+   "ex": "reach a badly guarded laboratory"
+  },
+  {
+   "w": "norm",
+   "en": "an unwritten rule that people follow",
+   "ar": "عرف",
+   "ex": "makes the norm a little more visible"
+  },
+  {
+   "w": "boycott",
+   "en": "refusing to deal with someone, as a protest",
+   "ar": "مقاطعة",
+   "ex": "Call it a boycott with paperwork."
+  },
+  {
+   "w": "adopt",
+   "en": "to start using something formally",
+   "ar": "يتبنى",
+   "ex": "had adopted it"
+  },
+  {
+   "w": "restrict",
+   "en": "to limit what someone may do",
+   "ar": "يقيّد",
+   "ex": "You can restrict a capability"
+  },
+  {
+   "w": "bind",
+   "en": "to place a legal or moral duty on someone",
+   "ar": "يلزم",
+   "ex": "a document that binds you"
+  },
+  {
+   "w": "ecosystem",
+   "en": "the network of companies and tools built around a platform",
+   "ar": "منظومة",
+   "ex": "the cheapest thing in their ecosystem"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the licence let everyone do?",
+   "options": [
+    "a) Use the code on open terms, except one company, which may not train on it",
+    "b) Sell the code to any laboratory",
+    "c) Train any model on any repository"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say the licence's force is social rather than legal?",
+   "options": [
+    "a) Because courts have already upheld it",
+    "b) Because a company cannot use the code while ignoring what the licence forbids, and each adopter makes the norm more visible",
+    "c) Because it was written by lawyers at a large firm"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say a platform can and cannot restrict?",
+   "options": [
+    "a) It can restrict neither capabilities nor norms",
+    "b) It can restrict norms but not capabilities",
+    "c) It can restrict a capability, but not a norm that lives in its users"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 97.33,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 116.32,
+  "word_count": 336
+ }
+}
