@@ -1,0 +1,2410 @@
+{
+ "id": "c1-the-keys-and-the-locks",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Keys and the Locks",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-keys-and-the-locks.mp3",
+ "duration_s": 156.36,
+ "sentences": [
+  {
+   "text": "The Keys and the Locks",
+   "s": 0,
+   "e": 1660,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 340
+    },
+    {
+     "w": "Keys",
+     "s": 340,
+     "e": 680
+    },
+    {
+     "w": "and",
+     "s": 680,
+     "e": 1140
+    },
+    {
+     "w": "the",
+     "s": 1140,
+     "e": 1300
+    },
+    {
+     "w": "Locks",
+     "s": 1300,
+     "e": 1660
+    }
+   ]
+  },
+  {
+   "text": "On the nineteenth of December, an advertising trade publication noticed a new page in Google's help centre.",
+   "s": 2480,
+   "e": 8660,
+   "words": [
+    {
+     "w": "On",
+     "s": 2480,
+     "e": 3120
+    },
+    {
+     "w": "the",
+     "s": 3120,
+     "e": 3220
+    },
+    {
+     "w": "nineteenth",
+     "s": 3220,
+     "e": 3520
+    },
+    {
+     "w": "of",
+     "s": 3820,
+     "e": 3860
+    },
+    {
+     "w": "December,",
+     "s": 3860,
+     "e": 4320
+    },
+    {
+     "w": "an",
+     "s": 4680,
+     "e": 4760
+    },
+    {
+     "w": "advertising",
+     "s": 4760,
+     "e": 5320
+    },
+    {
+     "w": "trade",
+     "s": 5320,
+     "e": 5700
+    },
+    {
+     "w": "publication",
+     "s": 5700,
+     "e": 6380
+    },
+    {
+     "w": "noticed",
+     "s": 6380,
+     "e": 6880
+    },
+    {
+     "w": "a",
+     "s": 6880,
+     "e": 7200
+    },
+    {
+     "w": "new",
+     "s": 7200,
+     "e": 7440
+    },
+    {
+     "w": "page",
+     "s": 7440,
+     "e": 7720
+    },
+    {
+     "w": "in",
+     "s": 7720,
+     "e": 8040
+    },
+    {
+     "w": "Google's",
+     "s": 8040,
+     "e": 8460
+    },
+    {
+     "w": "help",
+     "s": 8460,
+     "e": 8580
+    },
+    {
+     "w": "centre.",
+     "s": 8580,
+     "e": 8660
+    }
+   ]
+  },
+  {
+   "text": "It described something quietly enormous.",
+   "s": 9580,
+   "e": 11580,
+   "words": [
+    {
+     "w": "It",
+     "s": 9580,
+     "e": 9740
+    },
+    {
+     "w": "described",
+     "s": 9740,
+     "e": 10100
+    },
+    {
+     "w": "something",
+     "s": 10100,
+     "e": 10480
+    },
+    {
+     "w": "quietly",
+     "s": 10480,
+     "e": 10960
+    },
+    {
+     "w": "enormous.",
+     "s": 10960,
+     "e": 11580
+    }
+   ]
+  },
+  {
+   "text": "In accounts the company calls eligible, its assistant can now pause a campaign, or raise and lower the daily budget, from inside a chat window.",
+   "s": 12680,
+   "e": 21260,
+   "words": [
+    {
+     "w": "In",
+     "s": 12680,
+     "e": 12880
+    },
+    {
+     "w": "accounts",
+     "s": 12880,
+     "e": 13200
+    },
+    {
+     "w": "the",
+     "s": 13200,
+     "e": 13440
+    },
+    {
+     "w": "company",
+     "s": 13440,
+     "e": 13720
+    },
+    {
+     "w": "calls",
+     "s": 13720,
+     "e": 14160
+    },
+    {
+     "w": "eligible,",
+     "s": 14160,
+     "e": 14760
+    },
+    {
+     "w": "its",
+     "s": 15280,
+     "e": 15400
+    },
+    {
+     "w": "assistant",
+     "s": 15400,
+     "e": 15820
+    },
+    {
+     "w": "can",
+     "s": 15820,
+     "e": 16120
+    },
+    {
+     "w": "now",
+     "s": 16120,
+     "e": 16340
+    },
+    {
+     "w": "pause",
+     "s": 16340,
+     "e": 16680
+    },
+    {
+     "w": "a",
+     "s": 16680,
+     "e": 16940
+    },
+    {
+     "w": "campaign,",
+     "s": 16940,
+     "e": 17320
+    },
+    {
+     "w": "or",
+     "s": 17320,
+     "e": 17920
+    },
+    {
+     "w": "raise",
+     "s": 17920,
+     "e": 18240
+    },
+    {
+     "w": "and",
+     "s": 18240,
+     "e": 18480
+    },
+    {
+     "w": "lower",
+     "s": 18480,
+     "e": 18740
+    },
+    {
+     "w": "the",
+     "s": 18740,
+     "e": 18960
+    },
+    {
+     "w": "daily",
+     "s": 18960,
+     "e": 19260
+    },
+    {
+     "w": "budget,",
+     "s": 19260,
+     "e": 19620
+    },
+    {
+     "w": "from",
+     "s": 19620,
+     "e": 20060
+    },
+    {
+     "w": "inside",
+     "s": 20060,
+     "e": 20540
+    },
+    {
+     "w": "a",
+     "s": 20540,
+     "e": 20740
+    },
+    {
+     "w": "chat",
+     "s": 20740,
+     "e": 20960
+    },
+    {
+     "w": "window.",
+     "s": 20960,
+     "e": 21260
+    }
+   ]
+  },
+  {
+   "text": "Nothing happens without a confirmation, and the assistant shows what it is about to change first.",
+   "s": 22100,
+   "e": 26700,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 22100,
+     "e": 22280
+    },
+    {
+     "w": "happens",
+     "s": 22280,
+     "e": 22660
+    },
+    {
+     "w": "without",
+     "s": 22660,
+     "e": 22980
+    },
+    {
+     "w": "a",
+     "s": 22980,
+     "e": 23140
+    },
+    {
+     "w": "confirmation,",
+     "s": 23140,
+     "e": 23480
+    },
+    {
+     "w": "and",
+     "s": 24040,
+     "e": 24180
+    },
+    {
+     "w": "the",
+     "s": 24180,
+     "e": 24280
+    },
+    {
+     "w": "assistant",
+     "s": 24280,
+     "e": 24600
+    },
+    {
+     "w": "shows",
+     "s": 24600,
+     "e": 24980
+    },
+    {
+     "w": "what",
+     "s": 24980,
+     "e": 25280
+    },
+    {
+     "w": "it",
+     "s": 25280,
+     "e": 25400
+    },
+    {
+     "w": "is",
+     "s": 25400,
+     "e": 25520
+    },
+    {
+     "w": "about",
+     "s": 25520,
+     "e": 25760
+    },
+    {
+     "w": "to",
+     "s": 25760,
+     "e": 25920
+    },
+    {
+     "w": "change",
+     "s": 25920,
+     "e": 26280
+    },
+    {
+     "w": "first.",
+     "s": 26280,
+     "e": 26700
+    }
+   ]
+  },
+  {
+   "text": "Three days later, an advertiser posted an email from the display buying team, and by the twenty-third the trade press had reported both stories side by side.",
+   "s": 26700,
+   "e": 36640,
+   "words": [
+    {
+     "w": "Three",
+     "s": 26700,
+     "e": 28000
+    },
+    {
+     "w": "days",
+     "s": 28000,
+     "e": 28200
+    },
+    {
+     "w": "later,",
+     "s": 28200,
+     "e": 28600
+    },
+    {
+     "w": "an",
+     "s": 28960,
+     "e": 29000
+    },
+    {
+     "w": "advertiser",
+     "s": 29000,
+     "e": 29660
+    },
+    {
+     "w": "posted",
+     "s": 29660,
+     "e": 29940
+    },
+    {
+     "w": "an",
+     "s": 29940,
+     "e": 30200
+    },
+    {
+     "w": "email",
+     "s": 30200,
+     "e": 30500
+    },
+    {
+     "w": "from",
+     "s": 30500,
+     "e": 30820
+    },
+    {
+     "w": "the",
+     "s": 30820,
+     "e": 31020
+    },
+    {
+     "w": "display",
+     "s": 31020,
+     "e": 31400
+    },
+    {
+     "w": "buying",
+     "s": 31400,
+     "e": 31800
+    },
+    {
+     "w": "team,",
+     "s": 31800,
+     "e": 32160
+    },
+    {
+     "w": "and",
+     "s": 32560,
+     "e": 32780
+    },
+    {
+     "w": "by",
+     "s": 32780,
+     "e": 32900
+    },
+    {
+     "w": "the",
+     "s": 32900,
+     "e": 33020
+    },
+    {
+     "w": "twenty-third",
+     "s": 33020,
+     "e": 33480
+    },
+    {
+     "w": "the",
+     "s": 33940,
+     "e": 33980
+    },
+    {
+     "w": "trade",
+     "s": 33980,
+     "e": 34220
+    },
+    {
+     "w": "press",
+     "s": 34220,
+     "e": 34480
+    },
+    {
+     "w": "had",
+     "s": 34480,
+     "e": 34680
+    },
+    {
+     "w": "reported",
+     "s": 34680,
+     "e": 35080
+    },
+    {
+     "w": "both",
+     "s": 35080,
+     "e": 35360
+    },
+    {
+     "w": "stories",
+     "s": 35360,
+     "e": 35840
+    },
+    {
+     "w": "side",
+     "s": 35840,
+     "e": 36100
+    },
+    {
+     "w": "by",
+     "s": 36100,
+     "e": 36280
+    },
+    {
+     "w": "side.",
+     "s": 36280,
+     "e": 36640
+    }
+   ]
+  },
+  {
+   "text": "From January, outside AI agents and AI browsers will need the company's permission to read or change data in six of its advertising products.",
+   "s": 37760,
+   "e": 46660,
+   "words": [
+    {
+     "w": "From",
+     "s": 37760,
+     "e": 37940
+    },
+    {
+     "w": "January,",
+     "s": 37940,
+     "e": 38420
+    },
+    {
+     "w": "outside",
+     "s": 39300,
+     "e": 39380
+    },
+    {
+     "w": "AI",
+     "s": 39380,
+     "e": 39720
+    },
+    {
+     "w": "agents",
+     "s": 39720,
+     "e": 40180
+    },
+    {
+     "w": "and",
+     "s": 40180,
+     "e": 40420
+    },
+    {
+     "w": "AI",
+     "s": 40420,
+     "e": 40780
+    },
+    {
+     "w": "browsers",
+     "s": 40780,
+     "e": 41180
+    },
+    {
+     "w": "will",
+     "s": 41180,
+     "e": 41680
+    },
+    {
+     "w": "need",
+     "s": 41680,
+     "e": 41880
+    },
+    {
+     "w": "the",
+     "s": 41880,
+     "e": 42060
+    },
+    {
+     "w": "company's",
+     "s": 42060,
+     "e": 42520
+    },
+    {
+     "w": "permission",
+     "s": 42520,
+     "e": 42880
+    },
+    {
+     "w": "to",
+     "s": 42880,
+     "e": 43280
+    },
+    {
+     "w": "read",
+     "s": 43280,
+     "e": 43600
+    },
+    {
+     "w": "or",
+     "s": 43600,
+     "e": 43820
+    },
+    {
+     "w": "change",
+     "s": 43820,
+     "e": 44140
+    },
+    {
+     "w": "data",
+     "s": 44140,
+     "e": 44540
+    },
+    {
+     "w": "in",
+     "s": 44540,
+     "e": 45000
+    },
+    {
+     "w": "six",
+     "s": 45000,
+     "e": 45240
+    },
+    {
+     "w": "of",
+     "s": 45240,
+     "e": 45440
+    },
+    {
+     "w": "its",
+     "s": 45440,
+     "e": 45560
+    },
+    {
+     "w": "advertising",
+     "s": 45560,
+     "e": 46140
+    },
+    {
+     "w": "products.",
+     "s": 46140,
+     "e": 46660
+    }
+   ]
+  },
+  {
+   "text": "Among them are its display buying platform, its search ad server, its campaign manager, its authorized buyer exchange and both versions of its ad manager.",
+   "s": 47560,
+   "e": 57500,
+   "words": [
+    {
+     "w": "Among",
+     "s": 47560,
+     "e": 47780
+    },
+    {
+     "w": "them",
+     "s": 47780,
+     "e": 48040
+    },
+    {
+     "w": "are",
+     "s": 48040,
+     "e": 48300
+    },
+    {
+     "w": "its",
+     "s": 48300,
+     "e": 48500
+    },
+    {
+     "w": "display",
+     "s": 48500,
+     "e": 48880
+    },
+    {
+     "w": "buying",
+     "s": 48880,
+     "e": 49240
+    },
+    {
+     "w": "platform,",
+     "s": 49240,
+     "e": 49720
+    },
+    {
+     "w": "its",
+     "s": 50260,
+     "e": 50440
+    },
+    {
+     "w": "search",
+     "s": 50440,
+     "e": 50660
+    },
+    {
+     "w": "ad",
+     "s": 50660,
+     "e": 50960
+    },
+    {
+     "w": "server,",
+     "s": 50960,
+     "e": 51360
+    },
+    {
+     "w": "its",
+     "s": 51860,
+     "e": 52100
+    },
+    {
+     "w": "campaign",
+     "s": 52100,
+     "e": 52520
+    },
+    {
+     "w": "manager,",
+     "s": 52520,
+     "e": 52980
+    },
+    {
+     "w": "its",
+     "s": 52980,
+     "e": 53340
+    },
+    {
+     "w": "authorized",
+     "s": 53700,
+     "e": 54180
+    },
+    {
+     "w": "buyer",
+     "s": 54180,
+     "e": 54600
+    },
+    {
+     "w": "exchange",
+     "s": 54600,
+     "e": 55120
+    },
+    {
+     "w": "and",
+     "s": 55780,
+     "e": 55820
+    },
+    {
+     "w": "both",
+     "s": 55820,
+     "e": 56020
+    },
+    {
+     "w": "versions",
+     "s": 56020,
+     "e": 56440
+    },
+    {
+     "w": "of",
+     "s": 56440,
+     "e": 56700
+    },
+    {
+     "w": "its",
+     "s": 56700,
+     "e": 56840
+    },
+    {
+     "w": "ad",
+     "s": 56840,
+     "e": 57100
+    },
+    {
+     "w": "manager.",
+     "s": 57100,
+     "e": 57500
+    }
+   ]
+  },
+  {
+   "text": "Breaking that rule can end in suspension.",
+   "s": 58340,
+   "e": 60200,
+   "words": [
+    {
+     "w": "Breaking",
+     "s": 58340,
+     "e": 58540
+    },
+    {
+     "w": "that",
+     "s": 58540,
+     "e": 58820
+    },
+    {
+     "w": "rule",
+     "s": 58820,
+     "e": 59100
+    },
+    {
+     "w": "can",
+     "s": 59100,
+     "e": 59340
+    },
+    {
+     "w": "end",
+     "s": 59340,
+     "e": 59620
+    },
+    {
+     "w": "in",
+     "s": 59620,
+     "e": 59820
+    },
+    {
+     "w": "suspension.",
+     "s": 59820,
+     "e": 60200
+    }
+   ]
+  },
+  {
+   "text": "Google Ads, the largest of them, is not on the list, and the company's advertising liaison said its terms carry similar restrictions but that there is no blanket ban on agents.",
+   "s": 61540,
+   "e": 71140,
+   "words": [
+    {
+     "w": "Google",
+     "s": 61540,
+     "e": 61660
+    },
+    {
+     "w": "Ads,",
+     "s": 61660,
+     "e": 61980
+    },
+    {
+     "w": "the",
+     "s": 62260,
+     "e": 62400
+    },
+    {
+     "w": "largest",
+     "s": 62400,
+     "e": 62620
+    },
+    {
+     "w": "of",
+     "s": 62620,
+     "e": 62860
+    },
+    {
+     "w": "them,",
+     "s": 62860,
+     "e": 63020
+    },
+    {
+     "w": "is",
+     "s": 63160,
+     "e": 63340
+    },
+    {
+     "w": "not",
+     "s": 63340,
+     "e": 63560
+    },
+    {
+     "w": "on",
+     "s": 63560,
+     "e": 63740
+    },
+    {
+     "w": "the",
+     "s": 63740,
+     "e": 63860
+    },
+    {
+     "w": "list,",
+     "s": 63860,
+     "e": 64100
+    },
+    {
+     "w": "and",
+     "s": 64600,
+     "e": 64680
+    },
+    {
+     "w": "the",
+     "s": 64680,
+     "e": 64800
+    },
+    {
+     "w": "company's",
+     "s": 64800,
+     "e": 65260
+    },
+    {
+     "w": "advertising",
+     "s": 65260,
+     "e": 65860
+    },
+    {
+     "w": "liaison",
+     "s": 65860,
+     "e": 66340
+    },
+    {
+     "w": "said",
+     "s": 66340,
+     "e": 66760
+    },
+    {
+     "w": "its",
+     "s": 66760,
+     "e": 67020
+    },
+    {
+     "w": "terms",
+     "s": 67020,
+     "e": 67340
+    },
+    {
+     "w": "carry",
+     "s": 67340,
+     "e": 67720
+    },
+    {
+     "w": "similar",
+     "s": 67720,
+     "e": 68160
+    },
+    {
+     "w": "restrictions",
+     "s": 68160,
+     "e": 68700
+    },
+    {
+     "w": "but",
+     "s": 69040,
+     "e": 69240
+    },
+    {
+     "w": "that",
+     "s": 69240,
+     "e": 69400
+    },
+    {
+     "w": "there",
+     "s": 69400,
+     "e": 69500
+    },
+    {
+     "w": "is",
+     "s": 69500,
+     "e": 69640
+    },
+    {
+     "w": "no",
+     "s": 69640,
+     "e": 69820
+    },
+    {
+     "w": "blanket",
+     "s": 69820,
+     "e": 70200
+    },
+    {
+     "w": "ban",
+     "s": 70200,
+     "e": 70520
+    },
+    {
+     "w": "on",
+     "s": 70520,
+     "e": 70780
+    },
+    {
+     "w": "agents.",
+     "s": 70780,
+     "e": 71140
+    }
+   ]
+  },
+  {
+   "text": "Put the two facts side by side and you have the shape of every platform's second act.",
+   "s": 72320,
+   "e": 76780,
+   "words": [
+    {
+     "w": "Put",
+     "s": 72320,
+     "e": 72440
+    },
+    {
+     "w": "the",
+     "s": 72440,
+     "e": 72560
+    },
+    {
+     "w": "two",
+     "s": 72560,
+     "e": 72760
+    },
+    {
+     "w": "facts",
+     "s": 72760,
+     "e": 73080
+    },
+    {
+     "w": "side",
+     "s": 73080,
+     "e": 73420
+    },
+    {
+     "w": "by",
+     "s": 73420,
+     "e": 73600
+    },
+    {
+     "w": "side",
+     "s": 73600,
+     "e": 73940
+    },
+    {
+     "w": "and",
+     "s": 74200,
+     "e": 74360
+    },
+    {
+     "w": "you",
+     "s": 74360,
+     "e": 74460
+    },
+    {
+     "w": "have",
+     "s": 74460,
+     "e": 74620
+    },
+    {
+     "w": "the",
+     "s": 74620,
+     "e": 74780
+    },
+    {
+     "w": "shape",
+     "s": 74780,
+     "e": 75000
+    },
+    {
+     "w": "of",
+     "s": 75000,
+     "e": 75240
+    },
+    {
+     "w": "every",
+     "s": 75240,
+     "e": 75560
+    },
+    {
+     "w": "platform's",
+     "s": 75560,
+     "e": 76260
+    },
+    {
+     "w": "second",
+     "s": 76260,
+     "e": 76480
+    },
+    {
+     "w": "act.",
+     "s": 76480,
+     "e": 76780
+    }
+   ]
+  },
+  {
+   "text": "The assistant born inside the house gets the keys.",
+   "s": 77680,
+   "e": 80260,
+   "words": [
+    {
+     "w": "The",
+     "s": 77680,
+     "e": 77860
+    },
+    {
+     "w": "assistant",
+     "s": 77860,
+     "e": 78160
+    },
+    {
+     "w": "born",
+     "s": 78160,
+     "e": 78560
+    },
+    {
+     "w": "inside",
+     "s": 78560,
+     "e": 79060
+    },
+    {
+     "w": "the",
+     "s": 79060,
+     "e": 79260
+    },
+    {
+     "w": "house",
+     "s": 79260,
+     "e": 79520
+    },
+    {
+     "w": "gets",
+     "s": 79520,
+     "e": 79780
+    },
+    {
+     "w": "the",
+     "s": 79780,
+     "e": 80000
+    },
+    {
+     "w": "keys.",
+     "s": 80000,
+     "e": 80260
+    }
+   ]
+  },
+  {
+   "text": "The assistants built outside it get a lock and a licence.",
+   "s": 80260,
+   "e": 83540,
+   "words": [
+    {
+     "w": "The",
+     "s": 80260,
+     "e": 80980
+    },
+    {
+     "w": "assistants",
+     "s": 80980,
+     "e": 81280
+    },
+    {
+     "w": "built",
+     "s": 81280,
+     "e": 81490
+    },
+    {
+     "w": "outside",
+     "s": 81700,
+     "e": 82180
+    },
+    {
+     "w": "it",
+     "s": 82180,
+     "e": 82520
+    },
+    {
+     "w": "get",
+     "s": 82520,
+     "e": 82780
+    },
+    {
+     "w": "a",
+     "s": 82780,
+     "e": 82880
+    },
+    {
+     "w": "lock",
+     "s": 82880,
+     "e": 83140
+    },
+    {
+     "w": "and",
+     "s": 83140,
+     "e": 83360
+    },
+    {
+     "w": "a",
+     "s": 83360,
+     "e": 83460
+    },
+    {
+     "w": "licence.",
+     "s": 83460,
+     "e": 83540
+    }
+   ]
+  },
+  {
+   "text": "This is not hypocrisy so much as architecture.",
+   "s": 84900,
+   "e": 87020,
+   "words": [
+    {
+     "w": "This",
+     "s": 84900,
+     "e": 84920
+    },
+    {
+     "w": "is",
+     "s": 84920,
+     "e": 85040
+    },
+    {
+     "w": "not",
+     "s": 85040,
+     "e": 85200
+    },
+    {
+     "w": "hypocrisy",
+     "s": 85200,
+     "e": 85720
+    },
+    {
+     "w": "so",
+     "s": 85720,
+     "e": 86100
+    },
+    {
+     "w": "much",
+     "s": 86100,
+     "e": 86280
+    },
+    {
+     "w": "as",
+     "s": 86280,
+     "e": 86520
+    },
+    {
+     "w": "architecture.",
+     "s": 86520,
+     "e": 87020
+    }
+   ]
+  },
+  {
+   "text": "A platform that lets anyone's agent write to an account has handed control of its data to software it cannot see, cannot rate-limit and cannot bill.",
+   "s": 88060,
+   "e": 96200,
+   "words": [
+    {
+     "w": "A",
+     "s": 88060,
+     "e": 88100
+    },
+    {
+     "w": "platform",
+     "s": 88100,
+     "e": 88460
+    },
+    {
+     "w": "that",
+     "s": 88460,
+     "e": 88680
+    },
+    {
+     "w": "lets",
+     "s": 88680,
+     "e": 88860
+    },
+    {
+     "w": "anyone's",
+     "s": 88860,
+     "e": 89560
+    },
+    {
+     "w": "agent",
+     "s": 89560,
+     "e": 89820
+    },
+    {
+     "w": "write",
+     "s": 89820,
+     "e": 90140
+    },
+    {
+     "w": "to",
+     "s": 90140,
+     "e": 90340
+    },
+    {
+     "w": "an",
+     "s": 90340,
+     "e": 90440
+    },
+    {
+     "w": "account",
+     "s": 90440,
+     "e": 90840
+    },
+    {
+     "w": "has",
+     "s": 90840,
+     "e": 91200
+    },
+    {
+     "w": "handed",
+     "s": 91200,
+     "e": 91540
+    },
+    {
+     "w": "control",
+     "s": 91540,
+     "e": 91940
+    },
+    {
+     "w": "of",
+     "s": 91940,
+     "e": 92080
+    },
+    {
+     "w": "its",
+     "s": 92080,
+     "e": 92240
+    },
+    {
+     "w": "data",
+     "s": 92240,
+     "e": 92460
+    },
+    {
+     "w": "to",
+     "s": 92460,
+     "e": 92780
+    },
+    {
+     "w": "software",
+     "s": 92780,
+     "e": 93220
+    },
+    {
+     "w": "it",
+     "s": 93220,
+     "e": 93440
+    },
+    {
+     "w": "cannot",
+     "s": 93440,
+     "e": 93700
+    },
+    {
+     "w": "see,",
+     "s": 93700,
+     "e": 94120
+    },
+    {
+     "w": "cannot",
+     "s": 94500,
+     "e": 94660
+    },
+    {
+     "w": "rate-limit",
+     "s": 94660,
+     "e": 95090
+    },
+    {
+     "w": "and",
+     "s": 95520,
+     "e": 95640
+    },
+    {
+     "w": "cannot",
+     "s": 95640,
+     "e": 95940
+    },
+    {
+     "w": "bill.",
+     "s": 95940,
+     "e": 96200
+    }
+   ]
+  },
+  {
+   "text": "A platform that keeps the writes inside its own assistant keeps the audit trail, the permission model and the customer relationship.",
+   "s": 97180,
+   "e": 103500,
+   "words": [
+    {
+     "w": "A",
+     "s": 97180,
+     "e": 97320
+    },
+    {
+     "w": "platform",
+     "s": 97320,
+     "e": 97660
+    },
+    {
+     "w": "that",
+     "s": 97660,
+     "e": 97860
+    },
+    {
+     "w": "keeps",
+     "s": 97860,
+     "e": 98060
+    },
+    {
+     "w": "the",
+     "s": 98060,
+     "e": 98260
+    },
+    {
+     "w": "writes",
+     "s": 98260,
+     "e": 98370
+    },
+    {
+     "w": "inside",
+     "s": 98480,
+     "e": 98940
+    },
+    {
+     "w": "its",
+     "s": 98940,
+     "e": 99160
+    },
+    {
+     "w": "own",
+     "s": 99160,
+     "e": 99360
+    },
+    {
+     "w": "assistant",
+     "s": 99360,
+     "e": 99760
+    },
+    {
+     "w": "keeps",
+     "s": 99760,
+     "e": 100260
+    },
+    {
+     "w": "the",
+     "s": 100260,
+     "e": 100480
+    },
+    {
+     "w": "audit",
+     "s": 100480,
+     "e": 100740
+    },
+    {
+     "w": "trail,",
+     "s": 100740,
+     "e": 101060
+    },
+    {
+     "w": "the",
+     "s": 101420,
+     "e": 101480
+    },
+    {
+     "w": "permission",
+     "s": 101480,
+     "e": 101760
+    },
+    {
+     "w": "model",
+     "s": 101760,
+     "e": 102100
+    },
+    {
+     "w": "and",
+     "s": 102260,
+     "e": 102520
+    },
+    {
+     "w": "the",
+     "s": 102520,
+     "e": 102640
+    },
+    {
+     "w": "customer",
+     "s": 102640,
+     "e": 102960
+    },
+    {
+     "w": "relationship.",
+     "s": 102960,
+     "e": 103500
+    }
+   ]
+  },
+  {
+   "text": "Both announcements are about the same scarce thing, which is the right to act.",
+   "s": 104520,
+   "e": 108520,
+   "words": [
+    {
+     "w": "Both",
+     "s": 104520,
+     "e": 104700
+    },
+    {
+     "w": "announcements",
+     "s": 104700,
+     "e": 105120
+    },
+    {
+     "w": "are",
+     "s": 105120,
+     "e": 105500
+    },
+    {
+     "w": "about",
+     "s": 105500,
+     "e": 105660
+    },
+    {
+     "w": "the",
+     "s": 105660,
+     "e": 105820
+    },
+    {
+     "w": "same",
+     "s": 105820,
+     "e": 106100
+    },
+    {
+     "w": "scarce",
+     "s": 106100,
+     "e": 106540
+    },
+    {
+     "w": "thing,",
+     "s": 106540,
+     "e": 106940
+    },
+    {
+     "w": "which",
+     "s": 107160,
+     "e": 107340
+    },
+    {
+     "w": "is",
+     "s": 107340,
+     "e": 107540
+    },
+    {
+     "w": "the",
+     "s": 107540,
+     "e": 107780
+    },
+    {
+     "w": "right",
+     "s": 107780,
+     "e": 107980
+    },
+    {
+     "w": "to",
+     "s": 107980,
+     "e": 108220
+    },
+    {
+     "w": "act.",
+     "s": 108220,
+     "e": 108520
+    }
+   ]
+  },
+  {
+   "text": "Advertisers will feel it in small ways before they feel it in large ones.",
+   "s": 109720,
+   "e": 113180,
+   "words": [
+    {
+     "w": "Advertisers",
+     "s": 109720,
+     "e": 110240
+    },
+    {
+     "w": "will",
+     "s": 110240,
+     "e": 110420
+    },
+    {
+     "w": "feel",
+     "s": 110420,
+     "e": 110620
+    },
+    {
+     "w": "it",
+     "s": 110620,
+     "e": 110780
+    },
+    {
+     "w": "in",
+     "s": 110780,
+     "e": 110980
+    },
+    {
+     "w": "small",
+     "s": 110980,
+     "e": 111280
+    },
+    {
+     "w": "ways",
+     "s": 111280,
+     "e": 111620
+    },
+    {
+     "w": "before",
+     "s": 111620,
+     "e": 111900
+    },
+    {
+     "w": "they",
+     "s": 111900,
+     "e": 112040
+    },
+    {
+     "w": "feel",
+     "s": 112040,
+     "e": 112220
+    },
+    {
+     "w": "it",
+     "s": 112220,
+     "e": 112360
+    },
+    {
+     "w": "in",
+     "s": 112360,
+     "e": 112520
+    },
+    {
+     "w": "large",
+     "s": 112520,
+     "e": 112740
+    },
+    {
+     "w": "ones.",
+     "s": 112740,
+     "e": 113180
+    }
+   ]
+  },
+  {
+   "text": "Agencies run client accounts through work logins, and the chat route as described depends on a personal account, so many of them will not be able to use it at all.",
+   "s": 114080,
+   "e": 122420,
+   "words": [
+    {
+     "w": "Agencies",
+     "s": 114080,
+     "e": 114420
+    },
+    {
+     "w": "run",
+     "s": 114420,
+     "e": 114740
+    },
+    {
+     "w": "client",
+     "s": 114740,
+     "e": 115140
+    },
+    {
+     "w": "accounts",
+     "s": 115140,
+     "e": 115500
+    },
+    {
+     "w": "through",
+     "s": 115500,
+     "e": 115760
+    },
+    {
+     "w": "work",
+     "s": 115760,
+     "e": 116040
+    },
+    {
+     "w": "logins,",
+     "s": 116040,
+     "e": 116500
+    },
+    {
+     "w": "and",
+     "s": 116780,
+     "e": 117000
+    },
+    {
+     "w": "the",
+     "s": 117000,
+     "e": 117120
+    },
+    {
+     "w": "chat",
+     "s": 117120,
+     "e": 117340
+    },
+    {
+     "w": "route",
+     "s": 117340,
+     "e": 117600
+    },
+    {
+     "w": "as",
+     "s": 117680,
+     "e": 117880
+    },
+    {
+     "w": "described",
+     "s": 117880,
+     "e": 118300
+    },
+    {
+     "w": "depends",
+     "s": 118860,
+     "e": 118880
+    },
+    {
+     "w": "on",
+     "s": 118880,
+     "e": 119160
+    },
+    {
+     "w": "a",
+     "s": 119160,
+     "e": 119280
+    },
+    {
+     "w": "personal",
+     "s": 119280,
+     "e": 119600
+    },
+    {
+     "w": "account,",
+     "s": 119600,
+     "e": 119980
+    },
+    {
+     "w": "so",
+     "s": 120300,
+     "e": 120460
+    },
+    {
+     "w": "many",
+     "s": 120460,
+     "e": 120660
+    },
+    {
+     "w": "of",
+     "s": 120660,
+     "e": 120840
+    },
+    {
+     "w": "them",
+     "s": 120840,
+     "e": 120960
+    },
+    {
+     "w": "will",
+     "s": 120960,
+     "e": 121080
+    },
+    {
+     "w": "not",
+     "s": 121080,
+     "e": 121260
+    },
+    {
+     "w": "be",
+     "s": 121260,
+     "e": 121400
+    },
+    {
+     "w": "able",
+     "s": 121400,
+     "e": 121560
+    },
+    {
+     "w": "to",
+     "s": 121560,
+     "e": 121760
+    },
+    {
+     "w": "use",
+     "s": 121760,
+     "e": 121940
+    },
+    {
+     "w": "it",
+     "s": 121940,
+     "e": 122080
+    },
+    {
+     "w": "at",
+     "s": 122080,
+     "e": 122200
+    },
+    {
+     "w": "all.",
+     "s": 122200,
+     "e": 122420
+    }
+   ]
+  },
+  {
+   "text": "And nobody has said what the change history will show for an edit made through a chat window, which means the record of who moved the budget may acquire a new kind of blank.",
+   "s": 123020,
+   "e": 133760,
+   "words": [
+    {
+     "w": "And",
+     "s": 123020,
+     "e": 123180
+    },
+    {
+     "w": "nobody",
+     "s": 123180,
+     "e": 123500
+    },
+    {
+     "w": "has",
+     "s": 123500,
+     "e": 123820
+    },
+    {
+     "w": "said",
+     "s": 123820,
+     "e": 124160
+    },
+    {
+     "w": "what",
+     "s": 124160,
+     "e": 124540
+    },
+    {
+     "w": "the",
+     "s": 124540,
+     "e": 124760
+    },
+    {
+     "w": "change",
+     "s": 124760,
+     "e": 125100
+    },
+    {
+     "w": "history",
+     "s": 125100,
+     "e": 125540
+    },
+    {
+     "w": "will",
+     "s": 125540,
+     "e": 125840
+    },
+    {
+     "w": "show",
+     "s": 125840,
+     "e": 126240
+    },
+    {
+     "w": "for",
+     "s": 126240,
+     "e": 126660
+    },
+    {
+     "w": "an",
+     "s": 126660,
+     "e": 126800
+    },
+    {
+     "w": "edit",
+     "s": 126800,
+     "e": 127080
+    },
+    {
+     "w": "made",
+     "s": 127080,
+     "e": 127460
+    },
+    {
+     "w": "through",
+     "s": 127460,
+     "e": 127760
+    },
+    {
+     "w": "a",
+     "s": 127760,
+     "e": 127940
+    },
+    {
+     "w": "chat",
+     "s": 127940,
+     "e": 128160
+    },
+    {
+     "w": "window,",
+     "s": 128160,
+     "e": 128560
+    },
+    {
+     "w": "which",
+     "s": 129140,
+     "e": 129420
+    },
+    {
+     "w": "means",
+     "s": 129420,
+     "e": 129680
+    },
+    {
+     "w": "the",
+     "s": 129680,
+     "e": 129940
+    },
+    {
+     "w": "record",
+     "s": 129940,
+     "e": 130260
+    },
+    {
+     "w": "of",
+     "s": 130260,
+     "e": 130520
+    },
+    {
+     "w": "who",
+     "s": 130520,
+     "e": 130800
+    },
+    {
+     "w": "moved",
+     "s": 130800,
+     "e": 131120
+    },
+    {
+     "w": "the",
+     "s": 131120,
+     "e": 131320
+    },
+    {
+     "w": "budget",
+     "s": 131320,
+     "e": 131660
+    },
+    {
+     "w": "may",
+     "s": 131660,
+     "e": 132060
+    },
+    {
+     "w": "acquire",
+     "s": 132060,
+     "e": 132500
+    },
+    {
+     "w": "a",
+     "s": 132500,
+     "e": 132800
+    },
+    {
+     "w": "new",
+     "s": 132800,
+     "e": 133020
+    },
+    {
+     "w": "kind",
+     "s": 133020,
+     "e": 133280
+    },
+    {
+     "w": "of",
+     "s": 133280,
+     "e": 133540
+    },
+    {
+     "w": "blank.",
+     "s": 133540,
+     "e": 133760
+    }
+   ]
+  },
+  {
+   "text": "There is a lesson here for anyone who builds on someone else's platform, and it is older than any of these products.",
+   "s": 134580,
+   "e": 141820,
+   "words": [
+    {
+     "w": "There",
+     "s": 134580,
+     "e": 135260
+    },
+    {
+     "w": "is",
+     "s": 135260,
+     "e": 135420
+    },
+    {
+     "w": "a",
+     "s": 135420,
+     "e": 135560
+    },
+    {
+     "w": "lesson",
+     "s": 135560,
+     "e": 135820
+    },
+    {
+     "w": "here",
+     "s": 135820,
+     "e": 136180
+    },
+    {
+     "w": "for",
+     "s": 136180,
+     "e": 136460
+    },
+    {
+     "w": "anyone",
+     "s": 136460,
+     "e": 136860
+    },
+    {
+     "w": "who",
+     "s": 136860,
+     "e": 137220
+    },
+    {
+     "w": "builds",
+     "s": 137220,
+     "e": 137580
+    },
+    {
+     "w": "on",
+     "s": 137580,
+     "e": 137860
+    },
+    {
+     "w": "someone",
+     "s": 137860,
+     "e": 138240
+    },
+    {
+     "w": "else's",
+     "s": 138240,
+     "e": 138660
+    },
+    {
+     "w": "platform,",
+     "s": 138660,
+     "e": 139080
+    },
+    {
+     "w": "and",
+     "s": 139440,
+     "e": 139780
+    },
+    {
+     "w": "it",
+     "s": 139780,
+     "e": 139900
+    },
+    {
+     "w": "is",
+     "s": 139900,
+     "e": 140040
+    },
+    {
+     "w": "older",
+     "s": 140040,
+     "e": 140400
+    },
+    {
+     "w": "than",
+     "s": 140400,
+     "e": 140680
+    },
+    {
+     "w": "any",
+     "s": 140680,
+     "e": 141040
+    },
+    {
+     "w": "of",
+     "s": 141040,
+     "e": 141200
+    },
+    {
+     "w": "these",
+     "s": 141200,
+     "e": 141360
+    },
+    {
+     "w": "products.",
+     "s": 141360,
+     "e": 141820
+    }
+   ]
+  },
+  {
+   "text": "You are never renting the capability.",
+   "s": 142700,
+   "e": 144400,
+   "words": [
+    {
+     "w": "You",
+     "s": 142700,
+     "e": 142900
+    },
+    {
+     "w": "are",
+     "s": 142900,
+     "e": 143040
+    },
+    {
+     "w": "never",
+     "s": 143040,
+     "e": 143280
+    },
+    {
+     "w": "renting",
+     "s": 143280,
+     "e": 143640
+    },
+    {
+     "w": "the",
+     "s": 143640,
+     "e": 143920
+    },
+    {
+     "w": "capability.",
+     "s": 143920,
+     "e": 144400
+    }
+   ]
+  },
+  {
+   "text": "You are renting the permission.",
+   "s": 145040,
+   "e": 146160,
+   "words": [
+    {
+     "w": "You",
+     "s": 145040,
+     "e": 145080
+    },
+    {
+     "w": "are",
+     "s": 145080,
+     "e": 145180
+    },
+    {
+     "w": "renting",
+     "s": 145180,
+     "e": 145520
+    },
+    {
+     "w": "the",
+     "s": 145520,
+     "e": 145800
+    },
+    {
+     "w": "permission.",
+     "s": 145800,
+     "e": 146160
+    }
+   ]
+  },
+  {
+   "text": "The capability is yours to improve.",
+   "s": 146900,
+   "e": 148820,
+   "words": [
+    {
+     "w": "The",
+     "s": 146900,
+     "e": 147040
+    },
+    {
+     "w": "capability",
+     "s": 147040,
+     "e": 147460
+    },
+    {
+     "w": "is",
+     "s": 147460,
+     "e": 147960
+    },
+    {
+     "w": "yours",
+     "s": 147960,
+     "e": 148180
+    },
+    {
+     "w": "to",
+     "s": 148180,
+     "e": 148460
+    },
+    {
+     "w": "improve.",
+     "s": 148460,
+     "e": 148820
+    }
+   ]
+  },
+  {
+   "text": "The permission is theirs to rewrite, and they will rewrite it exactly when your capability starts to matter.",
+   "s": 149540,
+   "e": 155940,
+   "words": [
+    {
+     "w": "The",
+     "s": 149540,
+     "e": 149660
+    },
+    {
+     "w": "permission",
+     "s": 149660,
+     "e": 150000
+    },
+    {
+     "w": "is",
+     "s": 150000,
+     "e": 150500
+    },
+    {
+     "w": "theirs",
+     "s": 150500,
+     "e": 150720
+    },
+    {
+     "w": "to",
+     "s": 150720,
+     "e": 151040
+    },
+    {
+     "w": "rewrite,",
+     "s": 151040,
+     "e": 151440
+    },
+    {
+     "w": "and",
+     "s": 151960,
+     "e": 152080
+    },
+    {
+     "w": "they",
+     "s": 152080,
+     "e": 152220
+    },
+    {
+     "w": "will",
+     "s": 152220,
+     "e": 152460
+    },
+    {
+     "w": "rewrite",
+     "s": 152460,
+     "e": 152960
+    },
+    {
+     "w": "it",
+     "s": 152960,
+     "e": 153240
+    },
+    {
+     "w": "exactly",
+     "s": 153240,
+     "e": 153800
+    },
+    {
+     "w": "when",
+     "s": 153800,
+     "e": 154240
+    },
+    {
+     "w": "your",
+     "s": 154240,
+     "e": 154440
+    },
+    {
+     "w": "capability",
+     "s": 154440,
+     "e": 154960
+    },
+    {
+     "w": "starts",
+     "s": 154960,
+     "e": 155480
+    },
+    {
+     "w": "to",
+     "s": 155480,
+     "e": 155740
+    },
+    {
+     "w": "matter.",
+     "s": 155740,
+     "e": 155940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "assistant",
+   "en": "a piece of software that carries out tasks for you",
+   "ar": "مساعد (برنامج)",
+   "ex": "its assistant can now pause a campaign"
+  },
+  {
+   "w": "campaign",
+   "en": "an organised set of advertisements run over a period",
+   "ar": "حملة إعلانية",
+   "ex": "pause a campaign, or raise and lower the daily budget"
+  },
+  {
+   "w": "budget",
+   "en": "the money set aside to be spent on something",
+   "ar": "ميزانية",
+   "ex": "raise and lower the daily budget"
+  },
+  {
+   "w": "permission",
+   "en": "the right to do something, given by whoever controls it",
+   "ar": "إذن",
+   "ex": "will need the company's permission"
+  },
+  {
+   "w": "scarce",
+   "en": "rare and therefore valuable",
+   "ar": "قليل ونادر",
+   "ex": "the same scarce thing"
+  },
+  {
+   "w": "licence",
+   "en": "formal permission to do something",
+   "ar": "ترخيص",
+   "ex": "a lock and a licence"
+  },
+  {
+   "w": "architecture",
+   "en": "the underlying structure of a system",
+   "ar": "بنية النظام",
+   "ex": "not hypocrisy so much as architecture"
+  },
+  {
+   "w": "hypocrisy",
+   "en": "saying one thing and doing another",
+   "ar": "نفاق",
+   "ex": "This is not hypocrisy so much as architecture."
+  },
+  {
+   "w": "blank",
+   "en": "an empty space where something should be recorded",
+   "ar": "فراغ",
+   "ex": "a new kind of blank"
+  },
+  {
+   "w": "capability",
+   "en": "the power to do something",
+   "ar": "قدرة",
+   "ex": "You are never renting the capability."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What can the company's own assistant do in eligible accounts?",
+   "options": [
+    "a) Pause campaigns and change daily budgets after a confirmation",
+    "b) Create new ad accounts without approval",
+    "c) Delete the account's change history"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which product is NOT on the list covered by the January permission rule?",
+   "options": [
+    "a) Search Ads 360",
+    "b) Google Ads",
+    "c) Authorized Buyers"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What gap does the piece point to in the record of edits?",
+   "options": [
+    "a) Nobody knows which budgets were changed",
+    "b) Agencies cannot see their clients' accounts",
+    "c) It is unclear what the change history shows for an edit made in a chat"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.59,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 880,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 156.36,
+  "word_count": 424
+ }
+}
