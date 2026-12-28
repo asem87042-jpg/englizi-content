@@ -1273,12 +1273,26 @@
    "audio": "audio/a1-beim-friseur.mp3",
    "audioSha256": "8ba71d2b0985b040f654160391b9480fb8d413b03184ce2f0220fb226708cc92",
    "image": "images/a1-beim-friseur.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep12",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 12: January First Is a Deadline",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 1711,
+   "durationS": 719.8,
+   "file": "articles/c1-marketing-capsule-ep12.json",
+   "audio": "audio/c1-marketing-capsule-ep12.mp3",
+   "audioSha256": "884c8bd2dcaa830c00f654aefbe524bca6ad73250bddfb44817d670ac2df3f06",
+   "image": "images/c1-marketing-capsule-ep12.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-28",
- "version": 92,
+ "version": 93,
  "series": [
   {
    "id": "series-phrasal-verbs",
