@@ -1,0 +1,700 @@
+{
+ "id": "a1-beim-friseur",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Beim Friseur",
+ "voice": "male (DE)",
+ "audio": "audio/a1-beim-friseur.mp3",
+ "duration_s": 44.72,
+ "sentences": [
+  {
+   "text": "Beim Friseur",
+   "s": 0,
+   "e": 1140,
+   "words": [
+    {
+     "w": "Beim",
+     "s": 0,
+     "e": 480
+    },
+    {
+     "w": "Friseur",
+     "s": 480,
+     "e": 1140
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag gehe ich zum Friseur.",
+   "s": 2240,
+   "e": 4660,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2240,
+     "e": 2520
+    },
+    {
+     "w": "Samstag",
+     "s": 2520,
+     "e": 3060
+    },
+    {
+     "w": "gehe",
+     "s": 3060,
+     "e": 3580
+    },
+    {
+     "w": "ich",
+     "s": 3580,
+     "e": 3800
+    },
+    {
+     "w": "zum",
+     "s": 3800,
+     "e": 4060
+    },
+    {
+     "w": "Friseur.",
+     "s": 4060,
+     "e": 4660
+    }
+   ]
+  },
+  {
+   "text": "Mein Haar ist zu lang.",
+   "s": 5400,
+   "e": 6600,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 5400,
+     "e": 5600
+    },
+    {
+     "w": "Haar",
+     "s": 5600,
+     "e": 5960
+    },
+    {
+     "w": "ist",
+     "s": 5960,
+     "e": 6120
+    },
+    {
+     "w": "zu",
+     "s": 6120,
+     "e": 6380
+    },
+    {
+     "w": "lang.",
+     "s": 6380,
+     "e": 6600
+    }
+   ]
+  },
+  {
+   "text": "Der Friseur fragt: „Wie möchten Sie es?“",
+   "s": 7540,
+   "e": 10300,
+   "words": [
+    {
+     "w": "Der",
+     "s": 7540,
+     "e": 7760
+    },
+    {
+     "w": "Friseur",
+     "s": 7760,
+     "e": 8200
+    },
+    {
+     "w": "fragt:",
+     "s": 8200,
+     "e": 9020
+    },
+    {
+     "w": "„Wie",
+     "s": 9300,
+     "e": 9520
+    },
+    {
+     "w": "möchten",
+     "s": 9520,
+     "e": 9900
+    },
+    {
+     "w": "Sie",
+     "s": 9900,
+     "e": 10100
+    },
+    {
+     "w": "es?“",
+     "s": 10100,
+     "e": 10300
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Bitte kurz an den Seiten.“",
+   "s": 11180,
+   "e": 13600,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 11180,
+     "e": 11340
+    },
+    {
+     "w": "sage:",
+     "s": 11340,
+     "e": 11580
+    },
+    {
+     "w": "„Bitte",
+     "s": 12260,
+     "e": 12420
+    },
+    {
+     "w": "kurz",
+     "s": 12420,
+     "e": 12780
+    },
+    {
+     "w": "an",
+     "s": 12780,
+     "e": 13060
+    },
+    {
+     "w": "den",
+     "s": 13060,
+     "e": 13180
+    },
+    {
+     "w": "Seiten.“",
+     "s": 13180,
+     "e": 13600
+    }
+   ]
+  },
+  {
+   "text": "Er schneidet und ich trinke einen Kaffee.",
+   "s": 14680,
+   "e": 16940,
+   "words": [
+    {
+     "w": "Er",
+     "s": 14680,
+     "e": 14820
+    },
+    {
+     "w": "schneidet",
+     "s": 14820,
+     "e": 15260
+    },
+    {
+     "w": "und",
+     "s": 15260,
+     "e": 15720
+    },
+    {
+     "w": "ich",
+     "s": 15720,
+     "e": 15960
+    },
+    {
+     "w": "trinke",
+     "s": 15960,
+     "e": 16320
+    },
+    {
+     "w": "einen",
+     "s": 16320,
+     "e": 16520
+    },
+    {
+     "w": "Kaffee.",
+     "s": 16520,
+     "e": 16940
+    }
+   ]
+  },
+  {
+   "text": "Nach zwanzig Minuten ist er fertig.",
+   "s": 17840,
+   "e": 19740,
+   "words": [
+    {
+     "w": "Nach",
+     "s": 17840,
+     "e": 18040
+    },
+    {
+     "w": "zwanzig",
+     "s": 18040,
+     "e": 18240
+    },
+    {
+     "w": "Minuten",
+     "s": 18440,
+     "e": 18800
+    },
+    {
+     "w": "ist",
+     "s": 18800,
+     "e": 19340
+    },
+    {
+     "w": "er",
+     "s": 19340,
+     "e": 19460
+    },
+    {
+     "w": "fertig.",
+     "s": 19460,
+     "e": 19740
+    }
+   ]
+  },
+  {
+   "text": "Ich sehe in den Spiegel und sage: „Sehr gut!“",
+   "s": 20700,
+   "e": 23540,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 20700,
+     "e": 20920
+    },
+    {
+     "w": "sehe",
+     "s": 20920,
+     "e": 21080
+    },
+    {
+     "w": "in",
+     "s": 21280,
+     "e": 21340
+    },
+    {
+     "w": "den",
+     "s": 21340,
+     "e": 21400
+    },
+    {
+     "w": "Spiegel",
+     "s": 21400,
+     "e": 21900
+    },
+    {
+     "w": "und",
+     "s": 21900,
+     "e": 22140
+    },
+    {
+     "w": "sage:",
+     "s": 22140,
+     "e": 22440
+    },
+    {
+     "w": "„Sehr",
+     "s": 23000,
+     "e": 23300
+    },
+    {
+     "w": "gut!“",
+     "s": 23300,
+     "e": 23540
+    }
+   ]
+  },
+  {
+   "text": "Er fragt: „Möchten Sie auch die Haare waschen?“",
+   "s": 24520,
+   "e": 26900,
+   "words": [
+    {
+     "w": "Er",
+     "s": 24520,
+     "e": 24760
+    },
+    {
+     "w": "fragt:",
+     "s": 24760,
+     "e": 25160
+    },
+    {
+     "w": "„Möchten",
+     "s": 25460,
+     "e": 25740
+    },
+    {
+     "w": "Sie",
+     "s": 25740,
+     "e": 25980
+    },
+    {
+     "w": "auch",
+     "s": 25980,
+     "e": 26140
+    },
+    {
+     "w": "die",
+     "s": 26140,
+     "e": 26300
+    },
+    {
+     "w": "Haare",
+     "s": 26300,
+     "e": 26580
+    },
+    {
+     "w": "waschen?“",
+     "s": 26580,
+     "e": 26900
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Nein danke, das ist nicht nötig.“",
+   "s": 26900,
+   "e": 30340,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 26900,
+     "e": 27900
+    },
+    {
+     "w": "sage:",
+     "s": 27900,
+     "e": 28120
+    },
+    {
+     "w": "„Nein",
+     "s": 28600,
+     "e": 28760
+    },
+    {
+     "w": "danke,",
+     "s": 28760,
+     "e": 29080
+    },
+    {
+     "w": "das",
+     "s": 29520,
+     "e": 29600
+    },
+    {
+     "w": "ist",
+     "s": 29600,
+     "e": 29720
+    },
+    {
+     "w": "nicht",
+     "s": 29720,
+     "e": 29880
+    },
+    {
+     "w": "nötig.“",
+     "s": 29880,
+     "e": 30340
+    }
+   ]
+  },
+  {
+   "text": "Ich bezahle an der Kasse.",
+   "s": 31200,
+   "e": 32560,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 31200,
+     "e": 31500
+    },
+    {
+     "w": "bezahle",
+     "s": 31500,
+     "e": 32020
+    },
+    {
+     "w": "an",
+     "s": 32020,
+     "e": 32160
+    },
+    {
+     "w": "der",
+     "s": 32160,
+     "e": 32260
+    },
+    {
+     "w": "Kasse.",
+     "s": 32260,
+     "e": 32560
+    }
+   ]
+  },
+  {
+   "text": "Der Haarschnitt kostet achtzehn Euro.",
+   "s": 33340,
+   "e": 35260,
+   "words": [
+    {
+     "w": "Der",
+     "s": 33340,
+     "e": 33520
+    },
+    {
+     "w": "Haarschnitt",
+     "s": 33520,
+     "e": 33880
+    },
+    {
+     "w": "kostet",
+     "s": 33880,
+     "e": 34380
+    },
+    {
+     "w": "achtzehn",
+     "s": 34380,
+     "e": 34640
+    },
+    {
+     "w": "Euro.",
+     "s": 34900,
+     "e": 35260
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihm zwei Euro mehr.",
+   "s": 36140,
+   "e": 37780,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 36140,
+     "e": 36280
+    },
+    {
+     "w": "gebe",
+     "s": 36280,
+     "e": 36500
+    },
+    {
+     "w": "ihm",
+     "s": 36500,
+     "e": 36720
+    },
+    {
+     "w": "zwei",
+     "s": 36720,
+     "e": 36910
+    },
+    {
+     "w": "Euro",
+     "s": 37100,
+     "e": 37500
+    },
+    {
+     "w": "mehr.",
+     "s": 37500,
+     "e": 37780
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Danke schön! Bis zum nächsten Mal!“",
+   "s": 38740,
+   "e": 41320,
+   "words": [
+    {
+     "w": "Er",
+     "s": 38740,
+     "e": 38880
+    },
+    {
+     "w": "sagt:",
+     "s": 38880,
+     "e": 39080
+    },
+    {
+     "w": "„Danke",
+     "s": 39460,
+     "e": 39600
+    },
+    {
+     "w": "schön!",
+     "s": 39600,
+     "e": 39920
+    },
+    {
+     "w": "Bis",
+     "s": 40420,
+     "e": 40540
+    },
+    {
+     "w": "zum",
+     "s": 40540,
+     "e": 40740
+    },
+    {
+     "w": "nächsten",
+     "s": 40740,
+     "e": 40940
+    },
+    {
+     "w": "Mal!“",
+     "s": 40940,
+     "e": 41320
+    }
+   ]
+  },
+  {
+   "text": "Ich gehe nach Hause und bin zufrieden.",
+   "s": 42100,
+   "e": 44440,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 42100,
+     "e": 42320
+    },
+    {
+     "w": "gehe",
+     "s": 42320,
+     "e": 42540
+    },
+    {
+     "w": "nach",
+     "s": 42540,
+     "e": 42760
+    },
+    {
+     "w": "Hause",
+     "s": 42760,
+     "e": 43100
+    },
+    {
+     "w": "und",
+     "s": 43100,
+     "e": 43680
+    },
+    {
+     "w": "bin",
+     "s": 43680,
+     "e": 43880
+    },
+    {
+     "w": "zufrieden.",
+     "s": 43880,
+     "e": 44440
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Friseur",
+   "en": "hairdresser, barber",
+   "ar": "حلاق",
+   "ex": "Am Samstag gehe ich zum Friseur."
+  },
+  {
+   "w": "Haar",
+   "en": "hair",
+   "ar": "شعر",
+   "ex": "Mein Haar ist zu lang."
+  },
+  {
+   "w": "lang",
+   "en": "long",
+   "ar": "طويل",
+   "ex": "Mein Haar ist zu lang."
+  },
+  {
+   "w": "kurz",
+   "en": "short",
+   "ar": "قصير",
+   "ex": "Bitte kurz an den Seiten."
+  },
+  {
+   "w": "Kaffee",
+   "en": "coffee",
+   "ar": "قهوة",
+   "ex": "ich trinke einen Kaffee"
+  },
+  {
+   "w": "fertig",
+   "en": "finished, done",
+   "ar": "خلص",
+   "ex": "Nach zwanzig Minuten ist er fertig."
+  },
+  {
+   "w": "Spiegel",
+   "en": "mirror",
+   "ar": "مراية",
+   "ex": "Ich sehe in den Spiegel"
+  },
+  {
+   "w": "Haarschnitt",
+   "en": "haircut",
+   "ar": "قص شعر",
+   "ex": "Der Haarschnitt kostet achtzehn Euro."
+  },
+  {
+   "w": "Kasse",
+   "en": "checkout, till",
+   "ar": "الكاشير",
+   "ex": "Ich bezahle an der Kasse."
+  },
+  {
+   "w": "zufrieden",
+   "en": "satisfied, content",
+   "ar": "مبسوط",
+   "ex": "Ich gehe nach Hause und bin zufrieden."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wie möchte die Person die Haare?",
+   "options": [
+    "a) Kurz an den Seiten",
+    "b) Sehr lang",
+    "c) Nur waschen"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was kostet der Haarschnitt?",
+   "options": [
+    "a) Zwei Euro",
+    "b) Achtzehn Euro",
+    "c) Zwanzig Euro"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie ist die Person am Ende?",
+   "options": [
+    "a) Müde",
+    "b) Traurig",
+    "c) Zufrieden"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 44.72,
+  "word_count": 96
+ }
+}
