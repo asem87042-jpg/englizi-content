@@ -1,0 +1,703 @@
+{
+ "id": "a1-im-bus",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Im Bus",
+ "voice": "male (DE)",
+ "audio": "audio/a1-im-bus.mp3",
+ "duration_s": 43.88,
+ "sentences": [
+  {
+   "text": "Im Bus",
+   "s": 0,
+   "e": 840,
+   "words": [
+    {
+     "w": "Im",
+     "s": 0,
+     "e": 520
+    },
+    {
+     "w": "Bus",
+     "s": 520,
+     "e": 840
+    }
+   ]
+  },
+  {
+   "text": "Am Montag fahre ich mit dem Bus zur Arbeit.",
+   "s": 2100,
+   "e": 5140,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2100,
+     "e": 2400
+    },
+    {
+     "w": "Montag",
+     "s": 2400,
+     "e": 3140
+    },
+    {
+     "w": "fahre",
+     "s": 3140,
+     "e": 3620
+    },
+    {
+     "w": "ich",
+     "s": 3620,
+     "e": 3800
+    },
+    {
+     "w": "mit",
+     "s": 3800,
+     "e": 3980
+    },
+    {
+     "w": "dem",
+     "s": 3980,
+     "e": 4160
+    },
+    {
+     "w": "Bus",
+     "s": 4160,
+     "e": 4440
+    },
+    {
+     "w": "zur",
+     "s": 4440,
+     "e": 4680
+    },
+    {
+     "w": "Arbeit.",
+     "s": 4680,
+     "e": 5140
+    }
+   ]
+  },
+  {
+   "text": "An der Haltestelle warte ich zehn Minuten.",
+   "s": 6280,
+   "e": 8600,
+   "words": [
+    {
+     "w": "An",
+     "s": 6280,
+     "e": 6460
+    },
+    {
+     "w": "der",
+     "s": 6460,
+     "e": 6600
+    },
+    {
+     "w": "Haltestelle",
+     "s": 6600,
+     "e": 7200
+    },
+    {
+     "w": "warte",
+     "s": 7200,
+     "e": 7760
+    },
+    {
+     "w": "ich",
+     "s": 7760,
+     "e": 7980
+    },
+    {
+     "w": "zehn",
+     "s": 7980,
+     "e": 8260
+    },
+    {
+     "w": "Minuten.",
+     "s": 8260,
+     "e": 8600
+    }
+   ]
+  },
+  {
+   "text": "Der Bus kommt um sieben Uhr.",
+   "s": 9940,
+   "e": 11300,
+   "words": [
+    {
+     "w": "Der",
+     "s": 9940,
+     "e": 10120
+    },
+    {
+     "w": "Bus",
+     "s": 10120,
+     "e": 10320
+    },
+    {
+     "w": "kommt",
+     "s": 10320,
+     "e": 10600
+    },
+    {
+     "w": "um",
+     "s": 10600,
+     "e": 10780
+    },
+    {
+     "w": "sieben",
+     "s": 10780,
+     "e": 10890
+    },
+    {
+     "w": "Uhr.",
+     "s": 11000,
+     "e": 11300
+    }
+   ]
+  },
+  {
+   "text": "Ich steige ein und sage: „Guten Morgen! Eine Fahrkarte, bitte.“",
+   "s": 12480,
+   "e": 16060,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 12480,
+     "e": 12760
+    },
+    {
+     "w": "steige",
+     "s": 12760,
+     "e": 13020
+    },
+    {
+     "w": "ein",
+     "s": 13020,
+     "e": 13300
+    },
+    {
+     "w": "und",
+     "s": 13300,
+     "e": 13480
+    },
+    {
+     "w": "sage:",
+     "s": 13480,
+     "e": 13740
+    },
+    {
+     "w": "„Guten",
+     "s": 14220,
+     "e": 14340
+    },
+    {
+     "w": "Morgen!",
+     "s": 14340,
+     "e": 14660
+    },
+    {
+     "w": "Eine",
+     "s": 15180,
+     "e": 15360
+    },
+    {
+     "w": "Fahrkarte,",
+     "s": 15360,
+     "e": 15840
+    },
+    {
+     "w": "bitte.“",
+     "s": 15840,
+     "e": 16060
+    }
+   ]
+  },
+  {
+   "text": "Der Fahrer sagt: „Zwei Euro, bitte.“",
+   "s": 17180,
+   "e": 19120,
+   "words": [
+    {
+     "w": "Der",
+     "s": 17180,
+     "e": 17320
+    },
+    {
+     "w": "Fahrer",
+     "s": 17320,
+     "e": 17620
+    },
+    {
+     "w": "sagt:",
+     "s": 17620,
+     "e": 17900
+    },
+    {
+     "w": "„Zwei",
+     "s": 18300,
+     "e": 18480
+    },
+    {
+     "w": "Euro,",
+     "s": 18480,
+     "e": 18820
+    },
+    {
+     "w": "bitte.“",
+     "s": 18820,
+     "e": 19120
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihm das Geld und nehme die Fahrkarte.",
+   "s": 20400,
+   "e": 22820,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 20400,
+     "e": 20560
+    },
+    {
+     "w": "gebe",
+     "s": 20560,
+     "e": 20800
+    },
+    {
+     "w": "ihm",
+     "s": 20800,
+     "e": 21000
+    },
+    {
+     "w": "das",
+     "s": 21000,
+     "e": 21180
+    },
+    {
+     "w": "Geld",
+     "s": 21180,
+     "e": 21440
+    },
+    {
+     "w": "und",
+     "s": 21440,
+     "e": 21880
+    },
+    {
+     "w": "nehme",
+     "s": 21880,
+     "e": 22160
+    },
+    {
+     "w": "die",
+     "s": 22160,
+     "e": 22340
+    },
+    {
+     "w": "Fahrkarte.",
+     "s": 22340,
+     "e": 22820
+    }
+   ]
+  },
+  {
+   "text": "Der Bus ist voll.",
+   "s": 23920,
+   "e": 24920,
+   "words": [
+    {
+     "w": "Der",
+     "s": 23920,
+     "e": 24280
+    },
+    {
+     "w": "Bus",
+     "s": 24280,
+     "e": 24440
+    },
+    {
+     "w": "ist",
+     "s": 24440,
+     "e": 24640
+    },
+    {
+     "w": "voll.",
+     "s": 24640,
+     "e": 24920
+    }
+   ]
+  },
+  {
+   "text": "Eine Frau steht neben mir und hat viele Taschen.",
+   "s": 26400,
+   "e": 28840,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 26400,
+     "e": 26660
+    },
+    {
+     "w": "Frau",
+     "s": 26660,
+     "e": 26980
+    },
+    {
+     "w": "steht",
+     "s": 26980,
+     "e": 27260
+    },
+    {
+     "w": "neben",
+     "s": 27260,
+     "e": 27580
+    },
+    {
+     "w": "mir",
+     "s": 27580,
+     "e": 27860
+    },
+    {
+     "w": "und",
+     "s": 27860,
+     "e": 28060
+    },
+    {
+     "w": "hat",
+     "s": 28060,
+     "e": 28220
+    },
+    {
+     "w": "viele",
+     "s": 28220,
+     "e": 28460
+    },
+    {
+     "w": "Taschen.",
+     "s": 28460,
+     "e": 28840
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihr meinen Platz.",
+   "s": 28840,
+   "e": 30560,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 28840,
+     "e": 29760
+    },
+    {
+     "w": "gebe",
+     "s": 29760,
+     "e": 29960
+    },
+    {
+     "w": "ihr",
+     "s": 29960,
+     "e": 30120
+    },
+    {
+     "w": "meinen",
+     "s": 30120,
+     "e": 30260
+    },
+    {
+     "w": "Platz.",
+     "s": 30260,
+     "e": 30560
+    }
+   ]
+  },
+  {
+   "text": "Sie sagt: „Vielen Dank! Das ist sehr freundlich.“",
+   "s": 31400,
+   "e": 34220,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 31400,
+     "e": 31560
+    },
+    {
+     "w": "sagt:",
+     "s": 31560,
+     "e": 31840
+    },
+    {
+     "w": "„Vielen",
+     "s": 32360,
+     "e": 32560
+    },
+    {
+     "w": "Dank!",
+     "s": 32560,
+     "e": 32840
+    },
+    {
+     "w": "Das",
+     "s": 33280,
+     "e": 33360
+    },
+    {
+     "w": "ist",
+     "s": 33360,
+     "e": 33520
+    },
+    {
+     "w": "sehr",
+     "s": 33520,
+     "e": 33700
+    },
+    {
+     "w": "freundlich.“",
+     "s": 33700,
+     "e": 34220
+    }
+   ]
+  },
+  {
+   "text": "Ich lese eine Nachricht von meinem Chef.",
+   "s": 35420,
+   "e": 37580,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 35420,
+     "e": 35940
+    },
+    {
+     "w": "lese",
+     "s": 35940,
+     "e": 36220
+    },
+    {
+     "w": "eine",
+     "s": 36220,
+     "e": 36420
+    },
+    {
+     "w": "Nachricht",
+     "s": 36420,
+     "e": 36900
+    },
+    {
+     "w": "von",
+     "s": 36900,
+     "e": 37080
+    },
+    {
+     "w": "meinem",
+     "s": 37080,
+     "e": 37300
+    },
+    {
+     "w": "Chef.",
+     "s": 37300,
+     "e": 37580
+    }
+   ]
+  },
+  {
+   "text": "Ich muss um halb acht bei der Arbeit sein.",
+   "s": 38400,
+   "e": 40380,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 38400,
+     "e": 38520
+    },
+    {
+     "w": "muss",
+     "s": 38520,
+     "e": 38720
+    },
+    {
+     "w": "um",
+     "s": 38720,
+     "e": 38900
+    },
+    {
+     "w": "halb",
+     "s": 38900,
+     "e": 39300
+    },
+    {
+     "w": "acht",
+     "s": 39300,
+     "e": 39520
+    },
+    {
+     "w": "bei",
+     "s": 39520,
+     "e": 39740
+    },
+    {
+     "w": "der",
+     "s": 39740,
+     "e": 39840
+    },
+    {
+     "w": "Arbeit",
+     "s": 39840,
+     "e": 40120
+    },
+    {
+     "w": "sein.",
+     "s": 40120,
+     "e": 40380
+    }
+   ]
+  },
+  {
+   "text": "Ich steige an der nächsten Haltestelle aus.",
+   "s": 41620,
+   "e": 43460,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 41620,
+     "e": 41760
+    },
+    {
+     "w": "steige",
+     "s": 41760,
+     "e": 42080
+    },
+    {
+     "w": "an",
+     "s": 42080,
+     "e": 42260
+    },
+    {
+     "w": "der",
+     "s": 42260,
+     "e": 42360
+    },
+    {
+     "w": "nächsten",
+     "s": 42360,
+     "e": 42640
+    },
+    {
+     "w": "Haltestelle",
+     "s": 42640,
+     "e": 43260
+    },
+    {
+     "w": "aus.",
+     "s": 43260,
+     "e": 43460
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Bus",
+   "en": "bus",
+   "ar": "أتوبيس",
+   "ex": "Am Montag fahre ich mit dem Bus zur Arbeit."
+  },
+  {
+   "w": "Haltestelle",
+   "en": "bus stop",
+   "ar": "موقف",
+   "ex": "An der Haltestelle warte ich zehn Minuten."
+  },
+  {
+   "w": "Fahrkarte",
+   "en": "ticket",
+   "ar": "تذكرة",
+   "ex": "Eine Fahrkarte, bitte."
+  },
+  {
+   "w": "Fahrer",
+   "en": "driver",
+   "ar": "السواق",
+   "ex": "Der Fahrer sagt: „Zwei Euro, bitte.“"
+  },
+  {
+   "w": "Geld",
+   "en": "money",
+   "ar": "فلوس",
+   "ex": "Ich gebe ihm das Geld"
+  },
+  {
+   "w": "voll",
+   "en": "full",
+   "ar": "مليان",
+   "ex": "Der Bus ist voll."
+  },
+  {
+   "w": "Taschen",
+   "en": "bags",
+   "ar": "شنط",
+   "ex": "hat viele Taschen"
+  },
+  {
+   "w": "Platz",
+   "en": "seat, place",
+   "ar": "مكان/كرسي",
+   "ex": "Ich gebe ihr meinen Platz."
+  },
+  {
+   "w": "freundlich",
+   "en": "friendly, kind",
+   "ar": "لطيف",
+   "ex": "Das ist sehr freundlich."
+  },
+  {
+   "w": "Chef",
+   "en": "boss",
+   "ar": "المدير",
+   "ex": "eine Nachricht von meinem Chef"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wann kommt der Bus?",
+   "options": [
+    "a) Um sieben Uhr",
+    "b) Um halb acht",
+    "c) Um zehn Uhr"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was macht die Person im Bus?",
+   "options": [
+    "a) Sie schläft",
+    "b) Sie gibt einer Frau ihren Platz",
+    "c) Sie kauft eine Zeitung"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wo steigt die Person aus?",
+   "options": [
+    "a) Am Bahnhof",
+    "b) Zu Hause",
+    "c) An der nächsten Haltestelle"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 520,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 43.88,
+  "word_count": 98
+ }
+}
