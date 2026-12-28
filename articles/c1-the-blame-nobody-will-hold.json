@@ -1,0 +1,2113 @@
+{
+ "id": "c1-the-blame-nobody-will-hold",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Blame Nobody Will Hold",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-blame-nobody-will-hold.mp3",
+ "duration_s": 129.4,
+ "sentences": [
+  {
+   "text": "The Blame Nobody Will Hold",
+   "s": 0,
+   "e": 2500,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Blame",
+     "s": 460,
+     "e": 840
+    },
+    {
+     "w": "Nobody",
+     "s": 840,
+     "e": 1500
+    },
+    {
+     "w": "Will",
+     "s": 1500,
+     "e": 1880
+    },
+    {
+     "w": "Hold",
+     "s": 1880,
+     "e": 2500
+    }
+   ]
+  },
+  {
+   "text": "For two years the anxiety at the office was about replacement.",
+   "s": 4120,
+   "e": 7800,
+   "words": [
+    {
+     "w": "For",
+     "s": 4120,
+     "e": 4200
+    },
+    {
+     "w": "two",
+     "s": 4200,
+     "e": 4420
+    },
+    {
+     "w": "years",
+     "s": 4420,
+     "e": 4820
+    },
+    {
+     "w": "the",
+     "s": 5140,
+     "e": 5260
+    },
+    {
+     "w": "anxiety",
+     "s": 5260,
+     "e": 5760
+    },
+    {
+     "w": "at",
+     "s": 5760,
+     "e": 6080
+    },
+    {
+     "w": "the",
+     "s": 6080,
+     "e": 6200
+    },
+    {
+     "w": "office",
+     "s": 6200,
+     "e": 6560
+    },
+    {
+     "w": "was",
+     "s": 6560,
+     "e": 6940
+    },
+    {
+     "w": "about",
+     "s": 6940,
+     "e": 7240
+    },
+    {
+     "w": "replacement.",
+     "s": 7240,
+     "e": 7800
+    }
+   ]
+  },
+  {
+   "text": "The report published this week suggests that fear is fading, and that something less dramatic and more corrosive has taken its place.",
+   "s": 8900,
+   "e": 16540,
+   "words": [
+    {
+     "w": "The",
+     "s": 8900,
+     "e": 8980
+    },
+    {
+     "w": "report",
+     "s": 8980,
+     "e": 9280
+    },
+    {
+     "w": "published",
+     "s": 9280,
+     "e": 9620
+    },
+    {
+     "w": "this",
+     "s": 9620,
+     "e": 9880
+    },
+    {
+     "w": "week",
+     "s": 9880,
+     "e": 10200
+    },
+    {
+     "w": "suggests",
+     "s": 10200,
+     "e": 10840
+    },
+    {
+     "w": "that",
+     "s": 10840,
+     "e": 11240
+    },
+    {
+     "w": "fear",
+     "s": 11240,
+     "e": 11500
+    },
+    {
+     "w": "is",
+     "s": 11500,
+     "e": 11760
+    },
+    {
+     "w": "fading,",
+     "s": 11760,
+     "e": 12220
+    },
+    {
+     "w": "and",
+     "s": 12760,
+     "e": 12960
+    },
+    {
+     "w": "that",
+     "s": 12960,
+     "e": 13080
+    },
+    {
+     "w": "something",
+     "s": 13080,
+     "e": 13440
+    },
+    {
+     "w": "less",
+     "s": 13440,
+     "e": 13760
+    },
+    {
+     "w": "dramatic",
+     "s": 13760,
+     "e": 14300
+    },
+    {
+     "w": "and",
+     "s": 14300,
+     "e": 14700
+    },
+    {
+     "w": "more",
+     "s": 14700,
+     "e": 14880
+    },
+    {
+     "w": "corrosive",
+     "s": 14880,
+     "e": 15500
+    },
+    {
+     "w": "has",
+     "s": 15500,
+     "e": 15680
+    },
+    {
+     "w": "taken",
+     "s": 15680,
+     "e": 15960
+    },
+    {
+     "w": "its",
+     "s": 15960,
+     "e": 16160
+    },
+    {
+     "w": "place.",
+     "s": 16160,
+     "e": 16540
+    }
+   ]
+  },
+  {
+   "text": "White-collar workers are no longer mainly worried that an AI agent will take their job.",
+   "s": 18140,
+   "e": 22300,
+   "words": [
+    {
+     "w": "White-collar",
+     "s": 18140,
+     "e": 18220
+    },
+    {
+     "w": "workers",
+     "s": 18220,
+     "e": 18600
+    },
+    {
+     "w": "are",
+     "s": 18600,
+     "e": 19020
+    },
+    {
+     "w": "no",
+     "s": 19020,
+     "e": 19160
+    },
+    {
+     "w": "longer",
+     "s": 19160,
+     "e": 19420
+    },
+    {
+     "w": "mainly",
+     "s": 19420,
+     "e": 19860
+    },
+    {
+     "w": "worried",
+     "s": 19860,
+     "e": 20260
+    },
+    {
+     "w": "that",
+     "s": 20260,
+     "e": 20500
+    },
+    {
+     "w": "an",
+     "s": 20500,
+     "e": 20660
+    },
+    {
+     "w": "AI",
+     "s": 20660,
+     "e": 21040
+    },
+    {
+     "w": "agent",
+     "s": 21040,
+     "e": 21360
+    },
+    {
+     "w": "will",
+     "s": 21360,
+     "e": 21560
+    },
+    {
+     "w": "take",
+     "s": 21560,
+     "e": 21740
+    },
+    {
+     "w": "their",
+     "s": 21740,
+     "e": 21960
+    },
+    {
+     "w": "job.",
+     "s": 21960,
+     "e": 22300
+    }
+   ]
+  },
+  {
+   "text": "They are worried about what happens when it gets something wrong, and about who is left holding it.",
+   "s": 23000,
+   "e": 27720,
+   "words": [
+    {
+     "w": "They",
+     "s": 23000,
+     "e": 23260
+    },
+    {
+     "w": "are",
+     "s": 23260,
+     "e": 23380
+    },
+    {
+     "w": "worried",
+     "s": 23380,
+     "e": 23680
+    },
+    {
+     "w": "about",
+     "s": 23680,
+     "e": 23880
+    },
+    {
+     "w": "what",
+     "s": 23880,
+     "e": 24040
+    },
+    {
+     "w": "happens",
+     "s": 24040,
+     "e": 24360
+    },
+    {
+     "w": "when",
+     "s": 24360,
+     "e": 24640
+    },
+    {
+     "w": "it",
+     "s": 24640,
+     "e": 24760
+    },
+    {
+     "w": "gets",
+     "s": 24760,
+     "e": 24920
+    },
+    {
+     "w": "something",
+     "s": 24920,
+     "e": 25280
+    },
+    {
+     "w": "wrong,",
+     "s": 25280,
+     "e": 25660
+    },
+    {
+     "w": "and",
+     "s": 26100,
+     "e": 26360
+    },
+    {
+     "w": "about",
+     "s": 26360,
+     "e": 26520
+    },
+    {
+     "w": "who",
+     "s": 26520,
+     "e": 26720
+    },
+    {
+     "w": "is",
+     "s": 26720,
+     "e": 26860
+    },
+    {
+     "w": "left",
+     "s": 26860,
+     "e": 27060
+    },
+    {
+     "w": "holding",
+     "s": 27060,
+     "e": 27380
+    },
+    {
+     "w": "it.",
+     "s": 27380,
+     "e": 27720
+    }
+   ]
+  },
+  {
+   "text": "The answer, in most companies, is the person whose name is on the work.",
+   "s": 28280,
+   "e": 32480,
+   "words": [
+    {
+     "w": "The",
+     "s": 28280,
+     "e": 28800
+    },
+    {
+     "w": "answer,",
+     "s": 28800,
+     "e": 29060
+    },
+    {
+     "w": "in",
+     "s": 29380,
+     "e": 29560
+    },
+    {
+     "w": "most",
+     "s": 29560,
+     "e": 29760
+    },
+    {
+     "w": "companies,",
+     "s": 29760,
+     "e": 30160
+    },
+    {
+     "w": "is",
+     "s": 30600,
+     "e": 30760
+    },
+    {
+     "w": "the",
+     "s": 30760,
+     "e": 30900
+    },
+    {
+     "w": "person",
+     "s": 30900,
+     "e": 31180
+    },
+    {
+     "w": "whose",
+     "s": 31180,
+     "e": 31420
+    },
+    {
+     "w": "name",
+     "s": 31420,
+     "e": 31680
+    },
+    {
+     "w": "is",
+     "s": 31680,
+     "e": 31940
+    },
+    {
+     "w": "on",
+     "s": 31940,
+     "e": 32120
+    },
+    {
+     "w": "the",
+     "s": 32120,
+     "e": 32240
+    },
+    {
+     "w": "work.",
+     "s": 32240,
+     "e": 32480
+    }
+   ]
+  },
+  {
+   "text": "That person did not write the sentence the agent produced, did not choose the number it invented and may not even know which parts of the draft came from it.",
+   "s": 33600,
+   "e": 41660,
+   "words": [
+    {
+     "w": "That",
+     "s": 33600,
+     "e": 33740
+    },
+    {
+     "w": "person",
+     "s": 33740,
+     "e": 34040
+    },
+    {
+     "w": "did",
+     "s": 34040,
+     "e": 34300
+    },
+    {
+     "w": "not",
+     "s": 34300,
+     "e": 34480
+    },
+    {
+     "w": "write",
+     "s": 34480,
+     "e": 34720
+    },
+    {
+     "w": "the",
+     "s": 34720,
+     "e": 34920
+    },
+    {
+     "w": "sentence",
+     "s": 34920,
+     "e": 35260
+    },
+    {
+     "w": "the",
+     "s": 35260,
+     "e": 35500
+    },
+    {
+     "w": "agent",
+     "s": 35500,
+     "e": 35760
+    },
+    {
+     "w": "produced,",
+     "s": 35760,
+     "e": 36240
+    },
+    {
+     "w": "did",
+     "s": 36780,
+     "e": 36880
+    },
+    {
+     "w": "not",
+     "s": 36880,
+     "e": 37080
+    },
+    {
+     "w": "choose",
+     "s": 37080,
+     "e": 37320
+    },
+    {
+     "w": "the",
+     "s": 37320,
+     "e": 37540
+    },
+    {
+     "w": "number",
+     "s": 37540,
+     "e": 37760
+    },
+    {
+     "w": "it",
+     "s": 37760,
+     "e": 38000
+    },
+    {
+     "w": "invented",
+     "s": 38000,
+     "e": 38440
+    },
+    {
+     "w": "and",
+     "s": 39000,
+     "e": 39100
+    },
+    {
+     "w": "may",
+     "s": 39100,
+     "e": 39220
+    },
+    {
+     "w": "not",
+     "s": 39220,
+     "e": 39380
+    },
+    {
+     "w": "even",
+     "s": 39380,
+     "e": 39580
+    },
+    {
+     "w": "know",
+     "s": 39580,
+     "e": 39780
+    },
+    {
+     "w": "which",
+     "s": 39780,
+     "e": 39980
+    },
+    {
+     "w": "parts",
+     "s": 39980,
+     "e": 40280
+    },
+    {
+     "w": "of",
+     "s": 40280,
+     "e": 40480
+    },
+    {
+     "w": "the",
+     "s": 40480,
+     "e": 40580
+    },
+    {
+     "w": "draft",
+     "s": 40580,
+     "e": 40860
+    },
+    {
+     "w": "came",
+     "s": 40860,
+     "e": 41140
+    },
+    {
+     "w": "from",
+     "s": 41140,
+     "e": 41360
+    },
+    {
+     "w": "it.",
+     "s": 41360,
+     "e": 41660
+    }
+   ]
+  },
+  {
+   "text": "But they pressed send, so the mistake is theirs.",
+   "s": 42340,
+   "e": 45260,
+   "words": [
+    {
+     "w": "But",
+     "s": 42340,
+     "e": 42560
+    },
+    {
+     "w": "they",
+     "s": 42560,
+     "e": 42860
+    },
+    {
+     "w": "pressed",
+     "s": 42860,
+     "e": 43160
+    },
+    {
+     "w": "send,",
+     "s": 43160,
+     "e": 43500
+    },
+    {
+     "w": "so",
+     "s": 44040,
+     "e": 44300
+    },
+    {
+     "w": "the",
+     "s": 44300,
+     "e": 44420
+    },
+    {
+     "w": "mistake",
+     "s": 44420,
+     "e": 44700
+    },
+    {
+     "w": "is",
+     "s": 44700,
+     "e": 44980
+    },
+    {
+     "w": "theirs.",
+     "s": 44980,
+     "e": 45260
+    }
+   ]
+  },
+  {
+   "text": "You can see why this stalls a transformation more effectively than any technical problem.",
+   "s": 46480,
+   "e": 50920,
+   "words": [
+    {
+     "w": "You",
+     "s": 46480,
+     "e": 46720
+    },
+    {
+     "w": "can",
+     "s": 46720,
+     "e": 46900
+    },
+    {
+     "w": "see",
+     "s": 46900,
+     "e": 47080
+    },
+    {
+     "w": "why",
+     "s": 47080,
+     "e": 47300
+    },
+    {
+     "w": "this",
+     "s": 47300,
+     "e": 47500
+    },
+    {
+     "w": "stalls",
+     "s": 47500,
+     "e": 47860
+    },
+    {
+     "w": "a",
+     "s": 47860,
+     "e": 48080
+    },
+    {
+     "w": "transformation",
+     "s": 48080,
+     "e": 48540
+    },
+    {
+     "w": "more",
+     "s": 48540,
+     "e": 49020
+    },
+    {
+     "w": "effectively",
+     "s": 49020,
+     "e": 49460
+    },
+    {
+     "w": "than",
+     "s": 49460,
+     "e": 49820
+    },
+    {
+     "w": "any",
+     "s": 49820,
+     "e": 50020
+    },
+    {
+     "w": "technical",
+     "s": 50020,
+     "e": 50440
+    },
+    {
+     "w": "problem.",
+     "s": 50440,
+     "e": 50920
+    }
+   ]
+  },
+  {
+   "text": "A firm can buy better models.",
+   "s": 51700,
+   "e": 53260,
+   "words": [
+    {
+     "w": "A",
+     "s": 51700,
+     "e": 51820
+    },
+    {
+     "w": "firm",
+     "s": 51820,
+     "e": 52040
+    },
+    {
+     "w": "can",
+     "s": 52040,
+     "e": 52320
+    },
+    {
+     "w": "buy",
+     "s": 52320,
+     "e": 52580
+    },
+    {
+     "w": "better",
+     "s": 52580,
+     "e": 52860
+    },
+    {
+     "w": "models.",
+     "s": 52860,
+     "e": 53260
+    }
+   ]
+  },
+  {
+   "text": "It cannot buy its employees the willingness to be blamed for something they cannot fully inspect.",
+   "s": 53260,
+   "e": 58820,
+   "words": [
+    {
+     "w": "It",
+     "s": 53260,
+     "e": 54000
+    },
+    {
+     "w": "cannot",
+     "s": 54000,
+     "e": 54260
+    },
+    {
+     "w": "buy",
+     "s": 54260,
+     "e": 54580
+    },
+    {
+     "w": "its",
+     "s": 54580,
+     "e": 54780
+    },
+    {
+     "w": "employees",
+     "s": 54780,
+     "e": 55260
+    },
+    {
+     "w": "the",
+     "s": 55260,
+     "e": 55580
+    },
+    {
+     "w": "willingness",
+     "s": 55580,
+     "e": 55940
+    },
+    {
+     "w": "to",
+     "s": 55940,
+     "e": 56280
+    },
+    {
+     "w": "be",
+     "s": 56280,
+     "e": 56440
+    },
+    {
+     "w": "blamed",
+     "s": 56440,
+     "e": 56820
+    },
+    {
+     "w": "for",
+     "s": 56820,
+     "e": 57300
+    },
+    {
+     "w": "something",
+     "s": 57300,
+     "e": 57560
+    },
+    {
+     "w": "they",
+     "s": 57560,
+     "e": 57780
+    },
+    {
+     "w": "cannot",
+     "s": 57780,
+     "e": 58040
+    },
+    {
+     "w": "fully",
+     "s": 58040,
+     "e": 58320
+    },
+    {
+     "w": "inspect.",
+     "s": 58320,
+     "e": 58820
+    }
+   ]
+  },
+  {
+   "text": "So people do what people do under an uninsurable risk.",
+   "s": 60000,
+   "e": 62900,
+   "words": [
+    {
+     "w": "So",
+     "s": 60000,
+     "e": 60060
+    },
+    {
+     "w": "people",
+     "s": 60220,
+     "e": 60420
+    },
+    {
+     "w": "do",
+     "s": 60420,
+     "e": 60680
+    },
+    {
+     "w": "what",
+     "s": 60680,
+     "e": 60880
+    },
+    {
+     "w": "people",
+     "s": 60880,
+     "e": 61120
+    },
+    {
+     "w": "do",
+     "s": 61120,
+     "e": 61440
+    },
+    {
+     "w": "under",
+     "s": 61440,
+     "e": 61720
+    },
+    {
+     "w": "an",
+     "s": 61720,
+     "e": 61900
+    },
+    {
+     "w": "uninsurable",
+     "s": 61900,
+     "e": 62420
+    },
+    {
+     "w": "risk.",
+     "s": 62420,
+     "e": 62900
+    }
+   ]
+  },
+  {
+   "text": "They slow down, they check everything twice, they quietly stop using the tool for anything that matters, and they keep a copy of the old process in case they have to defend themselves.",
+   "s": 63640,
+   "e": 73380,
+   "words": [
+    {
+     "w": "They",
+     "s": 63640,
+     "e": 63900
+    },
+    {
+     "w": "slow",
+     "s": 63900,
+     "e": 64120
+    },
+    {
+     "w": "down,",
+     "s": 64120,
+     "e": 64440
+    },
+    {
+     "w": "they",
+     "s": 64880,
+     "e": 65000
+    },
+    {
+     "w": "check",
+     "s": 65000,
+     "e": 65200
+    },
+    {
+     "w": "everything",
+     "s": 65200,
+     "e": 65540
+    },
+    {
+     "w": "twice,",
+     "s": 65540,
+     "e": 65900
+    },
+    {
+     "w": "they",
+     "s": 66520,
+     "e": 66700
+    },
+    {
+     "w": "quietly",
+     "s": 66700,
+     "e": 67040
+    },
+    {
+     "w": "stop",
+     "s": 67040,
+     "e": 67460
+    },
+    {
+     "w": "using",
+     "s": 67460,
+     "e": 67720
+    },
+    {
+     "w": "the",
+     "s": 67720,
+     "e": 67940
+    },
+    {
+     "w": "tool",
+     "s": 67940,
+     "e": 68160
+    },
+    {
+     "w": "for",
+     "s": 68160,
+     "e": 68380
+    },
+    {
+     "w": "anything",
+     "s": 68380,
+     "e": 68680
+    },
+    {
+     "w": "that",
+     "s": 68680,
+     "e": 68940
+    },
+    {
+     "w": "matters,",
+     "s": 68940,
+     "e": 69260
+    },
+    {
+     "w": "and",
+     "s": 69600,
+     "e": 69960
+    },
+    {
+     "w": "they",
+     "s": 69960,
+     "e": 70080
+    },
+    {
+     "w": "keep",
+     "s": 70080,
+     "e": 70200
+    },
+    {
+     "w": "a",
+     "s": 70200,
+     "e": 70380
+    },
+    {
+     "w": "copy",
+     "s": 70380,
+     "e": 70620
+    },
+    {
+     "w": "of",
+     "s": 70620,
+     "e": 70840
+    },
+    {
+     "w": "the",
+     "s": 70840,
+     "e": 70940
+    },
+    {
+     "w": "old",
+     "s": 70940,
+     "e": 71160
+    },
+    {
+     "w": "process",
+     "s": 71160,
+     "e": 71660
+    },
+    {
+     "w": "in",
+     "s": 71660,
+     "e": 71980
+    },
+    {
+     "w": "case",
+     "s": 71980,
+     "e": 72140
+    },
+    {
+     "w": "they",
+     "s": 72140,
+     "e": 72340
+    },
+    {
+     "w": "have",
+     "s": 72340,
+     "e": 72480
+    },
+    {
+     "w": "to",
+     "s": 72480,
+     "e": 72640
+    },
+    {
+     "w": "defend",
+     "s": 72640,
+     "e": 72900
+    },
+    {
+     "w": "themselves.",
+     "s": 72900,
+     "e": 73380
+    }
+   ]
+  },
+  {
+   "text": "The organisations that get past this are not the ones with the best models.",
+   "s": 74240,
+   "e": 78260,
+   "words": [
+    {
+     "w": "The",
+     "s": 74240,
+     "e": 74560
+    },
+    {
+     "w": "organisations",
+     "s": 74560,
+     "e": 74810
+    },
+    {
+     "w": "that",
+     "s": 75060,
+     "e": 75500
+    },
+    {
+     "w": "get",
+     "s": 75500,
+     "e": 75660
+    },
+    {
+     "w": "past",
+     "s": 75660,
+     "e": 75980
+    },
+    {
+     "w": "this",
+     "s": 75980,
+     "e": 76320
+    },
+    {
+     "w": "are",
+     "s": 76320,
+     "e": 76720
+    },
+    {
+     "w": "not",
+     "s": 76720,
+     "e": 76900
+    },
+    {
+     "w": "the",
+     "s": 76900,
+     "e": 77060
+    },
+    {
+     "w": "ones",
+     "s": 77060,
+     "e": 77300
+    },
+    {
+     "w": "with",
+     "s": 77300,
+     "e": 77520
+    },
+    {
+     "w": "the",
+     "s": 77520,
+     "e": 77620
+    },
+    {
+     "w": "best",
+     "s": 77620,
+     "e": 77820
+    },
+    {
+     "w": "models.",
+     "s": 77820,
+     "e": 78260
+    }
+   ]
+  },
+  {
+   "text": "They are the ones that decided, in advance and in writing, where the responsibility sits.",
+   "s": 78260,
+   "e": 84020,
+   "words": [
+    {
+     "w": "They",
+     "s": 78260,
+     "e": 79240
+    },
+    {
+     "w": "are",
+     "s": 79240,
+     "e": 79380
+    },
+    {
+     "w": "the",
+     "s": 79380,
+     "e": 79500
+    },
+    {
+     "w": "ones",
+     "s": 79500,
+     "e": 79680
+    },
+    {
+     "w": "that",
+     "s": 79680,
+     "e": 79900
+    },
+    {
+     "w": "decided,",
+     "s": 79900,
+     "e": 80300
+    },
+    {
+     "w": "in",
+     "s": 80600,
+     "e": 80660
+    },
+    {
+     "w": "advance",
+     "s": 80660,
+     "e": 81060
+    },
+    {
+     "w": "and",
+     "s": 81060,
+     "e": 81400
+    },
+    {
+     "w": "in",
+     "s": 81400,
+     "e": 81540
+    },
+    {
+     "w": "writing,",
+     "s": 81540,
+     "e": 81860
+    },
+    {
+     "w": "where",
+     "s": 82300,
+     "e": 82540
+    },
+    {
+     "w": "the",
+     "s": 82540,
+     "e": 82740
+    },
+    {
+     "w": "responsibility",
+     "s": 82740,
+     "e": 83420
+    },
+    {
+     "w": "sits.",
+     "s": 83420,
+     "e": 84020
+    }
+   ]
+  },
+  {
+   "text": "If the agent drafts and the human approves, the human needs a review that is actually possible in the time allowed, and a rule that says a documented review is a defence.",
+   "s": 85060,
+   "e": 94340,
+   "words": [
+    {
+     "w": "If",
+     "s": 85060,
+     "e": 85260
+    },
+    {
+     "w": "the",
+     "s": 85260,
+     "e": 85400
+    },
+    {
+     "w": "agent",
+     "s": 85400,
+     "e": 85720
+    },
+    {
+     "w": "drafts",
+     "s": 85720,
+     "e": 86120
+    },
+    {
+     "w": "and",
+     "s": 86120,
+     "e": 86500
+    },
+    {
+     "w": "the",
+     "s": 86500,
+     "e": 86600
+    },
+    {
+     "w": "human",
+     "s": 86600,
+     "e": 86820
+    },
+    {
+     "w": "approves,",
+     "s": 86820,
+     "e": 87260
+    },
+    {
+     "w": "the",
+     "s": 87720,
+     "e": 87860
+    },
+    {
+     "w": "human",
+     "s": 87860,
+     "e": 88100
+    },
+    {
+     "w": "needs",
+     "s": 88100,
+     "e": 88340
+    },
+    {
+     "w": "a",
+     "s": 88340,
+     "e": 88480
+    },
+    {
+     "w": "review",
+     "s": 88480,
+     "e": 88760
+    },
+    {
+     "w": "that",
+     "s": 88760,
+     "e": 89020
+    },
+    {
+     "w": "is",
+     "s": 89020,
+     "e": 89160
+    },
+    {
+     "w": "actually",
+     "s": 89160,
+     "e": 89640
+    },
+    {
+     "w": "possible",
+     "s": 89640,
+     "e": 90100
+    },
+    {
+     "w": "in",
+     "s": 90100,
+     "e": 90380
+    },
+    {
+     "w": "the",
+     "s": 90380,
+     "e": 90480
+    },
+    {
+     "w": "time",
+     "s": 90480,
+     "e": 90680
+    },
+    {
+     "w": "allowed,",
+     "s": 90680,
+     "e": 91060
+    },
+    {
+     "w": "and",
+     "s": 91620,
+     "e": 91760
+    },
+    {
+     "w": "a",
+     "s": 91760,
+     "e": 91900
+    },
+    {
+     "w": "rule",
+     "s": 91900,
+     "e": 92080
+    },
+    {
+     "w": "that",
+     "s": 92080,
+     "e": 92300
+    },
+    {
+     "w": "says",
+     "s": 92300,
+     "e": 92540
+    },
+    {
+     "w": "a",
+     "s": 92540,
+     "e": 92800
+    },
+    {
+     "w": "documented",
+     "s": 92800,
+     "e": 93300
+    },
+    {
+     "w": "review",
+     "s": 93300,
+     "e": 93800
+    },
+    {
+     "w": "is",
+     "s": 93800,
+     "e": 94120
+    },
+    {
+     "w": "a",
+     "s": 94120,
+     "e": 94260
+    },
+    {
+     "w": "defence.",
+     "s": 94260,
+     "e": 94340
+    }
+   ]
+  },
+  {
+   "text": "If the agent acts on its own, the company carries the error, not the nearest junior.",
+   "s": 95320,
+   "e": 100120,
+   "words": [
+    {
+     "w": "If",
+     "s": 95320,
+     "e": 95640
+    },
+    {
+     "w": "the",
+     "s": 95640,
+     "e": 95780
+    },
+    {
+     "w": "agent",
+     "s": 95780,
+     "e": 96060
+    },
+    {
+     "w": "acts",
+     "s": 96060,
+     "e": 96340
+    },
+    {
+     "w": "on",
+     "s": 96340,
+     "e": 96580
+    },
+    {
+     "w": "its",
+     "s": 96580,
+     "e": 96700
+    },
+    {
+     "w": "own,",
+     "s": 96700,
+     "e": 96960
+    },
+    {
+     "w": "the",
+     "s": 97380,
+     "e": 97580
+    },
+    {
+     "w": "company",
+     "s": 97580,
+     "e": 97880
+    },
+    {
+     "w": "carries",
+     "s": 97880,
+     "e": 98340
+    },
+    {
+     "w": "the",
+     "s": 98340,
+     "e": 98540
+    },
+    {
+     "w": "error,",
+     "s": 98540,
+     "e": 98800
+    },
+    {
+     "w": "not",
+     "s": 99120,
+     "e": 99400
+    },
+    {
+     "w": "the",
+     "s": 99400,
+     "e": 99540
+    },
+    {
+     "w": "nearest",
+     "s": 99540,
+     "e": 99800
+    },
+    {
+     "w": "junior.",
+     "s": 99800,
+     "e": 100120
+    }
+   ]
+  },
+  {
+   "text": "None of this is generous.",
+   "s": 101140,
+   "e": 102140,
+   "words": [
+    {
+     "w": "None",
+     "s": 101140,
+     "e": 101300
+    },
+    {
+     "w": "of",
+     "s": 101300,
+     "e": 101440
+    },
+    {
+     "w": "this",
+     "s": 101440,
+     "e": 101560
+    },
+    {
+     "w": "is",
+     "s": 101560,
+     "e": 101720
+    },
+    {
+     "w": "generous.",
+     "s": 101720,
+     "e": 102140
+    }
+   ]
+  },
+  {
+   "text": "It is the same bargain that made insurance, audit and quality control possible in the first place.",
+   "s": 102700,
+   "e": 107740,
+   "words": [
+    {
+     "w": "It",
+     "s": 102700,
+     "e": 102900
+    },
+    {
+     "w": "is",
+     "s": 102900,
+     "e": 103000
+    },
+    {
+     "w": "the",
+     "s": 103000,
+     "e": 103180
+    },
+    {
+     "w": "same",
+     "s": 103180,
+     "e": 103420
+    },
+    {
+     "w": "bargain",
+     "s": 103420,
+     "e": 103720
+    },
+    {
+     "w": "that",
+     "s": 103720,
+     "e": 103920
+    },
+    {
+     "w": "made",
+     "s": 103920,
+     "e": 104100
+    },
+    {
+     "w": "insurance,",
+     "s": 104100,
+     "e": 104640
+    },
+    {
+     "w": "audit",
+     "s": 105120,
+     "e": 105200
+    },
+    {
+     "w": "and",
+     "s": 105640,
+     "e": 105740
+    },
+    {
+     "w": "quality",
+     "s": 105740,
+     "e": 106100
+    },
+    {
+     "w": "control",
+     "s": 106100,
+     "e": 106520
+    },
+    {
+     "w": "possible",
+     "s": 106520,
+     "e": 106920
+    },
+    {
+     "w": "in",
+     "s": 106920,
+     "e": 107140
+    },
+    {
+     "w": "the",
+     "s": 107140,
+     "e": 107240
+    },
+    {
+     "w": "first",
+     "s": 107240,
+     "e": 107420
+    },
+    {
+     "w": "place.",
+     "s": 107420,
+     "e": 107740
+    }
+   ]
+  },
+  {
+   "text": "Name the risk, spread it, and give the person closest to it a reason to report it early instead of hiding it.",
+   "s": 108620,
+   "e": 114820,
+   "words": [
+    {
+     "w": "Name",
+     "s": 108620,
+     "e": 108760
+    },
+    {
+     "w": "the",
+     "s": 108760,
+     "e": 108960
+    },
+    {
+     "w": "risk,",
+     "s": 108960,
+     "e": 109240
+    },
+    {
+     "w": "spread",
+     "s": 109700,
+     "e": 109940
+    },
+    {
+     "w": "it,",
+     "s": 109940,
+     "e": 110160
+    },
+    {
+     "w": "and",
+     "s": 110540,
+     "e": 110660
+    },
+    {
+     "w": "give",
+     "s": 110660,
+     "e": 110800
+    },
+    {
+     "w": "the",
+     "s": 110800,
+     "e": 110960
+    },
+    {
+     "w": "person",
+     "s": 110960,
+     "e": 111220
+    },
+    {
+     "w": "closest",
+     "s": 111220,
+     "e": 111560
+    },
+    {
+     "w": "to",
+     "s": 111560,
+     "e": 111860
+    },
+    {
+     "w": "it",
+     "s": 111860,
+     "e": 112020
+    },
+    {
+     "w": "a",
+     "s": 112020,
+     "e": 112180
+    },
+    {
+     "w": "reason",
+     "s": 112180,
+     "e": 112400
+    },
+    {
+     "w": "to",
+     "s": 112400,
+     "e": 112680
+    },
+    {
+     "w": "report",
+     "s": 112680,
+     "e": 112960
+    },
+    {
+     "w": "it",
+     "s": 112960,
+     "e": 113120
+    },
+    {
+     "w": "early",
+     "s": 113120,
+     "e": 113480
+    },
+    {
+     "w": "instead",
+     "s": 113800,
+     "e": 114100
+    },
+    {
+     "w": "of",
+     "s": 114100,
+     "e": 114220
+    },
+    {
+     "w": "hiding",
+     "s": 114220,
+     "e": 114420
+    },
+    {
+     "w": "it.",
+     "s": 114420,
+     "e": 114820
+    }
+   ]
+  },
+  {
+   "text": "An agent that nobody is allowed to blame is a tool.",
+   "s": 115520,
+   "e": 117980,
+   "words": [
+    {
+     "w": "An",
+     "s": 115520,
+     "e": 115600
+    },
+    {
+     "w": "agent",
+     "s": 115600,
+     "e": 115880
+    },
+    {
+     "w": "that",
+     "s": 115880,
+     "e": 116060
+    },
+    {
+     "w": "nobody",
+     "s": 116060,
+     "e": 116340
+    },
+    {
+     "w": "is",
+     "s": 116340,
+     "e": 116620
+    },
+    {
+     "w": "allowed",
+     "s": 116620,
+     "e": 116840
+    },
+    {
+     "w": "to",
+     "s": 116840,
+     "e": 117060
+    },
+    {
+     "w": "blame",
+     "s": 117060,
+     "e": 117300
+    },
+    {
+     "w": "is",
+     "s": 117300,
+     "e": 117580
+    },
+    {
+     "w": "a",
+     "s": 117580,
+     "e": 117700
+    },
+    {
+     "w": "tool.",
+     "s": 117700,
+     "e": 117980
+    }
+   ]
+  },
+  {
+   "text": "An agent whose errors land on the person who used it is a trap.",
+   "s": 118840,
+   "e": 122260,
+   "words": [
+    {
+     "w": "An",
+     "s": 118840,
+     "e": 118960
+    },
+    {
+     "w": "agent",
+     "s": 118960,
+     "e": 119240
+    },
+    {
+     "w": "whose",
+     "s": 119240,
+     "e": 119460
+    },
+    {
+     "w": "errors",
+     "s": 119460,
+     "e": 119840
+    },
+    {
+     "w": "land",
+     "s": 119840,
+     "e": 120260
+    },
+    {
+     "w": "on",
+     "s": 120260,
+     "e": 120460
+    },
+    {
+     "w": "the",
+     "s": 120460,
+     "e": 120580
+    },
+    {
+     "w": "person",
+     "s": 120580,
+     "e": 120820
+    },
+    {
+     "w": "who",
+     "s": 120820,
+     "e": 121000
+    },
+    {
+     "w": "used",
+     "s": 121000,
+     "e": 121280
+    },
+    {
+     "w": "it",
+     "s": 121280,
+     "e": 121480
+    },
+    {
+     "w": "is",
+     "s": 121480,
+     "e": 121840
+    },
+    {
+     "w": "a",
+     "s": 121840,
+     "e": 121980
+    },
+    {
+     "w": "trap.",
+     "s": 121980,
+     "e": 122260
+    }
+   ]
+  },
+  {
+   "text": "The difference is not in the model.",
+   "s": 123220,
+   "e": 124740,
+   "words": [
+    {
+     "w": "The",
+     "s": 123220,
+     "e": 123360
+    },
+    {
+     "w": "difference",
+     "s": 123360,
+     "e": 123620
+    },
+    {
+     "w": "is",
+     "s": 123620,
+     "e": 124100
+    },
+    {
+     "w": "not",
+     "s": 124100,
+     "e": 124300
+    },
+    {
+     "w": "in",
+     "s": 124300,
+     "e": 124440
+    },
+    {
+     "w": "the",
+     "s": 124440,
+     "e": 124520
+    },
+    {
+     "w": "model.",
+     "s": 124520,
+     "e": 124740
+    }
+   ]
+  },
+  {
+   "text": "It is in a sentence somebody has to write down.",
+   "s": 125460,
+   "e": 128900,
+   "words": [
+    {
+     "w": "It",
+     "s": 125460,
+     "e": 125620
+    },
+    {
+     "w": "is",
+     "s": 125620,
+     "e": 125780
+    },
+    {
+     "w": "in",
+     "s": 125780,
+     "e": 126120
+    },
+    {
+     "w": "a",
+     "s": 126120,
+     "e": 126400
+    },
+    {
+     "w": "sentence",
+     "s": 126400,
+     "e": 126820
+    },
+    {
+     "w": "somebody",
+     "s": 126820,
+     "e": 127520
+    },
+    {
+     "w": "has",
+     "s": 127520,
+     "e": 127960
+    },
+    {
+     "w": "to",
+     "s": 127960,
+     "e": 128220
+    },
+    {
+     "w": "write",
+     "s": 128220,
+     "e": 128480
+    },
+    {
+     "w": "down.",
+     "s": 128480,
+     "e": 128900
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "replacement",
+   "en": "putting someone or something new in another's place",
+   "ar": "استبدال",
+   "ex": "the anxiety at the office was about replacement"
+  },
+  {
+   "w": "corrosive",
+   "en": "slowly damaging, like acid eating metal",
+   "ar": "بياكل من جوه",
+   "ex": "something less dramatic and more corrosive"
+  },
+  {
+   "w": "inspect",
+   "en": "look at something closely to judge it",
+   "ar": "يفحص",
+   "ex": "cannot fully inspect"
+  },
+  {
+   "w": "uninsurable",
+   "en": "impossible to protect yourself against by buying insurance",
+   "ar": "مش ممكن تأمّن عليه",
+   "ex": "under an uninsurable risk"
+  },
+  {
+   "w": "defence",
+   "en": "the case you make to protect yourself",
+   "ar": "دفاع",
+   "ex": "in case they have to defend themselves"
+  },
+  {
+   "w": "junior",
+   "en": "the person with the least experience in a team",
+   "ar": "أصغر واحد في الفريق",
+   "ex": "not the nearest junior"
+  },
+  {
+   "w": "bargain",
+   "en": "an arrangement where both sides accept a cost",
+   "ar": "اتفاق",
+   "ex": "the same bargain that made insurance"
+  },
+  {
+   "w": "documented",
+   "en": "written down and recorded",
+   "ar": "موثّق",
+   "ex": "a documented review is a defence"
+  },
+  {
+   "w": "stalls",
+   "en": "stops something from making progress",
+   "ar": "بيوقف الحاجة",
+   "ex": "why this stalls a transformation"
+  },
+  {
+   "w": "trap",
+   "en": "a situation you cannot escape without harm",
+   "ar": "فخ",
+   "ex": "the person who used it is a trap"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "According to the report, what has replaced workers' fear of being replaced?",
+   "options": [
+    "a) Worry about who is blamed when an agent gets something wrong",
+    "b) Worry that agents will never improve",
+    "c) Worry that clients will stop paying"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say the anxiety stalls a transformation?",
+   "options": [
+    "a) Because better models are too expensive",
+    "b) Because nobody wants to be blamed for work they cannot fully check",
+    "c) Because employees refuse to learn the tools"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What separates the organisations that get past this?",
+   "options": [
+    "a) They buy the most expensive models",
+    "b) They remove humans from the process",
+    "c) They decide in advance, in writing, where the responsibility sits"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.46,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 129.4,
+  "word_count": 366
+ }
+}
