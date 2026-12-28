@@ -1105,12 +1105,26 @@
    "audio": "audio/c1-the-blame-nobody-will-hold.mp3",
    "audioSha256": "d2c329260fee3d12bd95c4816d54a175275497185518e39836bcf5a81b6cd435",
    "image": "images/c1-the-blame-nobody-will-hold.jpg"
+  },
+  {
+   "id": "c1-the-discount-that-teaches-waiting",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Discount That Teaches Waiting",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 309,
+   "durationS": 109.56,
+   "file": "articles/c1-the-discount-that-teaches-waiting.json",
+   "audio": "audio/c1-the-discount-that-teaches-waiting.mp3",
+   "audioSha256": "ce8d290967ee2952071397a8ef4f1e5e71d3bdd2714dfca58b6a48f0227bde93",
+   "image": "images/c1-the-discount-that-teaches-waiting.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 80,
+ "version": 81,
  "series": [
   {
    "id": "series-phrasal-verbs",
