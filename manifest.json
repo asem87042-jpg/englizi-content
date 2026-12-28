@@ -1119,12 +1119,26 @@
    "audio": "audio/c1-the-discount-that-teaches-waiting.mp3",
    "audioSha256": "ce8d290967ee2952071397a8ef4f1e5e71d3bdd2714dfca58b6a48f0227bde93",
    "image": "images/c1-the-discount-that-teaches-waiting.jpg"
+  },
+  {
+   "id": "c1-the-refund-that-sells",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Refund That Sells",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 334,
+   "durationS": 112.0,
+   "file": "articles/c1-the-refund-that-sells.json",
+   "audio": "audio/c1-the-refund-that-sells.mp3",
+   "audioSha256": "0605c14eccbce88bc36a018598e800fa00fb8ef0ec9d3b0fb97e893995da9e9e",
+   "image": "images/c1-the-refund-that-sells.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 81,
+ "version": 82,
  "series": [
   {
    "id": "series-phrasal-verbs",
