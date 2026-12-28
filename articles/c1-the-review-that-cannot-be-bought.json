@@ -1,0 +1,1980 @@
+{
+ "id": "c1-the-review-that-cannot-be-bought",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Review That Cannot Be Bought",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-review-that-cannot-be-bought.mp3",
+ "duration_s": 131.16,
+ "sentences": [
+  {
+   "text": "The Review That Cannot Be Bought",
+   "s": 0,
+   "e": 2180,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Review",
+     "s": 420,
+     "e": 860
+    },
+    {
+     "w": "That",
+     "s": 860,
+     "e": 1300
+    },
+    {
+     "w": "Cannot",
+     "s": 1300,
+     "e": 1620
+    },
+    {
+     "w": "Be",
+     "s": 1620,
+     "e": 1940
+    },
+    {
+     "w": "Bought",
+     "s": 1940,
+     "e": 2180
+    }
+   ]
+  },
+  {
+   "text": "A review system is a machine for turning strangers into a recommendation.",
+   "s": 3000,
+   "e": 7740,
+   "words": [
+    {
+     "w": "A",
+     "s": 3000,
+     "e": 3360
+    },
+    {
+     "w": "review",
+     "s": 3360,
+     "e": 3700
+    },
+    {
+     "w": "system",
+     "s": 3700,
+     "e": 4080
+    },
+    {
+     "w": "is",
+     "s": 4080,
+     "e": 4480
+    },
+    {
+     "w": "a",
+     "s": 4480,
+     "e": 4620
+    },
+    {
+     "w": "machine",
+     "s": 4620,
+     "e": 5000
+    },
+    {
+     "w": "for",
+     "s": 5000,
+     "e": 5400
+    },
+    {
+     "w": "turning",
+     "s": 5400,
+     "e": 5760
+    },
+    {
+     "w": "strangers",
+     "s": 5760,
+     "e": 6380
+    },
+    {
+     "w": "into",
+     "s": 6380,
+     "e": 7040
+    },
+    {
+     "w": "a",
+     "s": 7040,
+     "e": 7240
+    },
+    {
+     "w": "recommendation.",
+     "s": 7240,
+     "e": 7740
+    }
+   ]
+  },
+  {
+   "text": "It works because the stranger has nothing to gain, which is exactly the property that a seller would most like to buy.",
+   "s": 8780,
+   "e": 15920,
+   "words": [
+    {
+     "w": "It",
+     "s": 8780,
+     "e": 8880
+    },
+    {
+     "w": "works",
+     "s": 8880,
+     "e": 9140
+    },
+    {
+     "w": "because",
+     "s": 9140,
+     "e": 9660
+    },
+    {
+     "w": "the",
+     "s": 9660,
+     "e": 9880
+    },
+    {
+     "w": "stranger",
+     "s": 9880,
+     "e": 10220
+    },
+    {
+     "w": "has",
+     "s": 10220,
+     "e": 10560
+    },
+    {
+     "w": "nothing",
+     "s": 10560,
+     "e": 10820
+    },
+    {
+     "w": "to",
+     "s": 10820,
+     "e": 11120
+    },
+    {
+     "w": "gain,",
+     "s": 11120,
+     "e": 11460
+    },
+    {
+     "w": "which",
+     "s": 11940,
+     "e": 12140
+    },
+    {
+     "w": "is",
+     "s": 12140,
+     "e": 12320
+    },
+    {
+     "w": "exactly",
+     "s": 12320,
+     "e": 12740
+    },
+    {
+     "w": "the",
+     "s": 12740,
+     "e": 13100
+    },
+    {
+     "w": "property",
+     "s": 13100,
+     "e": 13480
+    },
+    {
+     "w": "that",
+     "s": 13480,
+     "e": 13780
+    },
+    {
+     "w": "a",
+     "s": 13780,
+     "e": 13980
+    },
+    {
+     "w": "seller",
+     "s": 13980,
+     "e": 14320
+    },
+    {
+     "w": "would",
+     "s": 14320,
+     "e": 14740
+    },
+    {
+     "w": "most",
+     "s": 14740,
+     "e": 15060
+    },
+    {
+     "w": "like",
+     "s": 15060,
+     "e": 15400
+    },
+    {
+     "w": "to",
+     "s": 15400,
+     "e": 15620
+    },
+    {
+     "w": "buy.",
+     "s": 15620,
+     "e": 15920
+    }
+   ]
+  },
+  {
+   "text": "Everything that goes wrong with reviews follows from that sentence.",
+   "s": 16920,
+   "e": 20420,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 16920,
+     "e": 17260
+    },
+    {
+     "w": "that",
+     "s": 17260,
+     "e": 17520
+    },
+    {
+     "w": "goes",
+     "s": 17520,
+     "e": 17760
+    },
+    {
+     "w": "wrong",
+     "s": 17760,
+     "e": 18160
+    },
+    {
+     "w": "with",
+     "s": 18160,
+     "e": 18440
+    },
+    {
+     "w": "reviews",
+     "s": 18440,
+     "e": 18960
+    },
+    {
+     "w": "follows",
+     "s": 18960,
+     "e": 19680
+    },
+    {
+     "w": "from",
+     "s": 19680,
+     "e": 20120
+    },
+    {
+     "w": "that",
+     "s": 20120,
+     "e": 20340
+    },
+    {
+     "w": "sentence.",
+     "s": 20340,
+     "e": 20420
+    }
+   ]
+  },
+  {
+   "text": "Where a good rating is worth money, someone will manufacture one, and the manufacturing gets cheaper every year.",
+   "s": 21680,
+   "e": 28100,
+   "words": [
+    {
+     "w": "Where",
+     "s": 21680,
+     "e": 21960
+    },
+    {
+     "w": "a",
+     "s": 21960,
+     "e": 22080
+    },
+    {
+     "w": "good",
+     "s": 22080,
+     "e": 22220
+    },
+    {
+     "w": "rating",
+     "s": 22220,
+     "e": 22580
+    },
+    {
+     "w": "is",
+     "s": 22580,
+     "e": 22840
+    },
+    {
+     "w": "worth",
+     "s": 22840,
+     "e": 23020
+    },
+    {
+     "w": "money,",
+     "s": 23020,
+     "e": 23440
+    },
+    {
+     "w": "someone",
+     "s": 23840,
+     "e": 24180
+    },
+    {
+     "w": "will",
+     "s": 24180,
+     "e": 24420
+    },
+    {
+     "w": "manufacture",
+     "s": 24420,
+     "e": 24960
+    },
+    {
+     "w": "one,",
+     "s": 24960,
+     "e": 25380
+    },
+    {
+     "w": "and",
+     "s": 25620,
+     "e": 25860
+    },
+    {
+     "w": "the",
+     "s": 25860,
+     "e": 25940
+    },
+    {
+     "w": "manufacturing",
+     "s": 25940,
+     "e": 26500
+    },
+    {
+     "w": "gets",
+     "s": 26500,
+     "e": 27000
+    },
+    {
+     "w": "cheaper",
+     "s": 27000,
+     "e": 27380
+    },
+    {
+     "w": "every",
+     "s": 27380,
+     "e": 27780
+    },
+    {
+     "w": "year.",
+     "s": 27780,
+     "e": 28100
+    }
+   ]
+  },
+  {
+   "text": "A batch of accounts, a few hundred words written in the right register, a delivery address that exists: the cost of a convincing reputation falls while the value of one rises.",
+   "s": 28100,
+   "e": 40560,
+   "words": [
+    {
+     "w": "A",
+     "s": 28100,
+     "e": 29080
+    },
+    {
+     "w": "batch",
+     "s": 29080,
+     "e": 29320
+    },
+    {
+     "w": "of",
+     "s": 29320,
+     "e": 29540
+    },
+    {
+     "w": "accounts,",
+     "s": 29540,
+     "e": 29980
+    },
+    {
+     "w": "a",
+     "s": 30460,
+     "e": 30540
+    },
+    {
+     "w": "few",
+     "s": 30540,
+     "e": 30680
+    },
+    {
+     "w": "hundred",
+     "s": 30680,
+     "e": 30920
+    },
+    {
+     "w": "words",
+     "s": 30920,
+     "e": 31440
+    },
+    {
+     "w": "written",
+     "s": 31440,
+     "e": 31660
+    },
+    {
+     "w": "in",
+     "s": 31660,
+     "e": 31920
+    },
+    {
+     "w": "the",
+     "s": 31920,
+     "e": 32020
+    },
+    {
+     "w": "right",
+     "s": 32020,
+     "e": 32200
+    },
+    {
+     "w": "register,",
+     "s": 32200,
+     "e": 32760
+    },
+    {
+     "w": "a",
+     "s": 33100,
+     "e": 33360
+    },
+    {
+     "w": "delivery",
+     "s": 33360,
+     "e": 33640
+    },
+    {
+     "w": "address",
+     "s": 33640,
+     "e": 34040
+    },
+    {
+     "w": "that",
+     "s": 34040,
+     "e": 34320
+    },
+    {
+     "w": "exists:",
+     "s": 34320,
+     "e": 34700
+    },
+    {
+     "w": "the",
+     "s": 35780,
+     "e": 35800
+    },
+    {
+     "w": "cost",
+     "s": 35800,
+     "e": 36100
+    },
+    {
+     "w": "of",
+     "s": 36100,
+     "e": 36400
+    },
+    {
+     "w": "a",
+     "s": 36400,
+     "e": 36500
+    },
+    {
+     "w": "convincing",
+     "s": 36500,
+     "e": 36900
+    },
+    {
+     "w": "reputation",
+     "s": 36900,
+     "e": 37640
+    },
+    {
+     "w": "falls",
+     "s": 37640,
+     "e": 38300
+    },
+    {
+     "w": "while",
+     "s": 38820,
+     "e": 39080
+    },
+    {
+     "w": "the",
+     "s": 39080,
+     "e": 39280
+    },
+    {
+     "w": "value",
+     "s": 39280,
+     "e": 39600
+    },
+    {
+     "w": "of",
+     "s": 39600,
+     "e": 39800
+    },
+    {
+     "w": "one",
+     "s": 39800,
+     "e": 40040
+    },
+    {
+     "w": "rises.",
+     "s": 40040,
+     "e": 40560
+    }
+   ]
+  },
+  {
+   "text": "Platforms respond with verification, which means asking for something a fake account does not have.",
+   "s": 41800,
+   "e": 47720,
+   "words": [
+    {
+     "w": "Platforms",
+     "s": 41800,
+     "e": 42240
+    },
+    {
+     "w": "respond",
+     "s": 42240,
+     "e": 42620
+    },
+    {
+     "w": "with",
+     "s": 42620,
+     "e": 42940
+    },
+    {
+     "w": "verification,",
+     "s": 42940,
+     "e": 43520
+    },
+    {
+     "w": "which",
+     "s": 44200,
+     "e": 44340
+    },
+    {
+     "w": "means",
+     "s": 44340,
+     "e": 44600
+    },
+    {
+     "w": "asking",
+     "s": 44600,
+     "e": 45060
+    },
+    {
+     "w": "for",
+     "s": 45060,
+     "e": 45340
+    },
+    {
+     "w": "something",
+     "s": 45340,
+     "e": 45800
+    },
+    {
+     "w": "a",
+     "s": 45800,
+     "e": 46060
+    },
+    {
+     "w": "fake",
+     "s": 46060,
+     "e": 46340
+    },
+    {
+     "w": "account",
+     "s": 46340,
+     "e": 46760
+    },
+    {
+     "w": "does",
+     "s": 46760,
+     "e": 47080
+    },
+    {
+     "w": "not",
+     "s": 47080,
+     "e": 47300
+    },
+    {
+     "w": "have.",
+     "s": 47300,
+     "e": 47720
+    }
+   ]
+  },
+  {
+   "text": "A purchase record helps.",
+   "s": 48620,
+   "e": 49760,
+   "words": [
+    {
+     "w": "A",
+     "s": 48620,
+     "e": 48740
+    },
+    {
+     "w": "purchase",
+     "s": 48740,
+     "e": 49040
+    },
+    {
+     "w": "record",
+     "s": 49040,
+     "e": 49360
+    },
+    {
+     "w": "helps.",
+     "s": 49360,
+     "e": 49760
+    }
+   ]
+  },
+  {
+   "text": "A phone number helps less than it used to.",
+   "s": 50220,
+   "e": 52380,
+   "words": [
+    {
+     "w": "A",
+     "s": 50220,
+     "e": 50420
+    },
+    {
+     "w": "phone",
+     "s": 50420,
+     "e": 50620
+    },
+    {
+     "w": "number",
+     "s": 50620,
+     "e": 50920
+    },
+    {
+     "w": "helps",
+     "s": 50920,
+     "e": 51240
+    },
+    {
+     "w": "less",
+     "s": 51240,
+     "e": 51540
+    },
+    {
+     "w": "than",
+     "s": 51540,
+     "e": 51820
+    },
+    {
+     "w": "it",
+     "s": 51820,
+     "e": 51940
+    },
+    {
+     "w": "used",
+     "s": 51940,
+     "e": 52120
+    },
+    {
+     "w": "to.",
+     "s": 52120,
+     "e": 52380
+    }
+   ]
+  },
+  {
+   "text": "A photograph of the product in a real kitchen helps more than either, and is the reason so many systems now ask for one.",
+   "s": 52900,
+   "e": 59620,
+   "words": [
+    {
+     "w": "A",
+     "s": 52900,
+     "e": 53080
+    },
+    {
+     "w": "photograph",
+     "s": 53080,
+     "e": 53360
+    },
+    {
+     "w": "of",
+     "s": 53360,
+     "e": 53720
+    },
+    {
+     "w": "the",
+     "s": 53720,
+     "e": 53840
+    },
+    {
+     "w": "product",
+     "s": 53840,
+     "e": 54180
+    },
+    {
+     "w": "in",
+     "s": 54180,
+     "e": 54380
+    },
+    {
+     "w": "a",
+     "s": 54380,
+     "e": 54480
+    },
+    {
+     "w": "real",
+     "s": 54480,
+     "e": 54700
+    },
+    {
+     "w": "kitchen",
+     "s": 54700,
+     "e": 55040
+    },
+    {
+     "w": "helps",
+     "s": 55040,
+     "e": 55440
+    },
+    {
+     "w": "more",
+     "s": 55440,
+     "e": 55880
+    },
+    {
+     "w": "than",
+     "s": 55880,
+     "e": 56100
+    },
+    {
+     "w": "either,",
+     "s": 56100,
+     "e": 56460
+    },
+    {
+     "w": "and",
+     "s": 56800,
+     "e": 57100
+    },
+    {
+     "w": "is",
+     "s": 57100,
+     "e": 57220
+    },
+    {
+     "w": "the",
+     "s": 57220,
+     "e": 57360
+    },
+    {
+     "w": "reason",
+     "s": 57360,
+     "e": 57620
+    },
+    {
+     "w": "so",
+     "s": 57620,
+     "e": 57960
+    },
+    {
+     "w": "many",
+     "s": 57960,
+     "e": 58160
+    },
+    {
+     "w": "systems",
+     "s": 58160,
+     "e": 58600
+    },
+    {
+     "w": "now",
+     "s": 58600,
+     "e": 58920
+    },
+    {
+     "w": "ask",
+     "s": 58920,
+     "e": 59160
+    },
+    {
+     "w": "for",
+     "s": 59160,
+     "e": 59400
+    },
+    {
+     "w": "one.",
+     "s": 59400,
+     "e": 59620
+    }
+   ]
+  },
+  {
+   "text": "But verification has a price of its own, because every extra step removes honest reviewers along with dishonest ones, and a review system with very few reviews is a review system nobody reads.",
+   "s": 60480,
+   "e": 72960,
+   "words": [
+    {
+     "w": "But",
+     "s": 60480,
+     "e": 60680
+    },
+    {
+     "w": "verification",
+     "s": 60680,
+     "e": 61120
+    },
+    {
+     "w": "has",
+     "s": 61120,
+     "e": 61700
+    },
+    {
+     "w": "a",
+     "s": 61700,
+     "e": 61840
+    },
+    {
+     "w": "price",
+     "s": 61840,
+     "e": 62120
+    },
+    {
+     "w": "of",
+     "s": 62120,
+     "e": 62380
+    },
+    {
+     "w": "its",
+     "s": 62380,
+     "e": 62540
+    },
+    {
+     "w": "own,",
+     "s": 62540,
+     "e": 62800
+    },
+    {
+     "w": "because",
+     "s": 63200,
+     "e": 63540
+    },
+    {
+     "w": "every",
+     "s": 63540,
+     "e": 63920
+    },
+    {
+     "w": "extra",
+     "s": 63920,
+     "e": 64360
+    },
+    {
+     "w": "step",
+     "s": 64360,
+     "e": 64740
+    },
+    {
+     "w": "removes",
+     "s": 64740,
+     "e": 65340
+    },
+    {
+     "w": "honest",
+     "s": 65340,
+     "e": 65800
+    },
+    {
+     "w": "reviewers",
+     "s": 65800,
+     "e": 66300
+    },
+    {
+     "w": "along",
+     "s": 66300,
+     "e": 66800
+    },
+    {
+     "w": "with",
+     "s": 66800,
+     "e": 67080
+    },
+    {
+     "w": "dishonest",
+     "s": 67080,
+     "e": 67440
+    },
+    {
+     "w": "ones,",
+     "s": 67440,
+     "e": 67920
+    },
+    {
+     "w": "and",
+     "s": 68380,
+     "e": 68600
+    },
+    {
+     "w": "a",
+     "s": 68600,
+     "e": 68720
+    },
+    {
+     "w": "review",
+     "s": 68720,
+     "e": 68960
+    },
+    {
+     "w": "system",
+     "s": 68960,
+     "e": 69360
+    },
+    {
+     "w": "with",
+     "s": 69360,
+     "e": 69660
+    },
+    {
+     "w": "very",
+     "s": 69660,
+     "e": 69960
+    },
+    {
+     "w": "few",
+     "s": 69960,
+     "e": 70260
+    },
+    {
+     "w": "reviews",
+     "s": 70260,
+     "e": 70760
+    },
+    {
+     "w": "is",
+     "s": 70760,
+     "e": 71260
+    },
+    {
+     "w": "a",
+     "s": 71260,
+     "e": 71380
+    },
+    {
+     "w": "review",
+     "s": 71380,
+     "e": 71660
+    },
+    {
+     "w": "system",
+     "s": 71660,
+     "e": 72040
+    },
+    {
+     "w": "nobody",
+     "s": 72040,
+     "e": 72440
+    },
+    {
+     "w": "reads.",
+     "s": 72440,
+     "e": 72960
+    }
+   ]
+  },
+  {
+   "text": "This is the platform's real conflict, and it is worth stating plainly.",
+   "s": 73780,
+   "e": 78300,
+   "words": [
+    {
+     "w": "This",
+     "s": 73780,
+     "e": 74160
+    },
+    {
+     "w": "is",
+     "s": 74160,
+     "e": 74460
+    },
+    {
+     "w": "the",
+     "s": 74460,
+     "e": 74620
+    },
+    {
+     "w": "platform's",
+     "s": 74620,
+     "e": 75260
+    },
+    {
+     "w": "real",
+     "s": 75260,
+     "e": 75580
+    },
+    {
+     "w": "conflict,",
+     "s": 75580,
+     "e": 76220
+    },
+    {
+     "w": "and",
+     "s": 76580,
+     "e": 76860
+    },
+    {
+     "w": "it",
+     "s": 76860,
+     "e": 77020
+    },
+    {
+     "w": "is",
+     "s": 77020,
+     "e": 77120
+    },
+    {
+     "w": "worth",
+     "s": 77120,
+     "e": 77320
+    },
+    {
+     "w": "stating",
+     "s": 77320,
+     "e": 77800
+    },
+    {
+     "w": "plainly.",
+     "s": 77800,
+     "e": 78300
+    }
+   ]
+  },
+  {
+   "text": "The platform profits from the volume of reviews and from the trust in them, and those two goods pull in opposite directions.",
+   "s": 78300,
+   "e": 86780,
+   "words": [
+    {
+     "w": "The",
+     "s": 78300,
+     "e": 79300
+    },
+    {
+     "w": "platform",
+     "s": 79300,
+     "e": 79760
+    },
+    {
+     "w": "profits",
+     "s": 79760,
+     "e": 80300
+    },
+    {
+     "w": "from",
+     "s": 80300,
+     "e": 80780
+    },
+    {
+     "w": "the",
+     "s": 80780,
+     "e": 80960
+    },
+    {
+     "w": "volume",
+     "s": 80960,
+     "e": 81360
+    },
+    {
+     "w": "of",
+     "s": 81360,
+     "e": 81680
+    },
+    {
+     "w": "reviews",
+     "s": 81680,
+     "e": 82060
+    },
+    {
+     "w": "and",
+     "s": 82060,
+     "e": 82640
+    },
+    {
+     "w": "from",
+     "s": 82640,
+     "e": 82980
+    },
+    {
+     "w": "the",
+     "s": 82980,
+     "e": 83100
+    },
+    {
+     "w": "trust",
+     "s": 83100,
+     "e": 83440
+    },
+    {
+     "w": "in",
+     "s": 83440,
+     "e": 83700
+    },
+    {
+     "w": "them,",
+     "s": 83700,
+     "e": 83960
+    },
+    {
+     "w": "and",
+     "s": 84340,
+     "e": 84500
+    },
+    {
+     "w": "those",
+     "s": 84500,
+     "e": 84660
+    },
+    {
+     "w": "two",
+     "s": 84660,
+     "e": 84900
+    },
+    {
+     "w": "goods",
+     "s": 84900,
+     "e": 85220
+    },
+    {
+     "w": "pull",
+     "s": 85220,
+     "e": 85500
+    },
+    {
+     "w": "in",
+     "s": 85500,
+     "e": 85740
+    },
+    {
+     "w": "opposite",
+     "s": 85740,
+     "e": 86060
+    },
+    {
+     "w": "directions.",
+     "s": 86060,
+     "e": 86780
+    }
+   ]
+  },
+  {
+   "text": "Add friction and the volume falls; remove it and the trust does.",
+   "s": 87680,
+   "e": 91660,
+   "words": [
+    {
+     "w": "Add",
+     "s": 87680,
+     "e": 87780
+    },
+    {
+     "w": "friction",
+     "s": 87780,
+     "e": 88180
+    },
+    {
+     "w": "and",
+     "s": 88180,
+     "e": 88700
+    },
+    {
+     "w": "the",
+     "s": 88700,
+     "e": 88820
+    },
+    {
+     "w": "volume",
+     "s": 88820,
+     "e": 89180
+    },
+    {
+     "w": "falls;",
+     "s": 89180,
+     "e": 89520
+    },
+    {
+     "w": "remove",
+     "s": 90200,
+     "e": 90420
+    },
+    {
+     "w": "it",
+     "s": 90420,
+     "e": 90640
+    },
+    {
+     "w": "and",
+     "s": 90640,
+     "e": 91000
+    },
+    {
+     "w": "the",
+     "s": 91000,
+     "e": 91140
+    },
+    {
+     "w": "trust",
+     "s": 91140,
+     "e": 91340
+    },
+    {
+     "w": "does.",
+     "s": 91340,
+     "e": 91660
+    }
+   ]
+  },
+  {
+   "text": "Which is why the interesting question about any review system is not how many stars a product has.",
+   "s": 92560,
+   "e": 98080,
+   "words": [
+    {
+     "w": "Which",
+     "s": 92560,
+     "e": 92780
+    },
+    {
+     "w": "is",
+     "s": 92780,
+     "e": 92900
+    },
+    {
+     "w": "why",
+     "s": 92900,
+     "e": 93100
+    },
+    {
+     "w": "the",
+     "s": 93100,
+     "e": 93240
+    },
+    {
+     "w": "interesting",
+     "s": 93240,
+     "e": 93660
+    },
+    {
+     "w": "question",
+     "s": 93660,
+     "e": 94040
+    },
+    {
+     "w": "about",
+     "s": 94040,
+     "e": 94380
+    },
+    {
+     "w": "any",
+     "s": 94380,
+     "e": 94680
+    },
+    {
+     "w": "review",
+     "s": 94680,
+     "e": 95060
+    },
+    {
+     "w": "system",
+     "s": 95060,
+     "e": 95460
+    },
+    {
+     "w": "is",
+     "s": 95460,
+     "e": 95900
+    },
+    {
+     "w": "not",
+     "s": 95900,
+     "e": 96160
+    },
+    {
+     "w": "how",
+     "s": 96160,
+     "e": 96460
+    },
+    {
+     "w": "many",
+     "s": 96460,
+     "e": 96700
+    },
+    {
+     "w": "stars",
+     "s": 96700,
+     "e": 97080
+    },
+    {
+     "w": "a",
+     "s": 97080,
+     "e": 97440
+    },
+    {
+     "w": "product",
+     "s": 97440,
+     "e": 97700
+    },
+    {
+     "w": "has.",
+     "s": 97700,
+     "e": 98080
+    }
+   ]
+  },
+  {
+   "text": "It is who is allowed to write, who is paid to police it, and what happens to the seller who is caught.",
+   "s": 98640,
+   "e": 104820,
+   "words": [
+    {
+     "w": "It",
+     "s": 98640,
+     "e": 98840
+    },
+    {
+     "w": "is",
+     "s": 98840,
+     "e": 98980
+    },
+    {
+     "w": "who",
+     "s": 98980,
+     "e": 99380
+    },
+    {
+     "w": "is",
+     "s": 99380,
+     "e": 99560
+    },
+    {
+     "w": "allowed",
+     "s": 99560,
+     "e": 99860
+    },
+    {
+     "w": "to",
+     "s": 99860,
+     "e": 100140
+    },
+    {
+     "w": "write,",
+     "s": 100140,
+     "e": 100400
+    },
+    {
+     "w": "who",
+     "s": 100940,
+     "e": 101140
+    },
+    {
+     "w": "is",
+     "s": 101140,
+     "e": 101280
+    },
+    {
+     "w": "paid",
+     "s": 101280,
+     "e": 101580
+    },
+    {
+     "w": "to",
+     "s": 101580,
+     "e": 101880
+    },
+    {
+     "w": "police",
+     "s": 101880,
+     "e": 102180
+    },
+    {
+     "w": "it,",
+     "s": 102180,
+     "e": 102460
+    },
+    {
+     "w": "and",
+     "s": 102760,
+     "e": 102940
+    },
+    {
+     "w": "what",
+     "s": 102940,
+     "e": 103120
+    },
+    {
+     "w": "happens",
+     "s": 103120,
+     "e": 103420
+    },
+    {
+     "w": "to",
+     "s": 103420,
+     "e": 103720
+    },
+    {
+     "w": "the",
+     "s": 103720,
+     "e": 103840
+    },
+    {
+     "w": "seller",
+     "s": 103840,
+     "e": 104140
+    },
+    {
+     "w": "who",
+     "s": 104140,
+     "e": 104400
+    },
+    {
+     "w": "is",
+     "s": 104400,
+     "e": 104560
+    },
+    {
+     "w": "caught.",
+     "s": 104560,
+     "e": 104820
+    }
+   ]
+  },
+  {
+   "text": "The last one matters most, because a penalty that is smaller than the profit from cheating is not a penalty; it is a licence fee.",
+   "s": 104820,
+   "e": 113440,
+   "words": [
+    {
+     "w": "The",
+     "s": 104820,
+     "e": 105780
+    },
+    {
+     "w": "last",
+     "s": 105780,
+     "e": 106000
+    },
+    {
+     "w": "one",
+     "s": 106000,
+     "e": 106320
+    },
+    {
+     "w": "matters",
+     "s": 106320,
+     "e": 106700
+    },
+    {
+     "w": "most,",
+     "s": 106700,
+     "e": 107160
+    },
+    {
+     "w": "because",
+     "s": 107440,
+     "e": 107860
+    },
+    {
+     "w": "a",
+     "s": 107860,
+     "e": 108160
+    },
+    {
+     "w": "penalty",
+     "s": 108160,
+     "e": 108440
+    },
+    {
+     "w": "that",
+     "s": 108440,
+     "e": 108820
+    },
+    {
+     "w": "is",
+     "s": 108820,
+     "e": 108940
+    },
+    {
+     "w": "smaller",
+     "s": 108940,
+     "e": 109320
+    },
+    {
+     "w": "than",
+     "s": 109320,
+     "e": 109640
+    },
+    {
+     "w": "the",
+     "s": 109640,
+     "e": 109760
+    },
+    {
+     "w": "profit",
+     "s": 109760,
+     "e": 110040
+    },
+    {
+     "w": "from",
+     "s": 110040,
+     "e": 110320
+    },
+    {
+     "w": "cheating",
+     "s": 110320,
+     "e": 110600
+    },
+    {
+     "w": "is",
+     "s": 110600,
+     "e": 111160
+    },
+    {
+     "w": "not",
+     "s": 111160,
+     "e": 111360
+    },
+    {
+     "w": "a",
+     "s": 111360,
+     "e": 111480
+    },
+    {
+     "w": "penalty;",
+     "s": 111480,
+     "e": 111840
+    },
+    {
+     "w": "it",
+     "s": 112400,
+     "e": 112540
+    },
+    {
+     "w": "is",
+     "s": 112540,
+     "e": 112640
+    },
+    {
+     "w": "a",
+     "s": 112640,
+     "e": 112780
+    },
+    {
+     "w": "licence",
+     "s": 112780,
+     "e": 112930
+    },
+    {
+     "w": "fee.",
+     "s": 113080,
+     "e": 113440
+    }
+   ]
+  },
+  {
+   "text": "A review system is a public good that a private company happens to run.",
+   "s": 114420,
+   "e": 118540,
+   "words": [
+    {
+     "w": "A",
+     "s": 114420,
+     "e": 114460
+    },
+    {
+     "w": "review",
+     "s": 114460,
+     "e": 114720
+    },
+    {
+     "w": "system",
+     "s": 114720,
+     "e": 115080
+    },
+    {
+     "w": "is",
+     "s": 115080,
+     "e": 115420
+    },
+    {
+     "w": "a",
+     "s": 115420,
+     "e": 115580
+    },
+    {
+     "w": "public",
+     "s": 115580,
+     "e": 115940
+    },
+    {
+     "w": "good",
+     "s": 115940,
+     "e": 116320
+    },
+    {
+     "w": "that",
+     "s": 116320,
+     "e": 116740
+    },
+    {
+     "w": "a",
+     "s": 116740,
+     "e": 116880
+    },
+    {
+     "w": "private",
+     "s": 116880,
+     "e": 117180
+    },
+    {
+     "w": "company",
+     "s": 117180,
+     "e": 117580
+    },
+    {
+     "w": "happens",
+     "s": 117580,
+     "e": 118020
+    },
+    {
+     "w": "to",
+     "s": 118020,
+     "e": 118320
+    },
+    {
+     "w": "run.",
+     "s": 118320,
+     "e": 118540
+    }
+   ]
+  },
+  {
+   "text": "It creates trust between strangers who will never meet, and it can charge the sellers for access to that trust.",
+   "s": 119220,
+   "e": 125560,
+   "words": [
+    {
+     "w": "It",
+     "s": 119220,
+     "e": 119360
+    },
+    {
+     "w": "creates",
+     "s": 119360,
+     "e": 119740
+    },
+    {
+     "w": "trust",
+     "s": 119740,
+     "e": 120140
+    },
+    {
+     "w": "between",
+     "s": 120140,
+     "e": 120520
+    },
+    {
+     "w": "strangers",
+     "s": 120520,
+     "e": 121000
+    },
+    {
+     "w": "who",
+     "s": 121000,
+     "e": 121340
+    },
+    {
+     "w": "will",
+     "s": 121340,
+     "e": 121460
+    },
+    {
+     "w": "never",
+     "s": 121460,
+     "e": 121720
+    },
+    {
+     "w": "meet,",
+     "s": 121720,
+     "e": 122040
+    },
+    {
+     "w": "and",
+     "s": 122480,
+     "e": 122780
+    },
+    {
+     "w": "it",
+     "s": 122780,
+     "e": 122960
+    },
+    {
+     "w": "can",
+     "s": 122960,
+     "e": 123120
+    },
+    {
+     "w": "charge",
+     "s": 123120,
+     "e": 123460
+    },
+    {
+     "w": "the",
+     "s": 123460,
+     "e": 123700
+    },
+    {
+     "w": "sellers",
+     "s": 123700,
+     "e": 123980
+    },
+    {
+     "w": "for",
+     "s": 123980,
+     "e": 124340
+    },
+    {
+     "w": "access",
+     "s": 124340,
+     "e": 124780
+    },
+    {
+     "w": "to",
+     "s": 124780,
+     "e": 125080
+    },
+    {
+     "w": "that",
+     "s": 125080,
+     "e": 125240
+    },
+    {
+     "w": "trust.",
+     "s": 125240,
+     "e": 125560
+    }
+   ]
+  },
+  {
+   "text": "What it cannot do is sell the trust itself and keep it at the same time.",
+   "s": 126320,
+   "e": 130800,
+   "words": [
+    {
+     "w": "What",
+     "s": 126320,
+     "e": 126460
+    },
+    {
+     "w": "it",
+     "s": 126460,
+     "e": 126640
+    },
+    {
+     "w": "cannot",
+     "s": 126640,
+     "e": 126960
+    },
+    {
+     "w": "do",
+     "s": 126960,
+     "e": 127280
+    },
+    {
+     "w": "is",
+     "s": 127280,
+     "e": 127680
+    },
+    {
+     "w": "sell",
+     "s": 127680,
+     "e": 127940
+    },
+    {
+     "w": "the",
+     "s": 127940,
+     "e": 128140
+    },
+    {
+     "w": "trust",
+     "s": 128140,
+     "e": 128420
+    },
+    {
+     "w": "itself",
+     "s": 128420,
+     "e": 128840
+    },
+    {
+     "w": "and",
+     "s": 128840,
+     "e": 129380
+    },
+    {
+     "w": "keep",
+     "s": 129380,
+     "e": 129640
+    },
+    {
+     "w": "it",
+     "s": 129640,
+     "e": 129880
+    },
+    {
+     "w": "at",
+     "s": 129880,
+     "e": 130140
+    },
+    {
+     "w": "the",
+     "s": 130140,
+     "e": 130280
+    },
+    {
+     "w": "same",
+     "s": 130280,
+     "e": 130460
+    },
+    {
+     "w": "time.",
+     "s": 130460,
+     "e": 130800
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "recommendation",
+   "en": "a suggestion that something is good",
+   "ar": "توصية",
+   "ex": "turning strangers into a recommendation"
+  },
+  {
+   "w": "manufacture",
+   "en": "to produce something artificially",
+   "ar": "يصنّع",
+   "ex": "someone will manufacture one"
+  },
+  {
+   "w": "register",
+   "en": "the tone and style appropriate to a situation",
+   "ar": "أسلوب الكلام",
+   "ex": "written in the right register"
+  },
+  {
+   "w": "reputation",
+   "en": "what people in general think of someone",
+   "ar": "سمعة",
+   "ex": "the cost of a convincing reputation"
+  },
+  {
+   "w": "verification",
+   "en": "checking that something is true",
+   "ar": "تحقق",
+   "ex": "Platforms respond with verification"
+  },
+  {
+   "w": "friction",
+   "en": "anything that makes an action harder to complete",
+   "ar": "عوائق",
+   "ex": "Add friction and the volume falls"
+  },
+  {
+   "w": "police",
+   "en": "to enforce rules and catch those who break them",
+   "ar": "يراقب",
+   "ex": "who is paid to police it"
+  },
+  {
+   "w": "penalty",
+   "en": "a punishment for breaking a rule",
+   "ar": "غرامة/عقوبة",
+   "ex": "a penalty that is smaller than the profit"
+  },
+  {
+   "w": "licence fee",
+   "en": "a payment made for permission to do something",
+   "ar": "رسم ترخيص",
+   "ex": "it is a licence fee"
+  },
+  {
+   "w": "strangers",
+   "en": "people you do not know",
+   "ar": "ناس غريبة",
+   "ex": "trust between strangers"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does a review work as a recommendation?",
+   "options": [
+    "a) Because the stranger writing it has nothing to gain",
+    "b) Because the platform checks every word",
+    "c) Because sellers cannot read them"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the platform's real conflict?",
+   "options": [
+    "a) It must choose between desktop and mobile",
+    "b) It profits from the volume of reviews and from the trust in them, and those pull opposite ways",
+    "c) It cannot decide how many stars to allow"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "When is a penalty for a cheating seller not really a penalty?",
+   "options": [
+    "a) When it is announced publicly",
+    "b) When it is paid in instalments",
+    "c) When it is smaller than the profit from cheating"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.42,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 1080,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 131.16,
+  "word_count": 345
+ }
+}
