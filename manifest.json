@@ -1077,12 +1077,26 @@
    "audio": "audio/c1-marketing-capsule-ep11.mp3",
    "audioSha256": "032ff31051005ec7afd86bc00d45a2e2709a0e86f9861aa92541fd874ebbda25",
    "image": "images/c1-marketing-capsule-ep11.jpg"
+  },
+  {
+   "id": "c1-the-keys-and-the-locks",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Keys and the Locks",
+   "category": "Deep Dive",
+   "date": "2026-12-27",
+   "words": 424,
+   "durationS": 156.36,
+   "file": "articles/c1-the-keys-and-the-locks.json",
+   "audio": "audio/c1-the-keys-and-the-locks.mp3",
+   "audioSha256": "6ac1581d656dd12901fec8a8cc56c6672b10025f686c43ca31c42f087548ce36",
+   "image": "images/c1-the-keys-and-the-locks.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 78,
+ "version": 79,
  "series": [
   {
    "id": "series-phrasal-verbs",
