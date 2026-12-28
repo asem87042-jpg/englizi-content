@@ -1,0 +1,681 @@
+{
+ "id": "a1-das-paket",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Das Paket",
+ "voice": "male (DE)",
+ "audio": "audio/a1-das-paket.mp3",
+ "duration_s": 44.0,
+ "sentences": [
+  {
+   "text": "Das Paket",
+   "s": 0,
+   "e": 1120,
+   "words": [
+    {
+     "w": "Das",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Paket",
+     "s": 440,
+     "e": 1120
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag klingelt es an der Tür.",
+   "s": 2140,
+   "e": 4820,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2140,
+     "e": 2780
+    },
+    {
+     "w": "Samstag",
+     "s": 2780,
+     "e": 3360
+    },
+    {
+     "w": "klingelt",
+     "s": 3360,
+     "e": 3880
+    },
+    {
+     "w": "es",
+     "s": 3880,
+     "e": 4100
+    },
+    {
+     "w": "an",
+     "s": 4100,
+     "e": 4360
+    },
+    {
+     "w": "der",
+     "s": 4360,
+     "e": 4500
+    },
+    {
+     "w": "Tür.",
+     "s": 4500,
+     "e": 4820
+    }
+   ]
+  },
+  {
+   "text": "Der Postbote steht im Haus und hat ein Paket für mich.",
+   "s": 5580,
+   "e": 9600,
+   "words": [
+    {
+     "w": "Der",
+     "s": 5580,
+     "e": 6120
+    },
+    {
+     "w": "Postbote",
+     "s": 6120,
+     "e": 6760
+    },
+    {
+     "w": "steht",
+     "s": 6760,
+     "e": 7060
+    },
+    {
+     "w": "im",
+     "s": 7060,
+     "e": 7320
+    },
+    {
+     "w": "Haus",
+     "s": 7320,
+     "e": 7700
+    },
+    {
+     "w": "und",
+     "s": 7700,
+     "e": 8320
+    },
+    {
+     "w": "hat",
+     "s": 8320,
+     "e": 8540
+    },
+    {
+     "w": "ein",
+     "s": 8540,
+     "e": 8800
+    },
+    {
+     "w": "Paket",
+     "s": 8800,
+     "e": 9220
+    },
+    {
+     "w": "für",
+     "s": 9220,
+     "e": 9400
+    },
+    {
+     "w": "mich.",
+     "s": 9400,
+     "e": 9600
+    }
+   ]
+  },
+  {
+   "text": "Aber ich bin nicht zu Hause.",
+   "s": 10520,
+   "e": 11680,
+   "words": [
+    {
+     "w": "Aber",
+     "s": 10520,
+     "e": 10720
+    },
+    {
+     "w": "ich",
+     "s": 10720,
+     "e": 10940
+    },
+    {
+     "w": "bin",
+     "s": 10940,
+     "e": 11100
+    },
+    {
+     "w": "nicht",
+     "s": 11100,
+     "e": 11260
+    },
+    {
+     "w": "zu",
+     "s": 11260,
+     "e": 11440
+    },
+    {
+     "w": "Hause.",
+     "s": 11440,
+     "e": 11680
+    }
+   ]
+  },
+  {
+   "text": "Meine Nachbarin öffnet ihre Tür und nimmt das Paket.",
+   "s": 12960,
+   "e": 16700,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 12960,
+     "e": 13180
+    },
+    {
+     "w": "Nachbarin",
+     "s": 13180,
+     "e": 13960
+    },
+    {
+     "w": "öffnet",
+     "s": 13960,
+     "e": 14380
+    },
+    {
+     "w": "ihre",
+     "s": 14380,
+     "e": 14680
+    },
+    {
+     "w": "Tür",
+     "s": 14680,
+     "e": 15020
+    },
+    {
+     "w": "und",
+     "s": 15020,
+     "e": 15660
+    },
+    {
+     "w": "nimmt",
+     "s": 15660,
+     "e": 15980
+    },
+    {
+     "w": "das",
+     "s": 15980,
+     "e": 16220
+    },
+    {
+     "w": "Paket.",
+     "s": 16220,
+     "e": 16700
+    }
+   ]
+  },
+  {
+   "text": "Am Abend komme ich nach Hause.",
+   "s": 17700,
+   "e": 19360,
+   "words": [
+    {
+     "w": "Am",
+     "s": 17700,
+     "e": 17900
+    },
+    {
+     "w": "Abend",
+     "s": 17900,
+     "e": 18380
+    },
+    {
+     "w": "komme",
+     "s": 18380,
+     "e": 18680
+    },
+    {
+     "w": "ich",
+     "s": 18680,
+     "e": 18880
+    },
+    {
+     "w": "nach",
+     "s": 18880,
+     "e": 19020
+    },
+    {
+     "w": "Hause.",
+     "s": 19020,
+     "e": 19360
+    }
+   ]
+  },
+  {
+   "text": "Ich klingele bei meiner Nachbarin.",
+   "s": 20200,
+   "e": 21820,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 20200,
+     "e": 20360
+    },
+    {
+     "w": "klingele",
+     "s": 20360,
+     "e": 20560
+    },
+    {
+     "w": "bei",
+     "s": 20760,
+     "e": 20960
+    },
+    {
+     "w": "meiner",
+     "s": 20960,
+     "e": 21200
+    },
+    {
+     "w": "Nachbarin.",
+     "s": 21200,
+     "e": 21820
+    }
+   ]
+  },
+  {
+   "text": "Sie gibt mir das Paket und sagt: „Bitte schön!“",
+   "s": 22600,
+   "e": 25740,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 22600,
+     "e": 22780
+    },
+    {
+     "w": "gibt",
+     "s": 22780,
+     "e": 23040
+    },
+    {
+     "w": "mir",
+     "s": 23040,
+     "e": 23200
+    },
+    {
+     "w": "das",
+     "s": 23200,
+     "e": 23380
+    },
+    {
+     "w": "Paket",
+     "s": 23380,
+     "e": 23860
+    },
+    {
+     "w": "und",
+     "s": 23860,
+     "e": 24400
+    },
+    {
+     "w": "sagt:",
+     "s": 24400,
+     "e": 24640
+    },
+    {
+     "w": "„Bitte",
+     "s": 25200,
+     "e": 25380
+    },
+    {
+     "w": "schön!“",
+     "s": 25380,
+     "e": 25740
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Vielen Dank! Das ist ein Buch von meinem Bruder.“",
+   "s": 25740,
+   "e": 30320,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 25740,
+     "e": 26780
+    },
+    {
+     "w": "sage:",
+     "s": 26780,
+     "e": 27080
+    },
+    {
+     "w": "„Vielen",
+     "s": 27480,
+     "e": 27760
+    },
+    {
+     "w": "Dank!",
+     "s": 27760,
+     "e": 28020
+    },
+    {
+     "w": "Das",
+     "s": 28560,
+     "e": 28680
+    },
+    {
+     "w": "ist",
+     "s": 28680,
+     "e": 28900
+    },
+    {
+     "w": "ein",
+     "s": 28900,
+     "e": 29100
+    },
+    {
+     "w": "Buch",
+     "s": 29100,
+     "e": 29380
+    },
+    {
+     "w": "von",
+     "s": 29380,
+     "e": 29640
+    },
+    {
+     "w": "meinem",
+     "s": 29640,
+     "e": 29880
+    },
+    {
+     "w": "Bruder.“",
+     "s": 29880,
+     "e": 30320
+    }
+   ]
+  },
+  {
+   "text": "Sie lacht und sagt: „Ein Buch? Sehr gut!“",
+   "s": 31160,
+   "e": 33960,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 31160,
+     "e": 31360
+    },
+    {
+     "w": "lacht",
+     "s": 31360,
+     "e": 31620
+    },
+    {
+     "w": "und",
+     "s": 31620,
+     "e": 31780
+    },
+    {
+     "w": "sagt:",
+     "s": 31780,
+     "e": 31980
+    },
+    {
+     "w": "„Ein",
+     "s": 32340,
+     "e": 32460
+    },
+    {
+     "w": "Buch?",
+     "s": 32460,
+     "e": 32720
+    },
+    {
+     "w": "Sehr",
+     "s": 33560,
+     "e": 33740
+    },
+    {
+     "w": "gut!“",
+     "s": 33740,
+     "e": 33960
+    }
+   ]
+  },
+  {
+   "text": "Ich gehe in meine Wohnung und öffne das Paket.",
+   "s": 34920,
+   "e": 37760,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 34920,
+     "e": 35280
+    },
+    {
+     "w": "gehe",
+     "s": 35280,
+     "e": 35560
+    },
+    {
+     "w": "in",
+     "s": 35560,
+     "e": 35760
+    },
+    {
+     "w": "meine",
+     "s": 35760,
+     "e": 35940
+    },
+    {
+     "w": "Wohnung",
+     "s": 35940,
+     "e": 36300
+    },
+    {
+     "w": "und",
+     "s": 36300,
+     "e": 36660
+    },
+    {
+     "w": "öffne",
+     "s": 36660,
+     "e": 37100
+    },
+    {
+     "w": "das",
+     "s": 37100,
+     "e": 37280
+    },
+    {
+     "w": "Paket.",
+     "s": 37280,
+     "e": 37760
+    }
+   ]
+  },
+  {
+   "text": "Das Buch ist neu und schön.",
+   "s": 38540,
+   "e": 40120,
+   "words": [
+    {
+     "w": "Das",
+     "s": 38540,
+     "e": 38720
+    },
+    {
+     "w": "Buch",
+     "s": 38720,
+     "e": 38980
+    },
+    {
+     "w": "ist",
+     "s": 38980,
+     "e": 39220
+    },
+    {
+     "w": "neu",
+     "s": 39220,
+     "e": 39540
+    },
+    {
+     "w": "und",
+     "s": 39540,
+     "e": 39800
+    },
+    {
+     "w": "schön.",
+     "s": 39800,
+     "e": 40120
+    }
+   ]
+  },
+  {
+   "text": "Am Abend lese ich zehn Seiten.",
+   "s": 41140,
+   "e": 43460,
+   "words": [
+    {
+     "w": "Am",
+     "s": 41140,
+     "e": 41260
+    },
+    {
+     "w": "Abend",
+     "s": 41260,
+     "e": 41740
+    },
+    {
+     "w": "lese",
+     "s": 41740,
+     "e": 42520
+    },
+    {
+     "w": "ich",
+     "s": 42520,
+     "e": 42740
+    },
+    {
+     "w": "zehn",
+     "s": 42740,
+     "e": 43080
+    },
+    {
+     "w": "Seiten.",
+     "s": 43080,
+     "e": 43460
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Tür",
+   "en": "door",
+   "ar": "باب",
+   "ex": "Am Samstag klingelt es an der Tür."
+  },
+  {
+   "w": "Postbote",
+   "en": "postman",
+   "ar": "اللي بيجيب البوستة",
+   "ex": "Der Postbote steht im Haus"
+  },
+  {
+   "w": "Paket",
+   "en": "parcel, package",
+   "ar": "باكو",
+   "ex": "hat ein Paket für mich"
+  },
+  {
+   "w": "Nachbarin",
+   "en": "neighbour (female)",
+   "ar": "الجارة",
+   "ex": "Meine Nachbarin öffnet ihre Tür"
+  },
+  {
+   "w": "Abend",
+   "en": "evening",
+   "ar": "بالليل",
+   "ex": "Am Abend komme ich nach Hause."
+  },
+  {
+   "w": "Dank",
+   "en": "thanks",
+   "ar": "شكر",
+   "ex": "Vielen Dank!"
+  },
+  {
+   "w": "Buch",
+   "en": "book",
+   "ar": "كتاب",
+   "ex": "Das ist ein Buch von meinem Bruder."
+  },
+  {
+   "w": "Bruder",
+   "en": "brother",
+   "ar": "أخ",
+   "ex": "ein Buch von meinem Bruder"
+  },
+  {
+   "w": "Wohnung",
+   "en": "flat, apartment",
+   "ar": "شقة",
+   "ex": "Ich gehe in meine Wohnung"
+  },
+  {
+   "w": "Seiten",
+   "en": "pages",
+   "ar": "صفحات",
+   "ex": "Am Abend lese ich zehn Seiten."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wer nimmt das Paket?",
+   "options": [
+    "a) Die Nachbarin",
+    "b) Der Bruder",
+    "c) Der Postbote zu Hause"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was ist im Paket?",
+   "options": [
+    "a) Ein Schirm",
+    "b) Ein Buch",
+    "c) Ein Kuchen"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wann liest die Person im Buch?",
+   "options": [
+    "a) Am Morgen",
+    "b) Am Mittag",
+    "c) Am Abend"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.95,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 840,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 44.0,
+  "word_count": 95
+ }
+}
