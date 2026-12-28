@@ -1,0 +1,2211 @@
+{
+ "id": "c1-the-desk-that-disappears",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Desk That Disappears",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-desk-that-disappears.mp3",
+ "duration_s": 133.88,
+ "sentences": [
+  {
+   "text": "The Desk That Disappears",
+   "s": 0,
+   "e": 1700,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Desk",
+     "s": 420,
+     "e": 720
+    },
+    {
+     "w": "That",
+     "s": 720,
+     "e": 980
+    },
+    {
+     "w": "Disappears",
+     "s": 980,
+     "e": 1700
+    }
+   ]
+  },
+  {
+   "text": "For twenty years the marketing software business sold a place to work.",
+   "s": 2520,
+   "e": 6540,
+   "words": [
+    {
+     "w": "For",
+     "s": 2520,
+     "e": 3080
+    },
+    {
+     "w": "twenty",
+     "s": 3080,
+     "e": 3230
+    },
+    {
+     "w": "years",
+     "s": 3380,
+     "e": 3620
+    },
+    {
+     "w": "the",
+     "s": 3780,
+     "e": 3880
+    },
+    {
+     "w": "marketing",
+     "s": 3880,
+     "e": 4240
+    },
+    {
+     "w": "software",
+     "s": 4240,
+     "e": 4800
+    },
+    {
+     "w": "business",
+     "s": 4800,
+     "e": 5200
+    },
+    {
+     "w": "sold",
+     "s": 5200,
+     "e": 5560
+    },
+    {
+     "w": "a",
+     "s": 5560,
+     "e": 5820
+    },
+    {
+     "w": "place",
+     "s": 5820,
+     "e": 6040
+    },
+    {
+     "w": "to",
+     "s": 6040,
+     "e": 6320
+    },
+    {
+     "w": "work.",
+     "s": 6320,
+     "e": 6540
+    }
+   ]
+  },
+  {
+   "text": "The pitch was a dashboard, a login, a seat for every person who needed one, and a renewal conversation once a year.",
+   "s": 7280,
+   "e": 14320,
+   "words": [
+    {
+     "w": "The",
+     "s": 7280,
+     "e": 7480
+    },
+    {
+     "w": "pitch",
+     "s": 7480,
+     "e": 7640
+    },
+    {
+     "w": "was",
+     "s": 7640,
+     "e": 7940
+    },
+    {
+     "w": "a",
+     "s": 7940,
+     "e": 8060
+    },
+    {
+     "w": "dashboard,",
+     "s": 8060,
+     "e": 8480
+    },
+    {
+     "w": "a",
+     "s": 8940,
+     "e": 9080
+    },
+    {
+     "w": "login,",
+     "s": 9080,
+     "e": 9360
+    },
+    {
+     "w": "a",
+     "s": 10020,
+     "e": 10120
+    },
+    {
+     "w": "seat",
+     "s": 10120,
+     "e": 10300
+    },
+    {
+     "w": "for",
+     "s": 10300,
+     "e": 10500
+    },
+    {
+     "w": "every",
+     "s": 10500,
+     "e": 10860
+    },
+    {
+     "w": "person",
+     "s": 10860,
+     "e": 11180
+    },
+    {
+     "w": "who",
+     "s": 11180,
+     "e": 11440
+    },
+    {
+     "w": "needed",
+     "s": 11440,
+     "e": 11660
+    },
+    {
+     "w": "one,",
+     "s": 11660,
+     "e": 11960
+    },
+    {
+     "w": "and",
+     "s": 12260,
+     "e": 12500
+    },
+    {
+     "w": "a",
+     "s": 12500,
+     "e": 12600
+    },
+    {
+     "w": "renewal",
+     "s": 12600,
+     "e": 12880
+    },
+    {
+     "w": "conversation",
+     "s": 12880,
+     "e": 13500
+    },
+    {
+     "w": "once",
+     "s": 13500,
+     "e": 13960
+    },
+    {
+     "w": "a",
+     "s": 13960,
+     "e": 14140
+    },
+    {
+     "w": "year.",
+     "s": 14140,
+     "e": 14320
+    }
+   ]
+  },
+  {
+   "text": "The new pitch is that there is no place to work, because the work happens in a chat window that was already open.",
+   "s": 15220,
+   "e": 21380,
+   "words": [
+    {
+     "w": "The",
+     "s": 15220,
+     "e": 15500
+    },
+    {
+     "w": "new",
+     "s": 15500,
+     "e": 15680
+    },
+    {
+     "w": "pitch",
+     "s": 15680,
+     "e": 15920
+    },
+    {
+     "w": "is",
+     "s": 15920,
+     "e": 16400
+    },
+    {
+     "w": "that",
+     "s": 16400,
+     "e": 16520
+    },
+    {
+     "w": "there",
+     "s": 16520,
+     "e": 16680
+    },
+    {
+     "w": "is",
+     "s": 16680,
+     "e": 16920
+    },
+    {
+     "w": "no",
+     "s": 16920,
+     "e": 17120
+    },
+    {
+     "w": "place",
+     "s": 17120,
+     "e": 17320
+    },
+    {
+     "w": "to",
+     "s": 17320,
+     "e": 17540
+    },
+    {
+     "w": "work,",
+     "s": 17540,
+     "e": 17760
+    },
+    {
+     "w": "because",
+     "s": 18020,
+     "e": 18380
+    },
+    {
+     "w": "the",
+     "s": 18380,
+     "e": 18540
+    },
+    {
+     "w": "work",
+     "s": 18540,
+     "e": 18720
+    },
+    {
+     "w": "happens",
+     "s": 18720,
+     "e": 19100
+    },
+    {
+     "w": "in",
+     "s": 19100,
+     "e": 19420
+    },
+    {
+     "w": "a",
+     "s": 19420,
+     "e": 19560
+    },
+    {
+     "w": "chat",
+     "s": 19560,
+     "e": 19780
+    },
+    {
+     "w": "window",
+     "s": 19780,
+     "e": 20100
+    },
+    {
+     "w": "that",
+     "s": 20100,
+     "e": 20460
+    },
+    {
+     "w": "was",
+     "s": 20460,
+     "e": 20580
+    },
+    {
+     "w": "already",
+     "s": 20580,
+     "e": 21000
+    },
+    {
+     "w": "open.",
+     "s": 21000,
+     "e": 21380
+    }
+   ]
+  },
+  {
+   "text": "In the middle of December a model company launched a workspace for marketing teams.",
+   "s": 22260,
+   "e": 26340,
+   "words": [
+    {
+     "w": "In",
+     "s": 22260,
+     "e": 22440
+    },
+    {
+     "w": "the",
+     "s": 22440,
+     "e": 22540
+    },
+    {
+     "w": "middle",
+     "s": 22540,
+     "e": 22700
+    },
+    {
+     "w": "of",
+     "s": 22700,
+     "e": 22860
+    },
+    {
+     "w": "December",
+     "s": 22860,
+     "e": 23180
+    },
+    {
+     "w": "a",
+     "s": 23560,
+     "e": 23720
+    },
+    {
+     "w": "model",
+     "s": 23720,
+     "e": 23920
+    },
+    {
+     "w": "company",
+     "s": 23920,
+     "e": 24320
+    },
+    {
+     "w": "launched",
+     "s": 24320,
+     "e": 24640
+    },
+    {
+     "w": "a",
+     "s": 24640,
+     "e": 24880
+    },
+    {
+     "w": "workspace",
+     "s": 24880,
+     "e": 25280
+    },
+    {
+     "w": "for",
+     "s": 25280,
+     "e": 25620
+    },
+    {
+     "w": "marketing",
+     "s": 25620,
+     "e": 25940
+    },
+    {
+     "w": "teams.",
+     "s": 25940,
+     "e": 26340
+    }
+   ]
+  },
+  {
+   "text": "A brief goes in, campaign drafts come out, and nearly fifty marketing tools are connected behind it, with creative software and design tools among them.",
+   "s": 26340,
+   "e": 35800,
+   "words": [
+    {
+     "w": "A",
+     "s": 26340,
+     "e": 27140
+    },
+    {
+     "w": "brief",
+     "s": 27140,
+     "e": 27360
+    },
+    {
+     "w": "goes",
+     "s": 27360,
+     "e": 27600
+    },
+    {
+     "w": "in,",
+     "s": 27600,
+     "e": 27920
+    },
+    {
+     "w": "campaign",
+     "s": 28580,
+     "e": 28700
+    },
+    {
+     "w": "drafts",
+     "s": 28700,
+     "e": 29120
+    },
+    {
+     "w": "come",
+     "s": 29120,
+     "e": 29420
+    },
+    {
+     "w": "out,",
+     "s": 29420,
+     "e": 29700
+    },
+    {
+     "w": "and",
+     "s": 30060,
+     "e": 30220
+    },
+    {
+     "w": "nearly",
+     "s": 30220,
+     "e": 30500
+    },
+    {
+     "w": "fifty",
+     "s": 30500,
+     "e": 30710
+    },
+    {
+     "w": "marketing",
+     "s": 30920,
+     "e": 31300
+    },
+    {
+     "w": "tools",
+     "s": 31300,
+     "e": 31660
+    },
+    {
+     "w": "are",
+     "s": 31660,
+     "e": 31920
+    },
+    {
+     "w": "connected",
+     "s": 31920,
+     "e": 32320
+    },
+    {
+     "w": "behind",
+     "s": 32320,
+     "e": 32740
+    },
+    {
+     "w": "it,",
+     "s": 32740,
+     "e": 33080
+    },
+    {
+     "w": "with",
+     "s": 33280,
+     "e": 33480
+    },
+    {
+     "w": "creative",
+     "s": 33480,
+     "e": 33860
+    },
+    {
+     "w": "software",
+     "s": 33860,
+     "e": 34320
+    },
+    {
+     "w": "and",
+     "s": 34320,
+     "e": 34620
+    },
+    {
+     "w": "design",
+     "s": 34620,
+     "e": 34940
+    },
+    {
+     "w": "tools",
+     "s": 34940,
+     "e": 35220
+    },
+    {
+     "w": "among",
+     "s": 35220,
+     "e": 35460
+    },
+    {
+     "w": "them.",
+     "s": 35460,
+     "e": 35800
+    }
+   ]
+  },
+  {
+   "text": "A demand generation director told a trade newsletter that setting up a campaign fell from an hour or two to under ten minutes.",
+   "s": 36520,
+   "e": 43620,
+   "words": [
+    {
+     "w": "A",
+     "s": 36520,
+     "e": 36660
+    },
+    {
+     "w": "demand",
+     "s": 36660,
+     "e": 36980
+    },
+    {
+     "w": "generation",
+     "s": 36980,
+     "e": 37440
+    },
+    {
+     "w": "director",
+     "s": 37440,
+     "e": 37940
+    },
+    {
+     "w": "told",
+     "s": 37940,
+     "e": 38280
+    },
+    {
+     "w": "a",
+     "s": 38280,
+     "e": 38540
+    },
+    {
+     "w": "trade",
+     "s": 38540,
+     "e": 38800
+    },
+    {
+     "w": "newsletter",
+     "s": 38800,
+     "e": 39240
+    },
+    {
+     "w": "that",
+     "s": 39240,
+     "e": 39780
+    },
+    {
+     "w": "setting",
+     "s": 39780,
+     "e": 40040
+    },
+    {
+     "w": "up",
+     "s": 40040,
+     "e": 40220
+    },
+    {
+     "w": "a",
+     "s": 40220,
+     "e": 40400
+    },
+    {
+     "w": "campaign",
+     "s": 40400,
+     "e": 40780
+    },
+    {
+     "w": "fell",
+     "s": 40780,
+     "e": 41100
+    },
+    {
+     "w": "from",
+     "s": 41100,
+     "e": 41380
+    },
+    {
+     "w": "an",
+     "s": 41380,
+     "e": 41620
+    },
+    {
+     "w": "hour",
+     "s": 41620,
+     "e": 41900
+    },
+    {
+     "w": "or",
+     "s": 41900,
+     "e": 42040
+    },
+    {
+     "w": "two",
+     "s": 42040,
+     "e": 42340
+    },
+    {
+     "w": "to",
+     "s": 42340,
+     "e": 42620
+    },
+    {
+     "w": "under",
+     "s": 42620,
+     "e": 42920
+    },
+    {
+     "w": "ten",
+     "s": 42920,
+     "e": 43080
+    },
+    {
+     "w": "minutes.",
+     "s": 43240,
+     "e": 43620
+    }
+   ]
+  },
+  {
+   "text": "Her team could ask where the money was being wasted, she said, and change the campaign while still in the conversation.",
+   "s": 44340,
+   "e": 49980,
+   "words": [
+    {
+     "w": "Her",
+     "s": 44340,
+     "e": 44420
+    },
+    {
+     "w": "team",
+     "s": 44420,
+     "e": 44620
+    },
+    {
+     "w": "could",
+     "s": 44620,
+     "e": 44820
+    },
+    {
+     "w": "ask",
+     "s": 44820,
+     "e": 45080
+    },
+    {
+     "w": "where",
+     "s": 45080,
+     "e": 45380
+    },
+    {
+     "w": "the",
+     "s": 45380,
+     "e": 45560
+    },
+    {
+     "w": "money",
+     "s": 45560,
+     "e": 45740
+    },
+    {
+     "w": "was",
+     "s": 45740,
+     "e": 45940
+    },
+    {
+     "w": "being",
+     "s": 45940,
+     "e": 46140
+    },
+    {
+     "w": "wasted,",
+     "s": 46140,
+     "e": 46580
+    },
+    {
+     "w": "she",
+     "s": 46720,
+     "e": 46860
+    },
+    {
+     "w": "said,",
+     "s": 46860,
+     "e": 47080
+    },
+    {
+     "w": "and",
+     "s": 47440,
+     "e": 47700
+    },
+    {
+     "w": "change",
+     "s": 47700,
+     "e": 47980
+    },
+    {
+     "w": "the",
+     "s": 47980,
+     "e": 48180
+    },
+    {
+     "w": "campaign",
+     "s": 48180,
+     "e": 48580
+    },
+    {
+     "w": "while",
+     "s": 48580,
+     "e": 48860
+    },
+    {
+     "w": "still",
+     "s": 48860,
+     "e": 49140
+    },
+    {
+     "w": "in",
+     "s": 49140,
+     "e": 49340
+    },
+    {
+     "w": "the",
+     "s": 49340,
+     "e": 49460
+    },
+    {
+     "w": "conversation.",
+     "s": 49460,
+     "e": 49980
+    }
+   ]
+  },
+  {
+   "text": "Read that again, because the interesting number is not the ten minutes.",
+   "s": 50960,
+   "e": 54220,
+   "words": [
+    {
+     "w": "Read",
+     "s": 50960,
+     "e": 51140
+    },
+    {
+     "w": "that",
+     "s": 51140,
+     "e": 51320
+    },
+    {
+     "w": "again,",
+     "s": 51320,
+     "e": 51600
+    },
+    {
+     "w": "because",
+     "s": 51940,
+     "e": 52160
+    },
+    {
+     "w": "the",
+     "s": 52160,
+     "e": 52340
+    },
+    {
+     "w": "interesting",
+     "s": 52340,
+     "e": 52760
+    },
+    {
+     "w": "number",
+     "s": 52760,
+     "e": 53040
+    },
+    {
+     "w": "is",
+     "s": 53040,
+     "e": 53280
+    },
+    {
+     "w": "not",
+     "s": 53280,
+     "e": 53500
+    },
+    {
+     "w": "the",
+     "s": 53500,
+     "e": 53700
+    },
+    {
+     "w": "ten",
+     "s": 53700,
+     "e": 53800
+    },
+    {
+     "w": "minutes.",
+     "s": 53900,
+     "e": 54220
+    }
+   ]
+  },
+  {
+   "text": "It is the place where the change happened.",
+   "s": 54220,
+   "e": 56620,
+   "words": [
+    {
+     "w": "It",
+     "s": 54220,
+     "e": 54840
+    },
+    {
+     "w": "is",
+     "s": 54840,
+     "e": 54960
+    },
+    {
+     "w": "the",
+     "s": 54960,
+     "e": 55140
+    },
+    {
+     "w": "place",
+     "s": 55140,
+     "e": 55360
+    },
+    {
+     "w": "where",
+     "s": 55360,
+     "e": 55660
+    },
+    {
+     "w": "the",
+     "s": 55660,
+     "e": 55820
+    },
+    {
+     "w": "change",
+     "s": 55820,
+     "e": 56120
+    },
+    {
+     "w": "happened.",
+     "s": 56120,
+     "e": 56620
+    }
+   ]
+  },
+  {
+   "text": "The tool did not get faster.",
+   "s": 57400,
+   "e": 58580,
+   "words": [
+    {
+     "w": "The",
+     "s": 57400,
+     "e": 57540
+    },
+    {
+     "w": "tool",
+     "s": 57540,
+     "e": 57700
+    },
+    {
+     "w": "did",
+     "s": 57700,
+     "e": 57880
+    },
+    {
+     "w": "not",
+     "s": 57880,
+     "e": 58040
+    },
+    {
+     "w": "get",
+     "s": 58040,
+     "e": 58180
+    },
+    {
+     "w": "faster.",
+     "s": 58180,
+     "e": 58580
+    }
+   ]
+  },
+  {
+   "text": "The tool stopped being a destination.",
+   "s": 59180,
+   "e": 60860,
+   "words": [
+    {
+     "w": "The",
+     "s": 59180,
+     "e": 59300
+    },
+    {
+     "w": "tool",
+     "s": 59300,
+     "e": 59500
+    },
+    {
+     "w": "stopped",
+     "s": 59500,
+     "e": 59900
+    },
+    {
+     "w": "being",
+     "s": 59900,
+     "e": 60200
+    },
+    {
+     "w": "a",
+     "s": 60200,
+     "e": 60380
+    },
+    {
+     "w": "destination.",
+     "s": 60380,
+     "e": 60860
+    }
+   ]
+  },
+  {
+   "text": "This is the quiet part of every platform shift, and it is always about where the archive lives.",
+   "s": 62160,
+   "e": 67340,
+   "words": [
+    {
+     "w": "This",
+     "s": 62160,
+     "e": 62300
+    },
+    {
+     "w": "is",
+     "s": 62300,
+     "e": 62460
+    },
+    {
+     "w": "the",
+     "s": 62460,
+     "e": 62620
+    },
+    {
+     "w": "quiet",
+     "s": 62620,
+     "e": 62940
+    },
+    {
+     "w": "part",
+     "s": 62940,
+     "e": 63220
+    },
+    {
+     "w": "of",
+     "s": 63220,
+     "e": 63460
+    },
+    {
+     "w": "every",
+     "s": 63460,
+     "e": 63800
+    },
+    {
+     "w": "platform",
+     "s": 63800,
+     "e": 64260
+    },
+    {
+     "w": "shift,",
+     "s": 64260,
+     "e": 64600
+    },
+    {
+     "w": "and",
+     "s": 65000,
+     "e": 65100
+    },
+    {
+     "w": "it",
+     "s": 65100,
+     "e": 65220
+    },
+    {
+     "w": "is",
+     "s": 65220,
+     "e": 65340
+    },
+    {
+     "w": "always",
+     "s": 65340,
+     "e": 65680
+    },
+    {
+     "w": "about",
+     "s": 65680,
+     "e": 66000
+    },
+    {
+     "w": "where",
+     "s": 66000,
+     "e": 66300
+    },
+    {
+     "w": "the",
+     "s": 66300,
+     "e": 66520
+    },
+    {
+     "w": "archive",
+     "s": 66520,
+     "e": 66960
+    },
+    {
+     "w": "lives.",
+     "s": 66960,
+     "e": 67340
+    }
+   ]
+  },
+  {
+   "text": "Half the reason a team keeps a tool is that the old work is in it.",
+   "s": 68480,
+   "e": 71980,
+   "words": [
+    {
+     "w": "Half",
+     "s": 68480,
+     "e": 68620
+    },
+    {
+     "w": "the",
+     "s": 68620,
+     "e": 68800
+    },
+    {
+     "w": "reason",
+     "s": 68800,
+     "e": 69020
+    },
+    {
+     "w": "a",
+     "s": 69020,
+     "e": 69240
+    },
+    {
+     "w": "team",
+     "s": 69240,
+     "e": 69460
+    },
+    {
+     "w": "keeps",
+     "s": 69460,
+     "e": 69760
+    },
+    {
+     "w": "a",
+     "s": 69760,
+     "e": 69920
+    },
+    {
+     "w": "tool",
+     "s": 69920,
+     "e": 70140
+    },
+    {
+     "w": "is",
+     "s": 70140,
+     "e": 70540
+    },
+    {
+     "w": "that",
+     "s": 70540,
+     "e": 70680
+    },
+    {
+     "w": "the",
+     "s": 70680,
+     "e": 70800
+    },
+    {
+     "w": "old",
+     "s": 70800,
+     "e": 71040
+    },
+    {
+     "w": "work",
+     "s": 71040,
+     "e": 71280
+    },
+    {
+     "w": "is",
+     "s": 71280,
+     "e": 71460
+    },
+    {
+     "w": "in",
+     "s": 71460,
+     "e": 71580
+    },
+    {
+     "w": "it.",
+     "s": 71580,
+     "e": 71980
+    }
+   ]
+  },
+  {
+   "text": "The deck everyone copies, the approved logo, the last campaign that actually worked, the history that makes next quarter's plan a small edit rather than a new document.",
+   "s": 72400,
+   "e": 81920,
+   "words": [
+    {
+     "w": "The",
+     "s": 72400,
+     "e": 72620
+    },
+    {
+     "w": "deck",
+     "s": 72620,
+     "e": 72820
+    },
+    {
+     "w": "everyone",
+     "s": 72820,
+     "e": 73220
+    },
+    {
+     "w": "copies,",
+     "s": 73220,
+     "e": 73580
+    },
+    {
+     "w": "the",
+     "s": 73920,
+     "e": 74100
+    },
+    {
+     "w": "approved",
+     "s": 74100,
+     "e": 74400
+    },
+    {
+     "w": "logo,",
+     "s": 74400,
+     "e": 74760
+    },
+    {
+     "w": "the",
+     "s": 75180,
+     "e": 75440
+    },
+    {
+     "w": "last",
+     "s": 75440,
+     "e": 75680
+    },
+    {
+     "w": "campaign",
+     "s": 75680,
+     "e": 76080
+    },
+    {
+     "w": "that",
+     "s": 76080,
+     "e": 76360
+    },
+    {
+     "w": "actually",
+     "s": 76360,
+     "e": 76760
+    },
+    {
+     "w": "worked,",
+     "s": 76760,
+     "e": 77140
+    },
+    {
+     "w": "the",
+     "s": 77600,
+     "e": 77880
+    },
+    {
+     "w": "history",
+     "s": 77880,
+     "e": 78200
+    },
+    {
+     "w": "that",
+     "s": 78200,
+     "e": 78480
+    },
+    {
+     "w": "makes",
+     "s": 78480,
+     "e": 78700
+    },
+    {
+     "w": "next",
+     "s": 78700,
+     "e": 79080
+    },
+    {
+     "w": "quarter's",
+     "s": 79080,
+     "e": 79520
+    },
+    {
+     "w": "plan",
+     "s": 79520,
+     "e": 79700
+    },
+    {
+     "w": "a",
+     "s": 79700,
+     "e": 79960
+    },
+    {
+     "w": "small",
+     "s": 79960,
+     "e": 80260
+    },
+    {
+     "w": "edit",
+     "s": 80260,
+     "e": 80560
+    },
+    {
+     "w": "rather",
+     "s": 80560,
+     "e": 80960
+    },
+    {
+     "w": "than",
+     "s": 80960,
+     "e": 81220
+    },
+    {
+     "w": "a",
+     "s": 81220,
+     "e": 81340
+    },
+    {
+     "w": "new",
+     "s": 81340,
+     "e": 81480
+    },
+    {
+     "w": "document.",
+     "s": 81480,
+     "e": 81920
+    }
+   ]
+  },
+  {
+   "text": "Put that archive inside a chat window and the vendor's renewal conversation changes character.",
+   "s": 81920,
+   "e": 87580,
+   "words": [
+    {
+     "w": "Put",
+     "s": 81920,
+     "e": 82900
+    },
+    {
+     "w": "that",
+     "s": 82900,
+     "e": 83080
+    },
+    {
+     "w": "archive",
+     "s": 83080,
+     "e": 83500
+    },
+    {
+     "w": "inside",
+     "s": 83500,
+     "e": 83920
+    },
+    {
+     "w": "a",
+     "s": 83920,
+     "e": 84080
+    },
+    {
+     "w": "chat",
+     "s": 84080,
+     "e": 84300
+    },
+    {
+     "w": "window",
+     "s": 84300,
+     "e": 84600
+    },
+    {
+     "w": "and",
+     "s": 84600,
+     "e": 85120
+    },
+    {
+     "w": "the",
+     "s": 85120,
+     "e": 85280
+    },
+    {
+     "w": "vendor's",
+     "s": 85280,
+     "e": 85680
+    },
+    {
+     "w": "renewal",
+     "s": 85680,
+     "e": 85940
+    },
+    {
+     "w": "conversation",
+     "s": 85940,
+     "e": 86520
+    },
+    {
+     "w": "changes",
+     "s": 86520,
+     "e": 87100
+    },
+    {
+     "w": "character.",
+     "s": 87100,
+     "e": 87580
+    }
+   ]
+  },
+  {
+   "text": "It is no longer a negotiation about price and seats.",
+   "s": 88240,
+   "e": 90900,
+   "words": [
+    {
+     "w": "It",
+     "s": 88240,
+     "e": 88420
+    },
+    {
+     "w": "is",
+     "s": 88420,
+     "e": 88520
+    },
+    {
+     "w": "no",
+     "s": 88520,
+     "e": 88680
+    },
+    {
+     "w": "longer",
+     "s": 88680,
+     "e": 88920
+    },
+    {
+     "w": "a",
+     "s": 88920,
+     "e": 89100
+    },
+    {
+     "w": "negotiation",
+     "s": 89100,
+     "e": 89620
+    },
+    {
+     "w": "about",
+     "s": 89620,
+     "e": 89980
+    },
+    {
+     "w": "price",
+     "s": 89980,
+     "e": 90300
+    },
+    {
+     "w": "and",
+     "s": 90300,
+     "e": 90600
+    },
+    {
+     "w": "seats.",
+     "s": 90600,
+     "e": 90900
+    }
+   ]
+  },
+  {
+   "text": "It is a competition to be the place the work returns to, held several times a week, decided by whoever has the folder.",
+   "s": 91380,
+   "e": 97780,
+   "words": [
+    {
+     "w": "It",
+     "s": 91380,
+     "e": 91560
+    },
+    {
+     "w": "is",
+     "s": 91560,
+     "e": 91660
+    },
+    {
+     "w": "a",
+     "s": 91660,
+     "e": 91780
+    },
+    {
+     "w": "competition",
+     "s": 91780,
+     "e": 92140
+    },
+    {
+     "w": "to",
+     "s": 92140,
+     "e": 92500
+    },
+    {
+     "w": "be",
+     "s": 92500,
+     "e": 92620
+    },
+    {
+     "w": "the",
+     "s": 92620,
+     "e": 92760
+    },
+    {
+     "w": "place",
+     "s": 92760,
+     "e": 92980
+    },
+    {
+     "w": "the",
+     "s": 92980,
+     "e": 93180
+    },
+    {
+     "w": "work",
+     "s": 93180,
+     "e": 93400
+    },
+    {
+     "w": "returns",
+     "s": 93400,
+     "e": 93800
+    },
+    {
+     "w": "to,",
+     "s": 93800,
+     "e": 94200
+    },
+    {
+     "w": "held",
+     "s": 94540,
+     "e": 94820
+    },
+    {
+     "w": "several",
+     "s": 94820,
+     "e": 95160
+    },
+    {
+     "w": "times",
+     "s": 95160,
+     "e": 95440
+    },
+    {
+     "w": "a",
+     "s": 95440,
+     "e": 95620
+    },
+    {
+     "w": "week,",
+     "s": 95620,
+     "e": 95800
+    },
+    {
+     "w": "decided",
+     "s": 96080,
+     "e": 96500
+    },
+    {
+     "w": "by",
+     "s": 96500,
+     "e": 96760
+    },
+    {
+     "w": "whoever",
+     "s": 96760,
+     "e": 97000
+    },
+    {
+     "w": "has",
+     "s": 97000,
+     "e": 97360
+    },
+    {
+     "w": "the",
+     "s": 97360,
+     "e": 97520
+    },
+    {
+     "w": "folder.",
+     "s": 97520,
+     "e": 97780
+    }
+   ]
+  },
+  {
+   "text": "The tool vendors know this, which is why the interesting question about the last two weeks is not whether the assistant can write a brief.",
+   "s": 98560,
+   "e": 105100,
+   "words": [
+    {
+     "w": "The",
+     "s": 98560,
+     "e": 98880
+    },
+    {
+     "w": "tool",
+     "s": 98880,
+     "e": 98960
+    },
+    {
+     "w": "vendors",
+     "s": 99040,
+     "e": 99280
+    },
+    {
+     "w": "know",
+     "s": 99280,
+     "e": 99600
+    },
+    {
+     "w": "this,",
+     "s": 99600,
+     "e": 99900
+    },
+    {
+     "w": "which",
+     "s": 100120,
+     "e": 100360
+    },
+    {
+     "w": "is",
+     "s": 100360,
+     "e": 100480
+    },
+    {
+     "w": "why",
+     "s": 100480,
+     "e": 100680
+    },
+    {
+     "w": "the",
+     "s": 100680,
+     "e": 100800
+    },
+    {
+     "w": "interesting",
+     "s": 100800,
+     "e": 101180
+    },
+    {
+     "w": "question",
+     "s": 101180,
+     "e": 101520
+    },
+    {
+     "w": "about",
+     "s": 101520,
+     "e": 101820
+    },
+    {
+     "w": "the",
+     "s": 101820,
+     "e": 101960
+    },
+    {
+     "w": "last",
+     "s": 101960,
+     "e": 102160
+    },
+    {
+     "w": "two",
+     "s": 102160,
+     "e": 102380
+    },
+    {
+     "w": "weeks",
+     "s": 102380,
+     "e": 102640
+    },
+    {
+     "w": "is",
+     "s": 102640,
+     "e": 103100
+    },
+    {
+     "w": "not",
+     "s": 103100,
+     "e": 103320
+    },
+    {
+     "w": "whether",
+     "s": 103320,
+     "e": 103600
+    },
+    {
+     "w": "the",
+     "s": 103600,
+     "e": 103840
+    },
+    {
+     "w": "assistant",
+     "s": 103840,
+     "e": 104200
+    },
+    {
+     "w": "can",
+     "s": 104200,
+     "e": 104520
+    },
+    {
+     "w": "write",
+     "s": 104520,
+     "e": 104720
+    },
+    {
+     "w": "a",
+     "s": 104720,
+     "e": 104880
+    },
+    {
+     "w": "brief.",
+     "s": 104880,
+     "e": 105100
+    }
+   ]
+  },
+  {
+   "text": "It is who is allowed to hold the briefs.",
+   "s": 105660,
+   "e": 107520,
+   "words": [
+    {
+     "w": "It",
+     "s": 105660,
+     "e": 105840
+    },
+    {
+     "w": "is",
+     "s": 105840,
+     "e": 105960
+    },
+    {
+     "w": "who",
+     "s": 105960,
+     "e": 106220
+    },
+    {
+     "w": "is",
+     "s": 106220,
+     "e": 106360
+    },
+    {
+     "w": "allowed",
+     "s": 106360,
+     "e": 106640
+    },
+    {
+     "w": "to",
+     "s": 106640,
+     "e": 106860
+    },
+    {
+     "w": "hold",
+     "s": 106860,
+     "e": 107140
+    },
+    {
+     "w": "the",
+     "s": 107140,
+     "e": 107320
+    },
+    {
+     "w": "briefs.",
+     "s": 107320,
+     "e": 107520
+    }
+   ]
+  },
+  {
+   "text": "There is a lesson here that outlives any product launch.",
+   "s": 108400,
+   "e": 111080,
+   "words": [
+    {
+     "w": "There",
+     "s": 108400,
+     "e": 108800
+    },
+    {
+     "w": "is",
+     "s": 108800,
+     "e": 108920
+    },
+    {
+     "w": "a",
+     "s": 108920,
+     "e": 109040
+    },
+    {
+     "w": "lesson",
+     "s": 109040,
+     "e": 109240
+    },
+    {
+     "w": "here",
+     "s": 109240,
+     "e": 109520
+    },
+    {
+     "w": "that",
+     "s": 109520,
+     "e": 109700
+    },
+    {
+     "w": "outlives",
+     "s": 109700,
+     "e": 110100
+    },
+    {
+     "w": "any",
+     "s": 110100,
+     "e": 110380
+    },
+    {
+     "w": "product",
+     "s": 110380,
+     "e": 110800
+    },
+    {
+     "w": "launch.",
+     "s": 110800,
+     "e": 111080
+    }
+   ]
+  },
+  {
+   "text": "Software that holds your history is never really replaced; it is abandoned, and abandonment is much slower and much more expensive than switching.",
+   "s": 111080,
+   "e": 120220,
+   "words": [
+    {
+     "w": "Software",
+     "s": 111080,
+     "e": 112120
+    },
+    {
+     "w": "that",
+     "s": 112120,
+     "e": 112480
+    },
+    {
+     "w": "holds",
+     "s": 112480,
+     "e": 112740
+    },
+    {
+     "w": "your",
+     "s": 112740,
+     "e": 112900
+    },
+    {
+     "w": "history",
+     "s": 112900,
+     "e": 113220
+    },
+    {
+     "w": "is",
+     "s": 113220,
+     "e": 113640
+    },
+    {
+     "w": "never",
+     "s": 113640,
+     "e": 113840
+    },
+    {
+     "w": "really",
+     "s": 113840,
+     "e": 114180
+    },
+    {
+     "w": "replaced;",
+     "s": 114180,
+     "e": 114640
+    },
+    {
+     "w": "it",
+     "s": 115360,
+     "e": 115460
+    },
+    {
+     "w": "is",
+     "s": 115460,
+     "e": 115580
+    },
+    {
+     "w": "abandoned,",
+     "s": 115580,
+     "e": 115960
+    },
+    {
+     "w": "and",
+     "s": 116600,
+     "e": 116720
+    },
+    {
+     "w": "abandonment",
+     "s": 116720,
+     "e": 117140
+    },
+    {
+     "w": "is",
+     "s": 117140,
+     "e": 117520
+    },
+    {
+     "w": "much",
+     "s": 117520,
+     "e": 117800
+    },
+    {
+     "w": "slower",
+     "s": 117800,
+     "e": 118140
+    },
+    {
+     "w": "and",
+     "s": 118140,
+     "e": 118700
+    },
+    {
+     "w": "much",
+     "s": 118700,
+     "e": 118900
+    },
+    {
+     "w": "more",
+     "s": 118900,
+     "e": 119100
+    },
+    {
+     "w": "expensive",
+     "s": 119100,
+     "e": 119480
+    },
+    {
+     "w": "than",
+     "s": 119480,
+     "e": 119860
+    },
+    {
+     "w": "switching.",
+     "s": 119860,
+     "e": 120220
+    }
+   ]
+  },
+  {
+   "text": "Every platform that wins the archive wins the argument about the next five years, and every platform that loses it keeps a customer who is polite, pays on time, and no longer opens the app.",
+   "s": 120840,
+   "e": 133520,
+   "words": [
+    {
+     "w": "Every",
+     "s": 120840,
+     "e": 121080
+    },
+    {
+     "w": "platform",
+     "s": 121080,
+     "e": 121460
+    },
+    {
+     "w": "that",
+     "s": 121460,
+     "e": 121920
+    },
+    {
+     "w": "wins",
+     "s": 121920,
+     "e": 122240
+    },
+    {
+     "w": "the",
+     "s": 122240,
+     "e": 122500
+    },
+    {
+     "w": "archive",
+     "s": 122500,
+     "e": 123060
+    },
+    {
+     "w": "wins",
+     "s": 123060,
+     "e": 123600
+    },
+    {
+     "w": "the",
+     "s": 123600,
+     "e": 123820
+    },
+    {
+     "w": "argument",
+     "s": 123820,
+     "e": 124320
+    },
+    {
+     "w": "about",
+     "s": 124320,
+     "e": 124760
+    },
+    {
+     "w": "the",
+     "s": 124760,
+     "e": 124960
+    },
+    {
+     "w": "next",
+     "s": 124960,
+     "e": 125200
+    },
+    {
+     "w": "five",
+     "s": 125200,
+     "e": 125500
+    },
+    {
+     "w": "years,",
+     "s": 125500,
+     "e": 125900
+    },
+    {
+     "w": "and",
+     "s": 126500,
+     "e": 126800
+    },
+    {
+     "w": "every",
+     "s": 126800,
+     "e": 127060
+    },
+    {
+     "w": "platform",
+     "s": 127060,
+     "e": 127520
+    },
+    {
+     "w": "that",
+     "s": 127520,
+     "e": 127720
+    },
+    {
+     "w": "loses",
+     "s": 127720,
+     "e": 128020
+    },
+    {
+     "w": "it",
+     "s": 128020,
+     "e": 128360
+    },
+    {
+     "w": "keeps",
+     "s": 128360,
+     "e": 128800
+    },
+    {
+     "w": "a",
+     "s": 128800,
+     "e": 129020
+    },
+    {
+     "w": "customer",
+     "s": 129020,
+     "e": 129400
+    },
+    {
+     "w": "who",
+     "s": 129400,
+     "e": 129660
+    },
+    {
+     "w": "is",
+     "s": 129660,
+     "e": 129800
+    },
+    {
+     "w": "polite,",
+     "s": 129800,
+     "e": 130220
+    },
+    {
+     "w": "pays",
+     "s": 130520,
+     "e": 130860
+    },
+    {
+     "w": "on",
+     "s": 130860,
+     "e": 131140
+    },
+    {
+     "w": "time,",
+     "s": 131140,
+     "e": 131500
+    },
+    {
+     "w": "and",
+     "s": 131840,
+     "e": 132040
+    },
+    {
+     "w": "no",
+     "s": 132040,
+     "e": 132300
+    },
+    {
+     "w": "longer",
+     "s": 132300,
+     "e": 132640
+    },
+    {
+     "w": "opens",
+     "s": 132640,
+     "e": 133080
+    },
+    {
+     "w": "the",
+     "s": 133080,
+     "e": 133280
+    },
+    {
+     "w": "app.",
+     "s": 133280,
+     "e": 133520
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "dashboard",
+   "en": "a screen that gathers key numbers in one place",
+   "ar": "لوحة معلومات",
+   "ex": "The pitch was a dashboard, a login"
+  },
+  {
+   "w": "seat",
+   "en": "one user's paid place in a software product",
+   "ar": "مقعد/يوزر",
+   "ex": "a seat for every person who needed one"
+  },
+  {
+   "w": "renewal",
+   "en": "the point when an agreement is extended",
+   "ar": "تجديد",
+   "ex": "a renewal conversation once a year"
+  },
+  {
+   "w": "archive",
+   "en": "the stored record of past work",
+   "ar": "أرشيف",
+   "ex": "where the archive lives"
+  },
+  {
+   "w": "destination",
+   "en": "the place people go to do something",
+   "ar": "مكان تقصده",
+   "ex": "The tool stopped being a destination."
+  },
+  {
+   "w": "abandoned",
+   "en": "left behind and no longer used",
+   "ar": "مهجور",
+   "ex": "it is abandoned"
+  },
+  {
+   "w": "abandonment",
+   "en": "the act of leaving something behind",
+   "ar": "هجر",
+   "ex": "abandonment is much slower"
+  },
+  {
+   "w": "switch",
+   "en": "to move from one product to another",
+   "ar": "ينقل",
+   "ex": "much more expensive than switching"
+  },
+  {
+   "w": "outlives",
+   "en": "continues to exist after something else ends",
+   "ar": "يعيش أكتر من",
+   "ex": "a lesson here that outlives any product launch"
+  },
+  {
+   "w": "polite",
+   "en": "behaving with good manners",
+   "ar": "مؤدب",
+   "ex": "keeps a customer who is polite"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the old pitch for marketing software?",
+   "options": [
+    "a) A place to work: a dashboard, a login and a seat per person",
+    "b) A chat window that writes the brief",
+    "c) A free trial with no renewal"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the piece say is the interesting part of the ten-minute campaign setup?",
+   "options": [
+    "a) That the tool got faster",
+    "b) That the change happened somewhere other than the tool, which stopped being a destination",
+    "c) That campaigns now cost less"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the piece say holding the archive matters so much?",
+   "options": [
+    "a) Because archives are expensive to store",
+    "b) Because customers rarely keep old work",
+    "c) Because the platform that holds the history is abandoned much more slowly than it is switched"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.74,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 720,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 133.88,
+  "word_count": 387
+ }
+}
