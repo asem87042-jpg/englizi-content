@@ -1175,12 +1175,26 @@
    "audio": "audio/a1-der-regentag.mp3",
    "audioSha256": "2764f507ad895a58f91d5eae91189d596b63ae49284642806e7233b35b19e9f6",
    "image": "images/a1-der-regentag.jpg"
+  },
+  {
+   "id": "c1-the-licence-as-a-weapon",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Licence as a Weapon",
+   "category": "Deep Dive",
+   "date": "2026-12-28",
+   "words": 336,
+   "durationS": 116.32,
+   "file": "articles/c1-the-licence-as-a-weapon.json",
+   "audio": "audio/c1-the-licence-as-a-weapon.mp3",
+   "audioSha256": "0f6c5254b336f8eb499a06d77b9801cfe7f2890fdae86f1406c09001f9b97dfd",
+   "image": "images/c1-the-licence-as-a-weapon.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-27",
- "version": 85,
+ "updatedAt": "2026-12-28",
+ "version": 86,
  "series": [
   {
    "id": "series-phrasal-verbs",
