@@ -1,0 +1,1896 @@
+{
+ "id": "c1-the-supplier-in-the-margin",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Supplier in the Margin",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-supplier-in-the-margin.mp3",
+ "duration_s": 107.8,
+ "sentences": [
+  {
+   "text": "The Supplier in the Margin",
+   "s": 0,
+   "e": 1700,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Supplier",
+     "s": 380,
+     "e": 880
+    },
+    {
+     "w": "in",
+     "s": 880,
+     "e": 1220
+    },
+    {
+     "w": "the",
+     "s": 1220,
+     "e": 1340
+    },
+    {
+     "w": "Margin",
+     "s": 1340,
+     "e": 1700
+    }
+   ]
+  },
+  {
+   "text": "Ask a retailer where its margin comes from and it will usually describe a price.",
+   "s": 2880,
+   "e": 7220,
+   "words": [
+    {
+     "w": "Ask",
+     "s": 2880,
+     "e": 2960
+    },
+    {
+     "w": "a",
+     "s": 2960,
+     "e": 3140
+    },
+    {
+     "w": "retailer",
+     "s": 3140,
+     "e": 3560
+    },
+    {
+     "w": "where",
+     "s": 3560,
+     "e": 3980
+    },
+    {
+     "w": "its",
+     "s": 3980,
+     "e": 4180
+    },
+    {
+     "w": "margin",
+     "s": 4180,
+     "e": 4560
+    },
+    {
+     "w": "comes",
+     "s": 4560,
+     "e": 4900
+    },
+    {
+     "w": "from",
+     "s": 4900,
+     "e": 5240
+    },
+    {
+     "w": "and",
+     "s": 5580,
+     "e": 5720
+    },
+    {
+     "w": "it",
+     "s": 5720,
+     "e": 5840
+    },
+    {
+     "w": "will",
+     "s": 5840,
+     "e": 5960
+    },
+    {
+     "w": "usually",
+     "s": 5960,
+     "e": 6320
+    },
+    {
+     "w": "describe",
+     "s": 6320,
+     "e": 6720
+    },
+    {
+     "w": "a",
+     "s": 6720,
+     "e": 6900
+    },
+    {
+     "w": "price.",
+     "s": 6900,
+     "e": 7220
+    }
+   ]
+  },
+  {
+   "text": "Ask the supplier and you get a different account, in which the margin is something that was taken, politely, over several years.",
+   "s": 8100,
+   "e": 15060,
+   "words": [
+    {
+     "w": "Ask",
+     "s": 8100,
+     "e": 8280
+    },
+    {
+     "w": "the",
+     "s": 8280,
+     "e": 8480
+    },
+    {
+     "w": "supplier",
+     "s": 8480,
+     "e": 8960
+    },
+    {
+     "w": "and",
+     "s": 9300,
+     "e": 9500
+    },
+    {
+     "w": "you",
+     "s": 9500,
+     "e": 9620
+    },
+    {
+     "w": "get",
+     "s": 9620,
+     "e": 9740
+    },
+    {
+     "w": "a",
+     "s": 9740,
+     "e": 9880
+    },
+    {
+     "w": "different",
+     "s": 9880,
+     "e": 10120
+    },
+    {
+     "w": "account,",
+     "s": 10120,
+     "e": 10460
+    },
+    {
+     "w": "in",
+     "s": 10920,
+     "e": 11040
+    },
+    {
+     "w": "which",
+     "s": 11040,
+     "e": 11160
+    },
+    {
+     "w": "the",
+     "s": 11160,
+     "e": 11360
+    },
+    {
+     "w": "margin",
+     "s": 11360,
+     "e": 11680
+    },
+    {
+     "w": "is",
+     "s": 11680,
+     "e": 11960
+    },
+    {
+     "w": "something",
+     "s": 11960,
+     "e": 12240
+    },
+    {
+     "w": "that",
+     "s": 12240,
+     "e": 12480
+    },
+    {
+     "w": "was",
+     "s": 12480,
+     "e": 12700
+    },
+    {
+     "w": "taken,",
+     "s": 12700,
+     "e": 13040
+    },
+    {
+     "w": "politely,",
+     "s": 13360,
+     "e": 13720
+    },
+    {
+     "w": "over",
+     "s": 14220,
+     "e": 14380
+    },
+    {
+     "w": "several",
+     "s": 14380,
+     "e": 14720
+    },
+    {
+     "w": "years.",
+     "s": 14720,
+     "e": 15060
+    }
+   ]
+  },
+  {
+   "text": "The mechanism is rarely dramatic.",
+   "s": 16000,
+   "e": 17640,
+   "words": [
+    {
+     "w": "The",
+     "s": 16000,
+     "e": 16180
+    },
+    {
+     "w": "mechanism",
+     "s": 16180,
+     "e": 16500
+    },
+    {
+     "w": "is",
+     "s": 16500,
+     "e": 16800
+    },
+    {
+     "w": "rarely",
+     "s": 16800,
+     "e": 17120
+    },
+    {
+     "w": "dramatic.",
+     "s": 17120,
+     "e": 17640
+    }
+   ]
+  },
+  {
+   "text": "Payment terms move from thirty days to sixty, then to ninety, and the supplier is now lending the buyer three months of working capital at no charge.",
+   "s": 18520,
+   "e": 26640,
+   "words": [
+    {
+     "w": "Payment",
+     "s": 18520,
+     "e": 18600
+    },
+    {
+     "w": "terms",
+     "s": 18600,
+     "e": 18940
+    },
+    {
+     "w": "move",
+     "s": 18940,
+     "e": 19240
+    },
+    {
+     "w": "from",
+     "s": 19240,
+     "e": 19500
+    },
+    {
+     "w": "thirty",
+     "s": 19500,
+     "e": 19680
+    },
+    {
+     "w": "days",
+     "s": 19860,
+     "e": 20060
+    },
+    {
+     "w": "to",
+     "s": 20060,
+     "e": 20360
+    },
+    {
+     "w": "sixty,",
+     "s": 20360,
+     "e": 20730
+    },
+    {
+     "w": "then",
+     "s": 21100,
+     "e": 21280
+    },
+    {
+     "w": "to",
+     "s": 21280,
+     "e": 21460
+    },
+    {
+     "w": "ninety,",
+     "s": 21460,
+     "e": 21810
+    },
+    {
+     "w": "and",
+     "s": 22160,
+     "e": 22460
+    },
+    {
+     "w": "the",
+     "s": 22460,
+     "e": 22560
+    },
+    {
+     "w": "supplier",
+     "s": 22560,
+     "e": 22960
+    },
+    {
+     "w": "is",
+     "s": 22960,
+     "e": 23200
+    },
+    {
+     "w": "now",
+     "s": 23200,
+     "e": 23400
+    },
+    {
+     "w": "lending",
+     "s": 23400,
+     "e": 23680
+    },
+    {
+     "w": "the",
+     "s": 23680,
+     "e": 23920
+    },
+    {
+     "w": "buyer",
+     "s": 23920,
+     "e": 24220
+    },
+    {
+     "w": "three",
+     "s": 24220,
+     "e": 24560
+    },
+    {
+     "w": "months",
+     "s": 24560,
+     "e": 24820
+    },
+    {
+     "w": "of",
+     "s": 24820,
+     "e": 25020
+    },
+    {
+     "w": "working",
+     "s": 25020,
+     "e": 25260
+    },
+    {
+     "w": "capital",
+     "s": 25260,
+     "e": 25720
+    },
+    {
+     "w": "at",
+     "s": 25720,
+     "e": 26060
+    },
+    {
+     "w": "no",
+     "s": 26060,
+     "e": 26280
+    },
+    {
+     "w": "charge.",
+     "s": 26280,
+     "e": 26640
+    }
+   ]
+  },
+  {
+   "text": "A listing fee appears, then a rebate for volume that is measured in a way the supplier cannot quite verify, then a charge for the shelf space that used to be part of the deal.",
+   "s": 26640,
+   "e": 36780,
+   "words": [
+    {
+     "w": "A",
+     "s": 26640,
+     "e": 27620
+    },
+    {
+     "w": "listing",
+     "s": 27620,
+     "e": 27920
+    },
+    {
+     "w": "fee",
+     "s": 27920,
+     "e": 28220
+    },
+    {
+     "w": "appears,",
+     "s": 28220,
+     "e": 28620
+    },
+    {
+     "w": "then",
+     "s": 29040,
+     "e": 29260
+    },
+    {
+     "w": "a",
+     "s": 29260,
+     "e": 29460
+    },
+    {
+     "w": "rebate",
+     "s": 29460,
+     "e": 29760
+    },
+    {
+     "w": "for",
+     "s": 29760,
+     "e": 30000
+    },
+    {
+     "w": "volume",
+     "s": 30000,
+     "e": 30400
+    },
+    {
+     "w": "that",
+     "s": 30400,
+     "e": 30660
+    },
+    {
+     "w": "is",
+     "s": 30660,
+     "e": 30780
+    },
+    {
+     "w": "measured",
+     "s": 30780,
+     "e": 31020
+    },
+    {
+     "w": "in",
+     "s": 31020,
+     "e": 31220
+    },
+    {
+     "w": "a",
+     "s": 31220,
+     "e": 31320
+    },
+    {
+     "w": "way",
+     "s": 31320,
+     "e": 31460
+    },
+    {
+     "w": "the",
+     "s": 31460,
+     "e": 31640
+    },
+    {
+     "w": "supplier",
+     "s": 31640,
+     "e": 32060
+    },
+    {
+     "w": "cannot",
+     "s": 32060,
+     "e": 32360
+    },
+    {
+     "w": "quite",
+     "s": 32360,
+     "e": 32720
+    },
+    {
+     "w": "verify,",
+     "s": 32720,
+     "e": 33280
+    },
+    {
+     "w": "then",
+     "s": 33820,
+     "e": 34080
+    },
+    {
+     "w": "a",
+     "s": 34080,
+     "e": 34280
+    },
+    {
+     "w": "charge",
+     "s": 34280,
+     "e": 34500
+    },
+    {
+     "w": "for",
+     "s": 34500,
+     "e": 34760
+    },
+    {
+     "w": "the",
+     "s": 34760,
+     "e": 34900
+    },
+    {
+     "w": "shelf",
+     "s": 34900,
+     "e": 35140
+    },
+    {
+     "w": "space",
+     "s": 35140,
+     "e": 35460
+    },
+    {
+     "w": "that",
+     "s": 35460,
+     "e": 35780
+    },
+    {
+     "w": "used",
+     "s": 35780,
+     "e": 35940
+    },
+    {
+     "w": "to",
+     "s": 35940,
+     "e": 36100
+    },
+    {
+     "w": "be",
+     "s": 36100,
+     "e": 36200
+    },
+    {
+     "w": "part",
+     "s": 36200,
+     "e": 36360
+    },
+    {
+     "w": "of",
+     "s": 36360,
+     "e": 36540
+    },
+    {
+     "w": "the",
+     "s": 36540,
+     "e": 36580
+    },
+    {
+     "w": "deal.",
+     "s": 36580,
+     "e": 36780
+    }
+   ]
+  },
+  {
+   "text": "Each step is small enough to accept and large enough, added together, to decide whether the supplier survives.",
+   "s": 37720,
+   "e": 44120,
+   "words": [
+    {
+     "w": "Each",
+     "s": 37720,
+     "e": 37900
+    },
+    {
+     "w": "step",
+     "s": 37900,
+     "e": 38200
+    },
+    {
+     "w": "is",
+     "s": 38200,
+     "e": 38440
+    },
+    {
+     "w": "small",
+     "s": 38440,
+     "e": 38740
+    },
+    {
+     "w": "enough",
+     "s": 38740,
+     "e": 38960
+    },
+    {
+     "w": "to",
+     "s": 38960,
+     "e": 39180
+    },
+    {
+     "w": "accept",
+     "s": 39180,
+     "e": 39540
+    },
+    {
+     "w": "and",
+     "s": 39960,
+     "e": 40180
+    },
+    {
+     "w": "large",
+     "s": 40180,
+     "e": 40460
+    },
+    {
+     "w": "enough,",
+     "s": 40460,
+     "e": 40720
+    },
+    {
+     "w": "added",
+     "s": 41020,
+     "e": 41280
+    },
+    {
+     "w": "together,",
+     "s": 41280,
+     "e": 41640
+    },
+    {
+     "w": "to",
+     "s": 41980,
+     "e": 42180
+    },
+    {
+     "w": "decide",
+     "s": 42180,
+     "e": 42580
+    },
+    {
+     "w": "whether",
+     "s": 42580,
+     "e": 42860
+    },
+    {
+     "w": "the",
+     "s": 42860,
+     "e": 43080
+    },
+    {
+     "w": "supplier",
+     "s": 43080,
+     "e": 43500
+    },
+    {
+     "w": "survives.",
+     "s": 43500,
+     "e": 44120
+    }
+   ]
+  },
+  {
+   "text": "Suppliers accept because the alternative is losing the shelf, and the shelf is where the customers are.",
+   "s": 45120,
+   "e": 50200,
+   "words": [
+    {
+     "w": "Suppliers",
+     "s": 45120,
+     "e": 45360
+    },
+    {
+     "w": "accept",
+     "s": 45360,
+     "e": 45740
+    },
+    {
+     "w": "because",
+     "s": 45740,
+     "e": 46220
+    },
+    {
+     "w": "the",
+     "s": 46220,
+     "e": 46380
+    },
+    {
+     "w": "alternative",
+     "s": 46380,
+     "e": 46820
+    },
+    {
+     "w": "is",
+     "s": 46820,
+     "e": 47200
+    },
+    {
+     "w": "losing",
+     "s": 47200,
+     "e": 47460
+    },
+    {
+     "w": "the",
+     "s": 47460,
+     "e": 47720
+    },
+    {
+     "w": "shelf,",
+     "s": 47720,
+     "e": 48000
+    },
+    {
+     "w": "and",
+     "s": 48360,
+     "e": 48580
+    },
+    {
+     "w": "the",
+     "s": 48580,
+     "e": 48700
+    },
+    {
+     "w": "shelf",
+     "s": 48700,
+     "e": 48960
+    },
+    {
+     "w": "is",
+     "s": 48960,
+     "e": 49220
+    },
+    {
+     "w": "where",
+     "s": 49220,
+     "e": 49360
+    },
+    {
+     "w": "the",
+     "s": 49360,
+     "e": 49520
+    },
+    {
+     "w": "customers",
+     "s": 49520,
+     "e": 49800
+    },
+    {
+     "w": "are.",
+     "s": 49800,
+     "e": 50200
+    }
+   ]
+  },
+  {
+   "text": "This is not simply greed on one side and virtue on the other.",
+   "s": 50920,
+   "e": 54140,
+   "words": [
+    {
+     "w": "This",
+     "s": 50920,
+     "e": 51180
+    },
+    {
+     "w": "is",
+     "s": 51180,
+     "e": 51300
+    },
+    {
+     "w": "not",
+     "s": 51300,
+     "e": 51480
+    },
+    {
+     "w": "simply",
+     "s": 51480,
+     "e": 51840
+    },
+    {
+     "w": "greed",
+     "s": 51840,
+     "e": 52140
+    },
+    {
+     "w": "on",
+     "s": 52140,
+     "e": 52360
+    },
+    {
+     "w": "one",
+     "s": 52360,
+     "e": 52620
+    },
+    {
+     "w": "side",
+     "s": 52620,
+     "e": 52940
+    },
+    {
+     "w": "and",
+     "s": 52940,
+     "e": 53260
+    },
+    {
+     "w": "virtue",
+     "s": 53260,
+     "e": 53440
+    },
+    {
+     "w": "on",
+     "s": 53440,
+     "e": 53800
+    },
+    {
+     "w": "the",
+     "s": 53800,
+     "e": 53920
+    },
+    {
+     "w": "other.",
+     "s": 53920,
+     "e": 54140
+    }
+   ]
+  },
+  {
+   "text": "Large buyers are themselves being measured, every quarter, on a margin their own customers are unwilling to fund, so the pressure has to go somewhere, and it travels backwards along the chain to whoever has the least power to refuse.",
+   "s": 54140,
+   "e": 67280,
+   "words": [
+    {
+     "w": "Large",
+     "s": 54140,
+     "e": 55080
+    },
+    {
+     "w": "buyers",
+     "s": 55080,
+     "e": 55500
+    },
+    {
+     "w": "are",
+     "s": 55500,
+     "e": 55760
+    },
+    {
+     "w": "themselves",
+     "s": 55760,
+     "e": 56160
+    },
+    {
+     "w": "being",
+     "s": 56160,
+     "e": 56520
+    },
+    {
+     "w": "measured,",
+     "s": 56520,
+     "e": 56940
+    },
+    {
+     "w": "every",
+     "s": 57320,
+     "e": 57520
+    },
+    {
+     "w": "quarter,",
+     "s": 57520,
+     "e": 57860
+    },
+    {
+     "w": "on",
+     "s": 58160,
+     "e": 58320
+    },
+    {
+     "w": "a",
+     "s": 58320,
+     "e": 58460
+    },
+    {
+     "w": "margin",
+     "s": 58460,
+     "e": 58740
+    },
+    {
+     "w": "their",
+     "s": 58900,
+     "e": 58960
+    },
+    {
+     "w": "own",
+     "s": 58960,
+     "e": 59220
+    },
+    {
+     "w": "customers",
+     "s": 59220,
+     "e": 59640
+    },
+    {
+     "w": "are",
+     "s": 59640,
+     "e": 59860
+    },
+    {
+     "w": "unwilling",
+     "s": 59860,
+     "e": 60260
+    },
+    {
+     "w": "to",
+     "s": 60260,
+     "e": 60540
+    },
+    {
+     "w": "fund,",
+     "s": 60540,
+     "e": 60780
+    },
+    {
+     "w": "so",
+     "s": 61300,
+     "e": 61500
+    },
+    {
+     "w": "the",
+     "s": 61500,
+     "e": 61640
+    },
+    {
+     "w": "pressure",
+     "s": 61640,
+     "e": 61900
+    },
+    {
+     "w": "has",
+     "s": 61900,
+     "e": 62100
+    },
+    {
+     "w": "to",
+     "s": 62100,
+     "e": 62240
+    },
+    {
+     "w": "go",
+     "s": 62240,
+     "e": 62380
+    },
+    {
+     "w": "somewhere,",
+     "s": 62380,
+     "e": 62800
+    },
+    {
+     "w": "and",
+     "s": 63200,
+     "e": 63400
+    },
+    {
+     "w": "it",
+     "s": 63400,
+     "e": 63520
+    },
+    {
+     "w": "travels",
+     "s": 63520,
+     "e": 63800
+    },
+    {
+     "w": "backwards",
+     "s": 63800,
+     "e": 64280
+    },
+    {
+     "w": "along",
+     "s": 64280,
+     "e": 64700
+    },
+    {
+     "w": "the",
+     "s": 64700,
+     "e": 64900
+    },
+    {
+     "w": "chain",
+     "s": 64900,
+     "e": 65120
+    },
+    {
+     "w": "to",
+     "s": 65120,
+     "e": 65400
+    },
+    {
+     "w": "whoever",
+     "s": 65400,
+     "e": 65640
+    },
+    {
+     "w": "has",
+     "s": 65640,
+     "e": 66000
+    },
+    {
+     "w": "the",
+     "s": 66000,
+     "e": 66180
+    },
+    {
+     "w": "least",
+     "s": 66180,
+     "e": 66380
+    },
+    {
+     "w": "power",
+     "s": 66380,
+     "e": 66720
+    },
+    {
+     "w": "to",
+     "s": 66720,
+     "e": 66960
+    },
+    {
+     "w": "refuse.",
+     "s": 66960,
+     "e": 67280
+    }
+   ]
+  },
+  {
+   "text": "The trouble with a chain arranged this way is that it looks efficient right up until it is not.",
+   "s": 68200,
+   "e": 72540,
+   "words": [
+    {
+     "w": "The",
+     "s": 68200,
+     "e": 68400
+    },
+    {
+     "w": "trouble",
+     "s": 68400,
+     "e": 68620
+    },
+    {
+     "w": "with",
+     "s": 68620,
+     "e": 68860
+    },
+    {
+     "w": "a",
+     "s": 68860,
+     "e": 69000
+    },
+    {
+     "w": "chain",
+     "s": 69000,
+     "e": 69160
+    },
+    {
+     "w": "arranged",
+     "s": 69160,
+     "e": 69560
+    },
+    {
+     "w": "this",
+     "s": 69560,
+     "e": 69780
+    },
+    {
+     "w": "way",
+     "s": 69780,
+     "e": 70080
+    },
+    {
+     "w": "is",
+     "s": 70080,
+     "e": 70300
+    },
+    {
+     "w": "that",
+     "s": 70300,
+     "e": 70440
+    },
+    {
+     "w": "it",
+     "s": 70440,
+     "e": 70520
+    },
+    {
+     "w": "looks",
+     "s": 70520,
+     "e": 70720
+    },
+    {
+     "w": "efficient",
+     "s": 70720,
+     "e": 71260
+    },
+    {
+     "w": "right",
+     "s": 71260,
+     "e": 71600
+    },
+    {
+     "w": "up",
+     "s": 71600,
+     "e": 71760
+    },
+    {
+     "w": "until",
+     "s": 71760,
+     "e": 72000
+    },
+    {
+     "w": "it",
+     "s": 72000,
+     "e": 72160
+    },
+    {
+     "w": "is",
+     "s": 72160,
+     "e": 72300
+    },
+    {
+     "w": "not.",
+     "s": 72300,
+     "e": 72540
+    }
+   ]
+  },
+  {
+   "text": "A supplier carrying several such buyers on the same thin cushion of cash fails for reasons that have nothing to do with demand.",
+   "s": 73260,
+   "e": 79780,
+   "words": [
+    {
+     "w": "A",
+     "s": 73260,
+     "e": 73400
+    },
+    {
+     "w": "supplier",
+     "s": 73400,
+     "e": 73760
+    },
+    {
+     "w": "carrying",
+     "s": 73760,
+     "e": 74260
+    },
+    {
+     "w": "several",
+     "s": 74260,
+     "e": 74640
+    },
+    {
+     "w": "such",
+     "s": 74640,
+     "e": 74900
+    },
+    {
+     "w": "buyers",
+     "s": 74900,
+     "e": 75300
+    },
+    {
+     "w": "on",
+     "s": 75300,
+     "e": 75500
+    },
+    {
+     "w": "the",
+     "s": 75500,
+     "e": 75620
+    },
+    {
+     "w": "same",
+     "s": 75620,
+     "e": 75820
+    },
+    {
+     "w": "thin",
+     "s": 75820,
+     "e": 76180
+    },
+    {
+     "w": "cushion",
+     "s": 76180,
+     "e": 76500
+    },
+    {
+     "w": "of",
+     "s": 76500,
+     "e": 76680
+    },
+    {
+     "w": "cash",
+     "s": 76680,
+     "e": 77040
+    },
+    {
+     "w": "fails",
+     "s": 77040,
+     "e": 77660
+    },
+    {
+     "w": "for",
+     "s": 77660,
+     "e": 77960
+    },
+    {
+     "w": "reasons",
+     "s": 77960,
+     "e": 78240
+    },
+    {
+     "w": "that",
+     "s": 78240,
+     "e": 78460
+    },
+    {
+     "w": "have",
+     "s": 78460,
+     "e": 78600
+    },
+    {
+     "w": "nothing",
+     "s": 78600,
+     "e": 78860
+    },
+    {
+     "w": "to",
+     "s": 78860,
+     "e": 79120
+    },
+    {
+     "w": "do",
+     "s": 79120,
+     "e": 79300
+    },
+    {
+     "w": "with",
+     "s": 79300,
+     "e": 79480
+    },
+    {
+     "w": "demand.",
+     "s": 79480,
+     "e": 79780
+    }
+   ]
+  },
+  {
+   "text": "The buyer then discovers, in the same week, that the product nobody thought about is the only one it cannot replace.",
+   "s": 79780,
+   "e": 86140,
+   "words": [
+    {
+     "w": "The",
+     "s": 79780,
+     "e": 80660
+    },
+    {
+     "w": "buyer",
+     "s": 80660,
+     "e": 80940
+    },
+    {
+     "w": "then",
+     "s": 80940,
+     "e": 81200
+    },
+    {
+     "w": "discovers,",
+     "s": 81200,
+     "e": 81560
+    },
+    {
+     "w": "in",
+     "s": 81860,
+     "e": 82020
+    },
+    {
+     "w": "the",
+     "s": 82020,
+     "e": 82120
+    },
+    {
+     "w": "same",
+     "s": 82120,
+     "e": 82300
+    },
+    {
+     "w": "week,",
+     "s": 82300,
+     "e": 82520
+    },
+    {
+     "w": "that",
+     "s": 82940,
+     "e": 83020
+    },
+    {
+     "w": "the",
+     "s": 83020,
+     "e": 83200
+    },
+    {
+     "w": "product",
+     "s": 83200,
+     "e": 83480
+    },
+    {
+     "w": "nobody",
+     "s": 83480,
+     "e": 83840
+    },
+    {
+     "w": "thought",
+     "s": 83840,
+     "e": 84160
+    },
+    {
+     "w": "about",
+     "s": 84160,
+     "e": 84440
+    },
+    {
+     "w": "is",
+     "s": 84440,
+     "e": 84760
+    },
+    {
+     "w": "the",
+     "s": 84760,
+     "e": 84900
+    },
+    {
+     "w": "only",
+     "s": 84900,
+     "e": 85200
+    },
+    {
+     "w": "one",
+     "s": 85200,
+     "e": 85400
+    },
+    {
+     "w": "it",
+     "s": 85400,
+     "e": 85540
+    },
+    {
+     "w": "cannot",
+     "s": 85540,
+     "e": 85740
+    },
+    {
+     "w": "replace.",
+     "s": 85740,
+     "e": 86140
+    }
+   ]
+  },
+  {
+   "text": "The signals are legible if anyone is reading them.",
+   "s": 87000,
+   "e": 89560,
+   "words": [
+    {
+     "w": "The",
+     "s": 87000,
+     "e": 87200
+    },
+    {
+     "w": "signals",
+     "s": 87200,
+     "e": 87540
+    },
+    {
+     "w": "are",
+     "s": 87540,
+     "e": 87880
+    },
+    {
+     "w": "legible",
+     "s": 87880,
+     "e": 88280
+    },
+    {
+     "w": "if",
+     "s": 88480,
+     "e": 88620
+    },
+    {
+     "w": "anyone",
+     "s": 88620,
+     "e": 88820
+    },
+    {
+     "w": "is",
+     "s": 88820,
+     "e": 89040
+    },
+    {
+     "w": "reading",
+     "s": 89040,
+     "e": 89260
+    },
+    {
+     "w": "them.",
+     "s": 89260,
+     "e": 89560
+    }
+   ]
+  },
+  {
+   "text": "When a company starts paying its suppliers later, it is usually telling you something about its own cash rather than about its discipline.",
+   "s": 90120,
+   "e": 96280,
+   "words": [
+    {
+     "w": "When",
+     "s": 90120,
+     "e": 90260
+    },
+    {
+     "w": "a",
+     "s": 90260,
+     "e": 90380
+    },
+    {
+     "w": "company",
+     "s": 90380,
+     "e": 90580
+    },
+    {
+     "w": "starts",
+     "s": 90580,
+     "e": 90920
+    },
+    {
+     "w": "paying",
+     "s": 90920,
+     "e": 91280
+    },
+    {
+     "w": "its",
+     "s": 91280,
+     "e": 91440
+    },
+    {
+     "w": "suppliers",
+     "s": 91440,
+     "e": 91800
+    },
+    {
+     "w": "later,",
+     "s": 91800,
+     "e": 92100
+    },
+    {
+     "w": "it",
+     "s": 92540,
+     "e": 92640
+    },
+    {
+     "w": "is",
+     "s": 92640,
+     "e": 92740
+    },
+    {
+     "w": "usually",
+     "s": 92740,
+     "e": 93040
+    },
+    {
+     "w": "telling",
+     "s": 93040,
+     "e": 93300
+    },
+    {
+     "w": "you",
+     "s": 93300,
+     "e": 93520
+    },
+    {
+     "w": "something",
+     "s": 93520,
+     "e": 93700
+    },
+    {
+     "w": "about",
+     "s": 93700,
+     "e": 94040
+    },
+    {
+     "w": "its",
+     "s": 94040,
+     "e": 94180
+    },
+    {
+     "w": "own",
+     "s": 94180,
+     "e": 94420
+    },
+    {
+     "w": "cash",
+     "s": 94420,
+     "e": 94860
+    },
+    {
+     "w": "rather",
+     "s": 95140,
+     "e": 95300
+    },
+    {
+     "w": "than",
+     "s": 95300,
+     "e": 95520
+    },
+    {
+     "w": "about",
+     "s": 95520,
+     "e": 95700
+    },
+    {
+     "w": "its",
+     "s": 95700,
+     "e": 95900
+    },
+    {
+     "w": "discipline.",
+     "s": 95900,
+     "e": 96280
+    }
+   ]
+  },
+  {
+   "text": "When a supplier starts asking for a deposit, it is telling you that it no longer believes the terms it signed.",
+   "s": 96980,
+   "e": 101980,
+   "words": [
+    {
+     "w": "When",
+     "s": 96980,
+     "e": 97120
+    },
+    {
+     "w": "a",
+     "s": 97120,
+     "e": 97260
+    },
+    {
+     "w": "supplier",
+     "s": 97260,
+     "e": 97620
+    },
+    {
+     "w": "starts",
+     "s": 97620,
+     "e": 97900
+    },
+    {
+     "w": "asking",
+     "s": 97900,
+     "e": 98280
+    },
+    {
+     "w": "for",
+     "s": 98280,
+     "e": 98500
+    },
+    {
+     "w": "a",
+     "s": 98500,
+     "e": 98600
+    },
+    {
+     "w": "deposit,",
+     "s": 98600,
+     "e": 98920
+    },
+    {
+     "w": "it",
+     "s": 99320,
+     "e": 99500
+    },
+    {
+     "w": "is",
+     "s": 99500,
+     "e": 99620
+    },
+    {
+     "w": "telling",
+     "s": 99620,
+     "e": 99800
+    },
+    {
+     "w": "you",
+     "s": 99800,
+     "e": 100020
+    },
+    {
+     "w": "that",
+     "s": 100020,
+     "e": 100160
+    },
+    {
+     "w": "it",
+     "s": 100160,
+     "e": 100260
+    },
+    {
+     "w": "no",
+     "s": 100260,
+     "e": 100400
+    },
+    {
+     "w": "longer",
+     "s": 100400,
+     "e": 100640
+    },
+    {
+     "w": "believes",
+     "s": 100640,
+     "e": 100980
+    },
+    {
+     "w": "the",
+     "s": 100980,
+     "e": 101220
+    },
+    {
+     "w": "terms",
+     "s": 101220,
+     "e": 101500
+    },
+    {
+     "w": "it",
+     "s": 101500,
+     "e": 101700
+    },
+    {
+     "w": "signed.",
+     "s": 101700,
+     "e": 101980
+    }
+   ]
+  },
+  {
+   "text": "The margin at the end of the chain is real money.",
+   "s": 102720,
+   "e": 105200,
+   "words": [
+    {
+     "w": "The",
+     "s": 102720,
+     "e": 103040
+    },
+    {
+     "w": "margin",
+     "s": 103040,
+     "e": 103280
+    },
+    {
+     "w": "at",
+     "s": 103280,
+     "e": 103560
+    },
+    {
+     "w": "the",
+     "s": 103560,
+     "e": 103680
+    },
+    {
+     "w": "end",
+     "s": 103680,
+     "e": 103880
+    },
+    {
+     "w": "of",
+     "s": 103880,
+     "e": 104000
+    },
+    {
+     "w": "the",
+     "s": 104000,
+     "e": 104120
+    },
+    {
+     "w": "chain",
+     "s": 104120,
+     "e": 104360
+    },
+    {
+     "w": "is",
+     "s": 104360,
+     "e": 104600
+    },
+    {
+     "w": "real",
+     "s": 104600,
+     "e": 104880
+    },
+    {
+     "w": "money.",
+     "s": 104880,
+     "e": 105200
+    }
+   ]
+  },
+  {
+   "text": "It is just not always created there.",
+   "s": 105620,
+   "e": 107440,
+   "words": [
+    {
+     "w": "It",
+     "s": 105620,
+     "e": 105800
+    },
+    {
+     "w": "is",
+     "s": 105800,
+     "e": 105900
+    },
+    {
+     "w": "just",
+     "s": 105900,
+     "e": 106040
+    },
+    {
+     "w": "not",
+     "s": 106040,
+     "e": 106240
+    },
+    {
+     "w": "always",
+     "s": 106240,
+     "e": 106660
+    },
+    {
+     "w": "created",
+     "s": 106660,
+     "e": 107120
+    },
+    {
+     "w": "there.",
+     "s": 107120,
+     "e": 107440
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "supplier",
+   "en": "a company that provides goods to another",
+   "ar": "المورّد",
+   "ex": "Ask the supplier and you get a different account"
+  },
+  {
+   "w": "rebate",
+   "en": "money paid back after a purchase, often for volume",
+   "ar": "خصم مرتجع",
+   "ex": "then a rebate for volume"
+  },
+  {
+   "w": "cushion",
+   "en": "something that absorbs a shock",
+   "ar": "وسادة أمان",
+   "ex": "the same thin cushion of cash"
+  },
+  {
+   "w": "legible",
+   "en": "clear enough to be read and understood",
+   "ar": "واضح ومقروء",
+   "ex": "The signals are legible"
+  },
+  {
+   "w": "deposit",
+   "en": "money paid in advance as a guarantee",
+   "ar": "مقدم",
+   "ex": "starts asking for a deposit"
+  },
+  {
+   "w": "quarter",
+   "en": "a three-month period in the business year",
+   "ar": "تلات شهور",
+   "ex": "measured, every quarter"
+  },
+  {
+   "w": "greed",
+   "en": "wanting far more than you need",
+   "ar": "طمع",
+   "ex": "not simply greed on one side"
+  },
+  {
+   "w": "discipline",
+   "en": "controlled and consistent behaviour",
+   "ar": "انضباط",
+   "ex": "rather than about its discipline"
+  },
+  {
+   "w": "chain",
+   "en": "the sequence of businesses a product passes through",
+   "ar": "سلسلة التوريد",
+   "ex": "backwards along the chain"
+  },
+  {
+   "w": "verify",
+   "en": "to check that something is true",
+   "ar": "يتأكد",
+   "ex": "cannot quite verify"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How does the piece describe the supplier's position when payment terms lengthen?",
+   "options": [
+    "a) It is lending the buyer working capital at no charge",
+    "b) It is being paid earlier than before",
+    "c) It is sharing the buyer's profit"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why do suppliers accept these terms?",
+   "options": [
+    "a) Because the fees are always small",
+    "b) Because the alternative is losing the shelf where the customers are",
+    "c) Because they are legally required to"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does a supplier asking for a deposit signal?",
+   "options": [
+    "a) That demand has collapsed",
+    "b) That it is expanding into new markets",
+    "c) That it no longer believes the terms it signed"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 540,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 107.8,
+  "word_count": 331
+ }
+}
