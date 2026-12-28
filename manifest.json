@@ -1161,12 +1161,26 @@
    "audio": "audio/a1-das-paket.mp3",
    "audioSha256": "e120a794a7f31cb1d2a085488ff524e1ffdb11a31ae89d99530a8b898b630c88",
    "image": "images/a1-das-paket.jpg"
+  },
+  {
+   "id": "a1-der-regentag",
+   "ver": 1,
+   "level": "A1",
+   "title": "Der Regentag",
+   "category": "Daily Life",
+   "date": "2026-12-27",
+   "words": 99,
+   "durationS": 40.88,
+   "file": "articles/a1-der-regentag.json",
+   "audio": "audio/a1-der-regentag.mp3",
+   "audioSha256": "2764f507ad895a58f91d5eae91189d596b63ae49284642806e7233b35b19e9f6",
+   "image": "images/a1-der-regentag.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-27",
- "version": 84,
+ "version": 85,
  "series": [
   {
    "id": "series-phrasal-verbs",
