@@ -1315,12 +1315,26 @@
    "audio": "audio/c1-the-article-with-no-author.mp3",
    "audioSha256": "31d98d2ee7db31b285e125a4518327d297cbc4b3bfb1cef7ae99cc506bc46933",
    "image": "images/c1-the-article-with-no-author.jpg"
+  },
+  {
+   "id": "c1-the-premium-for-the-channel",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Premium for the Channel",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 358,
+   "durationS": 115.36,
+   "file": "articles/c1-the-premium-for-the-channel.json",
+   "audio": "audio/c1-the-premium-for-the-channel.mp3",
+   "audioSha256": "e53ca3069f24d60d54357dcd86f6b698f242226139d8f9e940c91f7656bb12ef",
+   "image": "images/c1-the-premium-for-the-channel.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 95,
+ "version": 96,
  "series": [
   {
    "id": "series-phrasal-verbs",
