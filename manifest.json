@@ -1371,12 +1371,26 @@
    "audio": "audio/a1-im-park.mp3",
    "audioSha256": "9da8fd7c9687f2260a15fb5f85800ed7854c793e9b5dd29fa5d7128b3115045e",
    "image": "images/a1-im-park.jpg"
+  },
+  {
+   "id": "a1-der-flohmarkt",
+   "ver": 1,
+   "level": "A1",
+   "title": "Der Flohmarkt",
+   "category": "Daily Life",
+   "date": "2026-12-29",
+   "words": 98,
+   "durationS": 43.88,
+   "file": "articles/a1-der-flohmarkt.json",
+   "audio": "audio/a1-der-flohmarkt.mp3",
+   "audioSha256": "4e4f2c022c76071e4def92de07970e07180cb5ffb0cbce6a3f56136bebb883e8",
+   "image": "images/a1-der-flohmarkt.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 99,
+ "version": 100,
  "series": [
   {
    "id": "series-phrasal-verbs",
