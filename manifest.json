@@ -1301,12 +1301,26 @@
    "audio": "audio/c1-the-commission-the-machine-charges.mp3",
    "audioSha256": "80a016de33ffbcaa7d324301cce03e85a87c29e20d6f767f1d4017d157d96e3d",
    "image": "images/c1-the-commission-the-machine-charges.jpg"
+  },
+  {
+   "id": "c1-the-article-with-no-author",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Article With No Author",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 305,
+   "durationS": 112.4,
+   "file": "articles/c1-the-article-with-no-author.json",
+   "audio": "audio/c1-the-article-with-no-author.mp3",
+   "audioSha256": "31d98d2ee7db31b285e125a4518327d297cbc4b3bfb1cef7ae99cc506bc46933",
+   "image": "images/c1-the-article-with-no-author.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 94,
+ "version": 95,
  "series": [
   {
    "id": "series-phrasal-verbs",
