@@ -1,0 +1,2052 @@
+{
+ "id": "c1-the-premium-for-the-channel",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Premium for the Channel",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-premium-for-the-channel.mp3",
+ "duration_s": 115.36,
+ "sentences": [
+  {
+   "text": "The Premium for the Channel",
+   "s": 0,
+   "e": 1540,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 340
+    },
+    {
+     "w": "Premium",
+     "s": 340,
+     "e": 740
+    },
+    {
+     "w": "for",
+     "s": 740,
+     "e": 1060
+    },
+    {
+     "w": "the",
+     "s": 1060,
+     "e": 1200
+    },
+    {
+     "w": "Channel",
+     "s": 1200,
+     "e": 1540
+    }
+   ]
+  },
+  {
+   "text": "When a software company buys another one at a price well above what the market thought it was worth, the press release always uses the same word.",
+   "s": 1540,
+   "e": 9940,
+   "words": [
+    {
+     "w": "When",
+     "s": 1540,
+     "e": 2560
+    },
+    {
+     "w": "a",
+     "s": 2560,
+     "e": 2720
+    },
+    {
+     "w": "software",
+     "s": 2720,
+     "e": 3040
+    },
+    {
+     "w": "company",
+     "s": 3040,
+     "e": 3440
+    },
+    {
+     "w": "buys",
+     "s": 3440,
+     "e": 3780
+    },
+    {
+     "w": "another",
+     "s": 3780,
+     "e": 4180
+    },
+    {
+     "w": "one",
+     "s": 4180,
+     "e": 4460
+    },
+    {
+     "w": "at",
+     "s": 4600,
+     "e": 4740
+    },
+    {
+     "w": "a",
+     "s": 4740,
+     "e": 4880
+    },
+    {
+     "w": "price",
+     "s": 4880,
+     "e": 5100
+    },
+    {
+     "w": "well",
+     "s": 5100,
+     "e": 5440
+    },
+    {
+     "w": "above",
+     "s": 5440,
+     "e": 5780
+    },
+    {
+     "w": "what",
+     "s": 5780,
+     "e": 6020
+    },
+    {
+     "w": "the",
+     "s": 6020,
+     "e": 6160
+    },
+    {
+     "w": "market",
+     "s": 6160,
+     "e": 6380
+    },
+    {
+     "w": "thought",
+     "s": 6380,
+     "e": 6640
+    },
+    {
+     "w": "it",
+     "s": 6640,
+     "e": 6780
+    },
+    {
+     "w": "was",
+     "s": 6780,
+     "e": 6900
+    },
+    {
+     "w": "worth,",
+     "s": 6900,
+     "e": 7200
+    },
+    {
+     "w": "the",
+     "s": 7680,
+     "e": 7900
+    },
+    {
+     "w": "press",
+     "s": 7900,
+     "e": 8100
+    },
+    {
+     "w": "release",
+     "s": 8100,
+     "e": 8400
+    },
+    {
+     "w": "always",
+     "s": 8400,
+     "e": 8860
+    },
+    {
+     "w": "uses",
+     "s": 8860,
+     "e": 9200
+    },
+    {
+     "w": "the",
+     "s": 9200,
+     "e": 9420
+    },
+    {
+     "w": "same",
+     "s": 9420,
+     "e": 9660
+    },
+    {
+     "w": "word.",
+     "s": 9660,
+     "e": 9940
+    }
+   ]
+  },
+  {
+   "text": "Capability.",
+   "s": 10800,
+   "e": 11340,
+   "words": [
+    {
+     "w": "Capability.",
+     "s": 10800,
+     "e": 11340
+    }
+   ]
+  },
+  {
+   "text": "The buyer is buying a team, a product, a piece of technology that would take years to build.",
+   "s": 12000,
+   "e": 17420,
+   "words": [
+    {
+     "w": "The",
+     "s": 12000,
+     "e": 12320
+    },
+    {
+     "w": "buyer",
+     "s": 12320,
+     "e": 12620
+    },
+    {
+     "w": "is",
+     "s": 12620,
+     "e": 12860
+    },
+    {
+     "w": "buying",
+     "s": 12860,
+     "e": 13140
+    },
+    {
+     "w": "a",
+     "s": 13140,
+     "e": 13340
+    },
+    {
+     "w": "team,",
+     "s": 13340,
+     "e": 13680
+    },
+    {
+     "w": "a",
+     "s": 14020,
+     "e": 14120
+    },
+    {
+     "w": "product,",
+     "s": 14120,
+     "e": 14520
+    },
+    {
+     "w": "a",
+     "s": 14880,
+     "e": 15000
+    },
+    {
+     "w": "piece",
+     "s": 15000,
+     "e": 15140
+    },
+    {
+     "w": "of",
+     "s": 15140,
+     "e": 15300
+    },
+    {
+     "w": "technology",
+     "s": 15300,
+     "e": 15760
+    },
+    {
+     "w": "that",
+     "s": 15760,
+     "e": 16200
+    },
+    {
+     "w": "would",
+     "s": 16200,
+     "e": 16380
+    },
+    {
+     "w": "take",
+     "s": 16380,
+     "e": 16580
+    },
+    {
+     "w": "years",
+     "s": 16580,
+     "e": 16940
+    },
+    {
+     "w": "to",
+     "s": 16940,
+     "e": 17220
+    },
+    {
+     "w": "build.",
+     "s": 17220,
+     "e": 17420
+    }
+   ]
+  },
+  {
+   "text": "Sometimes that is true.",
+   "s": 18300,
+   "e": 19260,
+   "words": [
+    {
+     "w": "Sometimes",
+     "s": 18300,
+     "e": 18600
+    },
+    {
+     "w": "that",
+     "s": 18600,
+     "e": 18900
+    },
+    {
+     "w": "is",
+     "s": 18900,
+     "e": 19020
+    },
+    {
+     "w": "true.",
+     "s": 19020,
+     "e": 19260
+    }
+   ]
+  },
+  {
+   "text": "More often the premium is being paid for something the buyer cannot build at any price, which is the place where the customer's daily work already happens.",
+   "s": 20080,
+   "e": 28060,
+   "words": [
+    {
+     "w": "More",
+     "s": 20080,
+     "e": 20280
+    },
+    {
+     "w": "often",
+     "s": 20280,
+     "e": 20620
+    },
+    {
+     "w": "the",
+     "s": 20780,
+     "e": 20860
+    },
+    {
+     "w": "premium",
+     "s": 20860,
+     "e": 21140
+    },
+    {
+     "w": "is",
+     "s": 21140,
+     "e": 21420
+    },
+    {
+     "w": "being",
+     "s": 21420,
+     "e": 21600
+    },
+    {
+     "w": "paid",
+     "s": 21600,
+     "e": 21860
+    },
+    {
+     "w": "for",
+     "s": 21860,
+     "e": 22100
+    },
+    {
+     "w": "something",
+     "s": 22100,
+     "e": 22360
+    },
+    {
+     "w": "the",
+     "s": 22360,
+     "e": 22600
+    },
+    {
+     "w": "buyer",
+     "s": 22600,
+     "e": 22900
+    },
+    {
+     "w": "cannot",
+     "s": 22900,
+     "e": 23360
+    },
+    {
+     "w": "build",
+     "s": 23360,
+     "e": 23680
+    },
+    {
+     "w": "at",
+     "s": 23680,
+     "e": 23880
+    },
+    {
+     "w": "any",
+     "s": 23880,
+     "e": 24100
+    },
+    {
+     "w": "price,",
+     "s": 24100,
+     "e": 24420
+    },
+    {
+     "w": "which",
+     "s": 24920,
+     "e": 25160
+    },
+    {
+     "w": "is",
+     "s": 25160,
+     "e": 25280
+    },
+    {
+     "w": "the",
+     "s": 25280,
+     "e": 25420
+    },
+    {
+     "w": "place",
+     "s": 25420,
+     "e": 25640
+    },
+    {
+     "w": "where",
+     "s": 25640,
+     "e": 25900
+    },
+    {
+     "w": "the",
+     "s": 25900,
+     "e": 26020
+    },
+    {
+     "w": "customer's",
+     "s": 26020,
+     "e": 26580
+    },
+    {
+     "w": "daily",
+     "s": 26580,
+     "e": 26780
+    },
+    {
+     "w": "work",
+     "s": 26780,
+     "e": 27200
+    },
+    {
+     "w": "already",
+     "s": 27200,
+     "e": 27580
+    },
+    {
+     "w": "happens.",
+     "s": 27580,
+     "e": 28060
+    }
+   ]
+  },
+  {
+   "text": "A marketing team does not choose its tools once a year in a fair comparison.",
+   "s": 28640,
+   "e": 32880,
+   "words": [
+    {
+     "w": "A",
+     "s": 28640,
+     "e": 29200
+    },
+    {
+     "w": "marketing",
+     "s": 29200,
+     "e": 29500
+    },
+    {
+     "w": "team",
+     "s": 29500,
+     "e": 29900
+    },
+    {
+     "w": "does",
+     "s": 29900,
+     "e": 30080
+    },
+    {
+     "w": "not",
+     "s": 30080,
+     "e": 30280
+    },
+    {
+     "w": "choose",
+     "s": 30280,
+     "e": 30560
+    },
+    {
+     "w": "its",
+     "s": 30560,
+     "e": 30760
+    },
+    {
+     "w": "tools",
+     "s": 30760,
+     "e": 31120
+    },
+    {
+     "w": "once",
+     "s": 31120,
+     "e": 31420
+    },
+    {
+     "w": "a",
+     "s": 31420,
+     "e": 31600
+    },
+    {
+     "w": "year",
+     "s": 31600,
+     "e": 31860
+    },
+    {
+     "w": "in",
+     "s": 31860,
+     "e": 32020
+    },
+    {
+     "w": "a",
+     "s": 32020,
+     "e": 32140
+    },
+    {
+     "w": "fair",
+     "s": 32140,
+     "e": 32320
+    },
+    {
+     "w": "comparison.",
+     "s": 32320,
+     "e": 32880
+    }
+   ]
+  },
+  {
+   "text": "It chooses them when somebody joins, when a campaign breaks, when an integration finally works.",
+   "s": 33480,
+   "e": 38620,
+   "words": [
+    {
+     "w": "It",
+     "s": 33480,
+     "e": 33580
+    },
+    {
+     "w": "chooses",
+     "s": 33580,
+     "e": 33840
+    },
+    {
+     "w": "them",
+     "s": 33840,
+     "e": 34100
+    },
+    {
+     "w": "when",
+     "s": 34100,
+     "e": 34300
+    },
+    {
+     "w": "somebody",
+     "s": 34300,
+     "e": 34680
+    },
+    {
+     "w": "joins,",
+     "s": 34680,
+     "e": 35100
+    },
+    {
+     "w": "when",
+     "s": 35580,
+     "e": 35740
+    },
+    {
+     "w": "a",
+     "s": 35740,
+     "e": 35840
+    },
+    {
+     "w": "campaign",
+     "s": 35840,
+     "e": 36220
+    },
+    {
+     "w": "breaks,",
+     "s": 36220,
+     "e": 36640
+    },
+    {
+     "w": "when",
+     "s": 37000,
+     "e": 37100
+    },
+    {
+     "w": "an",
+     "s": 37100,
+     "e": 37240
+    },
+    {
+     "w": "integration",
+     "s": 37240,
+     "e": 37740
+    },
+    {
+     "w": "finally",
+     "s": 37740,
+     "e": 38200
+    },
+    {
+     "w": "works.",
+     "s": 38200,
+     "e": 38620
+    }
+   ]
+  },
+  {
+   "text": "After that the tool becomes part of the furniture, and the furniture is where the premium lives.",
+   "s": 39380,
+   "e": 43900,
+   "words": [
+    {
+     "w": "After",
+     "s": 39380,
+     "e": 39640
+    },
+    {
+     "w": "that",
+     "s": 39640,
+     "e": 39900
+    },
+    {
+     "w": "the",
+     "s": 40060,
+     "e": 40100
+    },
+    {
+     "w": "tool",
+     "s": 40100,
+     "e": 40300
+    },
+    {
+     "w": "becomes",
+     "s": 40300,
+     "e": 40620
+    },
+    {
+     "w": "part",
+     "s": 40620,
+     "e": 40900
+    },
+    {
+     "w": "of",
+     "s": 40900,
+     "e": 41040
+    },
+    {
+     "w": "the",
+     "s": 41040,
+     "e": 41120
+    },
+    {
+     "w": "furniture,",
+     "s": 41120,
+     "e": 41480
+    },
+    {
+     "w": "and",
+     "s": 41920,
+     "e": 42060
+    },
+    {
+     "w": "the",
+     "s": 42060,
+     "e": 42160
+    },
+    {
+     "w": "furniture",
+     "s": 42160,
+     "e": 42460
+    },
+    {
+     "w": "is",
+     "s": 42460,
+     "e": 42840
+    },
+    {
+     "w": "where",
+     "s": 42840,
+     "e": 43040
+    },
+    {
+     "w": "the",
+     "s": 43040,
+     "e": 43220
+    },
+    {
+     "w": "premium",
+     "s": 43220,
+     "e": 43560
+    },
+    {
+     "w": "lives.",
+     "s": 43560,
+     "e": 43900
+    }
+   ]
+  },
+  {
+   "text": "This is why the arithmetic of these deals looks strange to anyone outside the category.",
+   "s": 44940,
+   "e": 49120,
+   "words": [
+    {
+     "w": "This",
+     "s": 44940,
+     "e": 45120
+    },
+    {
+     "w": "is",
+     "s": 45120,
+     "e": 45220
+    },
+    {
+     "w": "why",
+     "s": 45220,
+     "e": 45420
+    },
+    {
+     "w": "the",
+     "s": 45420,
+     "e": 45540
+    },
+    {
+     "w": "arithmetic",
+     "s": 45540,
+     "e": 45920
+    },
+    {
+     "w": "of",
+     "s": 45920,
+     "e": 46280
+    },
+    {
+     "w": "these",
+     "s": 46280,
+     "e": 46480
+    },
+    {
+     "w": "deals",
+     "s": 46480,
+     "e": 46780
+    },
+    {
+     "w": "looks",
+     "s": 46780,
+     "e": 47060
+    },
+    {
+     "w": "strange",
+     "s": 47060,
+     "e": 47500
+    },
+    {
+     "w": "to",
+     "s": 47500,
+     "e": 47760
+    },
+    {
+     "w": "anyone",
+     "s": 47760,
+     "e": 48020
+    },
+    {
+     "w": "outside",
+     "s": 48020,
+     "e": 48460
+    },
+    {
+     "w": "the",
+     "s": 48460,
+     "e": 48640
+    },
+    {
+     "w": "category.",
+     "s": 48640,
+     "e": 49120
+    }
+   ]
+  },
+  {
+   "text": "A product that generates modest revenue can be worth many times that revenue to a buyer who already owns the customer relationship, because the buyer is not buying the revenue.",
+   "s": 49680,
+   "e": 59220,
+   "words": [
+    {
+     "w": "A",
+     "s": 49680,
+     "e": 49960
+    },
+    {
+     "w": "product",
+     "s": 49960,
+     "e": 50220
+    },
+    {
+     "w": "that",
+     "s": 50220,
+     "e": 50480
+    },
+    {
+     "w": "generates",
+     "s": 50480,
+     "e": 50900
+    },
+    {
+     "w": "modest",
+     "s": 50900,
+     "e": 51420
+    },
+    {
+     "w": "revenue",
+     "s": 51420,
+     "e": 51940
+    },
+    {
+     "w": "can",
+     "s": 51940,
+     "e": 52220
+    },
+    {
+     "w": "be",
+     "s": 52220,
+     "e": 52380
+    },
+    {
+     "w": "worth",
+     "s": 52380,
+     "e": 52600
+    },
+    {
+     "w": "many",
+     "s": 52600,
+     "e": 52880
+    },
+    {
+     "w": "times",
+     "s": 52880,
+     "e": 53280
+    },
+    {
+     "w": "that",
+     "s": 53280,
+     "e": 53520
+    },
+    {
+     "w": "revenue",
+     "s": 53520,
+     "e": 53880
+    },
+    {
+     "w": "to",
+     "s": 53880,
+     "e": 54140
+    },
+    {
+     "w": "a",
+     "s": 54140,
+     "e": 54280
+    },
+    {
+     "w": "buyer",
+     "s": 54280,
+     "e": 54540
+    },
+    {
+     "w": "who",
+     "s": 54540,
+     "e": 54800
+    },
+    {
+     "w": "already",
+     "s": 54800,
+     "e": 55160
+    },
+    {
+     "w": "owns",
+     "s": 55160,
+     "e": 55540
+    },
+    {
+     "w": "the",
+     "s": 55540,
+     "e": 55800
+    },
+    {
+     "w": "customer",
+     "s": 55800,
+     "e": 56140
+    },
+    {
+     "w": "relationship,",
+     "s": 56140,
+     "e": 56740
+    },
+    {
+     "w": "because",
+     "s": 57200,
+     "e": 57640
+    },
+    {
+     "w": "the",
+     "s": 57640,
+     "e": 57800
+    },
+    {
+     "w": "buyer",
+     "s": 57800,
+     "e": 58040
+    },
+    {
+     "w": "is",
+     "s": 58040,
+     "e": 58240
+    },
+    {
+     "w": "not",
+     "s": 58240,
+     "e": 58380
+    },
+    {
+     "w": "buying",
+     "s": 58380,
+     "e": 58700
+    },
+    {
+     "w": "the",
+     "s": 58700,
+     "e": 58880
+    },
+    {
+     "w": "revenue.",
+     "s": 58880,
+     "e": 59220
+    }
+   ]
+  },
+  {
+   "text": "The buyer is buying the reason the customer does not leave.",
+   "s": 59740,
+   "e": 62280,
+   "words": [
+    {
+     "w": "The",
+     "s": 59740,
+     "e": 59780
+    },
+    {
+     "w": "buyer",
+     "s": 59780,
+     "e": 60060
+    },
+    {
+     "w": "is",
+     "s": 60060,
+     "e": 60260
+    },
+    {
+     "w": "buying",
+     "s": 60260,
+     "e": 60480
+    },
+    {
+     "w": "the",
+     "s": 60480,
+     "e": 60680
+    },
+    {
+     "w": "reason",
+     "s": 60680,
+     "e": 61000
+    },
+    {
+     "w": "the",
+     "s": 61000,
+     "e": 61220
+    },
+    {
+     "w": "customer",
+     "s": 61220,
+     "e": 61560
+    },
+    {
+     "w": "does",
+     "s": 61560,
+     "e": 61780
+    },
+    {
+     "w": "not",
+     "s": 61780,
+     "e": 62000
+    },
+    {
+     "w": "leave.",
+     "s": 62000,
+     "e": 62280
+    }
+   ]
+  },
+  {
+   "text": "There are two ways to read a premium like that, and they lead in opposite directions.",
+   "s": 63480,
+   "e": 67100,
+   "words": [
+    {
+     "w": "There",
+     "s": 63480,
+     "e": 63560
+    },
+    {
+     "w": "are",
+     "s": 63560,
+     "e": 63600
+    },
+    {
+     "w": "two",
+     "s": 63600,
+     "e": 63720
+    },
+    {
+     "w": "ways",
+     "s": 63720,
+     "e": 63920
+    },
+    {
+     "w": "to",
+     "s": 63920,
+     "e": 64160
+    },
+    {
+     "w": "read",
+     "s": 64160,
+     "e": 64360
+    },
+    {
+     "w": "a",
+     "s": 64360,
+     "e": 64480
+    },
+    {
+     "w": "premium",
+     "s": 64480,
+     "e": 64740
+    },
+    {
+     "w": "like",
+     "s": 64740,
+     "e": 65020
+    },
+    {
+     "w": "that,",
+     "s": 65020,
+     "e": 65340
+    },
+    {
+     "w": "and",
+     "s": 65640,
+     "e": 65760
+    },
+    {
+     "w": "they",
+     "s": 65760,
+     "e": 65940
+    },
+    {
+     "w": "lead",
+     "s": 65940,
+     "e": 66120
+    },
+    {
+     "w": "in",
+     "s": 66120,
+     "e": 66260
+    },
+    {
+     "w": "opposite",
+     "s": 66260,
+     "e": 66540
+    },
+    {
+     "w": "directions.",
+     "s": 66540,
+     "e": 67100
+    }
+   ]
+  },
+  {
+   "text": "If the price was paid for a capability, the buyer now has to keep the capability better than anyone else, which is a race it can lose.",
+   "s": 67900,
+   "e": 74580,
+   "words": [
+    {
+     "w": "If",
+     "s": 67900,
+     "e": 68020
+    },
+    {
+     "w": "the",
+     "s": 68020,
+     "e": 68140
+    },
+    {
+     "w": "price",
+     "s": 68140,
+     "e": 68340
+    },
+    {
+     "w": "was",
+     "s": 68340,
+     "e": 68560
+    },
+    {
+     "w": "paid",
+     "s": 68560,
+     "e": 68760
+    },
+    {
+     "w": "for",
+     "s": 68760,
+     "e": 68960
+    },
+    {
+     "w": "a",
+     "s": 68960,
+     "e": 69100
+    },
+    {
+     "w": "capability,",
+     "s": 69100,
+     "e": 69500
+    },
+    {
+     "w": "the",
+     "s": 70000,
+     "e": 70120
+    },
+    {
+     "w": "buyer",
+     "s": 70120,
+     "e": 70420
+    },
+    {
+     "w": "now",
+     "s": 70420,
+     "e": 70680
+    },
+    {
+     "w": "has",
+     "s": 70680,
+     "e": 70900
+    },
+    {
+     "w": "to",
+     "s": 70900,
+     "e": 71080
+    },
+    {
+     "w": "keep",
+     "s": 71080,
+     "e": 71220
+    },
+    {
+     "w": "the",
+     "s": 71220,
+     "e": 71380
+    },
+    {
+     "w": "capability",
+     "s": 71380,
+     "e": 71880
+    },
+    {
+     "w": "better",
+     "s": 71880,
+     "e": 72200
+    },
+    {
+     "w": "than",
+     "s": 72200,
+     "e": 72480
+    },
+    {
+     "w": "anyone",
+     "s": 72480,
+     "e": 72800
+    },
+    {
+     "w": "else,",
+     "s": 72800,
+     "e": 73120
+    },
+    {
+     "w": "which",
+     "s": 73300,
+     "e": 73540
+    },
+    {
+     "w": "is",
+     "s": 73540,
+     "e": 73800
+    },
+    {
+     "w": "a",
+     "s": 73800,
+     "e": 73920
+    },
+    {
+     "w": "race",
+     "s": 73920,
+     "e": 74100
+    },
+    {
+     "w": "it",
+     "s": 74100,
+     "e": 74240
+    },
+    {
+     "w": "can",
+     "s": 74240,
+     "e": 74360
+    },
+    {
+     "w": "lose.",
+     "s": 74360,
+     "e": 74580
+    }
+   ]
+  },
+  {
+   "text": "If the price was paid for a channel, the buyer has bought a distribution position, and the question becomes whether it can hold the position without smothering what made it valuable.",
+   "s": 75320,
+   "e": 84180,
+   "words": [
+    {
+     "w": "If",
+     "s": 75320,
+     "e": 75520
+    },
+    {
+     "w": "the",
+     "s": 75520,
+     "e": 75640
+    },
+    {
+     "w": "price",
+     "s": 75640,
+     "e": 75820
+    },
+    {
+     "w": "was",
+     "s": 75820,
+     "e": 76040
+    },
+    {
+     "w": "paid",
+     "s": 76040,
+     "e": 76240
+    },
+    {
+     "w": "for",
+     "s": 76240,
+     "e": 76420
+    },
+    {
+     "w": "a",
+     "s": 76420,
+     "e": 76560
+    },
+    {
+     "w": "channel,",
+     "s": 76560,
+     "e": 76900
+    },
+    {
+     "w": "the",
+     "s": 77320,
+     "e": 77480
+    },
+    {
+     "w": "buyer",
+     "s": 77480,
+     "e": 77760
+    },
+    {
+     "w": "has",
+     "s": 77760,
+     "e": 77960
+    },
+    {
+     "w": "bought",
+     "s": 77960,
+     "e": 78200
+    },
+    {
+     "w": "a",
+     "s": 78200,
+     "e": 78380
+    },
+    {
+     "w": "distribution",
+     "s": 78380,
+     "e": 78820
+    },
+    {
+     "w": "position,",
+     "s": 78820,
+     "e": 79300
+    },
+    {
+     "w": "and",
+     "s": 79740,
+     "e": 79980
+    },
+    {
+     "w": "the",
+     "s": 79980,
+     "e": 80100
+    },
+    {
+     "w": "question",
+     "s": 80100,
+     "e": 80400
+    },
+    {
+     "w": "becomes",
+     "s": 80400,
+     "e": 80740
+    },
+    {
+     "w": "whether",
+     "s": 80740,
+     "e": 81100
+    },
+    {
+     "w": "it",
+     "s": 81100,
+     "e": 81300
+    },
+    {
+     "w": "can",
+     "s": 81300,
+     "e": 81420
+    },
+    {
+     "w": "hold",
+     "s": 81420,
+     "e": 81660
+    },
+    {
+     "w": "the",
+     "s": 81660,
+     "e": 81800
+    },
+    {
+     "w": "position",
+     "s": 81800,
+     "e": 82200
+    },
+    {
+     "w": "without",
+     "s": 82200,
+     "e": 82600
+    },
+    {
+     "w": "smothering",
+     "s": 82600,
+     "e": 83280
+    },
+    {
+     "w": "what",
+     "s": 83280,
+     "e": 83440
+    },
+    {
+     "w": "made",
+     "s": 83440,
+     "e": 83660
+    },
+    {
+     "w": "it",
+     "s": 83660,
+     "e": 83840
+    },
+    {
+     "w": "valuable.",
+     "s": 83840,
+     "e": 84180
+    }
+   ]
+  },
+  {
+   "text": "Most acquisitions fail at the second question rather than the first.",
+   "s": 85020,
+   "e": 88100,
+   "words": [
+    {
+     "w": "Most",
+     "s": 85020,
+     "e": 85360
+    },
+    {
+     "w": "acquisitions",
+     "s": 85360,
+     "e": 85840
+    },
+    {
+     "w": "fail",
+     "s": 85840,
+     "e": 86260
+    },
+    {
+     "w": "at",
+     "s": 86260,
+     "e": 86460
+    },
+    {
+     "w": "the",
+     "s": 86460,
+     "e": 86620
+    },
+    {
+     "w": "second",
+     "s": 86620,
+     "e": 86900
+    },
+    {
+     "w": "question",
+     "s": 86900,
+     "e": 87280
+    },
+    {
+     "w": "rather",
+     "s": 87280,
+     "e": 87500
+    },
+    {
+     "w": "than",
+     "s": 87500,
+     "e": 87760
+    },
+    {
+     "w": "the",
+     "s": 87760,
+     "e": 87880
+    },
+    {
+     "w": "first.",
+     "s": 87880,
+     "e": 88100
+    }
+   ]
+  },
+  {
+   "text": "The product keeps working; the reason people loved it quietly stops applying, because the new owner needs it to serve a strategy it was never designed for.",
+   "s": 88720,
+   "e": 96660,
+   "words": [
+    {
+     "w": "The",
+     "s": 88720,
+     "e": 89000
+    },
+    {
+     "w": "product",
+     "s": 89000,
+     "e": 89260
+    },
+    {
+     "w": "keeps",
+     "s": 89260,
+     "e": 89560
+    },
+    {
+     "w": "working;",
+     "s": 89560,
+     "e": 90000
+    },
+    {
+     "w": "the",
+     "s": 90420,
+     "e": 90520
+    },
+    {
+     "w": "reason",
+     "s": 90520,
+     "e": 90740
+    },
+    {
+     "w": "people",
+     "s": 90740,
+     "e": 91060
+    },
+    {
+     "w": "loved",
+     "s": 91060,
+     "e": 91360
+    },
+    {
+     "w": "it",
+     "s": 91360,
+     "e": 91600
+    },
+    {
+     "w": "quietly",
+     "s": 91600,
+     "e": 91960
+    },
+    {
+     "w": "stops",
+     "s": 91960,
+     "e": 92367
+    },
+    {
+     "w": "applying,",
+     "s": 92367,
+     "e": 92773
+    },
+    {
+     "w": "because",
+     "s": 93180,
+     "e": 93460
+    },
+    {
+     "w": "the",
+     "s": 93460,
+     "e": 93600
+    },
+    {
+     "w": "new",
+     "s": 93600,
+     "e": 93760
+    },
+    {
+     "w": "owner",
+     "s": 93760,
+     "e": 94040
+    },
+    {
+     "w": "needs",
+     "s": 94040,
+     "e": 94300
+    },
+    {
+     "w": "it",
+     "s": 94300,
+     "e": 94480
+    },
+    {
+     "w": "to",
+     "s": 94480,
+     "e": 94620
+    },
+    {
+     "w": "serve",
+     "s": 94620,
+     "e": 94820
+    },
+    {
+     "w": "a",
+     "s": 94820,
+     "e": 94980
+    },
+    {
+     "w": "strategy",
+     "s": 94980,
+     "e": 95420
+    },
+    {
+     "w": "it",
+     "s": 95420,
+     "e": 95700
+    },
+    {
+     "w": "was",
+     "s": 95700,
+     "e": 95780
+    },
+    {
+     "w": "never",
+     "s": 95780,
+     "e": 95960
+    },
+    {
+     "w": "designed",
+     "s": 95960,
+     "e": 96340
+    },
+    {
+     "w": "for.",
+     "s": 96340,
+     "e": 96660
+    }
+   ]
+  },
+  {
+   "text": "The test of any such deal is simple to state and hard to pass.",
+   "s": 97500,
+   "e": 100800,
+   "words": [
+    {
+     "w": "The",
+     "s": 97500,
+     "e": 97840
+    },
+    {
+     "w": "test",
+     "s": 97840,
+     "e": 98060
+    },
+    {
+     "w": "of",
+     "s": 98060,
+     "e": 98200
+    },
+    {
+     "w": "any",
+     "s": 98200,
+     "e": 98420
+    },
+    {
+     "w": "such",
+     "s": 98420,
+     "e": 98640
+    },
+    {
+     "w": "deal",
+     "s": 98640,
+     "e": 98960
+    },
+    {
+     "w": "is",
+     "s": 98960,
+     "e": 99200
+    },
+    {
+     "w": "simple",
+     "s": 99200,
+     "e": 99480
+    },
+    {
+     "w": "to",
+     "s": 99480,
+     "e": 99640
+    },
+    {
+     "w": "state",
+     "s": 99640,
+     "e": 99920
+    },
+    {
+     "w": "and",
+     "s": 99920,
+     "e": 100200
+    },
+    {
+     "w": "hard",
+     "s": 100200,
+     "e": 100380
+    },
+    {
+     "w": "to",
+     "s": 100380,
+     "e": 100540
+    },
+    {
+     "w": "pass.",
+     "s": 100540,
+     "e": 100800
+    }
+   ]
+  },
+  {
+   "text": "A year later, can the customer still do the thing they came for in one step, without learning the owner's system first.",
+   "s": 101460,
+   "e": 107540,
+   "words": [
+    {
+     "w": "A",
+     "s": 101460,
+     "e": 101640
+    },
+    {
+     "w": "year",
+     "s": 101640,
+     "e": 101800
+    },
+    {
+     "w": "later,",
+     "s": 101800,
+     "e": 102160
+    },
+    {
+     "w": "can",
+     "s": 102420,
+     "e": 102500
+    },
+    {
+     "w": "the",
+     "s": 102500,
+     "e": 102620
+    },
+    {
+     "w": "customer",
+     "s": 102620,
+     "e": 102800
+    },
+    {
+     "w": "still",
+     "s": 102980,
+     "e": 103300
+    },
+    {
+     "w": "do",
+     "s": 103300,
+     "e": 103500
+    },
+    {
+     "w": "the",
+     "s": 103500,
+     "e": 103680
+    },
+    {
+     "w": "thing",
+     "s": 103680,
+     "e": 103860
+    },
+    {
+     "w": "they",
+     "s": 103860,
+     "e": 104020
+    },
+    {
+     "w": "came",
+     "s": 104020,
+     "e": 104260
+    },
+    {
+     "w": "for",
+     "s": 104260,
+     "e": 104580
+    },
+    {
+     "w": "in",
+     "s": 104580,
+     "e": 104840
+    },
+    {
+     "w": "one",
+     "s": 104840,
+     "e": 105120
+    },
+    {
+     "w": "step,",
+     "s": 105120,
+     "e": 105440
+    },
+    {
+     "w": "without",
+     "s": 105440,
+     "e": 106040
+    },
+    {
+     "w": "learning",
+     "s": 106040,
+     "e": 106340
+    },
+    {
+     "w": "the",
+     "s": 106340,
+     "e": 106540
+    },
+    {
+     "w": "owner's",
+     "s": 106540,
+     "e": 106940
+    },
+    {
+     "w": "system",
+     "s": 106940,
+     "e": 107240
+    },
+    {
+     "w": "first.",
+     "s": 107240,
+     "e": 107540
+    }
+   ]
+  },
+  {
+   "text": "If yes, the premium bought a channel and kept it.",
+   "s": 108380,
+   "e": 111000,
+   "words": [
+    {
+     "w": "If",
+     "s": 108380,
+     "e": 108540
+    },
+    {
+     "w": "yes,",
+     "s": 108540,
+     "e": 108780
+    },
+    {
+     "w": "the",
+     "s": 109160,
+     "e": 109240
+    },
+    {
+     "w": "premium",
+     "s": 109240,
+     "e": 109480
+    },
+    {
+     "w": "bought",
+     "s": 109480,
+     "e": 109760
+    },
+    {
+     "w": "a",
+     "s": 109760,
+     "e": 109900
+    },
+    {
+     "w": "channel",
+     "s": 109900,
+     "e": 110140
+    },
+    {
+     "w": "and",
+     "s": 110140,
+     "e": 110500
+    },
+    {
+     "w": "kept",
+     "s": 110500,
+     "e": 110720
+    },
+    {
+     "w": "it.",
+     "s": 110720,
+     "e": 111000
+    }
+   ]
+  },
+  {
+   "text": "If no, the premium bought a product and lost the reason it was worth anything.",
+   "s": 111380,
+   "e": 114900,
+   "words": [
+    {
+     "w": "If",
+     "s": 111380,
+     "e": 111520
+    },
+    {
+     "w": "no,",
+     "s": 111520,
+     "e": 111800
+    },
+    {
+     "w": "the",
+     "s": 112040,
+     "e": 112160
+    },
+    {
+     "w": "premium",
+     "s": 112160,
+     "e": 112380
+    },
+    {
+     "w": "bought",
+     "s": 112380,
+     "e": 112640
+    },
+    {
+     "w": "a",
+     "s": 112640,
+     "e": 112900
+    },
+    {
+     "w": "product",
+     "s": 112900,
+     "e": 113180
+    },
+    {
+     "w": "and",
+     "s": 113180,
+     "e": 113420
+    },
+    {
+     "w": "lost",
+     "s": 113420,
+     "e": 113660
+    },
+    {
+     "w": "the",
+     "s": 113660,
+     "e": 113840
+    },
+    {
+     "w": "reason",
+     "s": 113840,
+     "e": 114100
+    },
+    {
+     "w": "it",
+     "s": 114100,
+     "e": 114280
+    },
+    {
+     "w": "was",
+     "s": 114280,
+     "e": 114400
+    },
+    {
+     "w": "worth",
+     "s": 114400,
+     "e": 114580
+    },
+    {
+     "w": "anything.",
+     "s": 114580,
+     "e": 114900
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "premium",
+   "en": "an amount paid above the normal price",
+   "ar": "علاوة سعرية",
+   "ex": "The Premium for the Channel"
+  },
+  {
+   "w": "capability",
+   "en": "the power to do something",
+   "ar": "قدرة",
+   "ex": "the press release always uses the same word"
+  },
+  {
+   "w": "modest",
+   "en": "small in size or amount",
+   "ar": "متواضع",
+   "ex": "A product that generates modest revenue"
+  },
+  {
+   "w": "integration",
+   "en": "the joining of two systems so they work together",
+   "ar": "ربط الأنظمة",
+   "ex": "when an integration finally works"
+  },
+  {
+   "w": "furniture",
+   "en": "here, something so familiar it is no longer noticed",
+   "ar": "أثاث البيت",
+   "ex": "the tool becomes part of the furniture"
+  },
+  {
+   "w": "arithmetic",
+   "en": "the sums behind a decision",
+   "ar": "حساب",
+   "ex": "the arithmetic of these deals"
+  },
+  {
+   "w": "distribution",
+   "en": "the reach that puts a product in front of customers",
+   "ar": "انتشار/توزيع",
+   "ex": "the buyer has bought a distribution position"
+  },
+  {
+   "w": "smothering",
+   "en": "covering something so heavily that it cannot breathe",
+   "ar": "بيخنق",
+   "ex": "without smothering what made it valuable"
+  },
+  {
+   "w": "strategy",
+   "en": "a plan for winning over time",
+   "ar": "استراتيجية",
+   "ex": "serve a strategy it was never designed for"
+  },
+  {
+   "w": "owner",
+   "en": "the party that has bought and now controls something",
+   "ar": "المالك",
+   "ex": "without learning the owner's system first"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the piece say the premium is often really paid for?",
+   "options": [
+    "a) The place where the customer's daily work already happens",
+    "b) A cheaper cost base",
+    "c) A larger office"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why can a modest-revenue product be worth many times its revenue to a buyer?",
+   "options": [
+    "a) Because the buyer can raise its price immediately",
+    "b) Because the buyer is buying the reason the customer does not leave",
+    "c) Because revenue is not taxed in these deals"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the test of such a deal a year later?",
+   "options": [
+    "a) Whether the product won an award",
+    "b) Whether the price of the deal went up",
+    "c) Whether the customer can still do what they came for in one step, without learning the owner's system"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.16,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 500,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 115.36,
+  "word_count": 358
+ }
+}
