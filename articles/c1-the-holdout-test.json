@@ -1,0 +1,2081 @@
+{
+ "id": "c1-the-holdout-test",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Holdout Test",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-holdout-test.mp3",
+ "duration_s": 125.36,
+ "sentences": [
+  {
+   "text": "The Holdout Test",
+   "s": 0,
+   "e": 1320,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Holdout",
+     "s": 440,
+     "e": 980
+    },
+    {
+     "w": "Test",
+     "s": 980,
+     "e": 1320
+    }
+   ]
+  },
+  {
+   "text": "Every advertising platform reports that its advertising worked.",
+   "s": 2280,
+   "e": 6020,
+   "words": [
+    {
+     "w": "Every",
+     "s": 2280,
+     "e": 2840
+    },
+    {
+     "w": "advertising",
+     "s": 2840,
+     "e": 3400
+    },
+    {
+     "w": "platform",
+     "s": 3400,
+     "e": 3980
+    },
+    {
+     "w": "reports",
+     "s": 3980,
+     "e": 4440
+    },
+    {
+     "w": "that",
+     "s": 4440,
+     "e": 4760
+    },
+    {
+     "w": "its",
+     "s": 4760,
+     "e": 4900
+    },
+    {
+     "w": "advertising",
+     "s": 4900,
+     "e": 5500
+    },
+    {
+     "w": "worked.",
+     "s": 5500,
+     "e": 6020
+    }
+   ]
+  },
+  {
+   "text": "This is not a lie.",
+   "s": 6660,
+   "e": 7680,
+   "words": [
+    {
+     "w": "This",
+     "s": 6660,
+     "e": 6920
+    },
+    {
+     "w": "is",
+     "s": 6920,
+     "e": 7060
+    },
+    {
+     "w": "not",
+     "s": 7060,
+     "e": 7260
+    },
+    {
+     "w": "a",
+     "s": 7260,
+     "e": 7420
+    },
+    {
+     "w": "lie.",
+     "s": 7420,
+     "e": 7680
+    }
+   ]
+  },
+  {
+   "text": "It is a measurement problem that the platform is on both sides of.",
+   "s": 8080,
+   "e": 11580,
+   "words": [
+    {
+     "w": "It",
+     "s": 8080,
+     "e": 8220
+    },
+    {
+     "w": "is",
+     "s": 8220,
+     "e": 8400
+    },
+    {
+     "w": "a",
+     "s": 8400,
+     "e": 8620
+    },
+    {
+     "w": "measurement",
+     "s": 8620,
+     "e": 8980
+    },
+    {
+     "w": "problem",
+     "s": 8980,
+     "e": 9440
+    },
+    {
+     "w": "that",
+     "s": 9440,
+     "e": 9820
+    },
+    {
+     "w": "the",
+     "s": 9820,
+     "e": 9960
+    },
+    {
+     "w": "platform",
+     "s": 9960,
+     "e": 10360
+    },
+    {
+     "w": "is",
+     "s": 10360,
+     "e": 10600
+    },
+    {
+     "w": "on",
+     "s": 10600,
+     "e": 10800
+    },
+    {
+     "w": "both",
+     "s": 10800,
+     "e": 11000
+    },
+    {
+     "w": "sides",
+     "s": 11000,
+     "e": 11340
+    },
+    {
+     "w": "of.",
+     "s": 11340,
+     "e": 11580
+    }
+   ]
+  },
+  {
+   "text": "If a company shows an advertisement to people who were already searching for the product, some of those people will buy, and the platform will count every one of those purchases as its own work.",
+   "s": 12340,
+   "e": 22700,
+   "words": [
+    {
+     "w": "If",
+     "s": 12340,
+     "e": 12540
+    },
+    {
+     "w": "a",
+     "s": 12540,
+     "e": 12680
+    },
+    {
+     "w": "company",
+     "s": 12680,
+     "e": 12900
+    },
+    {
+     "w": "shows",
+     "s": 12900,
+     "e": 13340
+    },
+    {
+     "w": "an",
+     "s": 13340,
+     "e": 13600
+    },
+    {
+     "w": "advertisement",
+     "s": 13600,
+     "e": 14140
+    },
+    {
+     "w": "to",
+     "s": 14140,
+     "e": 14500
+    },
+    {
+     "w": "people",
+     "s": 14500,
+     "e": 14780
+    },
+    {
+     "w": "who",
+     "s": 14780,
+     "e": 15020
+    },
+    {
+     "w": "were",
+     "s": 15020,
+     "e": 15100
+    },
+    {
+     "w": "already",
+     "s": 15180,
+     "e": 15620
+    },
+    {
+     "w": "searching",
+     "s": 15620,
+     "e": 16060
+    },
+    {
+     "w": "for",
+     "s": 16060,
+     "e": 16340
+    },
+    {
+     "w": "the",
+     "s": 16340,
+     "e": 16460
+    },
+    {
+     "w": "product,",
+     "s": 16460,
+     "e": 16820
+    },
+    {
+     "w": "some",
+     "s": 17260,
+     "e": 17460
+    },
+    {
+     "w": "of",
+     "s": 17460,
+     "e": 17600
+    },
+    {
+     "w": "those",
+     "s": 17600,
+     "e": 17800
+    },
+    {
+     "w": "people",
+     "s": 17800,
+     "e": 18100
+    },
+    {
+     "w": "will",
+     "s": 18100,
+     "e": 18340
+    },
+    {
+     "w": "buy,",
+     "s": 18340,
+     "e": 18640
+    },
+    {
+     "w": "and",
+     "s": 18980,
+     "e": 19160
+    },
+    {
+     "w": "the",
+     "s": 19160,
+     "e": 19280
+    },
+    {
+     "w": "platform",
+     "s": 19280,
+     "e": 19700
+    },
+    {
+     "w": "will",
+     "s": 19700,
+     "e": 19940
+    },
+    {
+     "w": "count",
+     "s": 19940,
+     "e": 20180
+    },
+    {
+     "w": "every",
+     "s": 20180,
+     "e": 20560
+    },
+    {
+     "w": "one",
+     "s": 20560,
+     "e": 20780
+    },
+    {
+     "w": "of",
+     "s": 20780,
+     "e": 20920
+    },
+    {
+     "w": "those",
+     "s": 20920,
+     "e": 21120
+    },
+    {
+     "w": "purchases",
+     "s": 21120,
+     "e": 21480
+    },
+    {
+     "w": "as",
+     "s": 21480,
+     "e": 21940
+    },
+    {
+     "w": "its",
+     "s": 21940,
+     "e": 22100
+    },
+    {
+     "w": "own",
+     "s": 22100,
+     "e": 22340
+    },
+    {
+     "w": "work.",
+     "s": 22340,
+     "e": 22700
+    }
+   ]
+  },
+  {
+   "text": "The question that matters is not how many bought.",
+   "s": 23600,
+   "e": 26400,
+   "words": [
+    {
+     "w": "The",
+     "s": 23600,
+     "e": 23980
+    },
+    {
+     "w": "question",
+     "s": 23980,
+     "e": 24220
+    },
+    {
+     "w": "that",
+     "s": 24220,
+     "e": 24500
+    },
+    {
+     "w": "matters",
+     "s": 24500,
+     "e": 24840
+    },
+    {
+     "w": "is",
+     "s": 24840,
+     "e": 25200
+    },
+    {
+     "w": "not",
+     "s": 25200,
+     "e": 25440
+    },
+    {
+     "w": "how",
+     "s": 25440,
+     "e": 25840
+    },
+    {
+     "w": "many",
+     "s": 25840,
+     "e": 26080
+    },
+    {
+     "w": "bought.",
+     "s": 26080,
+     "e": 26400
+    }
+   ]
+  },
+  {
+   "text": "It is how many would have bought anyway.",
+   "s": 26940,
+   "e": 28680,
+   "words": [
+    {
+     "w": "It",
+     "s": 26940,
+     "e": 27120
+    },
+    {
+     "w": "is",
+     "s": 27120,
+     "e": 27240
+    },
+    {
+     "w": "how",
+     "s": 27240,
+     "e": 27480
+    },
+    {
+     "w": "many",
+     "s": 27480,
+     "e": 27720
+    },
+    {
+     "w": "would",
+     "s": 27720,
+     "e": 27980
+    },
+    {
+     "w": "have",
+     "s": 27980,
+     "e": 28160
+    },
+    {
+     "w": "bought",
+     "s": 28160,
+     "e": 28360
+    },
+    {
+     "w": "anyway.",
+     "s": 28360,
+     "e": 28680
+    }
+   ]
+  },
+  {
+   "text": "There is exactly one honest way to answer it.",
+   "s": 29280,
+   "e": 32600,
+   "words": [
+    {
+     "w": "There",
+     "s": 29280,
+     "e": 29800
+    },
+    {
+     "w": "is",
+     "s": 29800,
+     "e": 30000
+    },
+    {
+     "w": "exactly",
+     "s": 30000,
+     "e": 30380
+    },
+    {
+     "w": "one",
+     "s": 30380,
+     "e": 30900
+    },
+    {
+     "w": "honest",
+     "s": 30900,
+     "e": 31380
+    },
+    {
+     "w": "way",
+     "s": 31380,
+     "e": 31700
+    },
+    {
+     "w": "to",
+     "s": 31700,
+     "e": 31900
+    },
+    {
+     "w": "answer",
+     "s": 31900,
+     "e": 32200
+    },
+    {
+     "w": "it.",
+     "s": 32200,
+     "e": 32600
+    }
+   ]
+  },
+  {
+   "text": "You take a group of customers who look like the ones you are about to advertise to, you leave them out, and you compare.",
+   "s": 33660,
+   "e": 39840,
+   "words": [
+    {
+     "w": "You",
+     "s": 33660,
+     "e": 33680
+    },
+    {
+     "w": "take",
+     "s": 33680,
+     "e": 33860
+    },
+    {
+     "w": "a",
+     "s": 33860,
+     "e": 34020
+    },
+    {
+     "w": "group",
+     "s": 34020,
+     "e": 34180
+    },
+    {
+     "w": "of",
+     "s": 34180,
+     "e": 34380
+    },
+    {
+     "w": "customers",
+     "s": 34380,
+     "e": 34800
+    },
+    {
+     "w": "who",
+     "s": 34800,
+     "e": 35180
+    },
+    {
+     "w": "look",
+     "s": 35180,
+     "e": 35420
+    },
+    {
+     "w": "like",
+     "s": 35420,
+     "e": 35620
+    },
+    {
+     "w": "the",
+     "s": 35620,
+     "e": 35780
+    },
+    {
+     "w": "ones",
+     "s": 35780,
+     "e": 36040
+    },
+    {
+     "w": "you",
+     "s": 36040,
+     "e": 36220
+    },
+    {
+     "w": "are",
+     "s": 36220,
+     "e": 36360
+    },
+    {
+     "w": "about",
+     "s": 36360,
+     "e": 36560
+    },
+    {
+     "w": "to",
+     "s": 36560,
+     "e": 36760
+    },
+    {
+     "w": "advertise",
+     "s": 36760,
+     "e": 37180
+    },
+    {
+     "w": "to,",
+     "s": 37180,
+     "e": 37580
+    },
+    {
+     "w": "you",
+     "s": 38080,
+     "e": 38260
+    },
+    {
+     "w": "leave",
+     "s": 38260,
+     "e": 38440
+    },
+    {
+     "w": "them",
+     "s": 38440,
+     "e": 38600
+    },
+    {
+     "w": "out,",
+     "s": 38600,
+     "e": 38880
+    },
+    {
+     "w": "and",
+     "s": 38880,
+     "e": 39320
+    },
+    {
+     "w": "you",
+     "s": 39320,
+     "e": 39460
+    },
+    {
+     "w": "compare.",
+     "s": 39460,
+     "e": 39840
+    }
+   ]
+  },
+  {
+   "text": "Everything else, however sophisticated, is a model of what might have happened, and models are built by people who have an interest in the answer.",
+   "s": 40700,
+   "e": 48860,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 40700,
+     "e": 41020
+    },
+    {
+     "w": "else,",
+     "s": 41020,
+     "e": 41340
+    },
+    {
+     "w": "however",
+     "s": 41600,
+     "e": 41860
+    },
+    {
+     "w": "sophisticated,",
+     "s": 41860,
+     "e": 42460
+    },
+    {
+     "w": "is",
+     "s": 42860,
+     "e": 43200
+    },
+    {
+     "w": "a",
+     "s": 43200,
+     "e": 43440
+    },
+    {
+     "w": "model",
+     "s": 43440,
+     "e": 43780
+    },
+    {
+     "w": "of",
+     "s": 43780,
+     "e": 44140
+    },
+    {
+     "w": "what",
+     "s": 44140,
+     "e": 44360
+    },
+    {
+     "w": "might",
+     "s": 44360,
+     "e": 44620
+    },
+    {
+     "w": "have",
+     "s": 44620,
+     "e": 44820
+    },
+    {
+     "w": "happened,",
+     "s": 44820,
+     "e": 45260
+    },
+    {
+     "w": "and",
+     "s": 45680,
+     "e": 45920
+    },
+    {
+     "w": "models",
+     "s": 45920,
+     "e": 46240
+    },
+    {
+     "w": "are",
+     "s": 46240,
+     "e": 46520
+    },
+    {
+     "w": "built",
+     "s": 46520,
+     "e": 46720
+    },
+    {
+     "w": "by",
+     "s": 46720,
+     "e": 47000
+    },
+    {
+     "w": "people",
+     "s": 47000,
+     "e": 47300
+    },
+    {
+     "w": "who",
+     "s": 47300,
+     "e": 47520
+    },
+    {
+     "w": "have",
+     "s": 47520,
+     "e": 47660
+    },
+    {
+     "w": "an",
+     "s": 47660,
+     "e": 47760
+    },
+    {
+     "w": "interest",
+     "s": 47760,
+     "e": 48120
+    },
+    {
+     "w": "in",
+     "s": 48120,
+     "e": 48440
+    },
+    {
+     "w": "the",
+     "s": 48440,
+     "e": 48540
+    },
+    {
+     "w": "answer.",
+     "s": 48540,
+     "e": 48860
+    }
+   ]
+  },
+  {
+   "text": "The holdout is uncomfortable for reasons that have nothing to do with statistics.",
+   "s": 49800,
+   "e": 54020,
+   "words": [
+    {
+     "w": "The",
+     "s": 49800,
+     "e": 50080
+    },
+    {
+     "w": "holdout",
+     "s": 50080,
+     "e": 50460
+    },
+    {
+     "w": "is",
+     "s": 50460,
+     "e": 50740
+    },
+    {
+     "w": "uncomfortable",
+     "s": 50740,
+     "e": 51380
+    },
+    {
+     "w": "for",
+     "s": 51380,
+     "e": 51740
+    },
+    {
+     "w": "reasons",
+     "s": 51740,
+     "e": 52100
+    },
+    {
+     "w": "that",
+     "s": 52100,
+     "e": 52360
+    },
+    {
+     "w": "have",
+     "s": 52360,
+     "e": 52520
+    },
+    {
+     "w": "nothing",
+     "s": 52520,
+     "e": 52800
+    },
+    {
+     "w": "to",
+     "s": 52800,
+     "e": 53060
+    },
+    {
+     "w": "do",
+     "s": 53060,
+     "e": 53220
+    },
+    {
+     "w": "with",
+     "s": 53220,
+     "e": 53460
+    },
+    {
+     "w": "statistics.",
+     "s": 53460,
+     "e": 54020
+    }
+   ]
+  },
+  {
+   "text": "It costs money, because the group you leave out does not buy as much as the group you reach.",
+   "s": 54640,
+   "e": 59200,
+   "words": [
+    {
+     "w": "It",
+     "s": 54640,
+     "e": 54860
+    },
+    {
+     "w": "costs",
+     "s": 54860,
+     "e": 55100
+    },
+    {
+     "w": "money,",
+     "s": 55100,
+     "e": 55500
+    },
+    {
+     "w": "because",
+     "s": 55500,
+     "e": 56100
+    },
+    {
+     "w": "the",
+     "s": 56100,
+     "e": 56340
+    },
+    {
+     "w": "group",
+     "s": 56340,
+     "e": 56560
+    },
+    {
+     "w": "you",
+     "s": 56560,
+     "e": 56720
+    },
+    {
+     "w": "leave",
+     "s": 56720,
+     "e": 56900
+    },
+    {
+     "w": "out",
+     "s": 56900,
+     "e": 57140
+    },
+    {
+     "w": "does",
+     "s": 57140,
+     "e": 57360
+    },
+    {
+     "w": "not",
+     "s": 57360,
+     "e": 57560
+    },
+    {
+     "w": "buy",
+     "s": 57560,
+     "e": 57840
+    },
+    {
+     "w": "as",
+     "s": 57840,
+     "e": 58040
+    },
+    {
+     "w": "much",
+     "s": 58040,
+     "e": 58260
+    },
+    {
+     "w": "as",
+     "s": 58260,
+     "e": 58480
+    },
+    {
+     "w": "the",
+     "s": 58480,
+     "e": 58600
+    },
+    {
+     "w": "group",
+     "s": 58600,
+     "e": 58720
+    },
+    {
+     "w": "you",
+     "s": 58720,
+     "e": 58900
+    },
+    {
+     "w": "reach.",
+     "s": 58900,
+     "e": 59200
+    }
+   ]
+  },
+  {
+   "text": "It produces an answer that is often smaller than the number the platform reported, which makes somebody's quarter look worse.",
+   "s": 60000,
+   "e": 66720,
+   "words": [
+    {
+     "w": "It",
+     "s": 60000,
+     "e": 60080
+    },
+    {
+     "w": "produces",
+     "s": 60080,
+     "e": 60380
+    },
+    {
+     "w": "an",
+     "s": 60380,
+     "e": 60620
+    },
+    {
+     "w": "answer",
+     "s": 60620,
+     "e": 61040
+    },
+    {
+     "w": "that",
+     "s": 61040,
+     "e": 61280
+    },
+    {
+     "w": "is",
+     "s": 61280,
+     "e": 61420
+    },
+    {
+     "w": "often",
+     "s": 61420,
+     "e": 61760
+    },
+    {
+     "w": "smaller",
+     "s": 61760,
+     "e": 62260
+    },
+    {
+     "w": "than",
+     "s": 62260,
+     "e": 62660
+    },
+    {
+     "w": "the",
+     "s": 62660,
+     "e": 62820
+    },
+    {
+     "w": "number",
+     "s": 62820,
+     "e": 63020
+    },
+    {
+     "w": "the",
+     "s": 63020,
+     "e": 63260
+    },
+    {
+     "w": "platform",
+     "s": 63260,
+     "e": 63720
+    },
+    {
+     "w": "reported,",
+     "s": 63720,
+     "e": 64180
+    },
+    {
+     "w": "which",
+     "s": 64640,
+     "e": 64880
+    },
+    {
+     "w": "makes",
+     "s": 64880,
+     "e": 65180
+    },
+    {
+     "w": "somebody's",
+     "s": 65180,
+     "e": 65820
+    },
+    {
+     "w": "quarter",
+     "s": 65820,
+     "e": 66120
+    },
+    {
+     "w": "look",
+     "s": 66120,
+     "e": 66420
+    },
+    {
+     "w": "worse.",
+     "s": 66420,
+     "e": 66720
+    }
+   ]
+  },
+  {
+   "text": "And it takes a decision that is hard to make inside a large organisation, because the person who approves it is the person whose numbers it will reduce.",
+   "s": 67400,
+   "e": 75600,
+   "words": [
+    {
+     "w": "And",
+     "s": 67400,
+     "e": 67600
+    },
+    {
+     "w": "it",
+     "s": 67600,
+     "e": 67740
+    },
+    {
+     "w": "takes",
+     "s": 67740,
+     "e": 67920
+    },
+    {
+     "w": "a",
+     "s": 67920,
+     "e": 68100
+    },
+    {
+     "w": "decision",
+     "s": 68100,
+     "e": 68460
+    },
+    {
+     "w": "that",
+     "s": 68460,
+     "e": 68700
+    },
+    {
+     "w": "is",
+     "s": 68700,
+     "e": 68860
+    },
+    {
+     "w": "hard",
+     "s": 68860,
+     "e": 69100
+    },
+    {
+     "w": "to",
+     "s": 69100,
+     "e": 69320
+    },
+    {
+     "w": "make",
+     "s": 69320,
+     "e": 69580
+    },
+    {
+     "w": "inside",
+     "s": 69580,
+     "e": 70100
+    },
+    {
+     "w": "a",
+     "s": 70100,
+     "e": 70360
+    },
+    {
+     "w": "large",
+     "s": 70360,
+     "e": 70600
+    },
+    {
+     "w": "organisation,",
+     "s": 70600,
+     "e": 71130
+    },
+    {
+     "w": "because",
+     "s": 71660,
+     "e": 72000
+    },
+    {
+     "w": "the",
+     "s": 72000,
+     "e": 72200
+    },
+    {
+     "w": "person",
+     "s": 72200,
+     "e": 72480
+    },
+    {
+     "w": "who",
+     "s": 72480,
+     "e": 72660
+    },
+    {
+     "w": "approves",
+     "s": 72660,
+     "e": 72980
+    },
+    {
+     "w": "it",
+     "s": 72980,
+     "e": 73220
+    },
+    {
+     "w": "is",
+     "s": 73220,
+     "e": 73580
+    },
+    {
+     "w": "the",
+     "s": 73580,
+     "e": 73720
+    },
+    {
+     "w": "person",
+     "s": 73720,
+     "e": 74060
+    },
+    {
+     "w": "whose",
+     "s": 74060,
+     "e": 74300
+    },
+    {
+     "w": "numbers",
+     "s": 74300,
+     "e": 74680
+    },
+    {
+     "w": "it",
+     "s": 74680,
+     "e": 75020
+    },
+    {
+     "w": "will",
+     "s": 75020,
+     "e": 75200
+    },
+    {
+     "w": "reduce.",
+     "s": 75200,
+     "e": 75600
+    }
+   ]
+  },
+  {
+   "text": "So most companies do not run one, and they negotiate their contracts with a number that nobody has audited.",
+   "s": 76300,
+   "e": 82080,
+   "words": [
+    {
+     "w": "So",
+     "s": 76300,
+     "e": 76540
+    },
+    {
+     "w": "most",
+     "s": 76540,
+     "e": 76780
+    },
+    {
+     "w": "companies",
+     "s": 76780,
+     "e": 77220
+    },
+    {
+     "w": "do",
+     "s": 77220,
+     "e": 77440
+    },
+    {
+     "w": "not",
+     "s": 77440,
+     "e": 77620
+    },
+    {
+     "w": "run",
+     "s": 77620,
+     "e": 77800
+    },
+    {
+     "w": "one,",
+     "s": 77800,
+     "e": 78120
+    },
+    {
+     "w": "and",
+     "s": 78360,
+     "e": 78600
+    },
+    {
+     "w": "they",
+     "s": 78600,
+     "e": 78720
+    },
+    {
+     "w": "negotiate",
+     "s": 78720,
+     "e": 79200
+    },
+    {
+     "w": "their",
+     "s": 79200,
+     "e": 79440
+    },
+    {
+     "w": "contracts",
+     "s": 79440,
+     "e": 79920
+    },
+    {
+     "w": "with",
+     "s": 79920,
+     "e": 80400
+    },
+    {
+     "w": "a",
+     "s": 80400,
+     "e": 80560
+    },
+    {
+     "w": "number",
+     "s": 80560,
+     "e": 80740
+    },
+    {
+     "w": "that",
+     "s": 80740,
+     "e": 81020
+    },
+    {
+     "w": "nobody",
+     "s": 81020,
+     "e": 81360
+    },
+    {
+     "w": "has",
+     "s": 81360,
+     "e": 81700
+    },
+    {
+     "w": "audited.",
+     "s": 81700,
+     "e": 82080
+    }
+   ]
+  },
+  {
+   "text": "The discipline is not complicated.",
+   "s": 82600,
+   "e": 84580,
+   "words": [
+    {
+     "w": "The",
+     "s": 82600,
+     "e": 83120
+    },
+    {
+     "w": "discipline",
+     "s": 83120,
+     "e": 83580
+    },
+    {
+     "w": "is",
+     "s": 83580,
+     "e": 83840
+    },
+    {
+     "w": "not",
+     "s": 83840,
+     "e": 84040
+    },
+    {
+     "w": "complicated.",
+     "s": 84040,
+     "e": 84580
+    }
+   ]
+  },
+  {
+   "text": "Pick the group before the campaign, not after.",
+   "s": 85440,
+   "e": 87740,
+   "words": [
+    {
+     "w": "Pick",
+     "s": 85440,
+     "e": 85540
+    },
+    {
+     "w": "the",
+     "s": 85540,
+     "e": 85720
+    },
+    {
+     "w": "group",
+     "s": 85720,
+     "e": 85920
+    },
+    {
+     "w": "before",
+     "s": 85920,
+     "e": 86300
+    },
+    {
+     "w": "the",
+     "s": 86300,
+     "e": 86500
+    },
+    {
+     "w": "campaign,",
+     "s": 86500,
+     "e": 86980
+    },
+    {
+     "w": "not",
+     "s": 87220,
+     "e": 87380
+    },
+    {
+     "w": "after.",
+     "s": 87380,
+     "e": 87740
+    }
+   ]
+  },
+  {
+   "text": "Keep it clean: the people in it must not see the advertising by accident, or the test measures nothing.",
+   "s": 88580,
+   "e": 94060,
+   "words": [
+    {
+     "w": "Keep",
+     "s": 88580,
+     "e": 88680
+    },
+    {
+     "w": "it",
+     "s": 88680,
+     "e": 88840
+    },
+    {
+     "w": "clean:",
+     "s": 88840,
+     "e": 89080
+    },
+    {
+     "w": "the",
+     "s": 89660,
+     "e": 89720
+    },
+    {
+     "w": "people",
+     "s": 89720,
+     "e": 89960
+    },
+    {
+     "w": "in",
+     "s": 89960,
+     "e": 90120
+    },
+    {
+     "w": "it",
+     "s": 90120,
+     "e": 90280
+    },
+    {
+     "w": "must",
+     "s": 90280,
+     "e": 90460
+    },
+    {
+     "w": "not",
+     "s": 90460,
+     "e": 90700
+    },
+    {
+     "w": "see",
+     "s": 90700,
+     "e": 90980
+    },
+    {
+     "w": "the",
+     "s": 90980,
+     "e": 91160
+    },
+    {
+     "w": "advertising",
+     "s": 91160,
+     "e": 91660
+    },
+    {
+     "w": "by",
+     "s": 91660,
+     "e": 91920
+    },
+    {
+     "w": "accident,",
+     "s": 91920,
+     "e": 92400
+    },
+    {
+     "w": "or",
+     "s": 92740,
+     "e": 92920
+    },
+    {
+     "w": "the",
+     "s": 92920,
+     "e": 93080
+    },
+    {
+     "w": "test",
+     "s": 93080,
+     "e": 93300
+    },
+    {
+     "w": "measures",
+     "s": 93300,
+     "e": 93680
+    },
+    {
+     "w": "nothing.",
+     "s": 93680,
+     "e": 94060
+    }
+   ]
+  },
+  {
+   "text": "Run it long enough that the difference is not noise.",
+   "s": 95120,
+   "e": 97640,
+   "words": [
+    {
+     "w": "Run",
+     "s": 95120,
+     "e": 95300
+    },
+    {
+     "w": "it",
+     "s": 95300,
+     "e": 95460
+    },
+    {
+     "w": "long",
+     "s": 95460,
+     "e": 95660
+    },
+    {
+     "w": "enough",
+     "s": 95660,
+     "e": 95920
+    },
+    {
+     "w": "that",
+     "s": 95920,
+     "e": 96180
+    },
+    {
+     "w": "the",
+     "s": 96180,
+     "e": 96360
+    },
+    {
+     "w": "difference",
+     "s": 96360,
+     "e": 96680
+    },
+    {
+     "w": "is",
+     "s": 96680,
+     "e": 96980
+    },
+    {
+     "w": "not",
+     "s": 96980,
+     "e": 97180
+    },
+    {
+     "w": "noise.",
+     "s": 97180,
+     "e": 97640
+    }
+   ]
+  },
+  {
+   "text": "And decide in advance what result would change your mind, because a test whose conclusion is chosen afterwards is not a test.",
+   "s": 98460,
+   "e": 105560,
+   "words": [
+    {
+     "w": "And",
+     "s": 98460,
+     "e": 98780
+    },
+    {
+     "w": "decide",
+     "s": 98780,
+     "e": 99160
+    },
+    {
+     "w": "in",
+     "s": 99160,
+     "e": 99400
+    },
+    {
+     "w": "advance",
+     "s": 99400,
+     "e": 99800
+    },
+    {
+     "w": "what",
+     "s": 99800,
+     "e": 100140
+    },
+    {
+     "w": "result",
+     "s": 100140,
+     "e": 100540
+    },
+    {
+     "w": "would",
+     "s": 100540,
+     "e": 100800
+    },
+    {
+     "w": "change",
+     "s": 100800,
+     "e": 101040
+    },
+    {
+     "w": "your",
+     "s": 101040,
+     "e": 101260
+    },
+    {
+     "w": "mind,",
+     "s": 101260,
+     "e": 101540
+    },
+    {
+     "w": "because",
+     "s": 101980,
+     "e": 102280
+    },
+    {
+     "w": "a",
+     "s": 102280,
+     "e": 102480
+    },
+    {
+     "w": "test",
+     "s": 102480,
+     "e": 102700
+    },
+    {
+     "w": "whose",
+     "s": 102700,
+     "e": 102900
+    },
+    {
+     "w": "conclusion",
+     "s": 102900,
+     "e": 103340
+    },
+    {
+     "w": "is",
+     "s": 103340,
+     "e": 103700
+    },
+    {
+     "w": "chosen",
+     "s": 103700,
+     "e": 103960
+    },
+    {
+     "w": "afterwards",
+     "s": 103960,
+     "e": 104500
+    },
+    {
+     "w": "is",
+     "s": 104500,
+     "e": 104940
+    },
+    {
+     "w": "not",
+     "s": 104940,
+     "e": 105140
+    },
+    {
+     "w": "a",
+     "s": 105140,
+     "e": 105280
+    },
+    {
+     "w": "test.",
+     "s": 105280,
+     "e": 105560
+    }
+   ]
+  },
+  {
+   "text": "The strange thing about doing this properly is that it usually makes the business braver rather than more cautious.",
+   "s": 106440,
+   "e": 112220,
+   "words": [
+    {
+     "w": "The",
+     "s": 106440,
+     "e": 106660
+    },
+    {
+     "w": "strange",
+     "s": 106660,
+     "e": 106960
+    },
+    {
+     "w": "thing",
+     "s": 106960,
+     "e": 107220
+    },
+    {
+     "w": "about",
+     "s": 107220,
+     "e": 107460
+    },
+    {
+     "w": "doing",
+     "s": 107460,
+     "e": 107700
+    },
+    {
+     "w": "this",
+     "s": 107700,
+     "e": 107960
+    },
+    {
+     "w": "properly",
+     "s": 107960,
+     "e": 108400
+    },
+    {
+     "w": "is",
+     "s": 108400,
+     "e": 108740
+    },
+    {
+     "w": "that",
+     "s": 108740,
+     "e": 108920
+    },
+    {
+     "w": "it",
+     "s": 108920,
+     "e": 109040
+    },
+    {
+     "w": "usually",
+     "s": 109040,
+     "e": 109300
+    },
+    {
+     "w": "makes",
+     "s": 109300,
+     "e": 109720
+    },
+    {
+     "w": "the",
+     "s": 109720,
+     "e": 109960
+    },
+    {
+     "w": "business",
+     "s": 109960,
+     "e": 110320
+    },
+    {
+     "w": "braver",
+     "s": 110320,
+     "e": 110940
+    },
+    {
+     "w": "rather",
+     "s": 110940,
+     "e": 111360
+    },
+    {
+     "w": "than",
+     "s": 111360,
+     "e": 111660
+    },
+    {
+     "w": "more",
+     "s": 111660,
+     "e": 111820
+    },
+    {
+     "w": "cautious.",
+     "s": 111820,
+     "e": 112220
+    }
+   ]
+  },
+  {
+   "text": "Once you know which channels add sales and which merely take credit, you can spend more on the first group and stop paying for the second.",
+   "s": 113080,
+   "e": 120180,
+   "words": [
+    {
+     "w": "Once",
+     "s": 113080,
+     "e": 113240
+    },
+    {
+     "w": "you",
+     "s": 113240,
+     "e": 113380
+    },
+    {
+     "w": "know",
+     "s": 113380,
+     "e": 113520
+    },
+    {
+     "w": "which",
+     "s": 113520,
+     "e": 113760
+    },
+    {
+     "w": "channels",
+     "s": 113760,
+     "e": 114180
+    },
+    {
+     "w": "add",
+     "s": 114180,
+     "e": 114560
+    },
+    {
+     "w": "sales",
+     "s": 114560,
+     "e": 114940
+    },
+    {
+     "w": "and",
+     "s": 114940,
+     "e": 115400
+    },
+    {
+     "w": "which",
+     "s": 115400,
+     "e": 115560
+    },
+    {
+     "w": "merely",
+     "s": 115560,
+     "e": 115860
+    },
+    {
+     "w": "take",
+     "s": 115860,
+     "e": 116140
+    },
+    {
+     "w": "credit,",
+     "s": 116140,
+     "e": 116440
+    },
+    {
+     "w": "you",
+     "s": 116920,
+     "e": 117000
+    },
+    {
+     "w": "can",
+     "s": 117000,
+     "e": 117140
+    },
+    {
+     "w": "spend",
+     "s": 117140,
+     "e": 117380
+    },
+    {
+     "w": "more",
+     "s": 117380,
+     "e": 117740
+    },
+    {
+     "w": "on",
+     "s": 117740,
+     "e": 117940
+    },
+    {
+     "w": "the",
+     "s": 117940,
+     "e": 118080
+    },
+    {
+     "w": "first",
+     "s": 118080,
+     "e": 118280
+    },
+    {
+     "w": "group",
+     "s": 118280,
+     "e": 118580
+    },
+    {
+     "w": "and",
+     "s": 118580,
+     "e": 119000
+    },
+    {
+     "w": "stop",
+     "s": 119000,
+     "e": 119300
+    },
+    {
+     "w": "paying",
+     "s": 119300,
+     "e": 119580
+    },
+    {
+     "w": "for",
+     "s": 119580,
+     "e": 119820
+    },
+    {
+     "w": "the",
+     "s": 119820,
+     "e": 119940
+    },
+    {
+     "w": "second.",
+     "s": 119940,
+     "e": 120180
+    }
+   ]
+  },
+  {
+   "text": "The money you save is the measure of what the honest number was worth.",
+   "s": 120720,
+   "e": 124940,
+   "words": [
+    {
+     "w": "The",
+     "s": 120720,
+     "e": 121000
+    },
+    {
+     "w": "money",
+     "s": 121000,
+     "e": 121200
+    },
+    {
+     "w": "you",
+     "s": 121200,
+     "e": 121480
+    },
+    {
+     "w": "save",
+     "s": 121480,
+     "e": 121860
+    },
+    {
+     "w": "is",
+     "s": 121860,
+     "e": 122340
+    },
+    {
+     "w": "the",
+     "s": 122340,
+     "e": 122500
+    },
+    {
+     "w": "measure",
+     "s": 122500,
+     "e": 122780
+    },
+    {
+     "w": "of",
+     "s": 122780,
+     "e": 123140
+    },
+    {
+     "w": "what",
+     "s": 123140,
+     "e": 123320
+    },
+    {
+     "w": "the",
+     "s": 123320,
+     "e": 123520
+    },
+    {
+     "w": "honest",
+     "s": 123520,
+     "e": 123960
+    },
+    {
+     "w": "number",
+     "s": 123960,
+     "e": 124380
+    },
+    {
+     "w": "was",
+     "s": 124380,
+     "e": 124700
+    },
+    {
+     "w": "worth.",
+     "s": 124700,
+     "e": 124940
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "holdout",
+   "en": "a comparable group deliberately left out of a campaign",
+   "ar": "مجموعة مقارنة",
+   "ex": "The holdout is uncomfortable"
+  },
+  {
+   "w": "measurement",
+   "en": "the way a result is counted",
+   "ar": "قياس",
+   "ex": "It is a measurement problem"
+  },
+  {
+   "w": "sophisticated",
+   "en": "advanced and complicated",
+   "ar": "متطور",
+   "ex": "however sophisticated"
+  },
+  {
+   "w": "statistics",
+   "en": "the mathematics of collecting and reading data",
+   "ar": "إحصاء",
+   "ex": "nothing to do with statistics"
+  },
+  {
+   "w": "audited",
+   "en": "checked independently against evidence",
+   "ar": "مُدقَّق",
+   "ex": "a number that nobody has audited"
+  },
+  {
+   "w": "discipline",
+   "en": "a controlled, repeatable way of working",
+   "ar": "انضباط",
+   "ex": "The discipline is not complicated"
+  },
+  {
+   "w": "noise",
+   "en": "random variation that hides a real effect",
+   "ar": "تشويش",
+   "ex": "the difference is not noise"
+  },
+  {
+   "w": "cautious",
+   "en": "careful to avoid risk",
+   "ar": "حذر",
+   "ex": "braver rather than more cautious"
+  },
+  {
+   "w": "credit",
+   "en": "praise or value given for a result",
+   "ar": "فضل",
+   "ex": "which merely take credit"
+  },
+  {
+   "w": "braver",
+   "en": "more willing to take a risk",
+   "ar": "أشجع",
+   "ex": "makes the business braver"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does the piece say a platform's report of its own success is not a lie?",
+   "options": [
+    "a) Because the platform counts every purchase by people it showed an advertisement to, including those who would have bought anyway",
+    "b) Because platforms are audited by governments",
+    "c) Because advertising always works"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the one honest way to answer the question?",
+   "options": [
+    "a) Ask the platform for its model",
+    "b) Leave a comparable group out and compare",
+    "c) Run the campaign for longer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece say usually happens once a company tests properly?",
+   "options": [
+    "a) It stops advertising entirely",
+    "b) It spends less on every channel",
+    "c) It becomes braver, spending more where sales are added and stopping payment where credit was merely taken"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.45,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 580,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 125.36,
+  "word_count": 361
+ }
+}
