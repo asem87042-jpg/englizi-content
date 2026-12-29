@@ -1385,12 +1385,26 @@
    "audio": "audio/a1-der-flohmarkt.mp3",
    "audioSha256": "4e4f2c022c76071e4def92de07970e07180cb5ffb0cbce6a3f56136bebb883e8",
    "image": "images/a1-der-flohmarkt.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep13",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 13: Cheap Attention, Expensive Mistakes",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 1750,
+   "durationS": 730.4,
+   "file": "articles/c1-marketing-capsule-ep13.json",
+   "audio": "audio/c1-marketing-capsule-ep13.mp3",
+   "audioSha256": "b1f474f62b6be00f9c05781c7ef2ba17fa536c2cb0aa3c62fe4f1e5c07ea3e93",
+   "image": "images/c1-marketing-capsule-ep13.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 100,
+ "version": 101,
  "series": [
   {
    "id": "series-phrasal-verbs",
