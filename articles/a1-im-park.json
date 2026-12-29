@@ -1,0 +1,681 @@
+{
+ "id": "a1-im-park",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Im Park",
+ "voice": "male (DE)",
+ "audio": "audio/a1-im-park.mp3",
+ "duration_s": 42.24,
+ "sentences": [
+  {
+   "text": "Im Park",
+   "s": 0,
+   "e": 900,
+   "words": [
+    {
+     "w": "Im",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Park",
+     "s": 460,
+     "e": 900
+    }
+   ]
+  },
+  {
+   "text": "Am Sonntag gehe ich in den Park.",
+   "s": 2020,
+   "e": 4060,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2020,
+     "e": 2280
+    },
+    {
+     "w": "Sonntag",
+     "s": 2280,
+     "e": 2880
+    },
+    {
+     "w": "gehe",
+     "s": 2880,
+     "e": 3120
+    },
+    {
+     "w": "ich",
+     "s": 3120,
+     "e": 3380
+    },
+    {
+     "w": "in",
+     "s": 3380,
+     "e": 3540
+    },
+    {
+     "w": "den",
+     "s": 3540,
+     "e": 3700
+    },
+    {
+     "w": "Park.",
+     "s": 3700,
+     "e": 4060
+    }
+   ]
+  },
+  {
+   "text": "Das Wetter ist schön und die Sonne scheint.",
+   "s": 5020,
+   "e": 7120,
+   "words": [
+    {
+     "w": "Das",
+     "s": 5020,
+     "e": 5160
+    },
+    {
+     "w": "Wetter",
+     "s": 5160,
+     "e": 5400
+    },
+    {
+     "w": "ist",
+     "s": 5400,
+     "e": 5620
+    },
+    {
+     "w": "schön",
+     "s": 5620,
+     "e": 6000
+    },
+    {
+     "w": "und",
+     "s": 6000,
+     "e": 6440
+    },
+    {
+     "w": "die",
+     "s": 6440,
+     "e": 6640
+    },
+    {
+     "w": "Sonne",
+     "s": 6640,
+     "e": 6900
+    },
+    {
+     "w": "scheint.",
+     "s": 6900,
+     "e": 7120
+    }
+   ]
+  },
+  {
+   "text": "Ich habe einen Hund. Er heißt Max.",
+   "s": 8460,
+   "e": 10800,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 8460,
+     "e": 8740
+    },
+    {
+     "w": "habe",
+     "s": 8740,
+     "e": 8920
+    },
+    {
+     "w": "einen",
+     "s": 8920,
+     "e": 9200
+    },
+    {
+     "w": "Hund.",
+     "s": 9200,
+     "e": 9580
+    },
+    {
+     "w": "Er",
+     "s": 10220,
+     "e": 10320
+    },
+    {
+     "w": "heißt",
+     "s": 10320,
+     "e": 10520
+    },
+    {
+     "w": "Max.",
+     "s": 10520,
+     "e": 10800
+    }
+   ]
+  },
+  {
+   "text": "Wir gehen zusammen an den See.",
+   "s": 11920,
+   "e": 13520,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 11920,
+     "e": 12040
+    },
+    {
+     "w": "gehen",
+     "s": 12040,
+     "e": 12240
+    },
+    {
+     "w": "zusammen",
+     "s": 12240,
+     "e": 12720
+    },
+    {
+     "w": "an",
+     "s": 12720,
+     "e": 13080
+    },
+    {
+     "w": "den",
+     "s": 13080,
+     "e": 13240
+    },
+    {
+     "w": "See.",
+     "s": 13240,
+     "e": 13520
+    }
+   ]
+  },
+  {
+   "text": "Auf der Bank sitzt ein alter Mann.",
+   "s": 14720,
+   "e": 16340,
+   "words": [
+    {
+     "w": "Auf",
+     "s": 14720,
+     "e": 14880
+    },
+    {
+     "w": "der",
+     "s": 14880,
+     "e": 15020
+    },
+    {
+     "w": "Bank",
+     "s": 15020,
+     "e": 15260
+    },
+    {
+     "w": "sitzt",
+     "s": 15260,
+     "e": 15500
+    },
+    {
+     "w": "ein",
+     "s": 15500,
+     "e": 15800
+    },
+    {
+     "w": "alter",
+     "s": 15800,
+     "e": 16080
+    },
+    {
+     "w": "Mann.",
+     "s": 16080,
+     "e": 16340
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Guten Tag! Ist das Ihr Hund?“",
+   "s": 16960,
+   "e": 19740,
+   "words": [
+    {
+     "w": "Er",
+     "s": 16960,
+     "e": 17040
+    },
+    {
+     "w": "sagt:",
+     "s": 17040,
+     "e": 17260
+    },
+    {
+     "w": "„Guten",
+     "s": 17940,
+     "e": 18120
+    },
+    {
+     "w": "Tag!",
+     "s": 18120,
+     "e": 18480
+    },
+    {
+     "w": "Ist",
+     "s": 18960,
+     "e": 19040
+    },
+    {
+     "w": "das",
+     "s": 19040,
+     "e": 19220
+    },
+    {
+     "w": "Ihr",
+     "s": 19220,
+     "e": 19480
+    },
+    {
+     "w": "Hund?“",
+     "s": 19480,
+     "e": 19740
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Ja, er heißt Max. Er ist sehr freundlich.“",
+   "s": 20640,
+   "e": 24300,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 20640,
+     "e": 20980
+    },
+    {
+     "w": "sage:",
+     "s": 20980,
+     "e": 21160
+    },
+    {
+     "w": "„Ja,",
+     "s": 21160,
+     "e": 21540
+    },
+    {
+     "w": "er",
+     "s": 21980,
+     "e": 22100
+    },
+    {
+     "w": "heißt",
+     "s": 22100,
+     "e": 22300
+    },
+    {
+     "w": "Max.",
+     "s": 22300,
+     "e": 22660
+    },
+    {
+     "w": "Er",
+     "s": 23200,
+     "e": 23300
+    },
+    {
+     "w": "ist",
+     "s": 23300,
+     "e": 23440
+    },
+    {
+     "w": "sehr",
+     "s": 23440,
+     "e": 23680
+    },
+    {
+     "w": "freundlich.“",
+     "s": 23680,
+     "e": 24300
+    }
+   ]
+  },
+  {
+   "text": "Der Mann lacht und sagt: „Mein Hund ist zu Hause. Er ist schon alt.“",
+   "s": 24920,
+   "e": 30100,
+   "words": [
+    {
+     "w": "Der",
+     "s": 24920,
+     "e": 25520
+    },
+    {
+     "w": "Mann",
+     "s": 25520,
+     "e": 25720
+    },
+    {
+     "w": "lacht",
+     "s": 25720,
+     "e": 26200
+    },
+    {
+     "w": "und",
+     "s": 26200,
+     "e": 26400
+    },
+    {
+     "w": "sagt:",
+     "s": 26400,
+     "e": 26660
+    },
+    {
+     "w": "„Mein",
+     "s": 27320,
+     "e": 27600
+    },
+    {
+     "w": "Hund",
+     "s": 27600,
+     "e": 27880
+    },
+    {
+     "w": "ist",
+     "s": 27880,
+     "e": 28120
+    },
+    {
+     "w": "zu",
+     "s": 28120,
+     "e": 28380
+    },
+    {
+     "w": "Hause.",
+     "s": 28380,
+     "e": 28780
+    },
+    {
+     "w": "Er",
+     "s": 29380,
+     "e": 29420
+    },
+    {
+     "w": "ist",
+     "s": 29420,
+     "e": 29560
+    },
+    {
+     "w": "schon",
+     "s": 29560,
+     "e": 29720
+    },
+    {
+     "w": "alt.“",
+     "s": 29720,
+     "e": 30100
+    }
+   ]
+  },
+  {
+   "text": "Max läuft schnell und will mit dem Ball spielen.",
+   "s": 31240,
+   "e": 33960,
+   "words": [
+    {
+     "w": "Max",
+     "s": 31240,
+     "e": 31680
+    },
+    {
+     "w": "läuft",
+     "s": 31680,
+     "e": 32160
+    },
+    {
+     "w": "schnell",
+     "s": 32160,
+     "e": 32500
+    },
+    {
+     "w": "und",
+     "s": 32500,
+     "e": 32820
+    },
+    {
+     "w": "will",
+     "s": 32820,
+     "e": 33020
+    },
+    {
+     "w": "mit",
+     "s": 33020,
+     "e": 33140
+    },
+    {
+     "w": "dem",
+     "s": 33140,
+     "e": 33300
+    },
+    {
+     "w": "Ball",
+     "s": 33300,
+     "e": 33540
+    },
+    {
+     "w": "spielen.",
+     "s": 33540,
+     "e": 33960
+    }
+   ]
+  },
+  {
+   "text": "Wir bleiben eine Stunde im Park.",
+   "s": 34960,
+   "e": 36560,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 34960,
+     "e": 35060
+    },
+    {
+     "w": "bleiben",
+     "s": 35060,
+     "e": 35360
+    },
+    {
+     "w": "eine",
+     "s": 35360,
+     "e": 35740
+    },
+    {
+     "w": "Stunde",
+     "s": 35740,
+     "e": 36080
+    },
+    {
+     "w": "im",
+     "s": 36080,
+     "e": 36320
+    },
+    {
+     "w": "Park.",
+     "s": 36320,
+     "e": 36560
+    }
+   ]
+  },
+  {
+   "text": "Dann gehe ich nach Hause.",
+   "s": 37420,
+   "e": 38620,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 37420,
+     "e": 37820
+    },
+    {
+     "w": "gehe",
+     "s": 37820,
+     "e": 38020
+    },
+    {
+     "w": "ich",
+     "s": 38020,
+     "e": 38180
+    },
+    {
+     "w": "nach",
+     "s": 38180,
+     "e": 38360
+    },
+    {
+     "w": "Hause.",
+     "s": 38360,
+     "e": 38620
+    }
+   ]
+  },
+  {
+   "text": "Max ist müde und schläft sofort.",
+   "s": 39420,
+   "e": 41720,
+   "words": [
+    {
+     "w": "Max",
+     "s": 39420,
+     "e": 39860
+    },
+    {
+     "w": "ist",
+     "s": 39860,
+     "e": 40160
+    },
+    {
+     "w": "müde",
+     "s": 40160,
+     "e": 40620
+    },
+    {
+     "w": "und",
+     "s": 40620,
+     "e": 41060
+    },
+    {
+     "w": "schläft",
+     "s": 41060,
+     "e": 41360
+    },
+    {
+     "w": "sofort.",
+     "s": 41360,
+     "e": 41720
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Park",
+   "en": "park",
+   "ar": "جنينة",
+   "ex": "Am Sonntag gehe ich in den Park."
+  },
+  {
+   "w": "Wetter",
+   "en": "weather",
+   "ar": "الجو",
+   "ex": "Das Wetter ist schön"
+  },
+  {
+   "w": "Sonne",
+   "en": "sun",
+   "ar": "الشمس",
+   "ex": "die Sonne scheint"
+  },
+  {
+   "w": "Hund",
+   "en": "dog",
+   "ar": "كلب",
+   "ex": "Ich habe einen Hund."
+  },
+  {
+   "w": "See",
+   "en": "lake",
+   "ar": "بحيرة",
+   "ex": "Wir gehen zusammen an den See."
+  },
+  {
+   "w": "Bank",
+   "en": "bench",
+   "ar": "بنش",
+   "ex": "Auf der Bank sitzt ein alter Mann."
+  },
+  {
+   "w": "freundlich",
+   "en": "friendly",
+   "ar": "لطيف",
+   "ex": "Er ist sehr freundlich."
+  },
+  {
+   "w": "Ball",
+   "en": "ball",
+   "ar": "كورة",
+   "ex": "will mit dem Ball spielen"
+  },
+  {
+   "w": "Stunde",
+   "en": "hour",
+   "ar": "ساعة (مدة)",
+   "ex": "Wir bleiben eine Stunde im Park."
+  },
+  {
+   "w": "müde",
+   "en": "tired",
+   "ar": "تعبان",
+   "ex": "Max ist müde"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wie heißt der Hund?",
+   "options": [
+    "a) Max",
+    "b) Moritz",
+    "c) Milo"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wer sitzt auf der Bank?",
+   "options": [
+    "a) Ein Kind",
+    "b) Ein alter Mann",
+    "c) Eine Frau mit Hund"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie lange bleiben sie im Park?",
+   "options": [
+    "a) Zehn Minuten",
+    "b) Den ganzen Tag",
+    "c) Eine Stunde"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 42.24,
+  "word_count": 95
+ }
+}
