@@ -1287,12 +1287,26 @@
    "audio": "audio/c1-marketing-capsule-ep12.mp3",
    "audioSha256": "884c8bd2dcaa830c00f654aefbe524bca6ad73250bddfb44817d670ac2df3f06",
    "image": "images/c1-marketing-capsule-ep12.jpg"
+  },
+  {
+   "id": "c1-the-commission-the-machine-charges",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Commission the Machine Charges",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 351,
+   "durationS": 114.72,
+   "file": "articles/c1-the-commission-the-machine-charges.json",
+   "audio": "audio/c1-the-commission-the-machine-charges.mp3",
+   "audioSha256": "80a016de33ffbcaa7d324301cce03e85a87c29e20d6f767f1d4017d157d96e3d",
+   "image": "images/c1-the-commission-the-machine-charges.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-28",
- "version": 93,
+ "updatedAt": "2026-12-29",
+ "version": 94,
  "series": [
   {
    "id": "series-phrasal-verbs",
