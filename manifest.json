@@ -1343,12 +1343,26 @@
    "audio": "audio/c1-the-audience-that-was-rented.mp3",
    "audioSha256": "fee77bbbbfedc0817326c8529d3b775db8fb916a301f195ab126882355ef1c8a",
    "image": "images/c1-the-audience-that-was-rented.jpg"
+  },
+  {
+   "id": "c1-the-holdout-test",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Holdout Test",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 361,
+   "durationS": 125.36,
+   "file": "articles/c1-the-holdout-test.json",
+   "audio": "audio/c1-the-holdout-test.mp3",
+   "audioSha256": "6ed6762d02ff06791e8b3baa44d9e43938c8c0bec926d9d3c7a3ab547e347670",
+   "image": "images/c1-the-holdout-test.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 97,
+ "version": 98,
  "series": [
   {
    "id": "series-phrasal-verbs",
