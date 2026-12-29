@@ -1,0 +1,2017 @@
+{
+ "id": "c1-the-commission-the-machine-charges",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Commission the Machine Charges",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-commission-the-machine-charges.mp3",
+ "duration_s": 114.72,
+ "sentences": [
+  {
+   "text": "The Commission the Machine Charges",
+   "s": 0,
+   "e": 1980,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Commission",
+     "s": 380,
+     "e": 780
+    },
+    {
+     "w": "the",
+     "s": 780,
+     "e": 1160
+    },
+    {
+     "w": "Machine",
+     "s": 1160,
+     "e": 1520
+    },
+    {
+     "w": "Charges",
+     "s": 1520,
+     "e": 1980
+    }
+   ]
+  },
+  {
+   "text": "A shopping assistant is a strange kind of shop.",
+   "s": 2640,
+   "e": 5720,
+   "words": [
+    {
+     "w": "A",
+     "s": 2640,
+     "e": 3240
+    },
+    {
+     "w": "shopping",
+     "s": 3240,
+     "e": 3580
+    },
+    {
+     "w": "assistant",
+     "s": 3580,
+     "e": 3980
+    },
+    {
+     "w": "is",
+     "s": 3980,
+     "e": 4300
+    },
+    {
+     "w": "a",
+     "s": 4300,
+     "e": 4460
+    },
+    {
+     "w": "strange",
+     "s": 4460,
+     "e": 4920
+    },
+    {
+     "w": "kind",
+     "s": 4920,
+     "e": 5280
+    },
+    {
+     "w": "of",
+     "s": 5280,
+     "e": 5460
+    },
+    {
+     "w": "shop.",
+     "s": 5460,
+     "e": 5720
+    }
+   ]
+  },
+  {
+   "text": "It has no window, no shelf, and no display; it answers a question instead of advertising an answer.",
+   "s": 6320,
+   "e": 12580,
+   "words": [
+    {
+     "w": "It",
+     "s": 6320,
+     "e": 6400
+    },
+    {
+     "w": "has",
+     "s": 6400,
+     "e": 6560
+    },
+    {
+     "w": "no",
+     "s": 6560,
+     "e": 6760
+    },
+    {
+     "w": "window,",
+     "s": 6760,
+     "e": 7080
+    },
+    {
+     "w": "no",
+     "s": 7360,
+     "e": 7580
+    },
+    {
+     "w": "shelf,",
+     "s": 7580,
+     "e": 7880
+    },
+    {
+     "w": "and",
+     "s": 8100,
+     "e": 8180
+    },
+    {
+     "w": "no",
+     "s": 8180,
+     "e": 8360
+    },
+    {
+     "w": "display;",
+     "s": 8360,
+     "e": 8760
+    },
+    {
+     "w": "it",
+     "s": 9500,
+     "e": 9640
+    },
+    {
+     "w": "answers",
+     "s": 9640,
+     "e": 10020
+    },
+    {
+     "w": "a",
+     "s": 10020,
+     "e": 10220
+    },
+    {
+     "w": "question",
+     "s": 10220,
+     "e": 10640
+    },
+    {
+     "w": "instead",
+     "s": 10640,
+     "e": 11220
+    },
+    {
+     "w": "of",
+     "s": 11220,
+     "e": 11380
+    },
+    {
+     "w": "advertising",
+     "s": 11380,
+     "e": 12000
+    },
+    {
+     "w": "an",
+     "s": 12000,
+     "e": 12260
+    },
+    {
+     "w": "answer.",
+     "s": 12260,
+     "e": 12580
+    }
+   ]
+  },
+  {
+   "text": "For most of this decade that shop has been free to the merchant, and that is about to end.",
+   "s": 13440,
+   "e": 18040,
+   "words": [
+    {
+     "w": "For",
+     "s": 13440,
+     "e": 13600
+    },
+    {
+     "w": "most",
+     "s": 13600,
+     "e": 13800
+    },
+    {
+     "w": "of",
+     "s": 13800,
+     "e": 14000
+    },
+    {
+     "w": "this",
+     "s": 14000,
+     "e": 14140
+    },
+    {
+     "w": "decade",
+     "s": 14140,
+     "e": 14480
+    },
+    {
+     "w": "that",
+     "s": 14620,
+     "e": 14800
+    },
+    {
+     "w": "shop",
+     "s": 14800,
+     "e": 15040
+    },
+    {
+     "w": "has",
+     "s": 15040,
+     "e": 15240
+    },
+    {
+     "w": "been",
+     "s": 15240,
+     "e": 15500
+    },
+    {
+     "w": "free",
+     "s": 15500,
+     "e": 15760
+    },
+    {
+     "w": "to",
+     "s": 15760,
+     "e": 16000
+    },
+    {
+     "w": "the",
+     "s": 16000,
+     "e": 16120
+    },
+    {
+     "w": "merchant,",
+     "s": 16120,
+     "e": 16420
+    },
+    {
+     "w": "and",
+     "s": 16720,
+     "e": 17120
+    },
+    {
+     "w": "that",
+     "s": 17120,
+     "e": 17280
+    },
+    {
+     "w": "is",
+     "s": 17280,
+     "e": 17380
+    },
+    {
+     "w": "about",
+     "s": 17380,
+     "e": 17620
+    },
+    {
+     "w": "to",
+     "s": 17620,
+     "e": 17820
+    },
+    {
+     "w": "end.",
+     "s": 17820,
+     "e": 18040
+    }
+   ]
+  },
+  {
+   "text": "A survey reported this week found that merchants expect shopping agents to handle thirteen per cent of digital sales by two thousand twenty-eight.",
+   "s": 19080,
+   "e": 25760,
+   "words": [
+    {
+     "w": "A",
+     "s": 19080,
+     "e": 19260
+    },
+    {
+     "w": "survey",
+     "s": 19260,
+     "e": 19540
+    },
+    {
+     "w": "reported",
+     "s": 19540,
+     "e": 19960
+    },
+    {
+     "w": "this",
+     "s": 19960,
+     "e": 20200
+    },
+    {
+     "w": "week",
+     "s": 20200,
+     "e": 20460
+    },
+    {
+     "w": "found",
+     "s": 20460,
+     "e": 20760
+    },
+    {
+     "w": "that",
+     "s": 20760,
+     "e": 20980
+    },
+    {
+     "w": "merchants",
+     "s": 20980,
+     "e": 21320
+    },
+    {
+     "w": "expect",
+     "s": 21320,
+     "e": 21780
+    },
+    {
+     "w": "shopping",
+     "s": 21780,
+     "e": 22220
+    },
+    {
+     "w": "agents",
+     "s": 22220,
+     "e": 22580
+    },
+    {
+     "w": "to",
+     "s": 22580,
+     "e": 22800
+    },
+    {
+     "w": "handle",
+     "s": 22800,
+     "e": 23100
+    },
+    {
+     "w": "thirteen",
+     "s": 23100,
+     "e": 23365
+    },
+    {
+     "w": "per",
+     "s": 23365,
+     "e": 23630
+    },
+    {
+     "w": "cent",
+     "s": 23630,
+     "e": 23895
+    },
+    {
+     "w": "of",
+     "s": 24160,
+     "e": 24460
+    },
+    {
+     "w": "digital",
+     "s": 24460,
+     "e": 24840
+    },
+    {
+     "w": "sales",
+     "s": 24840,
+     "e": 25220
+    },
+    {
+     "w": "by",
+     "s": 25220,
+     "e": 25520
+    },
+    {
+     "w": "two",
+     "s": 25520,
+     "e": 25600
+    },
+    {
+     "w": "thousand",
+     "s": 25600,
+     "e": 25680
+    },
+    {
+     "w": "twenty-eight.",
+     "s": 25680,
+     "e": 25760
+    }
+   ]
+  },
+  {
+   "text": "The same survey found that eighty per cent of them expect to pay a fee or a commission on those sales.",
+   "s": 26620,
+   "e": 32040,
+   "words": [
+    {
+     "w": "The",
+     "s": 26620,
+     "e": 27400
+    },
+    {
+     "w": "same",
+     "s": 27400,
+     "e": 27620
+    },
+    {
+     "w": "survey",
+     "s": 27620,
+     "e": 27980
+    },
+    {
+     "w": "found",
+     "s": 27980,
+     "e": 28260
+    },
+    {
+     "w": "that",
+     "s": 28260,
+     "e": 28440
+    },
+    {
+     "w": "eighty",
+     "s": 28440,
+     "e": 28595
+    },
+    {
+     "w": "per",
+     "s": 28595,
+     "e": 28750
+    },
+    {
+     "w": "cent",
+     "s": 28750,
+     "e": 28905
+    },
+    {
+     "w": "of",
+     "s": 29060,
+     "e": 29180
+    },
+    {
+     "w": "them",
+     "s": 29180,
+     "e": 29320
+    },
+    {
+     "w": "expect",
+     "s": 29320,
+     "e": 29620
+    },
+    {
+     "w": "to",
+     "s": 29620,
+     "e": 29820
+    },
+    {
+     "w": "pay",
+     "s": 29820,
+     "e": 29960
+    },
+    {
+     "w": "a",
+     "s": 29960,
+     "e": 30120
+    },
+    {
+     "w": "fee",
+     "s": 30120,
+     "e": 30360
+    },
+    {
+     "w": "or",
+     "s": 30360,
+     "e": 30660
+    },
+    {
+     "w": "a",
+     "s": 30660,
+     "e": 30820
+    },
+    {
+     "w": "commission",
+     "s": 30820,
+     "e": 31120
+    },
+    {
+     "w": "on",
+     "s": 31120,
+     "e": 31480
+    },
+    {
+     "w": "those",
+     "s": 31480,
+     "e": 31700
+    },
+    {
+     "w": "sales.",
+     "s": 31700,
+     "e": 32040
+    }
+   ]
+  },
+  {
+   "text": "Put the two numbers together and you have the next toll booth.",
+   "s": 32760,
+   "e": 35520,
+   "words": [
+    {
+     "w": "Put",
+     "s": 32760,
+     "e": 32880
+    },
+    {
+     "w": "the",
+     "s": 32880,
+     "e": 33020
+    },
+    {
+     "w": "two",
+     "s": 33020,
+     "e": 33160
+    },
+    {
+     "w": "numbers",
+     "s": 33160,
+     "e": 33420
+    },
+    {
+     "w": "together",
+     "s": 33420,
+     "e": 33760
+    },
+    {
+     "w": "and",
+     "s": 34040,
+     "e": 34200
+    },
+    {
+     "w": "you",
+     "s": 34200,
+     "e": 34300
+    },
+    {
+     "w": "have",
+     "s": 34300,
+     "e": 34480
+    },
+    {
+     "w": "the",
+     "s": 34480,
+     "e": 34660
+    },
+    {
+     "w": "next",
+     "s": 34660,
+     "e": 34960
+    },
+    {
+     "w": "toll",
+     "s": 34960,
+     "e": 35160
+    },
+    {
+     "w": "booth.",
+     "s": 35160,
+     "e": 35520
+    }
+   ]
+  },
+  {
+   "text": "The evidence that agents actually sell is promising and not yet proved.",
+   "s": 36560,
+   "e": 40540,
+   "words": [
+    {
+     "w": "The",
+     "s": 36560,
+     "e": 36580
+    },
+    {
+     "w": "evidence",
+     "s": 36580,
+     "e": 36840
+    },
+    {
+     "w": "that",
+     "s": 36840,
+     "e": 37120
+    },
+    {
+     "w": "agents",
+     "s": 37120,
+     "e": 37460
+    },
+    {
+     "w": "actually",
+     "s": 37460,
+     "e": 38020
+    },
+    {
+     "w": "sell",
+     "s": 38020,
+     "e": 38420
+    },
+    {
+     "w": "is",
+     "s": 38420,
+     "e": 38740
+    },
+    {
+     "w": "promising",
+     "s": 38740,
+     "e": 39260
+    },
+    {
+     "w": "and",
+     "s": 39260,
+     "e": 39740
+    },
+    {
+     "w": "not",
+     "s": 39740,
+     "e": 39960
+    },
+    {
+     "w": "yet",
+     "s": 39960,
+     "e": 40160
+    },
+    {
+     "w": "proved.",
+     "s": 40160,
+     "e": 40540
+    }
+   ]
+  },
+  {
+   "text": "Data from one large software company shows a conversion gap of roughly one point six times for shoppers who arrive through an assistant.",
+   "s": 41460,
+   "e": 48340,
+   "words": [
+    {
+     "w": "Data",
+     "s": 41460,
+     "e": 41500
+    },
+    {
+     "w": "from",
+     "s": 41500,
+     "e": 41760
+    },
+    {
+     "w": "one",
+     "s": 41760,
+     "e": 42040
+    },
+    {
+     "w": "large",
+     "s": 42040,
+     "e": 42420
+    },
+    {
+     "w": "software",
+     "s": 42420,
+     "e": 42860
+    },
+    {
+     "w": "company",
+     "s": 42860,
+     "e": 43260
+    },
+    {
+     "w": "shows",
+     "s": 43260,
+     "e": 43520
+    },
+    {
+     "w": "a",
+     "s": 43520,
+     "e": 43720
+    },
+    {
+     "w": "conversion",
+     "s": 43720,
+     "e": 44100
+    },
+    {
+     "w": "gap",
+     "s": 44100,
+     "e": 44440
+    },
+    {
+     "w": "of",
+     "s": 44440,
+     "e": 44700
+    },
+    {
+     "w": "roughly",
+     "s": 44700,
+     "e": 45000
+    },
+    {
+     "w": "one",
+     "s": 45000,
+     "e": 45230
+    },
+    {
+     "w": "point",
+     "s": 45230,
+     "e": 45460
+    },
+    {
+     "w": "six",
+     "s": 45460,
+     "e": 45690
+    },
+    {
+     "w": "times",
+     "s": 45920,
+     "e": 46360
+    },
+    {
+     "w": "for",
+     "s": 46360,
+     "e": 46620
+    },
+    {
+     "w": "shoppers",
+     "s": 46620,
+     "e": 46880
+    },
+    {
+     "w": "who",
+     "s": 46880,
+     "e": 47240
+    },
+    {
+     "w": "arrive",
+     "s": 47240,
+     "e": 47580
+    },
+    {
+     "w": "through",
+     "s": 47580,
+     "e": 47880
+    },
+    {
+     "w": "an",
+     "s": 47880,
+     "e": 48040
+    },
+    {
+     "w": "assistant.",
+     "s": 48040,
+     "e": 48340
+    }
+   ]
+  },
+  {
+   "text": "The honest reading of that number is that it may describe who was already going to buy rather than what the assistant did.",
+   "s": 48980,
+   "e": 55180,
+   "words": [
+    {
+     "w": "The",
+     "s": 48980,
+     "e": 49280
+    },
+    {
+     "w": "honest",
+     "s": 49280,
+     "e": 49540
+    },
+    {
+     "w": "reading",
+     "s": 49540,
+     "e": 49780
+    },
+    {
+     "w": "of",
+     "s": 49780,
+     "e": 49940
+    },
+    {
+     "w": "that",
+     "s": 49940,
+     "e": 50060
+    },
+    {
+     "w": "number",
+     "s": 50060,
+     "e": 50340
+    },
+    {
+     "w": "is",
+     "s": 50340,
+     "e": 50640
+    },
+    {
+     "w": "that",
+     "s": 50640,
+     "e": 50800
+    },
+    {
+     "w": "it",
+     "s": 50800,
+     "e": 50920
+    },
+    {
+     "w": "may",
+     "s": 50920,
+     "e": 51140
+    },
+    {
+     "w": "describe",
+     "s": 51140,
+     "e": 51580
+    },
+    {
+     "w": "who",
+     "s": 51580,
+     "e": 51820
+    },
+    {
+     "w": "was",
+     "s": 51820,
+     "e": 51980
+    },
+    {
+     "w": "already",
+     "s": 51980,
+     "e": 52460
+    },
+    {
+     "w": "going",
+     "s": 52460,
+     "e": 52800
+    },
+    {
+     "w": "to",
+     "s": 52800,
+     "e": 53040
+    },
+    {
+     "w": "buy",
+     "s": 53040,
+     "e": 53300
+    },
+    {
+     "w": "rather",
+     "s": 53700,
+     "e": 53940
+    },
+    {
+     "w": "than",
+     "s": 53940,
+     "e": 54180
+    },
+    {
+     "w": "what",
+     "s": 54180,
+     "e": 54320
+    },
+    {
+     "w": "the",
+     "s": 54320,
+     "e": 54460
+    },
+    {
+     "w": "assistant",
+     "s": 54460,
+     "e": 54800
+    },
+    {
+     "w": "did.",
+     "s": 54800,
+     "e": 55180
+    }
+   ]
+  },
+  {
+   "text": "A holdout test would settle it, and almost nobody runs one.",
+   "s": 55180,
+   "e": 58860,
+   "words": [
+    {
+     "w": "A",
+     "s": 55180,
+     "e": 55940
+    },
+    {
+     "w": "holdout",
+     "s": 55940,
+     "e": 56300
+    },
+    {
+     "w": "test",
+     "s": 56300,
+     "e": 56520
+    },
+    {
+     "w": "would",
+     "s": 56520,
+     "e": 56700
+    },
+    {
+     "w": "settle",
+     "s": 56700,
+     "e": 57020
+    },
+    {
+     "w": "it,",
+     "s": 57020,
+     "e": 57240
+    },
+    {
+     "w": "and",
+     "s": 57240,
+     "e": 57520
+    },
+    {
+     "w": "almost",
+     "s": 57520,
+     "e": 57800
+    },
+    {
+     "w": "nobody",
+     "s": 57800,
+     "e": 58180
+    },
+    {
+     "w": "runs",
+     "s": 58180,
+     "e": 58460
+    },
+    {
+     "w": "one.",
+     "s": 58460,
+     "e": 58860
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile the merchants who can measure the effect are the ones who will negotiate the commission, and the ones who cannot will accept whatever the platform announces.",
+   "s": 60120,
+   "e": 67540,
+   "words": [
+    {
+     "w": "Meanwhile",
+     "s": 60120,
+     "e": 60380
+    },
+    {
+     "w": "the",
+     "s": 60680,
+     "e": 60700
+    },
+    {
+     "w": "merchants",
+     "s": 60700,
+     "e": 61000
+    },
+    {
+     "w": "who",
+     "s": 61000,
+     "e": 61280
+    },
+    {
+     "w": "can",
+     "s": 61280,
+     "e": 61420
+    },
+    {
+     "w": "measure",
+     "s": 61420,
+     "e": 61700
+    },
+    {
+     "w": "the",
+     "s": 61700,
+     "e": 61860
+    },
+    {
+     "w": "effect",
+     "s": 61860,
+     "e": 62220
+    },
+    {
+     "w": "are",
+     "s": 62220,
+     "e": 62460
+    },
+    {
+     "w": "the",
+     "s": 62460,
+     "e": 62560
+    },
+    {
+     "w": "ones",
+     "s": 62560,
+     "e": 62780
+    },
+    {
+     "w": "who",
+     "s": 62780,
+     "e": 62960
+    },
+    {
+     "w": "will",
+     "s": 62960,
+     "e": 63080
+    },
+    {
+     "w": "negotiate",
+     "s": 63080,
+     "e": 63600
+    },
+    {
+     "w": "the",
+     "s": 63600,
+     "e": 63860
+    },
+    {
+     "w": "commission,",
+     "s": 63860,
+     "e": 64140
+    },
+    {
+     "w": "and",
+     "s": 64760,
+     "e": 64840
+    },
+    {
+     "w": "the",
+     "s": 64840,
+     "e": 64940
+    },
+    {
+     "w": "ones",
+     "s": 64940,
+     "e": 65080
+    },
+    {
+     "w": "who",
+     "s": 65080,
+     "e": 65260
+    },
+    {
+     "w": "cannot",
+     "s": 65260,
+     "e": 65540
+    },
+    {
+     "w": "will",
+     "s": 65540,
+     "e": 65780
+    },
+    {
+     "w": "accept",
+     "s": 65780,
+     "e": 66140
+    },
+    {
+     "w": "whatever",
+     "s": 66140,
+     "e": 66540
+    },
+    {
+     "w": "the",
+     "s": 66540,
+     "e": 66720
+    },
+    {
+     "w": "platform",
+     "s": 66720,
+     "e": 67100
+    },
+    {
+     "w": "announces.",
+     "s": 67100,
+     "e": 67540
+    }
+   ]
+  },
+  {
+   "text": "There is a pattern here that anyone selling through a platform should recognise.",
+   "s": 68400,
+   "e": 71260,
+   "words": [
+    {
+     "w": "There",
+     "s": 68400,
+     "e": 68580
+    },
+    {
+     "w": "is",
+     "s": 68580,
+     "e": 68700
+    },
+    {
+     "w": "a",
+     "s": 68700,
+     "e": 68840
+    },
+    {
+     "w": "pattern",
+     "s": 68840,
+     "e": 69080
+    },
+    {
+     "w": "here",
+     "s": 69080,
+     "e": 69320
+    },
+    {
+     "w": "that",
+     "s": 69320,
+     "e": 69480
+    },
+    {
+     "w": "anyone",
+     "s": 69480,
+     "e": 69840
+    },
+    {
+     "w": "selling",
+     "s": 69840,
+     "e": 70220
+    },
+    {
+     "w": "through",
+     "s": 70220,
+     "e": 70440
+    },
+    {
+     "w": "a",
+     "s": 70440,
+     "e": 70600
+    },
+    {
+     "w": "platform",
+     "s": 70600,
+     "e": 70960
+    },
+    {
+     "w": "should",
+     "s": 70960,
+     "e": 71180
+    },
+    {
+     "w": "recognise.",
+     "s": 71180,
+     "e": 71260
+    }
+   ]
+  },
+  {
+   "text": "A channel is free while it is being built, because the platform is buying supply with the only currency it has, which is attention it has not yet learned to charge for.",
+   "s": 72220,
+   "e": 81200,
+   "words": [
+    {
+     "w": "A",
+     "s": 72220,
+     "e": 72540
+    },
+    {
+     "w": "channel",
+     "s": 72540,
+     "e": 72760
+    },
+    {
+     "w": "is",
+     "s": 72760,
+     "e": 73000
+    },
+    {
+     "w": "free",
+     "s": 73000,
+     "e": 73320
+    },
+    {
+     "w": "while",
+     "s": 73320,
+     "e": 73580
+    },
+    {
+     "w": "it",
+     "s": 73580,
+     "e": 73700
+    },
+    {
+     "w": "is",
+     "s": 73700,
+     "e": 73820
+    },
+    {
+     "w": "being",
+     "s": 73820,
+     "e": 73960
+    },
+    {
+     "w": "built,",
+     "s": 73960,
+     "e": 74320
+    },
+    {
+     "w": "because",
+     "s": 74540,
+     "e": 74800
+    },
+    {
+     "w": "the",
+     "s": 74800,
+     "e": 74960
+    },
+    {
+     "w": "platform",
+     "s": 74960,
+     "e": 75340
+    },
+    {
+     "w": "is",
+     "s": 75340,
+     "e": 75600
+    },
+    {
+     "w": "buying",
+     "s": 75600,
+     "e": 75880
+    },
+    {
+     "w": "supply",
+     "s": 75880,
+     "e": 76400
+    },
+    {
+     "w": "with",
+     "s": 76400,
+     "e": 76680
+    },
+    {
+     "w": "the",
+     "s": 76680,
+     "e": 76800
+    },
+    {
+     "w": "only",
+     "s": 76800,
+     "e": 77140
+    },
+    {
+     "w": "currency",
+     "s": 77140,
+     "e": 77540
+    },
+    {
+     "w": "it",
+     "s": 77540,
+     "e": 77760
+    },
+    {
+     "w": "has,",
+     "s": 77760,
+     "e": 78100
+    },
+    {
+     "w": "which",
+     "s": 78500,
+     "e": 78700
+    },
+    {
+     "w": "is",
+     "s": 78700,
+     "e": 78840
+    },
+    {
+     "w": "attention",
+     "s": 78840,
+     "e": 79090
+    },
+    {
+     "w": "it",
+     "s": 79340,
+     "e": 79580
+    },
+    {
+     "w": "has",
+     "s": 79580,
+     "e": 79700
+    },
+    {
+     "w": "not",
+     "s": 79700,
+     "e": 79940
+    },
+    {
+     "w": "yet",
+     "s": 79940,
+     "e": 80140
+    },
+    {
+     "w": "learned",
+     "s": 80140,
+     "e": 80400
+    },
+    {
+     "w": "to",
+     "s": 80400,
+     "e": 80600
+    },
+    {
+     "w": "charge",
+     "s": 80600,
+     "e": 80880
+    },
+    {
+     "w": "for.",
+     "s": 80880,
+     "e": 81200
+    }
+   ]
+  },
+  {
+   "text": "The moment the channel works, the price appears, and it appears in a form the seller cannot compare with anything: a commission on a sale that may or may not have happened without it.",
+   "s": 81760,
+   "e": 91500,
+   "words": [
+    {
+     "w": "The",
+     "s": 81760,
+     "e": 82280
+    },
+    {
+     "w": "moment",
+     "s": 82280,
+     "e": 82440
+    },
+    {
+     "w": "the",
+     "s": 82440,
+     "e": 82680
+    },
+    {
+     "w": "channel",
+     "s": 82680,
+     "e": 82860
+    },
+    {
+     "w": "works,",
+     "s": 82860,
+     "e": 83220
+    },
+    {
+     "w": "the",
+     "s": 83560,
+     "e": 83600
+    },
+    {
+     "w": "price",
+     "s": 83600,
+     "e": 83820
+    },
+    {
+     "w": "appears,",
+     "s": 83820,
+     "e": 84360
+    },
+    {
+     "w": "and",
+     "s": 84720,
+     "e": 84980
+    },
+    {
+     "w": "it",
+     "s": 84980,
+     "e": 85080
+    },
+    {
+     "w": "appears",
+     "s": 85080,
+     "e": 85400
+    },
+    {
+     "w": "in",
+     "s": 85400,
+     "e": 85600
+    },
+    {
+     "w": "a",
+     "s": 85600,
+     "e": 85700
+    },
+    {
+     "w": "form",
+     "s": 85700,
+     "e": 85900
+    },
+    {
+     "w": "the",
+     "s": 85900,
+     "e": 86080
+    },
+    {
+     "w": "seller",
+     "s": 86080,
+     "e": 86340
+    },
+    {
+     "w": "cannot",
+     "s": 86340,
+     "e": 86640
+    },
+    {
+     "w": "compare",
+     "s": 86640,
+     "e": 87120
+    },
+    {
+     "w": "with",
+     "s": 87120,
+     "e": 87280
+    },
+    {
+     "w": "anything:",
+     "s": 87280,
+     "e": 87740
+    },
+    {
+     "w": "a",
+     "s": 88160,
+     "e": 88320
+    },
+    {
+     "w": "commission",
+     "s": 88320,
+     "e": 88560
+    },
+    {
+     "w": "on",
+     "s": 88560,
+     "e": 88920
+    },
+    {
+     "w": "a",
+     "s": 88920,
+     "e": 89040
+    },
+    {
+     "w": "sale",
+     "s": 89040,
+     "e": 89260
+    },
+    {
+     "w": "that",
+     "s": 89260,
+     "e": 89500
+    },
+    {
+     "w": "may",
+     "s": 89500,
+     "e": 89760
+    },
+    {
+     "w": "or",
+     "s": 89760,
+     "e": 89900
+    },
+    {
+     "w": "may",
+     "s": 89900,
+     "e": 90080
+    },
+    {
+     "w": "not",
+     "s": 90080,
+     "e": 90280
+    },
+    {
+     "w": "have",
+     "s": 90280,
+     "e": 90460
+    },
+    {
+     "w": "happened",
+     "s": 90460,
+     "e": 90800
+    },
+    {
+     "w": "without",
+     "s": 90800,
+     "e": 91100
+    },
+    {
+     "w": "it.",
+     "s": 91100,
+     "e": 91500
+    }
+   ]
+  },
+  {
+   "text": "That is why the measurement question is not a technicality.",
+   "s": 92160,
+   "e": 95180,
+   "words": [
+    {
+     "w": "That",
+     "s": 92160,
+     "e": 92440
+    },
+    {
+     "w": "is",
+     "s": 92440,
+     "e": 92580
+    },
+    {
+     "w": "why",
+     "s": 92580,
+     "e": 92820
+    },
+    {
+     "w": "the",
+     "s": 92820,
+     "e": 92960
+    },
+    {
+     "w": "measurement",
+     "s": 92960,
+     "e": 93360
+    },
+    {
+     "w": "question",
+     "s": 93360,
+     "e": 93700
+    },
+    {
+     "w": "is",
+     "s": 93700,
+     "e": 94000
+    },
+    {
+     "w": "not",
+     "s": 94000,
+     "e": 94280
+    },
+    {
+     "w": "a",
+     "s": 94280,
+     "e": 94460
+    },
+    {
+     "w": "technicality.",
+     "s": 94460,
+     "e": 95180
+    }
+   ]
+  },
+  {
+   "text": "It is the negotiation.",
+   "s": 95460,
+   "e": 96660,
+   "words": [
+    {
+     "w": "It",
+     "s": 95460,
+     "e": 95660
+    },
+    {
+     "w": "is",
+     "s": 95660,
+     "e": 95920
+    },
+    {
+     "w": "the",
+     "s": 95920,
+     "e": 96100
+    },
+    {
+     "w": "negotiation.",
+     "s": 96100,
+     "e": 96660
+    }
+   ]
+  },
+  {
+   "text": "A merchant who can show that an agent added nothing has an argument about price.",
+   "s": 97360,
+   "e": 101240,
+   "words": [
+    {
+     "w": "A",
+     "s": 97360,
+     "e": 97580
+    },
+    {
+     "w": "merchant",
+     "s": 97580,
+     "e": 97780
+    },
+    {
+     "w": "who",
+     "s": 97780,
+     "e": 98020
+    },
+    {
+     "w": "can",
+     "s": 98020,
+     "e": 98160
+    },
+    {
+     "w": "show",
+     "s": 98160,
+     "e": 98420
+    },
+    {
+     "w": "that",
+     "s": 98420,
+     "e": 98640
+    },
+    {
+     "w": "an",
+     "s": 98640,
+     "e": 98760
+    },
+    {
+     "w": "agent",
+     "s": 98760,
+     "e": 99080
+    },
+    {
+     "w": "added",
+     "s": 99080,
+     "e": 99420
+    },
+    {
+     "w": "nothing",
+     "s": 99420,
+     "e": 99840
+    },
+    {
+     "w": "has",
+     "s": 99840,
+     "e": 100120
+    },
+    {
+     "w": "an",
+     "s": 100120,
+     "e": 100260
+    },
+    {
+     "w": "argument",
+     "s": 100260,
+     "e": 100640
+    },
+    {
+     "w": "about",
+     "s": 100640,
+     "e": 100920
+    },
+    {
+     "w": "price.",
+     "s": 100920,
+     "e": 101240
+    }
+   ]
+  },
+  {
+   "text": "A merchant who cannot is simply told the rate.",
+   "s": 101800,
+   "e": 103920,
+   "words": [
+    {
+     "w": "A",
+     "s": 101800,
+     "e": 102000
+    },
+    {
+     "w": "merchant",
+     "s": 102000,
+     "e": 102180
+    },
+    {
+     "w": "who",
+     "s": 102180,
+     "e": 102380
+    },
+    {
+     "w": "cannot",
+     "s": 102380,
+     "e": 102640
+    },
+    {
+     "w": "is",
+     "s": 102640,
+     "e": 102900
+    },
+    {
+     "w": "simply",
+     "s": 102900,
+     "e": 103200
+    },
+    {
+     "w": "told",
+     "s": 103200,
+     "e": 103480
+    },
+    {
+     "w": "the",
+     "s": 103480,
+     "e": 103700
+    },
+    {
+     "w": "rate.",
+     "s": 103700,
+     "e": 103920
+    }
+   ]
+  },
+  {
+   "text": "The assistant will keep getting better, and the commissions will keep arriving.",
+   "s": 104780,
+   "e": 108500,
+   "words": [
+    {
+     "w": "The",
+     "s": 104780,
+     "e": 105320
+    },
+    {
+     "w": "assistant",
+     "s": 105320,
+     "e": 105620
+    },
+    {
+     "w": "will",
+     "s": 105620,
+     "e": 105880
+    },
+    {
+     "w": "keep",
+     "s": 105880,
+     "e": 106100
+    },
+    {
+     "w": "getting",
+     "s": 106100,
+     "e": 106380
+    },
+    {
+     "w": "better,",
+     "s": 106380,
+     "e": 106700
+    },
+    {
+     "w": "and",
+     "s": 107060,
+     "e": 107120
+    },
+    {
+     "w": "the",
+     "s": 107120,
+     "e": 107260
+    },
+    {
+     "w": "commissions",
+     "s": 107260,
+     "e": 107520
+    },
+    {
+     "w": "will",
+     "s": 107520,
+     "e": 107880
+    },
+    {
+     "w": "keep",
+     "s": 107880,
+     "e": 108060
+    },
+    {
+     "w": "arriving.",
+     "s": 108060,
+     "e": 108500
+    }
+   ]
+  },
+  {
+   "text": "The only thing that decides who pays them is whether the seller can prove what the machine actually did.",
+   "s": 109180,
+   "e": 114400,
+   "words": [
+    {
+     "w": "The",
+     "s": 109180,
+     "e": 109280
+    },
+    {
+     "w": "only",
+     "s": 109280,
+     "e": 109440
+    },
+    {
+     "w": "thing",
+     "s": 109440,
+     "e": 109700
+    },
+    {
+     "w": "that",
+     "s": 109700,
+     "e": 109880
+    },
+    {
+     "w": "decides",
+     "s": 109880,
+     "e": 110180
+    },
+    {
+     "w": "who",
+     "s": 110180,
+     "e": 110440
+    },
+    {
+     "w": "pays",
+     "s": 110440,
+     "e": 110700
+    },
+    {
+     "w": "them",
+     "s": 110700,
+     "e": 110980
+    },
+    {
+     "w": "is",
+     "s": 110980,
+     "e": 111320
+    },
+    {
+     "w": "whether",
+     "s": 111320,
+     "e": 111580
+    },
+    {
+     "w": "the",
+     "s": 111580,
+     "e": 111820
+    },
+    {
+     "w": "seller",
+     "s": 111820,
+     "e": 112080
+    },
+    {
+     "w": "can",
+     "s": 112080,
+     "e": 112340
+    },
+    {
+     "w": "prove",
+     "s": 112340,
+     "e": 112680
+    },
+    {
+     "w": "what",
+     "s": 112680,
+     "e": 112980
+    },
+    {
+     "w": "the",
+     "s": 112980,
+     "e": 113160
+    },
+    {
+     "w": "machine",
+     "s": 113160,
+     "e": 113540
+    },
+    {
+     "w": "actually",
+     "s": 113540,
+     "e": 114020
+    },
+    {
+     "w": "did.",
+     "s": 114020,
+     "e": 114400
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "merchant",
+   "en": "a seller of goods or services",
+   "ar": "تاجر",
+   "ex": "free to the merchant"
+  },
+  {
+   "w": "commission",
+   "en": "a payment based on a share of what is sold",
+   "ar": "عمولة",
+   "ex": "a commission on those sales"
+  },
+  {
+   "w": "toll booth",
+   "en": "a place where you pay to pass",
+   "ar": "بوابة تحصيل",
+   "ex": "you have the next toll booth"
+  },
+  {
+   "w": "conversion",
+   "en": "turning a visitor into a buyer",
+   "ar": "تحويل الزائر لعميل",
+   "ex": "a conversion gap of roughly one point six times"
+  },
+  {
+   "w": "holdout",
+   "en": "a group deliberately left out of a change, to measure its effect",
+   "ar": "مجموعة مقارنة",
+   "ex": "A holdout test would settle it"
+  },
+  {
+   "w": "negotiate",
+   "en": "to discuss terms until both sides agree",
+   "ar": "يتفاوض",
+   "ex": "the ones who will negotiate the commission"
+  },
+  {
+   "w": "supply",
+   "en": "what a platform needs in order to have something to sell",
+   "ar": "المعروض",
+   "ex": "the platform is buying supply"
+  },
+  {
+   "w": "currency",
+   "en": "the money a country uses; here, whatever is being spent",
+   "ar": "عملة",
+   "ex": "with the only currency it has"
+  },
+  {
+   "w": "technicality",
+   "en": "a small detail that seems unimportant",
+   "ar": "تفصيلة شكلية",
+   "ex": "not a technicality"
+  },
+  {
+   "w": "prove",
+   "en": "to show that something is true",
+   "ar": "يثبت",
+   "ex": "whether the seller can prove"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What do merchants expect shopping agents to handle by two thousand twenty-eight?",
+   "options": [
+    "a) Thirteen per cent of digital sales",
+    "b) Half of all digital sales",
+    "c) Nothing at all"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say the conversion figure is not yet proof?",
+   "options": [
+    "a) Because the software company refused to share it",
+    "b) Because it may describe shoppers who were already going to buy",
+    "c) Because it was measured on too few products"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why is measurement the negotiation?",
+   "options": [
+    "a) Because platforms only negotiate with large merchants",
+    "b) Because commissions are fixed by law",
+    "c) Because a merchant who can prove the agent added nothing has an argument about price"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.01,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 114.72,
+  "word_count": 351
+ }
+}
