@@ -1329,12 +1329,26 @@
    "audio": "audio/c1-the-premium-for-the-channel.mp3",
    "audioSha256": "e53ca3069f24d60d54357dcd86f6b698f242226139d8f9e940c91f7656bb12ef",
    "image": "images/c1-the-premium-for-the-channel.jpg"
+  },
+  {
+   "id": "c1-the-audience-that-was-rented",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Audience That Was Rented",
+   "category": "Deep Dive",
+   "date": "2026-12-29",
+   "words": 333,
+   "durationS": 119.64,
+   "file": "articles/c1-the-audience-that-was-rented.json",
+   "audio": "audio/c1-the-audience-that-was-rented.mp3",
+   "audioSha256": "fee77bbbbfedc0817326c8529d3b775db8fb916a301f195ab126882355ef1c8a",
+   "image": "images/c1-the-audience-that-was-rented.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-29",
- "version": 96,
+ "version": 97,
  "series": [
   {
    "id": "series-phrasal-verbs",
