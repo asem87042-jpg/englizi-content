@@ -1,0 +1,703 @@
+{
+ "id": "a1-der-flohmarkt",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Der Flohmarkt",
+ "voice": "male (DE)",
+ "audio": "audio/a1-der-flohmarkt.mp3",
+ "duration_s": 43.88,
+ "sentences": [
+  {
+   "text": "Der Flohmarkt",
+   "s": 0,
+   "e": 1040,
+   "words": [
+    {
+     "w": "Der",
+     "s": 0,
+     "e": 340
+    },
+    {
+     "w": "Flohmarkt",
+     "s": 340,
+     "e": 1040
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag gehe ich mit dem Fahrrad zum Flohmarkt.",
+   "s": 1800,
+   "e": 4560,
+   "words": [
+    {
+     "w": "Am",
+     "s": 1800,
+     "e": 2120
+    },
+    {
+     "w": "Samstag",
+     "s": 2120,
+     "e": 2560
+    },
+    {
+     "w": "gehe",
+     "s": 2560,
+     "e": 2880
+    },
+    {
+     "w": "ich",
+     "s": 2880,
+     "e": 3040
+    },
+    {
+     "w": "mit",
+     "s": 3040,
+     "e": 3180
+    },
+    {
+     "w": "dem",
+     "s": 3180,
+     "e": 3340
+    },
+    {
+     "w": "Fahrrad",
+     "s": 3340,
+     "e": 3560
+    },
+    {
+     "w": "zum",
+     "s": 3780,
+     "e": 3960
+    },
+    {
+     "w": "Flohmarkt.",
+     "s": 3960,
+     "e": 4560
+    }
+   ]
+  },
+  {
+   "text": "Viele Menschen stehen an den Tischen und suchen alte Sachen.",
+   "s": 5080,
+   "e": 8700,
+   "words": [
+    {
+     "w": "Viele",
+     "s": 5080,
+     "e": 5660
+    },
+    {
+     "w": "Menschen",
+     "s": 5660,
+     "e": 6040
+    },
+    {
+     "w": "stehen",
+     "s": 6040,
+     "e": 6420
+    },
+    {
+     "w": "an",
+     "s": 6420,
+     "e": 6660
+    },
+    {
+     "w": "den",
+     "s": 6660,
+     "e": 6800
+    },
+    {
+     "w": "Tischen",
+     "s": 6800,
+     "e": 7160
+    },
+    {
+     "w": "und",
+     "s": 7160,
+     "e": 7700
+    },
+    {
+     "w": "suchen",
+     "s": 7700,
+     "e": 8020
+    },
+    {
+     "w": "alte",
+     "s": 8020,
+     "e": 8400
+    },
+    {
+     "w": "Sachen.",
+     "s": 8400,
+     "e": 8700
+    }
+   ]
+  },
+  {
+   "text": "Ich sehe einen kleinen Tisch aus Holz.",
+   "s": 9820,
+   "e": 11960,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 9820,
+     "e": 10160
+    },
+    {
+     "w": "sehe",
+     "s": 10160,
+     "e": 10380
+    },
+    {
+     "w": "einen",
+     "s": 10380,
+     "e": 10700
+    },
+    {
+     "w": "kleinen",
+     "s": 10700,
+     "e": 11120
+    },
+    {
+     "w": "Tisch",
+     "s": 11120,
+     "e": 11500
+    },
+    {
+     "w": "aus",
+     "s": 11500,
+     "e": 11640
+    },
+    {
+     "w": "Holz.",
+     "s": 11640,
+     "e": 11960
+    }
+   ]
+  },
+  {
+   "text": "Er ist alt, aber sehr schön.",
+   "s": 12920,
+   "e": 14760,
+   "words": [
+    {
+     "w": "Er",
+     "s": 12920,
+     "e": 13100
+    },
+    {
+     "w": "ist",
+     "s": 13100,
+     "e": 13260
+    },
+    {
+     "w": "alt,",
+     "s": 13260,
+     "e": 13660
+    },
+    {
+     "w": "aber",
+     "s": 13920,
+     "e": 14200
+    },
+    {
+     "w": "sehr",
+     "s": 14200,
+     "e": 14440
+    },
+    {
+     "w": "schön.",
+     "s": 14440,
+     "e": 14760
+    }
+   ]
+  },
+  {
+   "text": "Ich frage den Mann: „Was kostet der Tisch?“",
+   "s": 15620,
+   "e": 18200,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 15620,
+     "e": 15880
+    },
+    {
+     "w": "frage",
+     "s": 15880,
+     "e": 16160
+    },
+    {
+     "w": "den",
+     "s": 16160,
+     "e": 16320
+    },
+    {
+     "w": "Mann:",
+     "s": 16320,
+     "e": 16480
+    },
+    {
+     "w": "„Was",
+     "s": 17200,
+     "e": 17380
+    },
+    {
+     "w": "kostet",
+     "s": 17380,
+     "e": 17800
+    },
+    {
+     "w": "der",
+     "s": 17800,
+     "e": 17960
+    },
+    {
+     "w": "Tisch?“",
+     "s": 17960,
+     "e": 18200
+    }
+   ]
+  },
+  {
+   "text": "Der Mann sagt: „Zwanzig Euro.“",
+   "s": 19080,
+   "e": 21140,
+   "words": [
+    {
+     "w": "Der",
+     "s": 19080,
+     "e": 19480
+    },
+    {
+     "w": "Mann",
+     "s": 19480,
+     "e": 19620
+    },
+    {
+     "w": "sagt:",
+     "s": 19620,
+     "e": 19900
+    },
+    {
+     "w": "„Zwanzig",
+     "s": 19900,
+     "e": 20310
+    },
+    {
+     "w": "Euro.“",
+     "s": 20720,
+     "e": 21140
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Das ist zu viel. Fünfzehn?“",
+   "s": 22120,
+   "e": 24260,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 22120,
+     "e": 22340
+    },
+    {
+     "w": "sage:",
+     "s": 22340,
+     "e": 22580
+    },
+    {
+     "w": "„Das",
+     "s": 23220,
+     "e": 23360
+    },
+    {
+     "w": "ist",
+     "s": 23360,
+     "e": 23540
+    },
+    {
+     "w": "zu",
+     "s": 23540,
+     "e": 23800
+    },
+    {
+     "w": "viel.",
+     "s": 23800,
+     "e": 24180
+    },
+    {
+     "w": "Fünfzehn?“",
+     "s": 24180,
+     "e": 24260
+    }
+   ]
+  },
+  {
+   "text": "Er lacht und sagt: „Achtzehn. Das ist mein letzter Preis.“",
+   "s": 25820,
+   "e": 29780,
+   "words": [
+    {
+     "w": "Er",
+     "s": 25820,
+     "e": 26340
+    },
+    {
+     "w": "lacht",
+     "s": 26340,
+     "e": 26680
+    },
+    {
+     "w": "und",
+     "s": 26680,
+     "e": 26840
+    },
+    {
+     "w": "sagt:",
+     "s": 26840,
+     "e": 27080
+    },
+    {
+     "w": "„Achtzehn.",
+     "s": 27080,
+     "e": 27820
+    },
+    {
+     "w": "Das",
+     "s": 28560,
+     "e": 28720
+    },
+    {
+     "w": "ist",
+     "s": 28720,
+     "e": 28960
+    },
+    {
+     "w": "mein",
+     "s": 28960,
+     "e": 29140
+    },
+    {
+     "w": "letzter",
+     "s": 29140,
+     "e": 29520
+    },
+    {
+     "w": "Preis.“",
+     "s": 29520,
+     "e": 29780
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihm achtzehn Euro und nehme den Tisch.",
+   "s": 30860,
+   "e": 33460,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 30860,
+     "e": 31040
+    },
+    {
+     "w": "gebe",
+     "s": 31040,
+     "e": 31260
+    },
+    {
+     "w": "ihm",
+     "s": 31260,
+     "e": 31460
+    },
+    {
+     "w": "achtzehn",
+     "s": 31460,
+     "e": 31640
+    },
+    {
+     "w": "Euro",
+     "s": 31820,
+     "e": 32180
+    },
+    {
+     "w": "und",
+     "s": 32180,
+     "e": 32780
+    },
+    {
+     "w": "nehme",
+     "s": 32780,
+     "e": 33020
+    },
+    {
+     "w": "den",
+     "s": 33020,
+     "e": 33200
+    },
+    {
+     "w": "Tisch.",
+     "s": 33200,
+     "e": 33460
+    }
+   ]
+  },
+  {
+   "text": "Der Tisch ist nicht schwer.",
+   "s": 34340,
+   "e": 35440,
+   "words": [
+    {
+     "w": "Der",
+     "s": 34340,
+     "e": 34560
+    },
+    {
+     "w": "Tisch",
+     "s": 34560,
+     "e": 34800
+    },
+    {
+     "w": "ist",
+     "s": 34800,
+     "e": 34960
+    },
+    {
+     "w": "nicht",
+     "s": 34960,
+     "e": 35140
+    },
+    {
+     "w": "schwer.",
+     "s": 35140,
+     "e": 35440
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause stelle ich ihn in die Küche.",
+   "s": 36300,
+   "e": 38160,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 36300,
+     "e": 36560
+    },
+    {
+     "w": "Hause",
+     "s": 36560,
+     "e": 36840
+    },
+    {
+     "w": "stelle",
+     "s": 36840,
+     "e": 37220
+    },
+    {
+     "w": "ich",
+     "s": 37220,
+     "e": 37400
+    },
+    {
+     "w": "ihn",
+     "s": 37400,
+     "e": 37560
+    },
+    {
+     "w": "in",
+     "s": 37560,
+     "e": 37740
+    },
+    {
+     "w": "die",
+     "s": 37740,
+     "e": 37860
+    },
+    {
+     "w": "Küche.",
+     "s": 37860,
+     "e": 38160
+    }
+   ]
+  },
+  {
+   "text": "Jetzt trinke ich meinen Kaffee am Tisch.",
+   "s": 39020,
+   "e": 40920,
+   "words": [
+    {
+     "w": "Jetzt",
+     "s": 39020,
+     "e": 39320
+    },
+    {
+     "w": "trinke",
+     "s": 39320,
+     "e": 39720
+    },
+    {
+     "w": "ich",
+     "s": 39720,
+     "e": 39840
+    },
+    {
+     "w": "meinen",
+     "s": 39840,
+     "e": 40020
+    },
+    {
+     "w": "Kaffee",
+     "s": 40020,
+     "e": 40520
+    },
+    {
+     "w": "am",
+     "s": 40520,
+     "e": 40660
+    },
+    {
+     "w": "Tisch.",
+     "s": 40660,
+     "e": 40920
+    }
+   ]
+  },
+  {
+   "text": "Das ist mein bester Flohmarkt.",
+   "s": 41740,
+   "e": 43300,
+   "words": [
+    {
+     "w": "Das",
+     "s": 41740,
+     "e": 42000
+    },
+    {
+     "w": "ist",
+     "s": 42000,
+     "e": 42200
+    },
+    {
+     "w": "mein",
+     "s": 42200,
+     "e": 42400
+    },
+    {
+     "w": "bester",
+     "s": 42400,
+     "e": 42820
+    },
+    {
+     "w": "Flohmarkt.",
+     "s": 42820,
+     "e": 43300
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Flohmarkt",
+   "en": "flea market",
+   "ar": "سوق مستعمل",
+   "ex": "Am Samstag gehe ich mit dem Fahrrad zum Flohmarkt."
+  },
+  {
+   "w": "Fahrrad",
+   "en": "bicycle",
+   "ar": "عجلة",
+   "ex": "mit dem Fahrrad zum Flohmarkt"
+  },
+  {
+   "w": "Tisch",
+   "en": "table",
+   "ar": "ترابيزة",
+   "ex": "Ich sehe einen kleinen Tisch aus Holz."
+  },
+  {
+   "w": "Holz",
+   "en": "wood",
+   "ar": "خشب",
+   "ex": "aus Holz"
+  },
+  {
+   "w": "alt",
+   "en": "old",
+   "ar": "قديم",
+   "ex": "Er ist alt, aber sehr schön."
+  },
+  {
+   "w": "Euro",
+   "en": "euro",
+   "ar": "يورو",
+   "ex": "Zwanzig Euro"
+  },
+  {
+   "w": "Preis",
+   "en": "price",
+   "ar": "سعر",
+   "ex": "Das ist mein letzter Preis."
+  },
+  {
+   "w": "schwer",
+   "en": "heavy",
+   "ar": "تقيل",
+   "ex": "Der Tisch ist nicht schwer."
+  },
+  {
+   "w": "Küche",
+   "en": "kitchen",
+   "ar": "مطبخ",
+   "ex": "stelle ich ihn in die Küche"
+  },
+  {
+   "w": "Kaffee",
+   "en": "coffee",
+   "ar": "قهوة",
+   "ex": "Jetzt trinke ich meinen Kaffee am Tisch."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was kauft die Person?",
+   "options": [
+    "a) Einen kleinen Tisch",
+    "b) Ein Fahrrad",
+    "c) Ein Buch"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was ist der letzte Preis?",
+   "options": [
+    "a) Zwanzig Euro",
+    "b) Achtzehn Euro",
+    "c) Fünfzehn Euro"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wohin stellt die Person den Tisch?",
+   "options": [
+    "a) In den Garten",
+    "b) Ins Schlafzimmer",
+    "c) In die Küche"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.98,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 43.88,
+  "word_count": 98
+ }
+}
