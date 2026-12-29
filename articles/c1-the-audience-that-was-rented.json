@@ -1,0 +1,1934 @@
+{
+ "id": "c1-the-audience-that-was-rented",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Audience That Was Rented",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-audience-that-was-rented.mp3",
+ "duration_s": 119.64,
+ "sentences": [
+  {
+   "text": "The Audience That Was Rented",
+   "s": 0,
+   "e": 1900,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 540
+    },
+    {
+     "w": "Audience",
+     "s": 540,
+     "e": 1020
+    },
+    {
+     "w": "That",
+     "s": 1020,
+     "e": 1320
+    },
+    {
+     "w": "Was",
+     "s": 1320,
+     "e": 1480
+    },
+    {
+     "w": "Rented",
+     "s": 1480,
+     "e": 1900
+    }
+   ]
+  },
+  {
+   "text": "For fifteen years a great many businesses had a simple arrangement with the open web.",
+   "s": 2840,
+   "e": 7520,
+   "words": [
+    {
+     "w": "For",
+     "s": 2840,
+     "e": 2980
+    },
+    {
+     "w": "fifteen",
+     "s": 2980,
+     "e": 3200
+    },
+    {
+     "w": "years",
+     "s": 3420,
+     "e": 3820
+    },
+    {
+     "w": "a",
+     "s": 3820,
+     "e": 4120
+    },
+    {
+     "w": "great",
+     "s": 4120,
+     "e": 4400
+    },
+    {
+     "w": "many",
+     "s": 4400,
+     "e": 4700
+    },
+    {
+     "w": "businesses",
+     "s": 4700,
+     "e": 5100
+    },
+    {
+     "w": "had",
+     "s": 5100,
+     "e": 5520
+    },
+    {
+     "w": "a",
+     "s": 5520,
+     "e": 5680
+    },
+    {
+     "w": "simple",
+     "s": 5680,
+     "e": 6040
+    },
+    {
+     "w": "arrangement",
+     "s": 6040,
+     "e": 6500
+    },
+    {
+     "w": "with",
+     "s": 6500,
+     "e": 6840
+    },
+    {
+     "w": "the",
+     "s": 6840,
+     "e": 7000
+    },
+    {
+     "w": "open",
+     "s": 7000,
+     "e": 7240
+    },
+    {
+     "w": "web.",
+     "s": 7240,
+     "e": 7520
+    }
+   ]
+  },
+  {
+   "text": "They wrote something useful, a search engine sent them visitors, and the visitors paid for the writing.",
+   "s": 8100,
+   "e": 13760,
+   "words": [
+    {
+     "w": "They",
+     "s": 8100,
+     "e": 8440
+    },
+    {
+     "w": "wrote",
+     "s": 8440,
+     "e": 8620
+    },
+    {
+     "w": "something",
+     "s": 8620,
+     "e": 9000
+    },
+    {
+     "w": "useful,",
+     "s": 9000,
+     "e": 9420
+    },
+    {
+     "w": "a",
+     "s": 9800,
+     "e": 9960
+    },
+    {
+     "w": "search",
+     "s": 9960,
+     "e": 10200
+    },
+    {
+     "w": "engine",
+     "s": 10200,
+     "e": 10600
+    },
+    {
+     "w": "sent",
+     "s": 10600,
+     "e": 10960
+    },
+    {
+     "w": "them",
+     "s": 10960,
+     "e": 11160
+    },
+    {
+     "w": "visitors,",
+     "s": 11160,
+     "e": 11540
+    },
+    {
+     "w": "and",
+     "s": 11780,
+     "e": 12240
+    },
+    {
+     "w": "the",
+     "s": 12240,
+     "e": 12340
+    },
+    {
+     "w": "visitors",
+     "s": 12340,
+     "e": 12700
+    },
+    {
+     "w": "paid",
+     "s": 12700,
+     "e": 13120
+    },
+    {
+     "w": "for",
+     "s": 13120,
+     "e": 13360
+    },
+    {
+     "w": "the",
+     "s": 13360,
+     "e": 13480
+    },
+    {
+     "w": "writing.",
+     "s": 13480,
+     "e": 13760
+    }
+   ]
+  },
+  {
+   "text": "Nobody called it a dependency, because it did not feel like one.",
+   "s": 14660,
+   "e": 18420,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 14660,
+     "e": 14960
+    },
+    {
+     "w": "called",
+     "s": 14960,
+     "e": 15300
+    },
+    {
+     "w": "it",
+     "s": 15300,
+     "e": 15500
+    },
+    {
+     "w": "a",
+     "s": 15500,
+     "e": 15660
+    },
+    {
+     "w": "dependency,",
+     "s": 15660,
+     "e": 16200
+    },
+    {
+     "w": "because",
+     "s": 16200,
+     "e": 17060
+    },
+    {
+     "w": "it",
+     "s": 17060,
+     "e": 17220
+    },
+    {
+     "w": "did",
+     "s": 17220,
+     "e": 17340
+    },
+    {
+     "w": "not",
+     "s": 17340,
+     "e": 17520
+    },
+    {
+     "w": "feel",
+     "s": 17520,
+     "e": 17860
+    },
+    {
+     "w": "like",
+     "s": 17860,
+     "e": 18120
+    },
+    {
+     "w": "one.",
+     "s": 18120,
+     "e": 18420
+    }
+   ]
+  },
+  {
+   "text": "It felt like a market.",
+   "s": 18860,
+   "e": 20040,
+   "words": [
+    {
+     "w": "It",
+     "s": 18860,
+     "e": 19100
+    },
+    {
+     "w": "felt",
+     "s": 19100,
+     "e": 19360
+    },
+    {
+     "w": "like",
+     "s": 19360,
+     "e": 19620
+    },
+    {
+     "w": "a",
+     "s": 19620,
+     "e": 19720
+    },
+    {
+     "w": "market.",
+     "s": 19720,
+     "e": 20040
+    }
+   ]
+  },
+  {
+   "text": "The numbers now suggest otherwise.",
+   "s": 20900,
+   "e": 22680,
+   "words": [
+    {
+     "w": "The",
+     "s": 20900,
+     "e": 21100
+    },
+    {
+     "w": "numbers",
+     "s": 21100,
+     "e": 21380
+    },
+    {
+     "w": "now",
+     "s": 21380,
+     "e": 21660
+    },
+    {
+     "w": "suggest",
+     "s": 21660,
+     "e": 22100
+    },
+    {
+     "w": "otherwise.",
+     "s": 22100,
+     "e": 22680
+    }
+   ]
+  },
+  {
+   "text": "A research firm's estimate puts the fall in open web traffic per user at about thirty per cent over five years.",
+   "s": 22680,
+   "e": 30260,
+   "words": [
+    {
+     "w": "A",
+     "s": 22680,
+     "e": 23620
+    },
+    {
+     "w": "research",
+     "s": 23620,
+     "e": 23980
+    },
+    {
+     "w": "firm's",
+     "s": 23980,
+     "e": 24480
+    },
+    {
+     "w": "estimate",
+     "s": 24480,
+     "e": 24840
+    },
+    {
+     "w": "puts",
+     "s": 24840,
+     "e": 25120
+    },
+    {
+     "w": "the",
+     "s": 25120,
+     "e": 25340
+    },
+    {
+     "w": "fall",
+     "s": 25340,
+     "e": 25600
+    },
+    {
+     "w": "in",
+     "s": 25600,
+     "e": 25800
+    },
+    {
+     "w": "open",
+     "s": 25800,
+     "e": 26100
+    },
+    {
+     "w": "web",
+     "s": 26100,
+     "e": 26320
+    },
+    {
+     "w": "traffic",
+     "s": 26320,
+     "e": 26780
+    },
+    {
+     "w": "per",
+     "s": 26780,
+     "e": 27040
+    },
+    {
+     "w": "user",
+     "s": 27040,
+     "e": 27420
+    },
+    {
+     "w": "at",
+     "s": 27420,
+     "e": 27940
+    },
+    {
+     "w": "about",
+     "s": 27940,
+     "e": 28200
+    },
+    {
+     "w": "thirty",
+     "s": 28200,
+     "e": 28435
+    },
+    {
+     "w": "per",
+     "s": 28435,
+     "e": 28670
+    },
+    {
+     "w": "cent",
+     "s": 28670,
+     "e": 28905
+    },
+    {
+     "w": "over",
+     "s": 29140,
+     "e": 29600
+    },
+    {
+     "w": "five",
+     "s": 29600,
+     "e": 29900
+    },
+    {
+     "w": "years.",
+     "s": 29900,
+     "e": 30260
+    }
+   ]
+  },
+  {
+   "text": "The updates of late this year took more than three quarters of the visitors from some sites in a single month.",
+   "s": 30940,
+   "e": 36860,
+   "words": [
+    {
+     "w": "The",
+     "s": 30940,
+     "e": 31080
+    },
+    {
+     "w": "updates",
+     "s": 31080,
+     "e": 31460
+    },
+    {
+     "w": "of",
+     "s": 31460,
+     "e": 31700
+    },
+    {
+     "w": "late",
+     "s": 31700,
+     "e": 31940
+    },
+    {
+     "w": "this",
+     "s": 31940,
+     "e": 32200
+    },
+    {
+     "w": "year",
+     "s": 32200,
+     "e": 32500
+    },
+    {
+     "w": "took",
+     "s": 32500,
+     "e": 32900
+    },
+    {
+     "w": "more",
+     "s": 32900,
+     "e": 33120
+    },
+    {
+     "w": "than",
+     "s": 33120,
+     "e": 33320
+    },
+    {
+     "w": "three",
+     "s": 33320,
+     "e": 33620
+    },
+    {
+     "w": "quarters",
+     "s": 33620,
+     "e": 33980
+    },
+    {
+     "w": "of",
+     "s": 33980,
+     "e": 34300
+    },
+    {
+     "w": "the",
+     "s": 34300,
+     "e": 34420
+    },
+    {
+     "w": "visitors",
+     "s": 34420,
+     "e": 34740
+    },
+    {
+     "w": "from",
+     "s": 34740,
+     "e": 35060
+    },
+    {
+     "w": "some",
+     "s": 35060,
+     "e": 35360
+    },
+    {
+     "w": "sites",
+     "s": 35360,
+     "e": 35700
+    },
+    {
+     "w": "in",
+     "s": 35700,
+     "e": 36020
+    },
+    {
+     "w": "a",
+     "s": 36020,
+     "e": 36180
+    },
+    {
+     "w": "single",
+     "s": 36180,
+     "e": 36460
+    },
+    {
+     "w": "month.",
+     "s": 36460,
+     "e": 36860
+    }
+   ]
+  },
+  {
+   "text": "Both figures describe the same thing from different angles: the referral is no longer a right, it is a favour, and favours get renegotiated without notice.",
+   "s": 37700,
+   "e": 47080,
+   "words": [
+    {
+     "w": "Both",
+     "s": 37700,
+     "e": 37900
+    },
+    {
+     "w": "figures",
+     "s": 37900,
+     "e": 38260
+    },
+    {
+     "w": "describe",
+     "s": 38260,
+     "e": 38780
+    },
+    {
+     "w": "the",
+     "s": 38780,
+     "e": 39000
+    },
+    {
+     "w": "same",
+     "s": 39000,
+     "e": 39260
+    },
+    {
+     "w": "thing",
+     "s": 39260,
+     "e": 39560
+    },
+    {
+     "w": "from",
+     "s": 39560,
+     "e": 39840
+    },
+    {
+     "w": "different",
+     "s": 39840,
+     "e": 40140
+    },
+    {
+     "w": "angles:",
+     "s": 40140,
+     "e": 40520
+    },
+    {
+     "w": "the",
+     "s": 41100,
+     "e": 41260
+    },
+    {
+     "w": "referral",
+     "s": 41260,
+     "e": 41640
+    },
+    {
+     "w": "is",
+     "s": 41640,
+     "e": 42000
+    },
+    {
+     "w": "no",
+     "s": 42000,
+     "e": 42220
+    },
+    {
+     "w": "longer",
+     "s": 42220,
+     "e": 42560
+    },
+    {
+     "w": "a",
+     "s": 42560,
+     "e": 42740
+    },
+    {
+     "w": "right,",
+     "s": 42740,
+     "e": 42980
+    },
+    {
+     "w": "it",
+     "s": 43400,
+     "e": 43580
+    },
+    {
+     "w": "is",
+     "s": 43580,
+     "e": 43700
+    },
+    {
+     "w": "a",
+     "s": 43700,
+     "e": 43860
+    },
+    {
+     "w": "favour,",
+     "s": 43860,
+     "e": 44310
+    },
+    {
+     "w": "and",
+     "s": 44760,
+     "e": 44880
+    },
+    {
+     "w": "favours",
+     "s": 44880,
+     "e": 45050
+    },
+    {
+     "w": "get",
+     "s": 45220,
+     "e": 45560
+    },
+    {
+     "w": "renegotiated",
+     "s": 45560,
+     "e": 46360
+    },
+    {
+     "w": "without",
+     "s": 46360,
+     "e": 46640
+    },
+    {
+     "w": "notice.",
+     "s": 46640,
+     "e": 47080
+    }
+   ]
+  },
+  {
+   "text": "The mistake businesses make in this situation is to treat it as a traffic problem.",
+   "s": 47880,
+   "e": 52740,
+   "words": [
+    {
+     "w": "The",
+     "s": 47880,
+     "e": 48440
+    },
+    {
+     "w": "mistake",
+     "s": 48440,
+     "e": 48760
+    },
+    {
+     "w": "businesses",
+     "s": 48760,
+     "e": 49240
+    },
+    {
+     "w": "make",
+     "s": 49240,
+     "e": 49620
+    },
+    {
+     "w": "in",
+     "s": 49620,
+     "e": 49900
+    },
+    {
+     "w": "this",
+     "s": 49900,
+     "e": 50060
+    },
+    {
+     "w": "situation",
+     "s": 50060,
+     "e": 50580
+    },
+    {
+     "w": "is",
+     "s": 50580,
+     "e": 51060
+    },
+    {
+     "w": "to",
+     "s": 51060,
+     "e": 51220
+    },
+    {
+     "w": "treat",
+     "s": 51220,
+     "e": 51440
+    },
+    {
+     "w": "it",
+     "s": 51440,
+     "e": 51580
+    },
+    {
+     "w": "as",
+     "s": 51580,
+     "e": 51760
+    },
+    {
+     "w": "a",
+     "s": 51760,
+     "e": 51940
+    },
+    {
+     "w": "traffic",
+     "s": 51940,
+     "e": 52260
+    },
+    {
+     "w": "problem.",
+     "s": 52260,
+     "e": 52740
+    }
+   ]
+  },
+  {
+   "text": "It is not.",
+   "s": 53320,
+   "e": 53880,
+   "words": [
+    {
+     "w": "It",
+     "s": 53320,
+     "e": 53480
+    },
+    {
+     "w": "is",
+     "s": 53480,
+     "e": 53600
+    },
+    {
+     "w": "not.",
+     "s": 53600,
+     "e": 53880
+    }
+   ]
+  },
+  {
+   "text": "Traffic is the symptom.",
+   "s": 54840,
+   "e": 55640,
+   "words": [
+    {
+     "w": "Traffic",
+     "s": 54840,
+     "e": 54920
+    },
+    {
+     "w": "is",
+     "s": 54920,
+     "e": 55120
+    },
+    {
+     "w": "the",
+     "s": 55120,
+     "e": 55300
+    },
+    {
+     "w": "symptom.",
+     "s": 55300,
+     "e": 55640
+    }
+   ]
+  },
+  {
+   "text": "The problem is that the audience was rented, and a rented audience comes with a landlord who can change the terms, the rent, or the locks.",
+   "s": 56380,
+   "e": 64300,
+   "words": [
+    {
+     "w": "The",
+     "s": 56380,
+     "e": 56500
+    },
+    {
+     "w": "problem",
+     "s": 56500,
+     "e": 56840
+    },
+    {
+     "w": "is",
+     "s": 56840,
+     "e": 57320
+    },
+    {
+     "w": "that",
+     "s": 57320,
+     "e": 57480
+    },
+    {
+     "w": "the",
+     "s": 57480,
+     "e": 57600
+    },
+    {
+     "w": "audience",
+     "s": 57600,
+     "e": 57980
+    },
+    {
+     "w": "was",
+     "s": 57980,
+     "e": 58260
+    },
+    {
+     "w": "rented,",
+     "s": 58260,
+     "e": 58680
+    },
+    {
+     "w": "and",
+     "s": 59180,
+     "e": 59380
+    },
+    {
+     "w": "a",
+     "s": 59380,
+     "e": 59480
+    },
+    {
+     "w": "rented",
+     "s": 59480,
+     "e": 59740
+    },
+    {
+     "w": "audience",
+     "s": 59740,
+     "e": 60180
+    },
+    {
+     "w": "comes",
+     "s": 60180,
+     "e": 60500
+    },
+    {
+     "w": "with",
+     "s": 60500,
+     "e": 60740
+    },
+    {
+     "w": "a",
+     "s": 60740,
+     "e": 60900
+    },
+    {
+     "w": "landlord",
+     "s": 60900,
+     "e": 61300
+    },
+    {
+     "w": "who",
+     "s": 61300,
+     "e": 61620
+    },
+    {
+     "w": "can",
+     "s": 61620,
+     "e": 61760
+    },
+    {
+     "w": "change",
+     "s": 61760,
+     "e": 62020
+    },
+    {
+     "w": "the",
+     "s": 62020,
+     "e": 62220
+    },
+    {
+     "w": "terms,",
+     "s": 62220,
+     "e": 62640
+    },
+    {
+     "w": "the",
+     "s": 63100,
+     "e": 63140
+    },
+    {
+     "w": "rent,",
+     "s": 63140,
+     "e": 63360
+    },
+    {
+     "w": "or",
+     "s": 63780,
+     "e": 63960
+    },
+    {
+     "w": "the",
+     "s": 63960,
+     "e": 64080
+    },
+    {
+     "w": "locks.",
+     "s": 64080,
+     "e": 64300
+    }
+   ]
+  },
+  {
+   "text": "The businesses that survived the last few years of this did not survive by writing better headlines.",
+   "s": 65140,
+   "e": 70480,
+   "words": [
+    {
+     "w": "The",
+     "s": 65140,
+     "e": 65420
+    },
+    {
+     "w": "businesses",
+     "s": 65420,
+     "e": 65740
+    },
+    {
+     "w": "that",
+     "s": 65740,
+     "e": 66180
+    },
+    {
+     "w": "survived",
+     "s": 66180,
+     "e": 66680
+    },
+    {
+     "w": "the",
+     "s": 66680,
+     "e": 66960
+    },
+    {
+     "w": "last",
+     "s": 66960,
+     "e": 67220
+    },
+    {
+     "w": "few",
+     "s": 67220,
+     "e": 67500
+    },
+    {
+     "w": "years",
+     "s": 67500,
+     "e": 67780
+    },
+    {
+     "w": "of",
+     "s": 67780,
+     "e": 67940
+    },
+    {
+     "w": "this",
+     "s": 67940,
+     "e": 68240
+    },
+    {
+     "w": "did",
+     "s": 68240,
+     "e": 68480
+    },
+    {
+     "w": "not",
+     "s": 68480,
+     "e": 68680
+    },
+    {
+     "w": "survive",
+     "s": 68680,
+     "e": 69120
+    },
+    {
+     "w": "by",
+     "s": 69120,
+     "e": 69360
+    },
+    {
+     "w": "writing",
+     "s": 69360,
+     "e": 69720
+    },
+    {
+     "w": "better",
+     "s": 69720,
+     "e": 69980
+    },
+    {
+     "w": "headlines.",
+     "s": 69980,
+     "e": 70480
+    }
+   ]
+  },
+  {
+   "text": "They survived because they had built something the platform could not switch off: a list, a community, a habit, a relationship with a name attached.",
+   "s": 71080,
+   "e": 80300,
+   "words": [
+    {
+     "w": "They",
+     "s": 71080,
+     "e": 71280
+    },
+    {
+     "w": "survived",
+     "s": 71280,
+     "e": 71720
+    },
+    {
+     "w": "because",
+     "s": 71720,
+     "e": 72080
+    },
+    {
+     "w": "they",
+     "s": 72080,
+     "e": 72260
+    },
+    {
+     "w": "had",
+     "s": 72260,
+     "e": 72420
+    },
+    {
+     "w": "built",
+     "s": 72420,
+     "e": 72600
+    },
+    {
+     "w": "something",
+     "s": 72600,
+     "e": 73040
+    },
+    {
+     "w": "the",
+     "s": 73040,
+     "e": 73320
+    },
+    {
+     "w": "platform",
+     "s": 73320,
+     "e": 73840
+    },
+    {
+     "w": "could",
+     "s": 73840,
+     "e": 74140
+    },
+    {
+     "w": "not",
+     "s": 74140,
+     "e": 74440
+    },
+    {
+     "w": "switch",
+     "s": 74440,
+     "e": 74780
+    },
+    {
+     "w": "off:",
+     "s": 74780,
+     "e": 75120
+    },
+    {
+     "w": "a",
+     "s": 75120,
+     "e": 75760
+    },
+    {
+     "w": "list,",
+     "s": 75760,
+     "e": 76000
+    },
+    {
+     "w": "a",
+     "s": 76420,
+     "e": 76620
+    },
+    {
+     "w": "community,",
+     "s": 76620,
+     "e": 77000
+    },
+    {
+     "w": "a",
+     "s": 77440,
+     "e": 77620
+    },
+    {
+     "w": "habit,",
+     "s": 77620,
+     "e": 77940
+    },
+    {
+     "w": "a",
+     "s": 78320,
+     "e": 78480
+    },
+    {
+     "w": "relationship",
+     "s": 78480,
+     "e": 79020
+    },
+    {
+     "w": "with",
+     "s": 79020,
+     "e": 79460
+    },
+    {
+     "w": "a",
+     "s": 79460,
+     "e": 79600
+    },
+    {
+     "w": "name",
+     "s": 79600,
+     "e": 79800
+    },
+    {
+     "w": "attached.",
+     "s": 79800,
+     "e": 80300
+    }
+   ]
+  },
+  {
+   "text": "An email address is unglamorous and worth more than a ranking, because nobody can deprecate it.",
+   "s": 81240,
+   "e": 86860,
+   "words": [
+    {
+     "w": "An",
+     "s": 81240,
+     "e": 81340
+    },
+    {
+     "w": "email",
+     "s": 81340,
+     "e": 81620
+    },
+    {
+     "w": "address",
+     "s": 81620,
+     "e": 81980
+    },
+    {
+     "w": "is",
+     "s": 81980,
+     "e": 82260
+    },
+    {
+     "w": "unglamorous",
+     "s": 82260,
+     "e": 82980
+    },
+    {
+     "w": "and",
+     "s": 82980,
+     "e": 83280
+    },
+    {
+     "w": "worth",
+     "s": 83280,
+     "e": 83500
+    },
+    {
+     "w": "more",
+     "s": 83500,
+     "e": 83880
+    },
+    {
+     "w": "than",
+     "s": 83880,
+     "e": 84080
+    },
+    {
+     "w": "a",
+     "s": 84080,
+     "e": 84220
+    },
+    {
+     "w": "ranking,",
+     "s": 84220,
+     "e": 84500
+    },
+    {
+     "w": "because",
+     "s": 84820,
+     "e": 85160
+    },
+    {
+     "w": "nobody",
+     "s": 85160,
+     "e": 85560
+    },
+    {
+     "w": "can",
+     "s": 85560,
+     "e": 85960
+    },
+    {
+     "w": "deprecate",
+     "s": 85960,
+     "e": 86440
+    },
+    {
+     "w": "it.",
+     "s": 86440,
+     "e": 86860
+    }
+   ]
+  },
+  {
+   "text": "A community that meets on a schedule is worth more than a viral post, because the schedule belongs to the community.",
+   "s": 87140,
+   "e": 93260,
+   "words": [
+    {
+     "w": "A",
+     "s": 87140,
+     "e": 87280
+    },
+    {
+     "w": "community",
+     "s": 87280,
+     "e": 87580
+    },
+    {
+     "w": "that",
+     "s": 87580,
+     "e": 87900
+    },
+    {
+     "w": "meets",
+     "s": 87900,
+     "e": 88100
+    },
+    {
+     "w": "on",
+     "s": 88100,
+     "e": 88300
+    },
+    {
+     "w": "a",
+     "s": 88300,
+     "e": 88440
+    },
+    {
+     "w": "schedule",
+     "s": 88440,
+     "e": 88780
+    },
+    {
+     "w": "is",
+     "s": 88780,
+     "e": 89060
+    },
+    {
+     "w": "worth",
+     "s": 89060,
+     "e": 89300
+    },
+    {
+     "w": "more",
+     "s": 89300,
+     "e": 89600
+    },
+    {
+     "w": "than",
+     "s": 89600,
+     "e": 89820
+    },
+    {
+     "w": "a",
+     "s": 89820,
+     "e": 89960
+    },
+    {
+     "w": "viral",
+     "s": 89960,
+     "e": 90260
+    },
+    {
+     "w": "post,",
+     "s": 90260,
+     "e": 90640
+    },
+    {
+     "w": "because",
+     "s": 90960,
+     "e": 91260
+    },
+    {
+     "w": "the",
+     "s": 91260,
+     "e": 91480
+    },
+    {
+     "w": "schedule",
+     "s": 91480,
+     "e": 91860
+    },
+    {
+     "w": "belongs",
+     "s": 91860,
+     "e": 92400
+    },
+    {
+     "w": "to",
+     "s": 92400,
+     "e": 92700
+    },
+    {
+     "w": "the",
+     "s": 92700,
+     "e": 92820
+    },
+    {
+     "w": "community.",
+     "s": 92820,
+     "e": 93260
+    }
+   ]
+  },
+  {
+   "text": "None of this means abandoning search.",
+   "s": 94180,
+   "e": 96020,
+   "words": [
+    {
+     "w": "None",
+     "s": 94180,
+     "e": 94320
+    },
+    {
+     "w": "of",
+     "s": 94320,
+     "e": 94480
+    },
+    {
+     "w": "this",
+     "s": 94480,
+     "e": 94620
+    },
+    {
+     "w": "means",
+     "s": 94620,
+     "e": 94940
+    },
+    {
+     "w": "abandoning",
+     "s": 94940,
+     "e": 95560
+    },
+    {
+     "w": "search.",
+     "s": 95560,
+     "e": 96020
+    }
+   ]
+  },
+  {
+   "text": "It means knowing which half of your audience you can still reach on the day the referrals stop.",
+   "s": 96600,
+   "e": 101480,
+   "words": [
+    {
+     "w": "It",
+     "s": 96600,
+     "e": 96760
+    },
+    {
+     "w": "means",
+     "s": 96760,
+     "e": 97000
+    },
+    {
+     "w": "knowing",
+     "s": 97000,
+     "e": 97360
+    },
+    {
+     "w": "which",
+     "s": 97360,
+     "e": 97720
+    },
+    {
+     "w": "half",
+     "s": 97720,
+     "e": 98020
+    },
+    {
+     "w": "of",
+     "s": 98020,
+     "e": 98200
+    },
+    {
+     "w": "your",
+     "s": 98200,
+     "e": 98320
+    },
+    {
+     "w": "audience",
+     "s": 98320,
+     "e": 98720
+    },
+    {
+     "w": "you",
+     "s": 98720,
+     "e": 99220
+    },
+    {
+     "w": "can",
+     "s": 99220,
+     "e": 99400
+    },
+    {
+     "w": "still",
+     "s": 99400,
+     "e": 99680
+    },
+    {
+     "w": "reach",
+     "s": 99680,
+     "e": 100020
+    },
+    {
+     "w": "on",
+     "s": 100020,
+     "e": 100280
+    },
+    {
+     "w": "the",
+     "s": 100280,
+     "e": 100420
+    },
+    {
+     "w": "day",
+     "s": 100420,
+     "e": 100560
+    },
+    {
+     "w": "the",
+     "s": 100560,
+     "e": 100740
+    },
+    {
+     "w": "referrals",
+     "s": 100740,
+     "e": 101040
+    },
+    {
+     "w": "stop.",
+     "s": 101040,
+     "e": 101480
+    }
+   ]
+  },
+  {
+   "text": "That is the question worth asking of any channel you depend on, and it has a brutally simple form.",
+   "s": 101480,
+   "e": 107580,
+   "words": [
+    {
+     "w": "That",
+     "s": 101480,
+     "e": 102440
+    },
+    {
+     "w": "is",
+     "s": 102440,
+     "e": 102600
+    },
+    {
+     "w": "the",
+     "s": 102600,
+     "e": 102760
+    },
+    {
+     "w": "question",
+     "s": 102760,
+     "e": 103020
+    },
+    {
+     "w": "worth",
+     "s": 103020,
+     "e": 103320
+    },
+    {
+     "w": "asking",
+     "s": 103320,
+     "e": 103740
+    },
+    {
+     "w": "of",
+     "s": 103740,
+     "e": 104000
+    },
+    {
+     "w": "any",
+     "s": 104000,
+     "e": 104300
+    },
+    {
+     "w": "channel",
+     "s": 104300,
+     "e": 104600
+    },
+    {
+     "w": "you",
+     "s": 104600,
+     "e": 104880
+    },
+    {
+     "w": "depend",
+     "s": 104880,
+     "e": 105180
+    },
+    {
+     "w": "on,",
+     "s": 105180,
+     "e": 105460
+    },
+    {
+     "w": "and",
+     "s": 105720,
+     "e": 105960
+    },
+    {
+     "w": "it",
+     "s": 105960,
+     "e": 106080
+    },
+    {
+     "w": "has",
+     "s": 106080,
+     "e": 106240
+    },
+    {
+     "w": "a",
+     "s": 106240,
+     "e": 106420
+    },
+    {
+     "w": "brutally",
+     "s": 106420,
+     "e": 106680
+    },
+    {
+     "w": "simple",
+     "s": 106680,
+     "e": 107120
+    },
+    {
+     "w": "form.",
+     "s": 107120,
+     "e": 107580
+    }
+   ]
+  },
+  {
+   "text": "If this stopped working tomorrow, who would still hear from us, and how long would it take to tell them.",
+   "s": 108360,
+   "e": 113600,
+   "words": [
+    {
+     "w": "If",
+     "s": 108360,
+     "e": 108460
+    },
+    {
+     "w": "this",
+     "s": 108460,
+     "e": 108620
+    },
+    {
+     "w": "stopped",
+     "s": 108620,
+     "e": 108900
+    },
+    {
+     "w": "working",
+     "s": 108900,
+     "e": 109320
+    },
+    {
+     "w": "tomorrow,",
+     "s": 109320,
+     "e": 109700
+    },
+    {
+     "w": "who",
+     "s": 110180,
+     "e": 110340
+    },
+    {
+     "w": "would",
+     "s": 110340,
+     "e": 110520
+    },
+    {
+     "w": "still",
+     "s": 110520,
+     "e": 110800
+    },
+    {
+     "w": "hear",
+     "s": 110800,
+     "e": 111020
+    },
+    {
+     "w": "from",
+     "s": 111020,
+     "e": 111240
+    },
+    {
+     "w": "us,",
+     "s": 111240,
+     "e": 111440
+    },
+    {
+     "w": "and",
+     "s": 111860,
+     "e": 112000
+    },
+    {
+     "w": "how",
+     "s": 112000,
+     "e": 112200
+    },
+    {
+     "w": "long",
+     "s": 112200,
+     "e": 112440
+    },
+    {
+     "w": "would",
+     "s": 112440,
+     "e": 112720
+    },
+    {
+     "w": "it",
+     "s": 112720,
+     "e": 112840
+    },
+    {
+     "w": "take",
+     "s": 112840,
+     "e": 113020
+    },
+    {
+     "w": "to",
+     "s": 113020,
+     "e": 113220
+    },
+    {
+     "w": "tell",
+     "s": 113220,
+     "e": 113380
+    },
+    {
+     "w": "them.",
+     "s": 113380,
+     "e": 113600
+    }
+   ]
+  },
+  {
+   "text": "A business that cannot answer that in one sentence is renting, and the rent will rise.",
+   "s": 114260,
+   "e": 119160,
+   "words": [
+    {
+     "w": "A",
+     "s": 114260,
+     "e": 114440
+    },
+    {
+     "w": "business",
+     "s": 114440,
+     "e": 114660
+    },
+    {
+     "w": "that",
+     "s": 114660,
+     "e": 115000
+    },
+    {
+     "w": "cannot",
+     "s": 115000,
+     "e": 115300
+    },
+    {
+     "w": "answer",
+     "s": 115300,
+     "e": 115680
+    },
+    {
+     "w": "that",
+     "s": 115680,
+     "e": 115920
+    },
+    {
+     "w": "in",
+     "s": 115920,
+     "e": 116120
+    },
+    {
+     "w": "one",
+     "s": 116120,
+     "e": 116380
+    },
+    {
+     "w": "sentence",
+     "s": 116380,
+     "e": 116800
+    },
+    {
+     "w": "is",
+     "s": 116800,
+     "e": 117160
+    },
+    {
+     "w": "renting,",
+     "s": 117160,
+     "e": 117460
+    },
+    {
+     "w": "and",
+     "s": 118120,
+     "e": 118300
+    },
+    {
+     "w": "the",
+     "s": 118300,
+     "e": 118380
+    },
+    {
+     "w": "rent",
+     "s": 118380,
+     "e": 118600
+    },
+    {
+     "w": "will",
+     "s": 118600,
+     "e": 118900
+    },
+    {
+     "w": "rise.",
+     "s": 118900,
+     "e": 119160
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "arrangement",
+   "en": "an agreed way of doing things",
+   "ar": "ترتيب/اتفاق",
+   "ex": "a simple arrangement with the open web"
+  },
+  {
+   "w": "dependency",
+   "en": "relying on something you do not control",
+   "ar": "اعتماد",
+   "ex": "Nobody called it a dependency"
+  },
+  {
+   "w": "referral",
+   "en": "a visitor sent to you by another site",
+   "ar": "زيارة محوّلة",
+   "ex": "the referral is no longer a right"
+  },
+  {
+   "w": "renegotiated",
+   "en": "discussed again and changed",
+   "ar": "يعاد التفاوض",
+   "ex": "favours get renegotiated without notice"
+  },
+  {
+   "w": "symptom",
+   "en": "a visible sign of a deeper problem",
+   "ar": "عَرَض",
+   "ex": "Traffic is the symptom"
+  },
+  {
+   "w": "landlord",
+   "en": "the owner who sets the terms you live under",
+   "ar": "المالك/صاحب المكان",
+   "ex": "a rented audience comes with a landlord"
+  },
+  {
+   "w": "deprecate",
+   "en": "to withdraw support for something officially",
+   "ar": "يوقف الدعم",
+   "ex": "nobody can deprecate it"
+  },
+  {
+   "w": "unglamorous",
+   "en": "dull but useful",
+   "ar": "مش لامع",
+   "ex": "An email address is unglamorous"
+  },
+  {
+   "w": "abandoning",
+   "en": "giving something up completely",
+   "ar": "يتخلى عن",
+   "ex": "None of this means abandoning search"
+  },
+  {
+   "w": "brutally",
+   "en": "harshly and without softening",
+   "ar": "بقسوة",
+   "ex": "a brutally simple form"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the research firm's estimate describe?",
+   "options": [
+    "a) A fall in open web traffic per user of about thirty per cent over five years",
+    "b) A rise in email subscriptions",
+    "c) A fall in advertising prices"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say the mistake is to treat this as a traffic problem?",
+   "options": [
+    "a) Because traffic does not matter at all",
+    "b) Because traffic is the symptom; the real problem is that the audience was rented",
+    "c) Because only large sites are affected"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What question does the piece say a business must be able to answer in one sentence?",
+   "options": [
+    "a) How many visitors did we have last month?",
+    "b) Which search engine sends the most traffic?",
+    "c) If this stopped working tomorrow, who would still hear from us?"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.8,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 119.64,
+  "word_count": 333
+ }
+}
