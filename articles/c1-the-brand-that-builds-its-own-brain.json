@@ -1,0 +1,2048 @@
+{
+ "id": "c1-the-brand-that-builds-its-own-brain",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Brand That Builds Its Own Brain",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-brand-that-builds-its-own-brain.mp3",
+ "duration_s": 127.04,
+ "sentences": [
+  {
+   "text": "The Brand That Builds Its Own Brain",
+   "s": 0,
+   "e": 2360,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Brand",
+     "s": 400,
+     "e": 720
+    },
+    {
+     "w": "That",
+     "s": 720,
+     "e": 1040
+    },
+    {
+     "w": "Builds",
+     "s": 1040,
+     "e": 1360
+    },
+    {
+     "w": "Its",
+     "s": 1360,
+     "e": 1620
+    },
+    {
+     "w": "Own",
+     "s": 1620,
+     "e": 1960
+    },
+    {
+     "w": "Brain",
+     "s": 1960,
+     "e": 2360
+    }
+   ]
+  },
+  {
+   "text": "A consumer goods company is building its own marketing system.",
+   "s": 3640,
+   "e": 6860,
+   "words": [
+    {
+     "w": "A",
+     "s": 3640,
+     "e": 3680
+    },
+    {
+     "w": "consumer",
+     "s": 3680,
+     "e": 4020
+    },
+    {
+     "w": "goods",
+     "s": 4020,
+     "e": 4400
+    },
+    {
+     "w": "company",
+     "s": 4400,
+     "e": 4820
+    },
+    {
+     "w": "is",
+     "s": 4820,
+     "e": 5160
+    },
+    {
+     "w": "building",
+     "s": 5160,
+     "e": 5440
+    },
+    {
+     "w": "its",
+     "s": 5440,
+     "e": 5680
+    },
+    {
+     "w": "own",
+     "s": 5680,
+     "e": 6020
+    },
+    {
+     "w": "marketing",
+     "s": 6020,
+     "e": 6400
+    },
+    {
+     "w": "system.",
+     "s": 6400,
+     "e": 6860
+    }
+   ]
+  },
+  {
+   "text": "According to reports this week, it draws on ten million consumer profiles and thirty thousand market studies, and it is meant to coordinate insight, creative work and testing in one place.",
+   "s": 7840,
+   "e": 19660,
+   "words": [
+    {
+     "w": "According",
+     "s": 7840,
+     "e": 7880
+    },
+    {
+     "w": "to",
+     "s": 7880,
+     "e": 8140
+    },
+    {
+     "w": "reports",
+     "s": 8140,
+     "e": 8500
+    },
+    {
+     "w": "this",
+     "s": 8500,
+     "e": 8740
+    },
+    {
+     "w": "week,",
+     "s": 8740,
+     "e": 9080
+    },
+    {
+     "w": "it",
+     "s": 9620,
+     "e": 9640
+    },
+    {
+     "w": "draws",
+     "s": 9640,
+     "e": 9920
+    },
+    {
+     "w": "on",
+     "s": 9920,
+     "e": 10300
+    },
+    {
+     "w": "ten",
+     "s": 10300,
+     "e": 10480
+    },
+    {
+     "w": "million",
+     "s": 10660,
+     "e": 11060
+    },
+    {
+     "w": "consumer",
+     "s": 11060,
+     "e": 11580
+    },
+    {
+     "w": "profiles",
+     "s": 11580,
+     "e": 12200
+    },
+    {
+     "w": "and",
+     "s": 12200,
+     "e": 12800
+    },
+    {
+     "w": "thirty",
+     "s": 12800,
+     "e": 13107
+    },
+    {
+     "w": "thousand",
+     "s": 13107,
+     "e": 13413
+    },
+    {
+     "w": "market",
+     "s": 13720,
+     "e": 14080
+    },
+    {
+     "w": "studies,",
+     "s": 14080,
+     "e": 14560
+    },
+    {
+     "w": "and",
+     "s": 14980,
+     "e": 15300
+    },
+    {
+     "w": "it",
+     "s": 15300,
+     "e": 15400
+    },
+    {
+     "w": "is",
+     "s": 15400,
+     "e": 15520
+    },
+    {
+     "w": "meant",
+     "s": 15520,
+     "e": 15720
+    },
+    {
+     "w": "to",
+     "s": 15720,
+     "e": 15900
+    },
+    {
+     "w": "coordinate",
+     "s": 15900,
+     "e": 16380
+    },
+    {
+     "w": "insight,",
+     "s": 16380,
+     "e": 16920
+    },
+    {
+     "w": "creative",
+     "s": 17300,
+     "e": 17600
+    },
+    {
+     "w": "work",
+     "s": 17600,
+     "e": 17960
+    },
+    {
+     "w": "and",
+     "s": 18240,
+     "e": 18380
+    },
+    {
+     "w": "testing",
+     "s": 18380,
+     "e": 18760
+    },
+    {
+     "w": "in",
+     "s": 18760,
+     "e": 19100
+    },
+    {
+     "w": "one",
+     "s": 19100,
+     "e": 19300
+    },
+    {
+     "w": "place.",
+     "s": 19300,
+     "e": 19660
+    }
+   ]
+  },
+  {
+   "text": "The reports come from the company itself, so treat the scale as a claim rather than a measurement.",
+   "s": 20620,
+   "e": 25860,
+   "words": [
+    {
+     "w": "The",
+     "s": 20620,
+     "e": 20820
+    },
+    {
+     "w": "reports",
+     "s": 20820,
+     "e": 21140
+    },
+    {
+     "w": "come",
+     "s": 21140,
+     "e": 21460
+    },
+    {
+     "w": "from",
+     "s": 21460,
+     "e": 21700
+    },
+    {
+     "w": "the",
+     "s": 21700,
+     "e": 21840
+    },
+    {
+     "w": "company",
+     "s": 21840,
+     "e": 22120
+    },
+    {
+     "w": "itself,",
+     "s": 22120,
+     "e": 22500
+    },
+    {
+     "w": "so",
+     "s": 22840,
+     "e": 23100
+    },
+    {
+     "w": "treat",
+     "s": 23100,
+     "e": 23380
+    },
+    {
+     "w": "the",
+     "s": 23380,
+     "e": 23540
+    },
+    {
+     "w": "scale",
+     "s": 23540,
+     "e": 23820
+    },
+    {
+     "w": "as",
+     "s": 23820,
+     "e": 24100
+    },
+    {
+     "w": "a",
+     "s": 24100,
+     "e": 24240
+    },
+    {
+     "w": "claim",
+     "s": 24240,
+     "e": 24620
+    },
+    {
+     "w": "rather",
+     "s": 24620,
+     "e": 25140
+    },
+    {
+     "w": "than",
+     "s": 25140,
+     "e": 25400
+    },
+    {
+     "w": "a",
+     "s": 25400,
+     "e": 25500
+    },
+    {
+     "w": "measurement.",
+     "s": 25500,
+     "e": 25860
+    }
+   ]
+  },
+  {
+   "text": "The direction, though, is not in doubt.",
+   "s": 26600,
+   "e": 28400,
+   "words": [
+    {
+     "w": "The",
+     "s": 26600,
+     "e": 26840
+    },
+    {
+     "w": "direction,",
+     "s": 26840,
+     "e": 27240
+    },
+    {
+     "w": "though,",
+     "s": 27260,
+     "e": 27480
+    },
+    {
+     "w": "is",
+     "s": 27620,
+     "e": 27840
+    },
+    {
+     "w": "not",
+     "s": 27840,
+     "e": 28020
+    },
+    {
+     "w": "in",
+     "s": 28020,
+     "e": 28180
+    },
+    {
+     "w": "doubt.",
+     "s": 28180,
+     "e": 28400
+    }
+   ]
+  },
+  {
+   "text": "The interesting part is not that a large advertiser has a model.",
+   "s": 28400,
+   "e": 32760,
+   "words": [
+    {
+     "w": "The",
+     "s": 28400,
+     "e": 29460
+    },
+    {
+     "w": "interesting",
+     "s": 29460,
+     "e": 29840
+    },
+    {
+     "w": "part",
+     "s": 29840,
+     "e": 30260
+    },
+    {
+     "w": "is",
+     "s": 30260,
+     "e": 30540
+    },
+    {
+     "w": "not",
+     "s": 30540,
+     "e": 30760
+    },
+    {
+     "w": "that",
+     "s": 30760,
+     "e": 30920
+    },
+    {
+     "w": "a",
+     "s": 30920,
+     "e": 31060
+    },
+    {
+     "w": "large",
+     "s": 31060,
+     "e": 31380
+    },
+    {
+     "w": "advertiser",
+     "s": 31380,
+     "e": 32160
+    },
+    {
+     "w": "has",
+     "s": 32160,
+     "e": 32320
+    },
+    {
+     "w": "a",
+     "s": 32320,
+     "e": 32460
+    },
+    {
+     "w": "model.",
+     "s": 32460,
+     "e": 32760
+    }
+   ]
+  },
+  {
+   "text": "It is that the model is being built on the company's own archive.",
+   "s": 33320,
+   "e": 36600,
+   "words": [
+    {
+     "w": "It",
+     "s": 33320,
+     "e": 33500
+    },
+    {
+     "w": "is",
+     "s": 33500,
+     "e": 33620
+    },
+    {
+     "w": "that",
+     "s": 33620,
+     "e": 33760
+    },
+    {
+     "w": "the",
+     "s": 33760,
+     "e": 33920
+    },
+    {
+     "w": "model",
+     "s": 33920,
+     "e": 34140
+    },
+    {
+     "w": "is",
+     "s": 34140,
+     "e": 34420
+    },
+    {
+     "w": "being",
+     "s": 34420,
+     "e": 34600
+    },
+    {
+     "w": "built",
+     "s": 34600,
+     "e": 34900
+    },
+    {
+     "w": "on",
+     "s": 34900,
+     "e": 35160
+    },
+    {
+     "w": "the",
+     "s": 35160,
+     "e": 35280
+    },
+    {
+     "w": "company's",
+     "s": 35280,
+     "e": 35800
+    },
+    {
+     "w": "own",
+     "s": 35800,
+     "e": 36040
+    },
+    {
+     "w": "archive.",
+     "s": 36040,
+     "e": 36600
+    }
+   ]
+  },
+  {
+   "text": "Thirty thousand studies is not a dataset you can buy.",
+   "s": 38220,
+   "e": 40300,
+   "words": [
+    {
+     "w": "Thirty",
+     "s": 38220,
+     "e": 38300
+    },
+    {
+     "w": "thousand",
+     "s": 38300,
+     "e": 38380
+    },
+    {
+     "w": "studies",
+     "s": 38380,
+     "e": 38580
+    },
+    {
+     "w": "is",
+     "s": 38580,
+     "e": 38920
+    },
+    {
+     "w": "not",
+     "s": 38920,
+     "e": 39120
+    },
+    {
+     "w": "a",
+     "s": 39120,
+     "e": 39280
+    },
+    {
+     "w": "dataset",
+     "s": 39280,
+     "e": 39470
+    },
+    {
+     "w": "you",
+     "s": 39660,
+     "e": 39840
+    },
+    {
+     "w": "can",
+     "s": 39840,
+     "e": 40000
+    },
+    {
+     "w": "buy.",
+     "s": 40000,
+     "e": 40300
+    }
+   ]
+  },
+  {
+   "text": "It is decades of somebody asking consumers what they think about soap, and writing down the answers in a consistent way, and paying for it every year.",
+   "s": 40840,
+   "e": 49560,
+   "words": [
+    {
+     "w": "It",
+     "s": 40840,
+     "e": 41060
+    },
+    {
+     "w": "is",
+     "s": 41060,
+     "e": 41220
+    },
+    {
+     "w": "decades",
+     "s": 41220,
+     "e": 41540
+    },
+    {
+     "w": "of",
+     "s": 41540,
+     "e": 41980
+    },
+    {
+     "w": "somebody",
+     "s": 41980,
+     "e": 42320
+    },
+    {
+     "w": "asking",
+     "s": 42320,
+     "e": 42820
+    },
+    {
+     "w": "consumers",
+     "s": 42820,
+     "e": 43420
+    },
+    {
+     "w": "what",
+     "s": 43420,
+     "e": 43740
+    },
+    {
+     "w": "they",
+     "s": 43740,
+     "e": 43960
+    },
+    {
+     "w": "think",
+     "s": 43960,
+     "e": 44200
+    },
+    {
+     "w": "about",
+     "s": 44200,
+     "e": 44480
+    },
+    {
+     "w": "soap,",
+     "s": 44480,
+     "e": 44840
+    },
+    {
+     "w": "and",
+     "s": 44840,
+     "e": 45400
+    },
+    {
+     "w": "writing",
+     "s": 45400,
+     "e": 45720
+    },
+    {
+     "w": "down",
+     "s": 45720,
+     "e": 45960
+    },
+    {
+     "w": "the",
+     "s": 45960,
+     "e": 46120
+    },
+    {
+     "w": "answers",
+     "s": 46120,
+     "e": 46460
+    },
+    {
+     "w": "in",
+     "s": 46460,
+     "e": 46760
+    },
+    {
+     "w": "a",
+     "s": 46760,
+     "e": 46900
+    },
+    {
+     "w": "consistent",
+     "s": 46900,
+     "e": 47220
+    },
+    {
+     "w": "way,",
+     "s": 47220,
+     "e": 47680
+    },
+    {
+     "w": "and",
+     "s": 47680,
+     "e": 48240
+    },
+    {
+     "w": "paying",
+     "s": 48240,
+     "e": 48460
+    },
+    {
+     "w": "for",
+     "s": 48460,
+     "e": 48740
+    },
+    {
+     "w": "it",
+     "s": 48740,
+     "e": 48900
+    },
+    {
+     "w": "every",
+     "s": 48900,
+     "e": 49200
+    },
+    {
+     "w": "year.",
+     "s": 49200,
+     "e": 49560
+    }
+   ]
+  },
+  {
+   "text": "That archive has always been the quiet asset inside a big brand, and it has always been awkward to use, because it lived in filing cabinets and in the heads of people who eventually retired.",
+   "s": 50420,
+   "e": 61600,
+   "words": [
+    {
+     "w": "That",
+     "s": 50420,
+     "e": 50760
+    },
+    {
+     "w": "archive",
+     "s": 50760,
+     "e": 51180
+    },
+    {
+     "w": "has",
+     "s": 51180,
+     "e": 51640
+    },
+    {
+     "w": "always",
+     "s": 51640,
+     "e": 52060
+    },
+    {
+     "w": "been",
+     "s": 52060,
+     "e": 52320
+    },
+    {
+     "w": "the",
+     "s": 52320,
+     "e": 52520
+    },
+    {
+     "w": "quiet",
+     "s": 52520,
+     "e": 52900
+    },
+    {
+     "w": "asset",
+     "s": 52900,
+     "e": 53340
+    },
+    {
+     "w": "inside",
+     "s": 53340,
+     "e": 53900
+    },
+    {
+     "w": "a",
+     "s": 53900,
+     "e": 54200
+    },
+    {
+     "w": "big",
+     "s": 54200,
+     "e": 54280
+    },
+    {
+     "w": "brand,",
+     "s": 54280,
+     "e": 54700
+    },
+    {
+     "w": "and",
+     "s": 55180,
+     "e": 55320
+    },
+    {
+     "w": "it",
+     "s": 55320,
+     "e": 55420
+    },
+    {
+     "w": "has",
+     "s": 55420,
+     "e": 55560
+    },
+    {
+     "w": "always",
+     "s": 55560,
+     "e": 55840
+    },
+    {
+     "w": "been",
+     "s": 55840,
+     "e": 56020
+    },
+    {
+     "w": "awkward",
+     "s": 56020,
+     "e": 56400
+    },
+    {
+     "w": "to",
+     "s": 56400,
+     "e": 56600
+    },
+    {
+     "w": "use,",
+     "s": 56600,
+     "e": 56920
+    },
+    {
+     "w": "because",
+     "s": 57360,
+     "e": 57640
+    },
+    {
+     "w": "it",
+     "s": 57640,
+     "e": 57840
+    },
+    {
+     "w": "lived",
+     "s": 57840,
+     "e": 58060
+    },
+    {
+     "w": "in",
+     "s": 58060,
+     "e": 58300
+    },
+    {
+     "w": "filing",
+     "s": 58300,
+     "e": 58640
+    },
+    {
+     "w": "cabinets",
+     "s": 58640,
+     "e": 59100
+    },
+    {
+     "w": "and",
+     "s": 59100,
+     "e": 59580
+    },
+    {
+     "w": "in",
+     "s": 59580,
+     "e": 59680
+    },
+    {
+     "w": "the",
+     "s": 59680,
+     "e": 59800
+    },
+    {
+     "w": "heads",
+     "s": 59800,
+     "e": 59980
+    },
+    {
+     "w": "of",
+     "s": 59980,
+     "e": 60220
+    },
+    {
+     "w": "people",
+     "s": 60220,
+     "e": 60460
+    },
+    {
+     "w": "who",
+     "s": 60460,
+     "e": 60720
+    },
+    {
+     "w": "eventually",
+     "s": 60720,
+     "e": 61060
+    },
+    {
+     "w": "retired.",
+     "s": 61060,
+     "e": 61600
+    }
+   ]
+  },
+  {
+   "text": "A system that can read it changes the shape of the company's relationship with its suppliers.",
+   "s": 62620,
+   "e": 67160,
+   "words": [
+    {
+     "w": "A",
+     "s": 62620,
+     "e": 62800
+    },
+    {
+     "w": "system",
+     "s": 62800,
+     "e": 63060
+    },
+    {
+     "w": "that",
+     "s": 63060,
+     "e": 63320
+    },
+    {
+     "w": "can",
+     "s": 63320,
+     "e": 63480
+    },
+    {
+     "w": "read",
+     "s": 63480,
+     "e": 63740
+    },
+    {
+     "w": "it",
+     "s": 63740,
+     "e": 63920
+    },
+    {
+     "w": "changes",
+     "s": 63920,
+     "e": 64400
+    },
+    {
+     "w": "the",
+     "s": 64400,
+     "e": 64720
+    },
+    {
+     "w": "shape",
+     "s": 64720,
+     "e": 64940
+    },
+    {
+     "w": "of",
+     "s": 64940,
+     "e": 65140
+    },
+    {
+     "w": "the",
+     "s": 65140,
+     "e": 65280
+    },
+    {
+     "w": "company's",
+     "s": 65280,
+     "e": 65720
+    },
+    {
+     "w": "relationship",
+     "s": 65720,
+     "e": 66260
+    },
+    {
+     "w": "with",
+     "s": 66260,
+     "e": 66580
+    },
+    {
+     "w": "its",
+     "s": 66580,
+     "e": 66740
+    },
+    {
+     "w": "suppliers.",
+     "s": 66740,
+     "e": 67160
+    }
+   ]
+  },
+  {
+   "text": "When the client owns the archive and the tool that reads it, the agency stops being the keeper of the insight and becomes the producer of the output.",
+   "s": 68080,
+   "e": 76220,
+   "words": [
+    {
+     "w": "When",
+     "s": 68080,
+     "e": 68240
+    },
+    {
+     "w": "the",
+     "s": 68240,
+     "e": 68360
+    },
+    {
+     "w": "client",
+     "s": 68360,
+     "e": 68660
+    },
+    {
+     "w": "owns",
+     "s": 68660,
+     "e": 69000
+    },
+    {
+     "w": "the",
+     "s": 69000,
+     "e": 69240
+    },
+    {
+     "w": "archive",
+     "s": 69240,
+     "e": 69580
+    },
+    {
+     "w": "and",
+     "s": 69580,
+     "e": 69880
+    },
+    {
+     "w": "the",
+     "s": 69880,
+     "e": 70020
+    },
+    {
+     "w": "tool",
+     "s": 70020,
+     "e": 70220
+    },
+    {
+     "w": "that",
+     "s": 70220,
+     "e": 70380
+    },
+    {
+     "w": "reads",
+     "s": 70380,
+     "e": 70620
+    },
+    {
+     "w": "it,",
+     "s": 70620,
+     "e": 70880
+    },
+    {
+     "w": "the",
+     "s": 71360,
+     "e": 71460
+    },
+    {
+     "w": "agency",
+     "s": 71460,
+     "e": 71900
+    },
+    {
+     "w": "stops",
+     "s": 71900,
+     "e": 72340
+    },
+    {
+     "w": "being",
+     "s": 72340,
+     "e": 72680
+    },
+    {
+     "w": "the",
+     "s": 72680,
+     "e": 72920
+    },
+    {
+     "w": "keeper",
+     "s": 72920,
+     "e": 73120
+    },
+    {
+     "w": "of",
+     "s": 73120,
+     "e": 73340
+    },
+    {
+     "w": "the",
+     "s": 73340,
+     "e": 73480
+    },
+    {
+     "w": "insight",
+     "s": 73480,
+     "e": 73860
+    },
+    {
+     "w": "and",
+     "s": 73860,
+     "e": 74400
+    },
+    {
+     "w": "becomes",
+     "s": 74400,
+     "e": 74700
+    },
+    {
+     "w": "the",
+     "s": 74700,
+     "e": 75000
+    },
+    {
+     "w": "producer",
+     "s": 75000,
+     "e": 75340
+    },
+    {
+     "w": "of",
+     "s": 75340,
+     "e": 75700
+    },
+    {
+     "w": "the",
+     "s": 75700,
+     "e": 75820
+    },
+    {
+     "w": "output.",
+     "s": 75820,
+     "e": 76220
+    }
+   ]
+  },
+  {
+   "text": "That is a smaller job, and it is priced differently.",
+   "s": 76960,
+   "e": 79700,
+   "words": [
+    {
+     "w": "That",
+     "s": 76960,
+     "e": 77180
+    },
+    {
+     "w": "is",
+     "s": 77180,
+     "e": 77300
+    },
+    {
+     "w": "a",
+     "s": 77300,
+     "e": 77460
+    },
+    {
+     "w": "smaller",
+     "s": 77460,
+     "e": 77780
+    },
+    {
+     "w": "job,",
+     "s": 77780,
+     "e": 78140
+    },
+    {
+     "w": "and",
+     "s": 78520,
+     "e": 78720
+    },
+    {
+     "w": "it",
+     "s": 78720,
+     "e": 78820
+    },
+    {
+     "w": "is",
+     "s": 78820,
+     "e": 78980
+    },
+    {
+     "w": "priced",
+     "s": 78980,
+     "e": 79260
+    },
+    {
+     "w": "differently.",
+     "s": 79260,
+     "e": 79700
+    }
+   ]
+  },
+  {
+   "text": "There is a risk in this that is worth naming, because it is the same risk in every system trained on a company's past.",
+   "s": 79700,
+   "e": 87000,
+   "words": [
+    {
+     "w": "There",
+     "s": 79700,
+     "e": 80360
+    },
+    {
+     "w": "is",
+     "s": 80360,
+     "e": 81260
+    },
+    {
+     "w": "a",
+     "s": 81260,
+     "e": 81400
+    },
+    {
+     "w": "risk",
+     "s": 81400,
+     "e": 81600
+    },
+    {
+     "w": "in",
+     "s": 81600,
+     "e": 81800
+    },
+    {
+     "w": "this",
+     "s": 81800,
+     "e": 81980
+    },
+    {
+     "w": "that",
+     "s": 81980,
+     "e": 82240
+    },
+    {
+     "w": "is",
+     "s": 82240,
+     "e": 82380
+    },
+    {
+     "w": "worth",
+     "s": 82380,
+     "e": 82540
+    },
+    {
+     "w": "naming,",
+     "s": 82540,
+     "e": 82920
+    },
+    {
+     "w": "because",
+     "s": 83280,
+     "e": 83580
+    },
+    {
+     "w": "it",
+     "s": 83580,
+     "e": 83820
+    },
+    {
+     "w": "is",
+     "s": 83820,
+     "e": 83920
+    },
+    {
+     "w": "the",
+     "s": 83920,
+     "e": 84100
+    },
+    {
+     "w": "same",
+     "s": 84100,
+     "e": 84340
+    },
+    {
+     "w": "risk",
+     "s": 84340,
+     "e": 84600
+    },
+    {
+     "w": "in",
+     "s": 84600,
+     "e": 84820
+    },
+    {
+     "w": "every",
+     "s": 84820,
+     "e": 85160
+    },
+    {
+     "w": "system",
+     "s": 85160,
+     "e": 85520
+    },
+    {
+     "w": "trained",
+     "s": 85520,
+     "e": 85900
+    },
+    {
+     "w": "on",
+     "s": 85900,
+     "e": 86140
+    },
+    {
+     "w": "a",
+     "s": 86140,
+     "e": 86260
+    },
+    {
+     "w": "company's",
+     "s": 86260,
+     "e": 86700
+    },
+    {
+     "w": "past.",
+     "s": 86700,
+     "e": 87000
+    }
+   ]
+  },
+  {
+   "text": "A model built on thirty thousand studies will be very good at answering the questions the company asked before.",
+   "s": 87960,
+   "e": 93560,
+   "words": [
+    {
+     "w": "A",
+     "s": 87960,
+     "e": 88060
+    },
+    {
+     "w": "model",
+     "s": 88060,
+     "e": 88360
+    },
+    {
+     "w": "built",
+     "s": 88360,
+     "e": 88620
+    },
+    {
+     "w": "on",
+     "s": 88620,
+     "e": 88880
+    },
+    {
+     "w": "thirty",
+     "s": 88880,
+     "e": 89113
+    },
+    {
+     "w": "thousand",
+     "s": 89113,
+     "e": 89347
+    },
+    {
+     "w": "studies",
+     "s": 89580,
+     "e": 89980
+    },
+    {
+     "w": "will",
+     "s": 89980,
+     "e": 90460
+    },
+    {
+     "w": "be",
+     "s": 90460,
+     "e": 90600
+    },
+    {
+     "w": "very",
+     "s": 90600,
+     "e": 90840
+    },
+    {
+     "w": "good",
+     "s": 90840,
+     "e": 91040
+    },
+    {
+     "w": "at",
+     "s": 91040,
+     "e": 91180
+    },
+    {
+     "w": "answering",
+     "s": 91180,
+     "e": 91560
+    },
+    {
+     "w": "the",
+     "s": 91560,
+     "e": 91820
+    },
+    {
+     "w": "questions",
+     "s": 91820,
+     "e": 92140
+    },
+    {
+     "w": "the",
+     "s": 92140,
+     "e": 92440
+    },
+    {
+     "w": "company",
+     "s": 92440,
+     "e": 92720
+    },
+    {
+     "w": "asked",
+     "s": 92720,
+     "e": 93100
+    },
+    {
+     "w": "before.",
+     "s": 93100,
+     "e": 93560
+    }
+   ]
+  },
+  {
+   "text": "It will be least reliable exactly where it matters most, which is where the market has moved and the archive is silent.",
+   "s": 94300,
+   "e": 100780,
+   "words": [
+    {
+     "w": "It",
+     "s": 94300,
+     "e": 94460
+    },
+    {
+     "w": "will",
+     "s": 94460,
+     "e": 94580
+    },
+    {
+     "w": "be",
+     "s": 94580,
+     "e": 94720
+    },
+    {
+     "w": "least",
+     "s": 94720,
+     "e": 95020
+    },
+    {
+     "w": "reliable",
+     "s": 95020,
+     "e": 95500
+    },
+    {
+     "w": "exactly",
+     "s": 95500,
+     "e": 96120
+    },
+    {
+     "w": "where",
+     "s": 96120,
+     "e": 96520
+    },
+    {
+     "w": "it",
+     "s": 96520,
+     "e": 96660
+    },
+    {
+     "w": "matters",
+     "s": 96660,
+     "e": 96960
+    },
+    {
+     "w": "most,",
+     "s": 96960,
+     "e": 97320
+    },
+    {
+     "w": "which",
+     "s": 97800,
+     "e": 97980
+    },
+    {
+     "w": "is",
+     "s": 97980,
+     "e": 98100
+    },
+    {
+     "w": "where",
+     "s": 98100,
+     "e": 98280
+    },
+    {
+     "w": "the",
+     "s": 98280,
+     "e": 98440
+    },
+    {
+     "w": "market",
+     "s": 98440,
+     "e": 98680
+    },
+    {
+     "w": "has",
+     "s": 98680,
+     "e": 98920
+    },
+    {
+     "w": "moved",
+     "s": 98920,
+     "e": 99300
+    },
+    {
+     "w": "and",
+     "s": 99300,
+     "e": 99720
+    },
+    {
+     "w": "the",
+     "s": 99720,
+     "e": 99840
+    },
+    {
+     "w": "archive",
+     "s": 99840,
+     "e": 100200
+    },
+    {
+     "w": "is",
+     "s": 100200,
+     "e": 100440
+    },
+    {
+     "w": "silent.",
+     "s": 100440,
+     "e": 100780
+    }
+   ]
+  },
+  {
+   "text": "The brands that get value from this will be the ones that keep a deliberate gap: a budget for questions the archive cannot answer, and people senior enough to spend it on things the model would not have suggested.",
+   "s": 101620,
+   "e": 113020,
+   "words": [
+    {
+     "w": "The",
+     "s": 101620,
+     "e": 101920
+    },
+    {
+     "w": "brands",
+     "s": 101920,
+     "e": 102220
+    },
+    {
+     "w": "that",
+     "s": 102220,
+     "e": 102420
+    },
+    {
+     "w": "get",
+     "s": 102420,
+     "e": 102560
+    },
+    {
+     "w": "value",
+     "s": 102560,
+     "e": 102880
+    },
+    {
+     "w": "from",
+     "s": 102880,
+     "e": 103120
+    },
+    {
+     "w": "this",
+     "s": 103120,
+     "e": 103400
+    },
+    {
+     "w": "will",
+     "s": 103400,
+     "e": 103840
+    },
+    {
+     "w": "be",
+     "s": 103840,
+     "e": 103960
+    },
+    {
+     "w": "the",
+     "s": 103960,
+     "e": 104080
+    },
+    {
+     "w": "ones",
+     "s": 104080,
+     "e": 104280
+    },
+    {
+     "w": "that",
+     "s": 104280,
+     "e": 104520
+    },
+    {
+     "w": "keep",
+     "s": 104520,
+     "e": 104700
+    },
+    {
+     "w": "a",
+     "s": 104700,
+     "e": 104900
+    },
+    {
+     "w": "deliberate",
+     "s": 104900,
+     "e": 105300
+    },
+    {
+     "w": "gap:",
+     "s": 105300,
+     "e": 105660
+    },
+    {
+     "w": "a",
+     "s": 106200,
+     "e": 106380
+    },
+    {
+     "w": "budget",
+     "s": 106380,
+     "e": 106700
+    },
+    {
+     "w": "for",
+     "s": 106700,
+     "e": 107080
+    },
+    {
+     "w": "questions",
+     "s": 107080,
+     "e": 107480
+    },
+    {
+     "w": "the",
+     "s": 107480,
+     "e": 107700
+    },
+    {
+     "w": "archive",
+     "s": 107700,
+     "e": 108120
+    },
+    {
+     "w": "cannot",
+     "s": 108120,
+     "e": 108480
+    },
+    {
+     "w": "answer,",
+     "s": 108480,
+     "e": 108940
+    },
+    {
+     "w": "and",
+     "s": 109320,
+     "e": 109580
+    },
+    {
+     "w": "people",
+     "s": 109580,
+     "e": 109880
+    },
+    {
+     "w": "senior",
+     "s": 109880,
+     "e": 110220
+    },
+    {
+     "w": "enough",
+     "s": 110220,
+     "e": 110520
+    },
+    {
+     "w": "to",
+     "s": 110520,
+     "e": 110720
+    },
+    {
+     "w": "spend",
+     "s": 110720,
+     "e": 111000
+    },
+    {
+     "w": "it",
+     "s": 111000,
+     "e": 111160
+    },
+    {
+     "w": "on",
+     "s": 111160,
+     "e": 111300
+    },
+    {
+     "w": "things",
+     "s": 111300,
+     "e": 111580
+    },
+    {
+     "w": "the",
+     "s": 111580,
+     "e": 111780
+    },
+    {
+     "w": "model",
+     "s": 111780,
+     "e": 112040
+    },
+    {
+     "w": "would",
+     "s": 112040,
+     "e": 112260
+    },
+    {
+     "w": "not",
+     "s": 112260,
+     "e": 112460
+    },
+    {
+     "w": "have",
+     "s": 112460,
+     "e": 112580
+    },
+    {
+     "w": "suggested.",
+     "s": 112580,
+     "e": 113020
+    }
+   ]
+  },
+  {
+   "text": "Otherwise the system becomes a very expensive way of repeating the last ten years with more confidence.",
+   "s": 113860,
+   "e": 119860,
+   "words": [
+    {
+     "w": "Otherwise",
+     "s": 113860,
+     "e": 114380
+    },
+    {
+     "w": "the",
+     "s": 114740,
+     "e": 114980
+    },
+    {
+     "w": "system",
+     "s": 114980,
+     "e": 115200
+    },
+    {
+     "w": "becomes",
+     "s": 115200,
+     "e": 115600
+    },
+    {
+     "w": "a",
+     "s": 115600,
+     "e": 115840
+    },
+    {
+     "w": "very",
+     "s": 115840,
+     "e": 116100
+    },
+    {
+     "w": "expensive",
+     "s": 116100,
+     "e": 116540
+    },
+    {
+     "w": "way",
+     "s": 116540,
+     "e": 116960
+    },
+    {
+     "w": "of",
+     "s": 116960,
+     "e": 117360
+    },
+    {
+     "w": "repeating",
+     "s": 117360,
+     "e": 117720
+    },
+    {
+     "w": "the",
+     "s": 117720,
+     "e": 117980
+    },
+    {
+     "w": "last",
+     "s": 117980,
+     "e": 118200
+    },
+    {
+     "w": "ten",
+     "s": 118200,
+     "e": 118330
+    },
+    {
+     "w": "years",
+     "s": 118460,
+     "e": 118780
+    },
+    {
+     "w": "with",
+     "s": 118780,
+     "e": 119200
+    },
+    {
+     "w": "more",
+     "s": 119200,
+     "e": 119420
+    },
+    {
+     "w": "confidence.",
+     "s": 119420,
+     "e": 119860
+    }
+   ]
+  },
+  {
+   "text": "Which is the failure mode of every organisation that confuses its memory with its judgement.",
+   "s": 120540,
+   "e": 126240,
+   "words": [
+    {
+     "w": "Which",
+     "s": 120540,
+     "e": 120820
+    },
+    {
+     "w": "is",
+     "s": 120820,
+     "e": 120980
+    },
+    {
+     "w": "the",
+     "s": 120980,
+     "e": 121140
+    },
+    {
+     "w": "failure",
+     "s": 121140,
+     "e": 121540
+    },
+    {
+     "w": "mode",
+     "s": 121540,
+     "e": 121940
+    },
+    {
+     "w": "of",
+     "s": 121940,
+     "e": 122320
+    },
+    {
+     "w": "every",
+     "s": 122320,
+     "e": 122720
+    },
+    {
+     "w": "organisation",
+     "s": 122720,
+     "e": 123020
+    },
+    {
+     "w": "that",
+     "s": 123320,
+     "e": 123920
+    },
+    {
+     "w": "confuses",
+     "s": 123920,
+     "e": 124580
+    },
+    {
+     "w": "its",
+     "s": 124580,
+     "e": 124900
+    },
+    {
+     "w": "memory",
+     "s": 124900,
+     "e": 125340
+    },
+    {
+     "w": "with",
+     "s": 125340,
+     "e": 125940
+    },
+    {
+     "w": "its",
+     "s": 125940,
+     "e": 126160
+    },
+    {
+     "w": "judgement.",
+     "s": 126160,
+     "e": 126240
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "profiles",
+   "en": "collected descriptions of individual consumers",
+   "ar": "بروفايلات",
+   "ex": "ten million consumer profiles"
+  },
+  {
+   "w": "coordinate",
+   "en": "to make separate parts work together",
+   "ar": "ينسّق",
+   "ex": "coordinate insight, creative work and testing"
+  },
+  {
+   "w": "archive",
+   "en": "a stored collection of past material",
+   "ar": "أرشيف",
+   "ex": "built on the company's own archive"
+  },
+  {
+   "w": "dataset",
+   "en": "an organised collection of data",
+   "ar": "قاعدة بيانات",
+   "ex": "not a dataset you can buy"
+  },
+  {
+   "w": "consistent",
+   "en": "done the same way every time",
+   "ar": "ثابت/منتظم",
+   "ex": "in a consistent way"
+  },
+  {
+   "w": "awkward",
+   "en": "difficult to handle",
+   "ar": "صعب التعامل",
+   "ex": "it has always been awkward to use"
+  },
+  {
+   "w": "suppliers",
+   "en": "the outside firms that provide a service",
+   "ar": "الموردين",
+   "ex": "relationship with its suppliers"
+  },
+  {
+   "w": "deliberate",
+   "en": "done on purpose",
+   "ar": "متعمد",
+   "ex": "keep a deliberate gap"
+  },
+  {
+   "w": "confuses",
+   "en": "mistakes one thing for another",
+   "ar": "يخلط بين",
+   "ex": "confuses its memory with its judgement"
+  },
+  {
+   "w": "judgement",
+   "en": "the ability to decide well",
+   "ar": "حكم/تقدير",
+   "ex": "its memory with its judgement"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the company's system built on?",
+   "options": [
+    "a) Ten million consumer profiles and thirty thousand market studies",
+    "b) Public social media posts",
+    "c) A single survey from last year"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How does the piece describe the reports about the system?",
+   "options": [
+    "a) As independently audited figures",
+    "b) As early reports from the company itself, so the scale is a claim",
+    "c) As leaks from a competitor"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What risk does the piece name?",
+   "options": [
+    "a) That the archive will be stolen",
+    "b) That agencies will stop hiring people",
+    "c) That a model trained on past studies is weakest where the market has moved and the archive is silent"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.61,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 540,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 127.04,
+  "word_count": 360
+ }
+}
