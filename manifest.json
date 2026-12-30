@@ -1483,12 +1483,26 @@
    "audio": "audio/a1-beim-baecker.mp3",
    "audioSha256": "ca4b69cc90a033c41053ca63063b802429d7c59d744279680b1bc9f0fbe5dd11",
    "image": "images/a1-beim-baecker.jpg"
+  },
+  {
+   "id": "c1-the-influencer-who-is-not-a-person",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Influencer Who Is Not a Person",
+   "category": "Deep Dive",
+   "date": "2026-12-30",
+   "words": 335,
+   "durationS": 122.12,
+   "file": "articles/c1-the-influencer-who-is-not-a-person.json",
+   "audio": "audio/c1-the-influencer-who-is-not-a-person.mp3",
+   "audioSha256": "8983135d37ff40e4797b5bcbbb708dfdc2646fc8a634a46b3920640fabd655d9",
+   "image": "images/c1-the-influencer-who-is-not-a-person.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 107,
+ "version": 108,
  "series": [
   {
    "id": "series-phrasal-verbs",
