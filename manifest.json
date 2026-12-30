@@ -1427,12 +1427,26 @@
    "audio": "audio/c1-the-brand-that-builds-its-own-brain.mp3",
    "audioSha256": "2d8b1087173c8acfdbce4fc31b72cdb92717edacc1d3881843c62b0efa8c9e2e",
    "image": "images/c1-the-brand-that-builds-its-own-brain.jpg"
+  },
+  {
+   "id": "c1-the-affiliate-that-never-got-paid",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Affiliate That Never Got Paid",
+   "category": "Deep Dive",
+   "date": "2026-12-30",
+   "words": 333,
+   "durationS": 107.92,
+   "file": "articles/c1-the-affiliate-that-never-got-paid.json",
+   "audio": "audio/c1-the-affiliate-that-never-got-paid.mp3",
+   "audioSha256": "451aca3b320ffaff6c8f9d413b328deef5d80dede30537cbf4c1cf132b7c2d3c",
+   "image": "images/c1-the-affiliate-that-never-got-paid.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 103,
+ "version": 104,
  "series": [
   {
    "id": "series-phrasal-verbs",
