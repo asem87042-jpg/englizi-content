@@ -1,0 +1,2078 @@
+{
+ "id": "c1-the-agent-with-the-delete-key",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Agent With the Delete Key",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-agent-with-the-delete-key.mp3",
+ "duration_s": 128.12,
+ "sentences": [
+  {
+   "text": "The Agent With the Delete Key",
+   "s": 0,
+   "e": 2020,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 500
+    },
+    {
+     "w": "Agent",
+     "s": 500,
+     "e": 900
+    },
+    {
+     "w": "With",
+     "s": 900,
+     "e": 1300
+    },
+    {
+     "w": "the",
+     "s": 1300,
+     "e": 1480
+    },
+    {
+     "w": "Delete",
+     "s": 1480,
+     "e": 1740
+    },
+    {
+     "w": "Key",
+     "s": 1740,
+     "e": 2020
+    }
+   ]
+  },
+  {
+   "text": "The company began promoting its system for running advertising through an assistant on the twenty-eighth of December.",
+   "s": 2740,
+   "e": 8580,
+   "words": [
+    {
+     "w": "The",
+     "s": 2740,
+     "e": 3260
+    },
+    {
+     "w": "company",
+     "s": 3260,
+     "e": 3520
+    },
+    {
+     "w": "began",
+     "s": 3520,
+     "e": 3920
+    },
+    {
+     "w": "promoting",
+     "s": 3920,
+     "e": 4340
+    },
+    {
+     "w": "its",
+     "s": 4340,
+     "e": 4640
+    },
+    {
+     "w": "system",
+     "s": 4640,
+     "e": 4960
+    },
+    {
+     "w": "for",
+     "s": 4960,
+     "e": 5200
+    },
+    {
+     "w": "running",
+     "s": 5200,
+     "e": 5440
+    },
+    {
+     "w": "advertising",
+     "s": 5440,
+     "e": 6060
+    },
+    {
+     "w": "through",
+     "s": 6060,
+     "e": 6460
+    },
+    {
+     "w": "an",
+     "s": 6460,
+     "e": 6620
+    },
+    {
+     "w": "assistant",
+     "s": 6620,
+     "e": 6920
+    },
+    {
+     "w": "on",
+     "s": 6920,
+     "e": 7460
+    },
+    {
+     "w": "the",
+     "s": 7460,
+     "e": 7540
+    },
+    {
+     "w": "twenty-eighth",
+     "s": 7540,
+     "e": 7830
+    },
+    {
+     "w": "of",
+     "s": 8120,
+     "e": 8200
+    },
+    {
+     "w": "December.",
+     "s": 8200,
+     "e": 8580
+    }
+   ]
+  },
+  {
+   "text": "Its owner endorsed it a day later with six words, and by that evening the two posts had been seen several million times.",
+   "s": 9360,
+   "e": 15840,
+   "words": [
+    {
+     "w": "Its",
+     "s": 9360,
+     "e": 9460
+    },
+    {
+     "w": "owner",
+     "s": 9460,
+     "e": 9700
+    },
+    {
+     "w": "endorsed",
+     "s": 9700,
+     "e": 10180
+    },
+    {
+     "w": "it",
+     "s": 10180,
+     "e": 10340
+    },
+    {
+     "w": "a",
+     "s": 10340,
+     "e": 10440
+    },
+    {
+     "w": "day",
+     "s": 10440,
+     "e": 10560
+    },
+    {
+     "w": "later",
+     "s": 10560,
+     "e": 10900
+    },
+    {
+     "w": "with",
+     "s": 10900,
+     "e": 11120
+    },
+    {
+     "w": "six",
+     "s": 11120,
+     "e": 11360
+    },
+    {
+     "w": "words,",
+     "s": 11360,
+     "e": 11780
+    },
+    {
+     "w": "and",
+     "s": 12200,
+     "e": 12380
+    },
+    {
+     "w": "by",
+     "s": 12380,
+     "e": 12540
+    },
+    {
+     "w": "that",
+     "s": 12540,
+     "e": 12720
+    },
+    {
+     "w": "evening",
+     "s": 12720,
+     "e": 13080
+    },
+    {
+     "w": "the",
+     "s": 13080,
+     "e": 13440
+    },
+    {
+     "w": "two",
+     "s": 13440,
+     "e": 13640
+    },
+    {
+     "w": "posts",
+     "s": 13640,
+     "e": 13940
+    },
+    {
+     "w": "had",
+     "s": 13940,
+     "e": 14160
+    },
+    {
+     "w": "been",
+     "s": 14160,
+     "e": 14300
+    },
+    {
+     "w": "seen",
+     "s": 14300,
+     "e": 14540
+    },
+    {
+     "w": "several",
+     "s": 14540,
+     "e": 15000
+    },
+    {
+     "w": "million",
+     "s": 15000,
+     "e": 15320
+    },
+    {
+     "w": "times.",
+     "s": 15320,
+     "e": 15840
+    }
+   ]
+  },
+  {
+   "text": "The product itself is not new.",
+   "s": 16760,
+   "e": 18220,
+   "words": [
+    {
+     "w": "The",
+     "s": 16760,
+     "e": 16860
+    },
+    {
+     "w": "product",
+     "s": 16860,
+     "e": 17140
+    },
+    {
+     "w": "itself",
+     "s": 17140,
+     "e": 17540
+    },
+    {
+     "w": "is",
+     "s": 17540,
+     "e": 17780
+    },
+    {
+     "w": "not",
+     "s": 17780,
+     "e": 17960
+    },
+    {
+     "w": "new.",
+     "s": 17960,
+     "e": 18220
+    }
+   ]
+  },
+  {
+   "text": "The connection between an assistant and an advertising account opened in August with twenty-three tools.",
+   "s": 18820,
+   "e": 24080,
+   "words": [
+    {
+     "w": "The",
+     "s": 18820,
+     "e": 18960
+    },
+    {
+     "w": "connection",
+     "s": 18960,
+     "e": 19380
+    },
+    {
+     "w": "between",
+     "s": 19380,
+     "e": 19760
+    },
+    {
+     "w": "an",
+     "s": 19760,
+     "e": 19920
+    },
+    {
+     "w": "assistant",
+     "s": 19920,
+     "e": 20260
+    },
+    {
+     "w": "and",
+     "s": 20260,
+     "e": 20640
+    },
+    {
+     "w": "an",
+     "s": 20640,
+     "e": 20760
+    },
+    {
+     "w": "advertising",
+     "s": 20760,
+     "e": 21300
+    },
+    {
+     "w": "account",
+     "s": 21300,
+     "e": 21740
+    },
+    {
+     "w": "opened",
+     "s": 21740,
+     "e": 22220
+    },
+    {
+     "w": "in",
+     "s": 22220,
+     "e": 22420
+    },
+    {
+     "w": "August",
+     "s": 22420,
+     "e": 22760
+    },
+    {
+     "w": "with",
+     "s": 22760,
+     "e": 23120
+    },
+    {
+     "w": "twenty-three",
+     "s": 23120,
+     "e": 23370
+    },
+    {
+     "w": "tools.",
+     "s": 23620,
+     "e": 24080
+    }
+   ]
+  },
+  {
+   "text": "What changed is the number of things the assistant is allowed to do.",
+   "s": 25000,
+   "e": 28580,
+   "words": [
+    {
+     "w": "What",
+     "s": 25000,
+     "e": 25120
+    },
+    {
+     "w": "changed",
+     "s": 25120,
+     "e": 25460
+    },
+    {
+     "w": "is",
+     "s": 25460,
+     "e": 25860
+    },
+    {
+     "w": "the",
+     "s": 25860,
+     "e": 26020
+    },
+    {
+     "w": "number",
+     "s": 26020,
+     "e": 26220
+    },
+    {
+     "w": "of",
+     "s": 26220,
+     "e": 26500
+    },
+    {
+     "w": "things",
+     "s": 26500,
+     "e": 26760
+    },
+    {
+     "w": "the",
+     "s": 26760,
+     "e": 27100
+    },
+    {
+     "w": "assistant",
+     "s": 27100,
+     "e": 27460
+    },
+    {
+     "w": "is",
+     "s": 27460,
+     "e": 27780
+    },
+    {
+     "w": "allowed",
+     "s": 27780,
+     "e": 28020
+    },
+    {
+     "w": "to",
+     "s": 28020,
+     "e": 28240
+    },
+    {
+     "w": "do.",
+     "s": 28240,
+     "e": 28580
+    }
+   ]
+  },
+  {
+   "text": "The setup guide now lists one hundred and one tools.",
+   "s": 28580,
+   "e": 32120,
+   "words": [
+    {
+     "w": "The",
+     "s": 28580,
+     "e": 29480
+    },
+    {
+     "w": "setup",
+     "s": 29480,
+     "e": 29740
+    },
+    {
+     "w": "guide",
+     "s": 29740,
+     "e": 30040
+    },
+    {
+     "w": "now",
+     "s": 30040,
+     "e": 30340
+    },
+    {
+     "w": "lists",
+     "s": 30340,
+     "e": 30660
+    },
+    {
+     "w": "one",
+     "s": 30660,
+     "e": 30808
+    },
+    {
+     "w": "hundred",
+     "s": 30808,
+     "e": 30956
+    },
+    {
+     "w": "and",
+     "s": 30956,
+     "e": 31104
+    },
+    {
+     "w": "one",
+     "s": 31104,
+     "e": 31252
+    },
+    {
+     "w": "tools.",
+     "s": 31400,
+     "e": 32120
+    }
+   ]
+  },
+  {
+   "text": "The product page says one hundred and four.",
+   "s": 32600,
+   "e": 34060,
+   "words": [
+    {
+     "w": "The",
+     "s": 32600,
+     "e": 32780
+    },
+    {
+     "w": "product",
+     "s": 32780,
+     "e": 33080
+    },
+    {
+     "w": "page",
+     "s": 33080,
+     "e": 33380
+    },
+    {
+     "w": "says",
+     "s": 33380,
+     "e": 33740
+    },
+    {
+     "w": "one",
+     "s": 33740,
+     "e": 33820
+    },
+    {
+     "w": "hundred",
+     "s": 33820,
+     "e": 33900
+    },
+    {
+     "w": "and",
+     "s": 33900,
+     "e": 33980
+    },
+    {
+     "w": "four.",
+     "s": 33980,
+     "e": 34060
+    }
+   ]
+  },
+  {
+   "text": "The technical reference still says seventy-four, and nobody has explained the difference between those three numbers.",
+   "s": 35340,
+   "e": 40720,
+   "words": [
+    {
+     "w": "The",
+     "s": 35340,
+     "e": 35600
+    },
+    {
+     "w": "technical",
+     "s": 35600,
+     "e": 35920
+    },
+    {
+     "w": "reference",
+     "s": 35920,
+     "e": 36320
+    },
+    {
+     "w": "still",
+     "s": 36320,
+     "e": 36680
+    },
+    {
+     "w": "says",
+     "s": 36680,
+     "e": 36940
+    },
+    {
+     "w": "seventy-four,",
+     "s": 36940,
+     "e": 37410
+    },
+    {
+     "w": "and",
+     "s": 37880,
+     "e": 38100
+    },
+    {
+     "w": "nobody",
+     "s": 38100,
+     "e": 38360
+    },
+    {
+     "w": "has",
+     "s": 38360,
+     "e": 38660
+    },
+    {
+     "w": "explained",
+     "s": 38660,
+     "e": 39020
+    },
+    {
+     "w": "the",
+     "s": 39020,
+     "e": 39200
+    },
+    {
+     "w": "difference",
+     "s": 39200,
+     "e": 39500
+    },
+    {
+     "w": "between",
+     "s": 39500,
+     "e": 39900
+    },
+    {
+     "w": "those",
+     "s": 39900,
+     "e": 40160
+    },
+    {
+     "w": "three",
+     "s": 40160,
+     "e": 40420
+    },
+    {
+     "w": "numbers.",
+     "s": 40420,
+     "e": 40720
+    }
+   ]
+  },
+  {
+   "text": "Among the additions are thirteen tools whose names begin with the word delete, six for uploading media and nine for finding sales leads.",
+   "s": 41700,
+   "e": 49920,
+   "words": [
+    {
+     "w": "Among",
+     "s": 41700,
+     "e": 41900
+    },
+    {
+     "w": "the",
+     "s": 41900,
+     "e": 42120
+    },
+    {
+     "w": "additions",
+     "s": 42120,
+     "e": 42480
+    },
+    {
+     "w": "are",
+     "s": 42480,
+     "e": 42880
+    },
+    {
+     "w": "thirteen",
+     "s": 42880,
+     "e": 43160
+    },
+    {
+     "w": "tools",
+     "s": 43440,
+     "e": 43920
+    },
+    {
+     "w": "whose",
+     "s": 43920,
+     "e": 44240
+    },
+    {
+     "w": "names",
+     "s": 44240,
+     "e": 44460
+    },
+    {
+     "w": "begin",
+     "s": 44460,
+     "e": 44880
+    },
+    {
+     "w": "with",
+     "s": 44880,
+     "e": 45060
+    },
+    {
+     "w": "the",
+     "s": 45060,
+     "e": 45160
+    },
+    {
+     "w": "word",
+     "s": 45160,
+     "e": 45440
+    },
+    {
+     "w": "delete,",
+     "s": 45440,
+     "e": 45960
+    },
+    {
+     "w": "six",
+     "s": 45960,
+     "e": 46340
+    },
+    {
+     "w": "for",
+     "s": 46720,
+     "e": 47020
+    },
+    {
+     "w": "uploading",
+     "s": 47020,
+     "e": 47400
+    },
+    {
+     "w": "media",
+     "s": 47400,
+     "e": 47780
+    },
+    {
+     "w": "and",
+     "s": 48240,
+     "e": 48320
+    },
+    {
+     "w": "nine",
+     "s": 48320,
+     "e": 48480
+    },
+    {
+     "w": "for",
+     "s": 48640,
+     "e": 48940
+    },
+    {
+     "w": "finding",
+     "s": 48940,
+     "e": 49280
+    },
+    {
+     "w": "sales",
+     "s": 49280,
+     "e": 49620
+    },
+    {
+     "w": "leads.",
+     "s": 49620,
+     "e": 49920
+    }
+   ]
+  },
+  {
+   "text": "The analytics group has not grown at all; it still holds two tools.",
+   "s": 50720,
+   "e": 54320,
+   "words": [
+    {
+     "w": "The",
+     "s": 50720,
+     "e": 50920
+    },
+    {
+     "w": "analytics",
+     "s": 50920,
+     "e": 51300
+    },
+    {
+     "w": "group",
+     "s": 51300,
+     "e": 51640
+    },
+    {
+     "w": "has",
+     "s": 51640,
+     "e": 51840
+    },
+    {
+     "w": "not",
+     "s": 51840,
+     "e": 52040
+    },
+    {
+     "w": "grown",
+     "s": 52040,
+     "e": 52240
+    },
+    {
+     "w": "at",
+     "s": 52240,
+     "e": 52380
+    },
+    {
+     "w": "all;",
+     "s": 52380,
+     "e": 52620
+    },
+    {
+     "w": "it",
+     "s": 52960,
+     "e": 53100
+    },
+    {
+     "w": "still",
+     "s": 53100,
+     "e": 53320
+    },
+    {
+     "w": "holds",
+     "s": 53320,
+     "e": 53680
+    },
+    {
+     "w": "two",
+     "s": 53680,
+     "e": 53940
+    },
+    {
+     "w": "tools.",
+     "s": 53940,
+     "e": 54320
+    }
+   ]
+  },
+  {
+   "text": "That ratio tells you what the product is for.",
+   "s": 55060,
+   "e": 57220,
+   "words": [
+    {
+     "w": "That",
+     "s": 55060,
+     "e": 55280
+    },
+    {
+     "w": "ratio",
+     "s": 55280,
+     "e": 55640
+    },
+    {
+     "w": "tells",
+     "s": 55640,
+     "e": 55960
+    },
+    {
+     "w": "you",
+     "s": 55960,
+     "e": 56180
+    },
+    {
+     "w": "what",
+     "s": 56180,
+     "e": 56300
+    },
+    {
+     "w": "the",
+     "s": 56300,
+     "e": 56420
+    },
+    {
+     "w": "product",
+     "s": 56420,
+     "e": 56700
+    },
+    {
+     "w": "is",
+     "s": 56700,
+     "e": 56900
+    },
+    {
+     "w": "for.",
+     "s": 56900,
+     "e": 57220
+    }
+   ]
+  },
+  {
+   "text": "It is for doing things, not for understanding them.",
+   "s": 57220,
+   "e": 60440,
+   "words": [
+    {
+     "w": "It",
+     "s": 57220,
+     "e": 57780
+    },
+    {
+     "w": "is",
+     "s": 57780,
+     "e": 57880
+    },
+    {
+     "w": "for",
+     "s": 57880,
+     "e": 58060
+    },
+    {
+     "w": "doing",
+     "s": 58060,
+     "e": 58380
+    },
+    {
+     "w": "things,",
+     "s": 58380,
+     "e": 58900
+    },
+    {
+     "w": "not",
+     "s": 58960,
+     "e": 59280
+    },
+    {
+     "w": "for",
+     "s": 59280,
+     "e": 59480
+    },
+    {
+     "w": "understanding",
+     "s": 59480,
+     "e": 60020
+    },
+    {
+     "w": "them.",
+     "s": 60020,
+     "e": 60440
+    }
+   ]
+  },
+  {
+   "text": "The company makes one promise that matters, and it is careful in a way worth noticing.",
+   "s": 61100,
+   "e": 65440,
+   "words": [
+    {
+     "w": "The",
+     "s": 61100,
+     "e": 61220
+    },
+    {
+     "w": "company",
+     "s": 61220,
+     "e": 61440
+    },
+    {
+     "w": "makes",
+     "s": 61440,
+     "e": 61720
+    },
+    {
+     "w": "one",
+     "s": 61720,
+     "e": 62040
+    },
+    {
+     "w": "promise",
+     "s": 62040,
+     "e": 62460
+    },
+    {
+     "w": "that",
+     "s": 62460,
+     "e": 62660
+    },
+    {
+     "w": "matters,",
+     "s": 62660,
+     "e": 63060
+    },
+    {
+     "w": "and",
+     "s": 63360,
+     "e": 63600
+    },
+    {
+     "w": "it",
+     "s": 63600,
+     "e": 63720
+    },
+    {
+     "w": "is",
+     "s": 63720,
+     "e": 63840
+    },
+    {
+     "w": "careful",
+     "s": 63840,
+     "e": 64200
+    },
+    {
+     "w": "in",
+     "s": 64200,
+     "e": 64440
+    },
+    {
+     "w": "a",
+     "s": 64440,
+     "e": 64520
+    },
+    {
+     "w": "way",
+     "s": 64520,
+     "e": 64720
+    },
+    {
+     "w": "worth",
+     "s": 64720,
+     "e": 64940
+    },
+    {
+     "w": "noticing.",
+     "s": 64940,
+     "e": 65440
+    }
+   ]
+  },
+  {
+   "text": "New campaigns, it says, are always created as drafts and never spend until somebody activates them.",
+   "s": 66280,
+   "e": 72180,
+   "words": [
+    {
+     "w": "New",
+     "s": 66280,
+     "e": 66400
+    },
+    {
+     "w": "campaigns,",
+     "s": 66400,
+     "e": 66940
+    },
+    {
+     "w": "it",
+     "s": 67120,
+     "e": 67260
+    },
+    {
+     "w": "says,",
+     "s": 67260,
+     "e": 67480
+    },
+    {
+     "w": "are",
+     "s": 67800,
+     "e": 67960
+    },
+    {
+     "w": "always",
+     "s": 67960,
+     "e": 68360
+    },
+    {
+     "w": "created",
+     "s": 68360,
+     "e": 68780
+    },
+    {
+     "w": "as",
+     "s": 68780,
+     "e": 69080
+    },
+    {
+     "w": "drafts",
+     "s": 69080,
+     "e": 69460
+    },
+    {
+     "w": "and",
+     "s": 69820,
+     "e": 70000
+    },
+    {
+     "w": "never",
+     "s": 70000,
+     "e": 70220
+    },
+    {
+     "w": "spend",
+     "s": 70220,
+     "e": 70600
+    },
+    {
+     "w": "until",
+     "s": 70600,
+     "e": 71020
+    },
+    {
+     "w": "somebody",
+     "s": 71020,
+     "e": 71380
+    },
+    {
+     "w": "activates",
+     "s": 71380,
+     "e": 71860
+    },
+    {
+     "w": "them.",
+     "s": 71860,
+     "e": 72180
+    }
+   ]
+  },
+  {
+   "text": "That sentence is written for new campaigns.",
+   "s": 72800,
+   "e": 75040,
+   "words": [
+    {
+     "w": "That",
+     "s": 72800,
+     "e": 73060
+    },
+    {
+     "w": "sentence",
+     "s": 73060,
+     "e": 73320
+    },
+    {
+     "w": "is",
+     "s": 73320,
+     "e": 73640
+    },
+    {
+     "w": "written",
+     "s": 73640,
+     "e": 73820
+    },
+    {
+     "w": "for",
+     "s": 73820,
+     "e": 74140
+    },
+    {
+     "w": "new",
+     "s": 74140,
+     "e": 74420
+    },
+    {
+     "w": "campaigns.",
+     "s": 74420,
+     "e": 75040
+    }
+   ]
+  },
+  {
+   "text": "The same guide includes tools that update campaigns which already exist, and it demonstrates moving a budget without a separate approval on the company's side.",
+   "s": 75760,
+   "e": 83800,
+   "words": [
+    {
+     "w": "The",
+     "s": 75760,
+     "e": 75980
+    },
+    {
+     "w": "same",
+     "s": 75980,
+     "e": 76180
+    },
+    {
+     "w": "guide",
+     "s": 76180,
+     "e": 76500
+    },
+    {
+     "w": "includes",
+     "s": 76500,
+     "e": 76840
+    },
+    {
+     "w": "tools",
+     "s": 76840,
+     "e": 77220
+    },
+    {
+     "w": "that",
+     "s": 77220,
+     "e": 77440
+    },
+    {
+     "w": "update",
+     "s": 77440,
+     "e": 77820
+    },
+    {
+     "w": "campaigns",
+     "s": 77820,
+     "e": 78360
+    },
+    {
+     "w": "which",
+     "s": 78360,
+     "e": 78580
+    },
+    {
+     "w": "already",
+     "s": 78580,
+     "e": 78980
+    },
+    {
+     "w": "exist,",
+     "s": 78980,
+     "e": 79400
+    },
+    {
+     "w": "and",
+     "s": 79620,
+     "e": 79940
+    },
+    {
+     "w": "it",
+     "s": 79940,
+     "e": 80060
+    },
+    {
+     "w": "demonstrates",
+     "s": 80060,
+     "e": 80520
+    },
+    {
+     "w": "moving",
+     "s": 80520,
+     "e": 80920
+    },
+    {
+     "w": "a",
+     "s": 80920,
+     "e": 81120
+    },
+    {
+     "w": "budget",
+     "s": 81120,
+     "e": 81440
+    },
+    {
+     "w": "without",
+     "s": 81440,
+     "e": 81800
+    },
+    {
+     "w": "a",
+     "s": 81800,
+     "e": 82040
+    },
+    {
+     "w": "separate",
+     "s": 82040,
+     "e": 82320
+    },
+    {
+     "w": "approval",
+     "s": 82320,
+     "e": 82720
+    },
+    {
+     "w": "on",
+     "s": 82720,
+     "e": 83000
+    },
+    {
+     "w": "the",
+     "s": 83000,
+     "e": 83120
+    },
+    {
+     "w": "company's",
+     "s": 83120,
+     "e": 83520
+    },
+    {
+     "w": "side.",
+     "s": 83520,
+     "e": 83800
+    }
+   ]
+  },
+  {
+   "text": "A regulator in Britain has already said the obvious thing, which is that the advertiser remains responsible.",
+   "s": 83800,
+   "e": 89820,
+   "words": [
+    {
+     "w": "A",
+     "s": 83800,
+     "e": 84640
+    },
+    {
+     "w": "regulator",
+     "s": 84640,
+     "e": 85000
+    },
+    {
+     "w": "in",
+     "s": 85000,
+     "e": 85300
+    },
+    {
+     "w": "Britain",
+     "s": 85300,
+     "e": 85500
+    },
+    {
+     "w": "has",
+     "s": 85500,
+     "e": 85780
+    },
+    {
+     "w": "already",
+     "s": 85780,
+     "e": 86120
+    },
+    {
+     "w": "said",
+     "s": 86120,
+     "e": 86380
+    },
+    {
+     "w": "the",
+     "s": 86380,
+     "e": 86540
+    },
+    {
+     "w": "obvious",
+     "s": 86540,
+     "e": 86940
+    },
+    {
+     "w": "thing,",
+     "s": 86940,
+     "e": 87300
+    },
+    {
+     "w": "which",
+     "s": 87560,
+     "e": 87660
+    },
+    {
+     "w": "is",
+     "s": 87660,
+     "e": 87780
+    },
+    {
+     "w": "that",
+     "s": 87780,
+     "e": 87900
+    },
+    {
+     "w": "the",
+     "s": 87900,
+     "e": 88020
+    },
+    {
+     "w": "advertiser",
+     "s": 88020,
+     "e": 88740
+    },
+    {
+     "w": "remains",
+     "s": 88740,
+     "e": 89140
+    },
+    {
+     "w": "responsible.",
+     "s": 89140,
+     "e": 89820
+    }
+   ]
+  },
+  {
+   "text": "So the assistant can spend your money and delete your work, and the accountability sits where it always sat.",
+   "s": 90700,
+   "e": 96400,
+   "words": [
+    {
+     "w": "So",
+     "s": 90700,
+     "e": 90840
+    },
+    {
+     "w": "the",
+     "s": 90840,
+     "e": 91140
+    },
+    {
+     "w": "assistant",
+     "s": 91140,
+     "e": 91440
+    },
+    {
+     "w": "can",
+     "s": 91440,
+     "e": 91760
+    },
+    {
+     "w": "spend",
+     "s": 91760,
+     "e": 92040
+    },
+    {
+     "w": "your",
+     "s": 92040,
+     "e": 92280
+    },
+    {
+     "w": "money",
+     "s": 92280,
+     "e": 92580
+    },
+    {
+     "w": "and",
+     "s": 92580,
+     "e": 92960
+    },
+    {
+     "w": "delete",
+     "s": 92960,
+     "e": 93220
+    },
+    {
+     "w": "your",
+     "s": 93220,
+     "e": 93460
+    },
+    {
+     "w": "work,",
+     "s": 93460,
+     "e": 93740
+    },
+    {
+     "w": "and",
+     "s": 94180,
+     "e": 94300
+    },
+    {
+     "w": "the",
+     "s": 94300,
+     "e": 94400
+    },
+    {
+     "w": "accountability",
+     "s": 94400,
+     "e": 94900
+    },
+    {
+     "w": "sits",
+     "s": 94900,
+     "e": 95320
+    },
+    {
+     "w": "where",
+     "s": 95320,
+     "e": 95640
+    },
+    {
+     "w": "it",
+     "s": 95640,
+     "e": 95800
+    },
+    {
+     "w": "always",
+     "s": 95800,
+     "e": 96080
+    },
+    {
+     "w": "sat.",
+     "s": 96080,
+     "e": 96400
+    }
+   ]
+  },
+  {
+   "text": "There is a reason this is arriving now, and it is not only enthusiasm.",
+   "s": 97120,
+   "e": 100860,
+   "words": [
+    {
+     "w": "There",
+     "s": 97120,
+     "e": 97280
+    },
+    {
+     "w": "is",
+     "s": 97280,
+     "e": 97420
+    },
+    {
+     "w": "a",
+     "s": 97420,
+     "e": 97560
+    },
+    {
+     "w": "reason",
+     "s": 97560,
+     "e": 97780
+    },
+    {
+     "w": "this",
+     "s": 97780,
+     "e": 98040
+    },
+    {
+     "w": "is",
+     "s": 98040,
+     "e": 98160
+    },
+    {
+     "w": "arriving",
+     "s": 98160,
+     "e": 98500
+    },
+    {
+     "w": "now,",
+     "s": 98500,
+     "e": 98900
+    },
+    {
+     "w": "and",
+     "s": 99220,
+     "e": 99460
+    },
+    {
+     "w": "it",
+     "s": 99460,
+     "e": 99600
+    },
+    {
+     "w": "is",
+     "s": 99600,
+     "e": 99700
+    },
+    {
+     "w": "not",
+     "s": 99700,
+     "e": 99860
+    },
+    {
+     "w": "only",
+     "s": 99860,
+     "e": 100260
+    },
+    {
+     "w": "enthusiasm.",
+     "s": 100260,
+     "e": 100860
+    }
+   ]
+  },
+  {
+   "text": "One estimate puts the platform's advertising revenue at about one and a quarter billion dollars in twenty twenty-five, against roughly two point four billion in twenty twenty-one.",
+   "s": 101700,
+   "e": 110140,
+   "words": [
+    {
+     "w": "One",
+     "s": 101700,
+     "e": 101920
+    },
+    {
+     "w": "estimate",
+     "s": 101920,
+     "e": 102300
+    },
+    {
+     "w": "puts",
+     "s": 102300,
+     "e": 102560
+    },
+    {
+     "w": "the",
+     "s": 102560,
+     "e": 102780
+    },
+    {
+     "w": "platform's",
+     "s": 102780,
+     "e": 103340
+    },
+    {
+     "w": "advertising",
+     "s": 103340,
+     "e": 103840
+    },
+    {
+     "w": "revenue",
+     "s": 103840,
+     "e": 104260
+    },
+    {
+     "w": "at",
+     "s": 104260,
+     "e": 104480
+    },
+    {
+     "w": "about",
+     "s": 104480,
+     "e": 104660
+    },
+    {
+     "w": "one",
+     "s": 104660,
+     "e": 104840
+    },
+    {
+     "w": "and",
+     "s": 104840,
+     "e": 105020
+    },
+    {
+     "w": "a",
+     "s": 105020,
+     "e": 105200
+    },
+    {
+     "w": "quarter",
+     "s": 105200,
+     "e": 105380
+    },
+    {
+     "w": "billion",
+     "s": 105560,
+     "e": 105920
+    },
+    {
+     "w": "dollars",
+     "s": 105920,
+     "e": 106000
+    },
+    {
+     "w": "in",
+     "s": 106000,
+     "e": 106680
+    },
+    {
+     "w": "twenty",
+     "s": 106680,
+     "e": 107173
+    },
+    {
+     "w": "twenty-five,",
+     "s": 107173,
+     "e": 107667
+    },
+    {
+     "w": "against",
+     "s": 108160,
+     "e": 108260
+    },
+    {
+     "w": "roughly",
+     "s": 108260,
+     "e": 108620
+    },
+    {
+     "w": "two",
+     "s": 108620,
+     "e": 108815
+    },
+    {
+     "w": "point",
+     "s": 108815,
+     "e": 109010
+    },
+    {
+     "w": "four",
+     "s": 109010,
+     "e": 109205
+    },
+    {
+     "w": "billion",
+     "s": 109400,
+     "e": 109620
+    },
+    {
+     "w": "in",
+     "s": 109620,
+     "e": 109980
+    },
+    {
+     "w": "twenty",
+     "s": 109980,
+     "e": 110060
+    },
+    {
+     "w": "twenty-one.",
+     "s": 110060,
+     "e": 110140
+    }
+   ]
+  },
+  {
+   "text": "An assistant is a way to make a smaller advertising business easier to use.",
+   "s": 110680,
+   "e": 115480,
+   "words": [
+    {
+     "w": "An",
+     "s": 110680,
+     "e": 111700
+    },
+    {
+     "w": "assistant",
+     "s": 111700,
+     "e": 112020
+    },
+    {
+     "w": "is",
+     "s": 112020,
+     "e": 112340
+    },
+    {
+     "w": "a",
+     "s": 112340,
+     "e": 112460
+    },
+    {
+     "w": "way",
+     "s": 112460,
+     "e": 112560
+    },
+    {
+     "w": "to",
+     "s": 112560,
+     "e": 112740
+    },
+    {
+     "w": "make",
+     "s": 112740,
+     "e": 112860
+    },
+    {
+     "w": "a",
+     "s": 112860,
+     "e": 113020
+    },
+    {
+     "w": "smaller",
+     "s": 113020,
+     "e": 113420
+    },
+    {
+     "w": "advertising",
+     "s": 113420,
+     "e": 114040
+    },
+    {
+     "w": "business",
+     "s": 114040,
+     "e": 114460
+    },
+    {
+     "w": "easier",
+     "s": 114460,
+     "e": 114860
+    },
+    {
+     "w": "to",
+     "s": 114860,
+     "e": 115160
+    },
+    {
+     "w": "use.",
+     "s": 115160,
+     "e": 115480
+    }
+   ]
+  },
+  {
+   "text": "The question for anyone who connects it is not whether it is fast.",
+   "s": 116300,
+   "e": 119180,
+   "words": [
+    {
+     "w": "The",
+     "s": 116300,
+     "e": 116320
+    },
+    {
+     "w": "question",
+     "s": 116320,
+     "e": 116580
+    },
+    {
+     "w": "for",
+     "s": 116580,
+     "e": 116860
+    },
+    {
+     "w": "anyone",
+     "s": 116860,
+     "e": 117220
+    },
+    {
+     "w": "who",
+     "s": 117220,
+     "e": 117380
+    },
+    {
+     "w": "connects",
+     "s": 117380,
+     "e": 117680
+    },
+    {
+     "w": "it",
+     "s": 117680,
+     "e": 117920
+    },
+    {
+     "w": "is",
+     "s": 117920,
+     "e": 118200
+    },
+    {
+     "w": "not",
+     "s": 118200,
+     "e": 118380
+    },
+    {
+     "w": "whether",
+     "s": 118380,
+     "e": 118580
+    },
+    {
+     "w": "it",
+     "s": 118580,
+     "e": 118780
+    },
+    {
+     "w": "is",
+     "s": 118780,
+     "e": 118920
+    },
+    {
+     "w": "fast.",
+     "s": 118920,
+     "e": 119180
+    }
+   ]
+  },
+  {
+   "text": "It is which of those one hundred and one tools can move money, and whether anybody outside the chat will know it happened.",
+   "s": 119960,
+   "e": 127660,
+   "words": [
+    {
+     "w": "It",
+     "s": 119960,
+     "e": 120040
+    },
+    {
+     "w": "is",
+     "s": 120040,
+     "e": 120300
+    },
+    {
+     "w": "which",
+     "s": 120300,
+     "e": 120740
+    },
+    {
+     "w": "of",
+     "s": 120740,
+     "e": 121040
+    },
+    {
+     "w": "those",
+     "s": 121040,
+     "e": 121280
+    },
+    {
+     "w": "one",
+     "s": 121280,
+     "e": 121420
+    },
+    {
+     "w": "hundred",
+     "s": 121420,
+     "e": 121560
+    },
+    {
+     "w": "and",
+     "s": 121560,
+     "e": 121700
+    },
+    {
+     "w": "one",
+     "s": 121700,
+     "e": 121840
+    },
+    {
+     "w": "tools",
+     "s": 121980,
+     "e": 122840
+    },
+    {
+     "w": "can",
+     "s": 122840,
+     "e": 123300
+    },
+    {
+     "w": "move",
+     "s": 123300,
+     "e": 123600
+    },
+    {
+     "w": "money,",
+     "s": 123600,
+     "e": 123960
+    },
+    {
+     "w": "and",
+     "s": 123960,
+     "e": 124740
+    },
+    {
+     "w": "whether",
+     "s": 124740,
+     "e": 125000
+    },
+    {
+     "w": "anybody",
+     "s": 125000,
+     "e": 125540
+    },
+    {
+     "w": "outside",
+     "s": 125540,
+     "e": 126040
+    },
+    {
+     "w": "the",
+     "s": 126040,
+     "e": 126340
+    },
+    {
+     "w": "chat",
+     "s": 126340,
+     "e": 126640
+    },
+    {
+     "w": "will",
+     "s": 126640,
+     "e": 127040
+    },
+    {
+     "w": "know",
+     "s": 127040,
+     "e": 127240
+    },
+    {
+     "w": "it",
+     "s": 127240,
+     "e": 127380
+    },
+    {
+     "w": "happened.",
+     "s": 127380,
+     "e": 127660
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "promoting",
+   "en": "advertising and pushing a product",
+   "ar": "بيعلن عن",
+   "ex": "began promoting its system"
+  },
+  {
+   "w": "endorsed",
+   "en": "publicly supported",
+   "ar": "أيّد",
+   "ex": "Its owner endorsed it a day later"
+  },
+  {
+   "w": "guide",
+   "en": "a document that explains how to use something",
+   "ar": "دليل",
+   "ex": "The setup guide now lists one hundred and one tools"
+  },
+  {
+   "w": "technical reference",
+   "en": "the detailed documentation for developers",
+   "ar": "المرجع التقني",
+   "ex": "The technical reference still says seventy-four"
+  },
+  {
+   "w": "leads",
+   "en": "possible customers who have shown interest",
+   "ar": "عملاء محتملين",
+   "ex": "nine for finding sales leads"
+  },
+  {
+   "w": "analytics",
+   "en": "the numbers that show how something performed",
+   "ar": "تحليلات",
+   "ex": "The analytics group has not grown"
+  },
+  {
+   "w": "drafts",
+   "en": "unfinished versions that are not yet live",
+   "ar": "مسودات",
+   "ex": "always created as drafts"
+  },
+  {
+   "w": "activates",
+   "en": "turns something on so that it starts working",
+   "ar": "يفعّل",
+   "ex": "never spend until somebody activates them"
+  },
+  {
+   "w": "approval",
+   "en": "formal agreement before something happens",
+   "ar": "موافقة",
+   "ex": "without a separate approval"
+  },
+  {
+   "w": "accountability",
+   "en": "the duty to answer for what happened",
+   "ar": "مسؤولية",
+   "ex": "the accountability sits where it always sat"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many tools does the setup guide list, and what does the technical reference say?",
+   "options": [
+    "a) One hundred and one in the guide, seventy-four in the reference",
+    "b) Seventy-four in both",
+    "c) One hundred and four in the guide, one hundred and one in the reference"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the gap in the company's draft promise?",
+   "options": [
+    "a) It applies to nothing at all",
+    "b) It is written for new campaigns, while the guide also includes tools that update existing ones and move budgets",
+    "c) It only applies to images"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the piece say the assistant is arriving now?",
+   "options": [
+    "a) Because advertising revenue has grown sharply",
+    "b) Because regulators asked for it",
+    "c) Because an assistant makes a smaller advertising business easier to use"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.9,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 493,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 128.12,
+  "word_count": 359
+ }
+}
