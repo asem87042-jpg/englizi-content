@@ -1469,12 +1469,26 @@
    "audio": "audio/a1-die-waesche.mp3",
    "audioSha256": "112009df911c77e0eaf9865fd40040168edc3e66e117685da547836174905e28",
    "image": "images/a1-die-waesche.jpg"
+  },
+  {
+   "id": "a1-beim-baecker",
+   "ver": 1,
+   "level": "A1",
+   "title": "Beim Bäcker",
+   "category": "Daily Life",
+   "date": "2026-12-30",
+   "words": 97,
+   "durationS": 48.8,
+   "file": "articles/a1-beim-baecker.json",
+   "audio": "audio/a1-beim-baecker.mp3",
+   "audioSha256": "ca4b69cc90a033c41053ca63063b802429d7c59d744279680b1bc9f0fbe5dd11",
+   "image": "images/a1-beim-baecker.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 106,
+ "version": 107,
  "series": [
   {
    "id": "series-phrasal-verbs",
