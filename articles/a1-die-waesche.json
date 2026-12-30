@@ -1,0 +1,671 @@
+{
+ "id": "a1-die-waesche",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Die Wäsche",
+ "voice": "male (DE)",
+ "audio": "audio/a1-die-waesche.mp3",
+ "duration_s": 39.96,
+ "sentences": [
+  {
+   "text": "Die Wäsche",
+   "s": 0,
+   "e": 820,
+   "words": [
+    {
+     "w": "Die",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Wäsche",
+     "s": 420,
+     "e": 820
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag mache ich die Wäsche.",
+   "s": 1800,
+   "e": 4080,
+   "words": [
+    {
+     "w": "Am",
+     "s": 1800,
+     "e": 2360
+    },
+    {
+     "w": "Samstag",
+     "s": 2360,
+     "e": 2860
+    },
+    {
+     "w": "mache",
+     "s": 2860,
+     "e": 3380
+    },
+    {
+     "w": "ich",
+     "s": 3380,
+     "e": 3620
+    },
+    {
+     "w": "die",
+     "s": 3620,
+     "e": 3800
+    },
+    {
+     "w": "Wäsche.",
+     "s": 3800,
+     "e": 4080
+    }
+   ]
+  },
+  {
+   "text": "Die Maschine ist voll und ich habe keine Zeit.",
+   "s": 4900,
+   "e": 7920,
+   "words": [
+    {
+     "w": "Die",
+     "s": 4900,
+     "e": 5060
+    },
+    {
+     "w": "Maschine",
+     "s": 5060,
+     "e": 5540
+    },
+    {
+     "w": "ist",
+     "s": 5540,
+     "e": 5780
+    },
+    {
+     "w": "voll",
+     "s": 5780,
+     "e": 6200
+    },
+    {
+     "w": "und",
+     "s": 6200,
+     "e": 6800
+    },
+    {
+     "w": "ich",
+     "s": 6800,
+     "e": 7040
+    },
+    {
+     "w": "habe",
+     "s": 7040,
+     "e": 7280
+    },
+    {
+     "w": "keine",
+     "s": 7280,
+     "e": 7560
+    },
+    {
+     "w": "Zeit.",
+     "s": 7560,
+     "e": 7920
+    }
+   ]
+  },
+  {
+   "text": "Ich muss um zehn Uhr zur Arbeit.",
+   "s": 8780,
+   "e": 10440,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 8780,
+     "e": 8920
+    },
+    {
+     "w": "muss",
+     "s": 8920,
+     "e": 9060
+    },
+    {
+     "w": "um",
+     "s": 9060,
+     "e": 9220
+    },
+    {
+     "w": "zehn",
+     "s": 9220,
+     "e": 9370
+    },
+    {
+     "w": "Uhr",
+     "s": 9520,
+     "e": 9840
+    },
+    {
+     "w": "zur",
+     "s": 9840,
+     "e": 10100
+    },
+    {
+     "w": "Arbeit.",
+     "s": 10100,
+     "e": 10440
+    }
+   ]
+  },
+  {
+   "text": "Deshalb rufe ich meine Nachbarin an.",
+   "s": 11300,
+   "e": 13200,
+   "words": [
+    {
+     "w": "Deshalb",
+     "s": 11300,
+     "e": 11640
+    },
+    {
+     "w": "rufe",
+     "s": 11640,
+     "e": 12000
+    },
+    {
+     "w": "ich",
+     "s": 12000,
+     "e": 12220
+    },
+    {
+     "w": "meine",
+     "s": 12220,
+     "e": 12440
+    },
+    {
+     "w": "Nachbarin",
+     "s": 12440,
+     "e": 12980
+    },
+    {
+     "w": "an.",
+     "s": 12980,
+     "e": 13200
+    }
+   ]
+  },
+  {
+   "text": "Sie sagt: „Kein Problem. Ich hänge die Wäsche auf.“",
+   "s": 13940,
+   "e": 16980,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 13940,
+     "e": 14060
+    },
+    {
+     "w": "sagt:",
+     "s": 14060,
+     "e": 14340
+    },
+    {
+     "w": "„Kein",
+     "s": 14880,
+     "e": 15020
+    },
+    {
+     "w": "Problem.",
+     "s": 15020,
+     "e": 15340
+    },
+    {
+     "w": "Ich",
+     "s": 15860,
+     "e": 16040
+    },
+    {
+     "w": "hänge",
+     "s": 16040,
+     "e": 16260
+    },
+    {
+     "w": "die",
+     "s": 16260,
+     "e": 16440
+    },
+    {
+     "w": "Wäsche",
+     "s": 16440,
+     "e": 16660
+    },
+    {
+     "w": "auf.“",
+     "s": 16660,
+     "e": 16980
+    }
+   ]
+  },
+  {
+   "text": "Am Abend komme ich nach Hause.",
+   "s": 18040,
+   "e": 19680,
+   "words": [
+    {
+     "w": "Am",
+     "s": 18040,
+     "e": 18240
+    },
+    {
+     "w": "Abend",
+     "s": 18240,
+     "e": 18680
+    },
+    {
+     "w": "komme",
+     "s": 18680,
+     "e": 18940
+    },
+    {
+     "w": "ich",
+     "s": 18940,
+     "e": 19180
+    },
+    {
+     "w": "nach",
+     "s": 19180,
+     "e": 19340
+    },
+    {
+     "w": "Hause.",
+     "s": 19340,
+     "e": 19680
+    }
+   ]
+  },
+  {
+   "text": "Die Wäsche ist trocken und liegt auf dem Tisch.",
+   "s": 20500,
+   "e": 22980,
+   "words": [
+    {
+     "w": "Die",
+     "s": 20500,
+     "e": 20640
+    },
+    {
+     "w": "Wäsche",
+     "s": 20640,
+     "e": 20880
+    },
+    {
+     "w": "ist",
+     "s": 20880,
+     "e": 21120
+    },
+    {
+     "w": "trocken",
+     "s": 21120,
+     "e": 21540
+    },
+    {
+     "w": "und",
+     "s": 21540,
+     "e": 22040
+    },
+    {
+     "w": "liegt",
+     "s": 22040,
+     "e": 22280
+    },
+    {
+     "w": "auf",
+     "s": 22280,
+     "e": 22500
+    },
+    {
+     "w": "dem",
+     "s": 22500,
+     "e": 22680
+    },
+    {
+     "w": "Tisch.",
+     "s": 22680,
+     "e": 22980
+    }
+   ]
+  },
+  {
+   "text": "Ich nehme einen Korb und falte die Hemden.",
+   "s": 23900,
+   "e": 26080,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 23900,
+     "e": 24060
+    },
+    {
+     "w": "nehme",
+     "s": 24060,
+     "e": 24220
+    },
+    {
+     "w": "einen",
+     "s": 24220,
+     "e": 24480
+    },
+    {
+     "w": "Korb",
+     "s": 24480,
+     "e": 24980
+    },
+    {
+     "w": "und",
+     "s": 24980,
+     "e": 25140
+    },
+    {
+     "w": "falte",
+     "s": 25140,
+     "e": 25560
+    },
+    {
+     "w": "die",
+     "s": 25560,
+     "e": 25720
+    },
+    {
+     "w": "Hemden.",
+     "s": 25720,
+     "e": 26080
+    }
+   ]
+  },
+  {
+   "text": "Meine Nachbarin klopft an die Tür.",
+   "s": 26920,
+   "e": 28660,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 26920,
+     "e": 27200
+    },
+    {
+     "w": "Nachbarin",
+     "s": 27200,
+     "e": 27820
+    },
+    {
+     "w": "klopft",
+     "s": 27820,
+     "e": 28140
+    },
+    {
+     "w": "an",
+     "s": 28140,
+     "e": 28300
+    },
+    {
+     "w": "die",
+     "s": 28300,
+     "e": 28400
+    },
+    {
+     "w": "Tür.",
+     "s": 28400,
+     "e": 28660
+    }
+   ]
+  },
+  {
+   "text": "Sie sagt: „Hier ist dein Schlüssel. Danke für den Kuchen!“",
+   "s": 28660,
+   "e": 32640,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 28660,
+     "e": 29460
+    },
+    {
+     "w": "sagt:",
+     "s": 29460,
+     "e": 29720
+    },
+    {
+     "w": "„Hier",
+     "s": 30240,
+     "e": 30360
+    },
+    {
+     "w": "ist",
+     "s": 30360,
+     "e": 30580
+    },
+    {
+     "w": "dein",
+     "s": 30580,
+     "e": 30640
+    },
+    {
+     "w": "Schlüssel.",
+     "s": 30700,
+     "e": 31080
+    },
+    {
+     "w": "Danke",
+     "s": 31680,
+     "e": 31900
+    },
+    {
+     "w": "für",
+     "s": 31900,
+     "e": 32140
+    },
+    {
+     "w": "den",
+     "s": 32140,
+     "e": 32260
+    },
+    {
+     "w": "Kuchen!“",
+     "s": 32260,
+     "e": 32640
+    }
+   ]
+  },
+  {
+   "text": "Ich lache und sage: „Gern! Bis morgen!“",
+   "s": 33520,
+   "e": 36140,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 33520,
+     "e": 33660
+    },
+    {
+     "w": "lache",
+     "s": 33660,
+     "e": 33940
+    },
+    {
+     "w": "und",
+     "s": 33940,
+     "e": 34140
+    },
+    {
+     "w": "sage:",
+     "s": 34140,
+     "e": 34440
+    },
+    {
+     "w": "„Gern!",
+     "s": 35060,
+     "e": 35220
+    },
+    {
+     "w": "Bis",
+     "s": 35220,
+     "e": 35800
+    },
+    {
+     "w": "morgen!“",
+     "s": 35800,
+     "e": 36140
+    }
+   ]
+  },
+  {
+   "text": "Die Wäsche ist fertig und ich bin müde.",
+   "s": 37080,
+   "e": 39620,
+   "words": [
+    {
+     "w": "Die",
+     "s": 37080,
+     "e": 37260
+    },
+    {
+     "w": "Wäsche",
+     "s": 37260,
+     "e": 37520
+    },
+    {
+     "w": "ist",
+     "s": 37520,
+     "e": 37740
+    },
+    {
+     "w": "fertig",
+     "s": 37740,
+     "e": 38120
+    },
+    {
+     "w": "und",
+     "s": 38120,
+     "e": 38780
+    },
+    {
+     "w": "ich",
+     "s": 38780,
+     "e": 39020
+    },
+    {
+     "w": "bin",
+     "s": 39020,
+     "e": 39220
+    },
+    {
+     "w": "müde.",
+     "s": 39220,
+     "e": 39620
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Wäsche",
+   "en": "laundry, washing",
+   "ar": "غسيل",
+   "ex": "Am Samstag mache ich die Wäsche."
+  },
+  {
+   "w": "Maschine",
+   "en": "machine (here, the washing machine)",
+   "ar": "الغسالة",
+   "ex": "Die Maschine ist voll"
+  },
+  {
+   "w": "Arbeit",
+   "en": "work, job",
+   "ar": "شغل",
+   "ex": "Ich muss um zehn Uhr zur Arbeit."
+  },
+  {
+   "w": "trocken",
+   "en": "dry",
+   "ar": "ناشف",
+   "ex": "Die Wäsche ist trocken"
+  },
+  {
+   "w": "Tisch",
+   "en": "table",
+   "ar": "ترابيزة",
+   "ex": "liegt auf dem Tisch"
+  },
+  {
+   "w": "Korb",
+   "en": "basket",
+   "ar": "سلة",
+   "ex": "Ich nehme einen Korb"
+  },
+  {
+   "w": "falte",
+   "en": "I fold",
+   "ar": "بطبق",
+   "ex": "falte die Hemden"
+  },
+  {
+   "w": "Hemden",
+   "en": "shirts",
+   "ar": "قمصان",
+   "ex": "falte die Hemden"
+  },
+  {
+   "w": "Schlüssel",
+   "en": "key",
+   "ar": "مفتاح",
+   "ex": "Hier ist dein Schlüssel."
+  },
+  {
+   "w": "müde",
+   "en": "tired",
+   "ar": "تعبان",
+   "ex": "ich bin müde"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Warum ruft die Person die Nachbarin an?",
+   "options": [
+    "a) Sie muss zur Arbeit und die Wäsche ist noch nass",
+    "b) Sie hat keinen Schlüssel",
+    "c) Sie möchte einen Kuchen backen"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wo ist die Wäsche am Abend?",
+   "options": [
+    "a) In der Maschine",
+    "b) Auf dem Tisch",
+    "c) Im Korb"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was bringt die Nachbarin?",
+   "options": [
+    "a) Einen Kuchen",
+    "b) Einen Korb",
+    "c) Den Schlüssel"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.92,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 39.96,
+  "word_count": 93
+ }
+}
