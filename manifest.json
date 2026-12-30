@@ -1441,12 +1441,26 @@
    "audio": "audio/c1-the-affiliate-that-never-got-paid.mp3",
    "audioSha256": "451aca3b320ffaff6c8f9d413b328deef5d80dede30537cbf4c1cf132b7c2d3c",
    "image": "images/c1-the-affiliate-that-never-got-paid.jpg"
+  },
+  {
+   "id": "c1-the-markdown-on-ad-tech",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Markdown on Ad Tech",
+   "category": "Deep Dive",
+   "date": "2026-12-30",
+   "words": 363,
+   "durationS": 119.36,
+   "file": "articles/c1-the-markdown-on-ad-tech.json",
+   "audio": "audio/c1-the-markdown-on-ad-tech.mp3",
+   "audioSha256": "966edf586d1c1a7cfb13d3939e50524c2e3ff4bd26247f7b9777ebe593cc936c",
+   "image": "images/c1-the-markdown-on-ad-tech.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 104,
+ "version": 105,
  "series": [
   {
    "id": "series-phrasal-verbs",
