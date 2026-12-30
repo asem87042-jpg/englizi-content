@@ -1413,12 +1413,26 @@
    "audio": "audio/c1-the-agent-with-the-delete-key.mp3",
    "audioSha256": "f9db0b362845a9ac85b613d7595122787a7643a38f847f4b88cbe61c3d2efc7b",
    "image": "images/c1-the-agent-with-the-delete-key.jpg"
+  },
+  {
+   "id": "c1-the-brand-that-builds-its-own-brain",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Brand That Builds Its Own Brain",
+   "category": "Deep Dive",
+   "date": "2026-12-30",
+   "words": 360,
+   "durationS": 127.04,
+   "file": "articles/c1-the-brand-that-builds-its-own-brain.json",
+   "audio": "audio/c1-the-brand-that-builds-its-own-brain.mp3",
+   "audioSha256": "2d8b1087173c8acfdbce4fc31b72cdb92717edacc1d3881843c62b0efa8c9e2e",
+   "image": "images/c1-the-brand-that-builds-its-own-brain.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 102,
+ "version": 103,
  "series": [
   {
    "id": "series-phrasal-verbs",
