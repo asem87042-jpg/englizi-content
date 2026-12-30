@@ -1,0 +1,1930 @@
+{
+ "id": "c1-the-influencer-who-is-not-a-person",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Influencer Who Is Not a Person",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-influencer-who-is-not-a-person.mp3",
+ "duration_s": 122.12,
+ "sentences": [
+  {
+   "text": "The Influencer Who Is Not a Person",
+   "s": 0,
+   "e": 2520,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Influencer",
+     "s": 400,
+     "e": 1080
+    },
+    {
+     "w": "Who",
+     "s": 1080,
+     "e": 1480
+    },
+    {
+     "w": "Is",
+     "s": 1480,
+     "e": 1640
+    },
+    {
+     "w": "Not",
+     "s": 1640,
+     "e": 1940
+    },
+    {
+     "w": "a",
+     "s": 1940,
+     "e": 2160
+    },
+    {
+     "w": "Person",
+     "s": 2160,
+     "e": 2520
+    }
+   ]
+  },
+  {
+   "text": "Two years ago a synthetic face was the cheapest attention in marketing.",
+   "s": 3780,
+   "e": 7420,
+   "words": [
+    {
+     "w": "Two",
+     "s": 3780,
+     "e": 3840
+    },
+    {
+     "w": "years",
+     "s": 3840,
+     "e": 4080
+    },
+    {
+     "w": "ago",
+     "s": 4080,
+     "e": 4380
+    },
+    {
+     "w": "a",
+     "s": 4620,
+     "e": 4680
+    },
+    {
+     "w": "synthetic",
+     "s": 4680,
+     "e": 5100
+    },
+    {
+     "w": "face",
+     "s": 5100,
+     "e": 5520
+    },
+    {
+     "w": "was",
+     "s": 5520,
+     "e": 5820
+    },
+    {
+     "w": "the",
+     "s": 5820,
+     "e": 5980
+    },
+    {
+     "w": "cheapest",
+     "s": 5980,
+     "e": 6320
+    },
+    {
+     "w": "attention",
+     "s": 6320,
+     "e": 6700
+    },
+    {
+     "w": "in",
+     "s": 6700,
+     "e": 7080
+    },
+    {
+     "w": "marketing.",
+     "s": 7080,
+     "e": 7420
+    }
+   ]
+  },
+  {
+   "text": "You did not need a person, a schedule or a fee.",
+   "s": 8400,
+   "e": 11000,
+   "words": [
+    {
+     "w": "You",
+     "s": 8400,
+     "e": 8420
+    },
+    {
+     "w": "did",
+     "s": 8420,
+     "e": 8600
+    },
+    {
+     "w": "not",
+     "s": 8600,
+     "e": 8780
+    },
+    {
+     "w": "need",
+     "s": 8780,
+     "e": 8960
+    },
+    {
+     "w": "a",
+     "s": 8960,
+     "e": 9100
+    },
+    {
+     "w": "person,",
+     "s": 9100,
+     "e": 9420
+    },
+    {
+     "w": "a",
+     "s": 9760,
+     "e": 9860
+    },
+    {
+     "w": "schedule",
+     "s": 9860,
+     "e": 10220
+    },
+    {
+     "w": "or",
+     "s": 10500,
+     "e": 10660
+    },
+    {
+     "w": "a",
+     "s": 10660,
+     "e": 10780
+    },
+    {
+     "w": "fee.",
+     "s": 10780,
+     "e": 11000
+    }
+   ]
+  },
+  {
+   "text": "You needed a model, a prompt and somebody to post.",
+   "s": 11920,
+   "e": 15180,
+   "words": [
+    {
+     "w": "You",
+     "s": 11920,
+     "e": 12100
+    },
+    {
+     "w": "needed",
+     "s": 12100,
+     "e": 12400
+    },
+    {
+     "w": "a",
+     "s": 12400,
+     "e": 12640
+    },
+    {
+     "w": "model,",
+     "s": 12640,
+     "e": 12920
+    },
+    {
+     "w": "a",
+     "s": 13320,
+     "e": 13480
+    },
+    {
+     "w": "prompt",
+     "s": 13480,
+     "e": 13780
+    },
+    {
+     "w": "and",
+     "s": 14220,
+     "e": 14360
+    },
+    {
+     "w": "somebody",
+     "s": 14360,
+     "e": 14680
+    },
+    {
+     "w": "to",
+     "s": 14680,
+     "e": 14940
+    },
+    {
+     "w": "post.",
+     "s": 14940,
+     "e": 15180
+    }
+   ]
+  },
+  {
+   "text": "The numbers now say the audience has changed its mind.",
+   "s": 16420,
+   "e": 19600,
+   "words": [
+    {
+     "w": "The",
+     "s": 16420,
+     "e": 16680
+    },
+    {
+     "w": "numbers",
+     "s": 16680,
+     "e": 16940
+    },
+    {
+     "w": "now",
+     "s": 16940,
+     "e": 17240
+    },
+    {
+     "w": "say",
+     "s": 17240,
+     "e": 17560
+    },
+    {
+     "w": "the",
+     "s": 17560,
+     "e": 17920
+    },
+    {
+     "w": "audience",
+     "s": 17920,
+     "e": 18340
+    },
+    {
+     "w": "has",
+     "s": 18340,
+     "e": 18660
+    },
+    {
+     "w": "changed",
+     "s": 18660,
+     "e": 19040
+    },
+    {
+     "w": "its",
+     "s": 19040,
+     "e": 19260
+    },
+    {
+     "w": "mind.",
+     "s": 19260,
+     "e": 19600
+    }
+   ]
+  },
+  {
+   "text": "Consumer preference for content made by artificial creators has fallen to twenty-six per cent from sixty per cent in twenty twenty-three, and only eight of seventy-three tracked synthetic influencers are still growing.",
+   "s": 20880,
+   "e": 33280,
+   "words": [
+    {
+     "w": "Consumer",
+     "s": 20880,
+     "e": 21120
+    },
+    {
+     "w": "preference",
+     "s": 21120,
+     "e": 21580
+    },
+    {
+     "w": "for",
+     "s": 21580,
+     "e": 21880
+    },
+    {
+     "w": "content",
+     "s": 21880,
+     "e": 22340
+    },
+    {
+     "w": "made",
+     "s": 22340,
+     "e": 22680
+    },
+    {
+     "w": "by",
+     "s": 22680,
+     "e": 22920
+    },
+    {
+     "w": "artificial",
+     "s": 22920,
+     "e": 23360
+    },
+    {
+     "w": "creators",
+     "s": 23360,
+     "e": 23960
+    },
+    {
+     "w": "has",
+     "s": 23960,
+     "e": 24420
+    },
+    {
+     "w": "fallen",
+     "s": 24420,
+     "e": 24760
+    },
+    {
+     "w": "to",
+     "s": 24760,
+     "e": 25020
+    },
+    {
+     "w": "twenty-six",
+     "s": 25020,
+     "e": 25260
+    },
+    {
+     "w": "per",
+     "s": 25260,
+     "e": 25500
+    },
+    {
+     "w": "cent",
+     "s": 25500,
+     "e": 25740
+    },
+    {
+     "w": "from",
+     "s": 25980,
+     "e": 26440
+    },
+    {
+     "w": "sixty",
+     "s": 26440,
+     "e": 26630
+    },
+    {
+     "w": "per",
+     "s": 26630,
+     "e": 26820
+    },
+    {
+     "w": "cent",
+     "s": 26820,
+     "e": 27010
+    },
+    {
+     "w": "in",
+     "s": 27200,
+     "e": 27460
+    },
+    {
+     "w": "twenty",
+     "s": 27460,
+     "e": 27740
+    },
+    {
+     "w": "twenty-three,",
+     "s": 27740,
+     "e": 28020
+    },
+    {
+     "w": "and",
+     "s": 28300,
+     "e": 29060
+    },
+    {
+     "w": "only",
+     "s": 29060,
+     "e": 29300
+    },
+    {
+     "w": "eight",
+     "s": 29300,
+     "e": 29660
+    },
+    {
+     "w": "of",
+     "s": 29660,
+     "e": 29860
+    },
+    {
+     "w": "seventy-three",
+     "s": 29860,
+     "e": 30160
+    },
+    {
+     "w": "tracked",
+     "s": 30460,
+     "e": 30920
+    },
+    {
+     "w": "synthetic",
+     "s": 30920,
+     "e": 31520
+    },
+    {
+     "w": "influencers",
+     "s": 31520,
+     "e": 32220
+    },
+    {
+     "w": "are",
+     "s": 32220,
+     "e": 32600
+    },
+    {
+     "w": "still",
+     "s": 32600,
+     "e": 32900
+    },
+    {
+     "w": "growing.",
+     "s": 32900,
+     "e": 33280
+    }
+   ]
+  },
+  {
+   "text": "That is not a rounding error.",
+   "s": 34300,
+   "e": 35860,
+   "words": [
+    {
+     "w": "That",
+     "s": 34300,
+     "e": 34540
+    },
+    {
+     "w": "is",
+     "s": 34540,
+     "e": 34760
+    },
+    {
+     "w": "not",
+     "s": 34760,
+     "e": 35040
+    },
+    {
+     "w": "a",
+     "s": 35040,
+     "e": 35240
+    },
+    {
+     "w": "rounding",
+     "s": 35240,
+     "e": 35480
+    },
+    {
+     "w": "error.",
+     "s": 35480,
+     "e": 35860
+    }
+   ]
+  },
+  {
+   "text": "It is the end of a novelty premium, and novelty premiums always end the same way.",
+   "s": 36500,
+   "e": 41600,
+   "words": [
+    {
+     "w": "It",
+     "s": 36500,
+     "e": 36580
+    },
+    {
+     "w": "is",
+     "s": 36580,
+     "e": 36660
+    },
+    {
+     "w": "the",
+     "s": 36660,
+     "e": 36820
+    },
+    {
+     "w": "end",
+     "s": 36820,
+     "e": 37140
+    },
+    {
+     "w": "of",
+     "s": 37140,
+     "e": 37360
+    },
+    {
+     "w": "a",
+     "s": 37360,
+     "e": 37500
+    },
+    {
+     "w": "novelty",
+     "s": 37500,
+     "e": 37800
+    },
+    {
+     "w": "premium,",
+     "s": 37800,
+     "e": 38320
+    },
+    {
+     "w": "and",
+     "s": 38780,
+     "e": 39000
+    },
+    {
+     "w": "novelty",
+     "s": 39000,
+     "e": 39420
+    },
+    {
+     "w": "premiums",
+     "s": 39420,
+     "e": 39900
+    },
+    {
+     "w": "always",
+     "s": 39900,
+     "e": 40580
+    },
+    {
+     "w": "end",
+     "s": 40580,
+     "e": 40840
+    },
+    {
+     "w": "the",
+     "s": 40840,
+     "e": 41000
+    },
+    {
+     "w": "same",
+     "s": 41000,
+     "e": 41200
+    },
+    {
+     "w": "way.",
+     "s": 41200,
+     "e": 41600
+    }
+   ]
+  },
+  {
+   "text": "The first time an audience sees something new, it pays attention to the newness.",
+   "s": 42640,
+   "e": 46500,
+   "words": [
+    {
+     "w": "The",
+     "s": 42640,
+     "e": 42780
+    },
+    {
+     "w": "first",
+     "s": 42780,
+     "e": 43000
+    },
+    {
+     "w": "time",
+     "s": 43000,
+     "e": 43260
+    },
+    {
+     "w": "an",
+     "s": 43260,
+     "e": 43440
+    },
+    {
+     "w": "audience",
+     "s": 43440,
+     "e": 43740
+    },
+    {
+     "w": "sees",
+     "s": 43740,
+     "e": 44020
+    },
+    {
+     "w": "something",
+     "s": 44020,
+     "e": 44360
+    },
+    {
+     "w": "new,",
+     "s": 44360,
+     "e": 44640
+    },
+    {
+     "w": "it",
+     "s": 44860,
+     "e": 45000
+    },
+    {
+     "w": "pays",
+     "s": 45000,
+     "e": 45220
+    },
+    {
+     "w": "attention",
+     "s": 45220,
+     "e": 45540
+    },
+    {
+     "w": "to",
+     "s": 45540,
+     "e": 45940
+    },
+    {
+     "w": "the",
+     "s": 45940,
+     "e": 46080
+    },
+    {
+     "w": "newness.",
+     "s": 46080,
+     "e": 46500
+    }
+   ]
+  },
+  {
+   "text": "The second time it pays attention to the thing.",
+   "s": 47160,
+   "e": 49800,
+   "words": [
+    {
+     "w": "The",
+     "s": 47160,
+     "e": 47400
+    },
+    {
+     "w": "second",
+     "s": 47400,
+     "e": 47640
+    },
+    {
+     "w": "time",
+     "s": 47640,
+     "e": 48000
+    },
+    {
+     "w": "it",
+     "s": 48200,
+     "e": 48420
+    },
+    {
+     "w": "pays",
+     "s": 48420,
+     "e": 48660
+    },
+    {
+     "w": "attention",
+     "s": 48660,
+     "e": 49020
+    },
+    {
+     "w": "to",
+     "s": 49020,
+     "e": 49400
+    },
+    {
+     "w": "the",
+     "s": 49400,
+     "e": 49560
+    },
+    {
+     "w": "thing.",
+     "s": 49560,
+     "e": 49800
+    }
+   ]
+  },
+  {
+   "text": "If the thing is a face that has no life behind it, the second visit is where the audience leaves.",
+   "s": 50820,
+   "e": 56060,
+   "words": [
+    {
+     "w": "If",
+     "s": 50820,
+     "e": 51100
+    },
+    {
+     "w": "the",
+     "s": 51100,
+     "e": 51260
+    },
+    {
+     "w": "thing",
+     "s": 51260,
+     "e": 51480
+    },
+    {
+     "w": "is",
+     "s": 51480,
+     "e": 51700
+    },
+    {
+     "w": "a",
+     "s": 51700,
+     "e": 51880
+    },
+    {
+     "w": "face",
+     "s": 51880,
+     "e": 52080
+    },
+    {
+     "w": "that",
+     "s": 52080,
+     "e": 52320
+    },
+    {
+     "w": "has",
+     "s": 52320,
+     "e": 52460
+    },
+    {
+     "w": "no",
+     "s": 52460,
+     "e": 52740
+    },
+    {
+     "w": "life",
+     "s": 52740,
+     "e": 53040
+    },
+    {
+     "w": "behind",
+     "s": 53040,
+     "e": 53400
+    },
+    {
+     "w": "it,",
+     "s": 53400,
+     "e": 53700
+    },
+    {
+     "w": "the",
+     "s": 53880,
+     "e": 54060
+    },
+    {
+     "w": "second",
+     "s": 54060,
+     "e": 54360
+    },
+    {
+     "w": "visit",
+     "s": 54360,
+     "e": 54660
+    },
+    {
+     "w": "is",
+     "s": 54660,
+     "e": 54920
+    },
+    {
+     "w": "where",
+     "s": 54920,
+     "e": 55080
+    },
+    {
+     "w": "the",
+     "s": 55080,
+     "e": 55240
+    },
+    {
+     "w": "audience",
+     "s": 55240,
+     "e": 55580
+    },
+    {
+     "w": "leaves.",
+     "s": 55580,
+     "e": 56060
+    }
+   ]
+  },
+  {
+   "text": "There is a lesson here that has nothing to do with technology and everything to do with why people follow anybody.",
+   "s": 57240,
+   "e": 63300,
+   "words": [
+    {
+     "w": "There",
+     "s": 57240,
+     "e": 57420
+    },
+    {
+     "w": "is",
+     "s": 57420,
+     "e": 57560
+    },
+    {
+     "w": "a",
+     "s": 57560,
+     "e": 57700
+    },
+    {
+     "w": "lesson",
+     "s": 57700,
+     "e": 57940
+    },
+    {
+     "w": "here",
+     "s": 57940,
+     "e": 58280
+    },
+    {
+     "w": "that",
+     "s": 58280,
+     "e": 58520
+    },
+    {
+     "w": "has",
+     "s": 58520,
+     "e": 58640
+    },
+    {
+     "w": "nothing",
+     "s": 58640,
+     "e": 58960
+    },
+    {
+     "w": "to",
+     "s": 58960,
+     "e": 59160
+    },
+    {
+     "w": "do",
+     "s": 59160,
+     "e": 59320
+    },
+    {
+     "w": "with",
+     "s": 59320,
+     "e": 59540
+    },
+    {
+     "w": "technology",
+     "s": 59540,
+     "e": 60120
+    },
+    {
+     "w": "and",
+     "s": 60120,
+     "e": 60560
+    },
+    {
+     "w": "everything",
+     "s": 60560,
+     "e": 60980
+    },
+    {
+     "w": "to",
+     "s": 60980,
+     "e": 61280
+    },
+    {
+     "w": "do",
+     "s": 61280,
+     "e": 61460
+    },
+    {
+     "w": "with",
+     "s": 61460,
+     "e": 61720
+    },
+    {
+     "w": "why",
+     "s": 61720,
+     "e": 62020
+    },
+    {
+     "w": "people",
+     "s": 62020,
+     "e": 62380
+    },
+    {
+     "w": "follow",
+     "s": 62380,
+     "e": 62800
+    },
+    {
+     "w": "anybody.",
+     "s": 62800,
+     "e": 63300
+    }
+   ]
+  },
+  {
+   "text": "They follow a person because something is at stake for that person.",
+   "s": 64380,
+   "e": 67580,
+   "words": [
+    {
+     "w": "They",
+     "s": 64380,
+     "e": 64540
+    },
+    {
+     "w": "follow",
+     "s": 64540,
+     "e": 64820
+    },
+    {
+     "w": "a",
+     "s": 64820,
+     "e": 65040
+    },
+    {
+     "w": "person",
+     "s": 65040,
+     "e": 65320
+    },
+    {
+     "w": "because",
+     "s": 65320,
+     "e": 65680
+    },
+    {
+     "w": "something",
+     "s": 65680,
+     "e": 66060
+    },
+    {
+     "w": "is",
+     "s": 66060,
+     "e": 66320
+    },
+    {
+     "w": "at",
+     "s": 66320,
+     "e": 66460
+    },
+    {
+     "w": "stake",
+     "s": 66460,
+     "e": 66820
+    },
+    {
+     "w": "for",
+     "s": 66820,
+     "e": 67080
+    },
+    {
+     "w": "that",
+     "s": 67080,
+     "e": 67240
+    },
+    {
+     "w": "person.",
+     "s": 67240,
+     "e": 67580
+    }
+   ]
+  },
+  {
+   "text": "A recommendation costs the recommender something, even if it is only their taste, and the audience can feel whether that cost is real.",
+   "s": 68540,
+   "e": 76160,
+   "words": [
+    {
+     "w": "A",
+     "s": 68540,
+     "e": 68680
+    },
+    {
+     "w": "recommendation",
+     "s": 68680,
+     "e": 69060
+    },
+    {
+     "w": "costs",
+     "s": 69060,
+     "e": 69740
+    },
+    {
+     "w": "the",
+     "s": 69740,
+     "e": 70080
+    },
+    {
+     "w": "recommender",
+     "s": 70080,
+     "e": 70560
+    },
+    {
+     "w": "something,",
+     "s": 70560,
+     "e": 70960
+    },
+    {
+     "w": "even",
+     "s": 71340,
+     "e": 71580
+    },
+    {
+     "w": "if",
+     "s": 71580,
+     "e": 71800
+    },
+    {
+     "w": "it",
+     "s": 71800,
+     "e": 71880
+    },
+    {
+     "w": "is",
+     "s": 71880,
+     "e": 71980
+    },
+    {
+     "w": "only",
+     "s": 71980,
+     "e": 72280
+    },
+    {
+     "w": "their",
+     "s": 72280,
+     "e": 72500
+    },
+    {
+     "w": "taste,",
+     "s": 72500,
+     "e": 72820
+    },
+    {
+     "w": "and",
+     "s": 73700,
+     "e": 73860
+    },
+    {
+     "w": "the",
+     "s": 73860,
+     "e": 73980
+    },
+    {
+     "w": "audience",
+     "s": 73980,
+     "e": 74300
+    },
+    {
+     "w": "can",
+     "s": 74300,
+     "e": 74540
+    },
+    {
+     "w": "feel",
+     "s": 74540,
+     "e": 74860
+    },
+    {
+     "w": "whether",
+     "s": 74860,
+     "e": 75120
+    },
+    {
+     "w": "that",
+     "s": 75120,
+     "e": 75380
+    },
+    {
+     "w": "cost",
+     "s": 75380,
+     "e": 75660
+    },
+    {
+     "w": "is",
+     "s": 75660,
+     "e": 75900
+    },
+    {
+     "w": "real.",
+     "s": 75900,
+     "e": 76160
+    }
+   ]
+  },
+  {
+   "text": "A synthetic creator can imitate the voice of someone with something at stake, but not the stake itself.",
+   "s": 77080,
+   "e": 82580,
+   "words": [
+    {
+     "w": "A",
+     "s": 77080,
+     "e": 77400
+    },
+    {
+     "w": "synthetic",
+     "s": 77400,
+     "e": 77800
+    },
+    {
+     "w": "creator",
+     "s": 77800,
+     "e": 78200
+    },
+    {
+     "w": "can",
+     "s": 78200,
+     "e": 78460
+    },
+    {
+     "w": "imitate",
+     "s": 78460,
+     "e": 78860
+    },
+    {
+     "w": "the",
+     "s": 78860,
+     "e": 79120
+    },
+    {
+     "w": "voice",
+     "s": 79120,
+     "e": 79420
+    },
+    {
+     "w": "of",
+     "s": 79420,
+     "e": 79740
+    },
+    {
+     "w": "someone",
+     "s": 79740,
+     "e": 80040
+    },
+    {
+     "w": "with",
+     "s": 80040,
+     "e": 80220
+    },
+    {
+     "w": "something",
+     "s": 80220,
+     "e": 80520
+    },
+    {
+     "w": "at",
+     "s": 80520,
+     "e": 80680
+    },
+    {
+     "w": "stake,",
+     "s": 80680,
+     "e": 80960
+    },
+    {
+     "w": "but",
+     "s": 81320,
+     "e": 81480
+    },
+    {
+     "w": "not",
+     "s": 81480,
+     "e": 81700
+    },
+    {
+     "w": "the",
+     "s": 81700,
+     "e": 81840
+    },
+    {
+     "w": "stake",
+     "s": 81840,
+     "e": 82160
+    },
+    {
+     "w": "itself.",
+     "s": 82160,
+     "e": 82580
+    }
+   ]
+  },
+  {
+   "text": "Which is why the useful application of this technology turned out to be behind the camera rather than in front of it.",
+   "s": 83580,
+   "e": 89580,
+   "words": [
+    {
+     "w": "Which",
+     "s": 83580,
+     "e": 83800
+    },
+    {
+     "w": "is",
+     "s": 83800,
+     "e": 83940
+    },
+    {
+     "w": "why",
+     "s": 83940,
+     "e": 84120
+    },
+    {
+     "w": "the",
+     "s": 84120,
+     "e": 84260
+    },
+    {
+     "w": "useful",
+     "s": 84260,
+     "e": 84660
+    },
+    {
+     "w": "application",
+     "s": 84660,
+     "e": 85160
+    },
+    {
+     "w": "of",
+     "s": 85160,
+     "e": 85400
+    },
+    {
+     "w": "this",
+     "s": 85400,
+     "e": 85540
+    },
+    {
+     "w": "technology",
+     "s": 85540,
+     "e": 86060
+    },
+    {
+     "w": "turned",
+     "s": 86060,
+     "e": 86480
+    },
+    {
+     "w": "out",
+     "s": 86480,
+     "e": 86700
+    },
+    {
+     "w": "to",
+     "s": 86700,
+     "e": 86840
+    },
+    {
+     "w": "be",
+     "s": 86840,
+     "e": 87100
+    },
+    {
+     "w": "behind",
+     "s": 87100,
+     "e": 87480
+    },
+    {
+     "w": "the",
+     "s": 87480,
+     "e": 87680
+    },
+    {
+     "w": "camera",
+     "s": 87680,
+     "e": 88080
+    },
+    {
+     "w": "rather",
+     "s": 88080,
+     "e": 88500
+    },
+    {
+     "w": "than",
+     "s": 88500,
+     "e": 88800
+    },
+    {
+     "w": "in",
+     "s": 88800,
+     "e": 88940
+    },
+    {
+     "w": "front",
+     "s": 88940,
+     "e": 89100
+    },
+    {
+     "w": "of",
+     "s": 89100,
+     "e": 89260
+    },
+    {
+     "w": "it.",
+     "s": 89260,
+     "e": 89580
+    }
+   ]
+  },
+  {
+   "text": "Editing, versioning, translating, generating fifty variants of a product shot for fifty markets: the work is cheaper and nobody has to trust a face.",
+   "s": 90600,
+   "e": 99540,
+   "words": [
+    {
+     "w": "Editing,",
+     "s": 90600,
+     "e": 90680
+    },
+    {
+     "w": "versioning,",
+     "s": 91140,
+     "e": 91600
+    },
+    {
+     "w": "translating,",
+     "s": 91960,
+     "e": 92440
+    },
+    {
+     "w": "generating",
+     "s": 93040,
+     "e": 93400
+    },
+    {
+     "w": "fifty",
+     "s": 93400,
+     "e": 93640
+    },
+    {
+     "w": "variants",
+     "s": 93880,
+     "e": 94300
+    },
+    {
+     "w": "of",
+     "s": 94300,
+     "e": 94500
+    },
+    {
+     "w": "a",
+     "s": 94500,
+     "e": 94640
+    },
+    {
+     "w": "product",
+     "s": 94640,
+     "e": 94920
+    },
+    {
+     "w": "shot",
+     "s": 94920,
+     "e": 95220
+    },
+    {
+     "w": "for",
+     "s": 95220,
+     "e": 95480
+    },
+    {
+     "w": "fifty",
+     "s": 95480,
+     "e": 95630
+    },
+    {
+     "w": "markets:",
+     "s": 95780,
+     "e": 96200
+    },
+    {
+     "w": "the",
+     "s": 96660,
+     "e": 96880
+    },
+    {
+     "w": "work",
+     "s": 96880,
+     "e": 97100
+    },
+    {
+     "w": "is",
+     "s": 97100,
+     "e": 97300
+    },
+    {
+     "w": "cheaper",
+     "s": 97300,
+     "e": 97640
+    },
+    {
+     "w": "and",
+     "s": 97640,
+     "e": 98100
+    },
+    {
+     "w": "nobody",
+     "s": 98100,
+     "e": 98420
+    },
+    {
+     "w": "has",
+     "s": 98420,
+     "e": 98760
+    },
+    {
+     "w": "to",
+     "s": 98760,
+     "e": 98920
+    },
+    {
+     "w": "trust",
+     "s": 98920,
+     "e": 99140
+    },
+    {
+     "w": "a",
+     "s": 99140,
+     "e": 99300
+    },
+    {
+     "w": "face.",
+     "s": 99300,
+     "e": 99540
+    }
+   ]
+  },
+  {
+   "text": "Brands that spent the last two years building a following around a character who does not exist now own an asset whose value depends on a preference that has halved.",
+   "s": 100940,
+   "e": 109300,
+   "words": [
+    {
+     "w": "Brands",
+     "s": 100940,
+     "e": 101020
+    },
+    {
+     "w": "that",
+     "s": 101020,
+     "e": 101120
+    },
+    {
+     "w": "spent",
+     "s": 101120,
+     "e": 101380
+    },
+    {
+     "w": "the",
+     "s": 101380,
+     "e": 101560
+    },
+    {
+     "w": "last",
+     "s": 101560,
+     "e": 101800
+    },
+    {
+     "w": "two",
+     "s": 101800,
+     "e": 102040
+    },
+    {
+     "w": "years",
+     "s": 102040,
+     "e": 102340
+    },
+    {
+     "w": "building",
+     "s": 102340,
+     "e": 102660
+    },
+    {
+     "w": "a",
+     "s": 102660,
+     "e": 102880
+    },
+    {
+     "w": "following",
+     "s": 102880,
+     "e": 103240
+    },
+    {
+     "w": "around",
+     "s": 103240,
+     "e": 103600
+    },
+    {
+     "w": "a",
+     "s": 103600,
+     "e": 103780
+    },
+    {
+     "w": "character",
+     "s": 103780,
+     "e": 104100
+    },
+    {
+     "w": "who",
+     "s": 104100,
+     "e": 104400
+    },
+    {
+     "w": "does",
+     "s": 104400,
+     "e": 104600
+    },
+    {
+     "w": "not",
+     "s": 104600,
+     "e": 104800
+    },
+    {
+     "w": "exist",
+     "s": 104800,
+     "e": 105200
+    },
+    {
+     "w": "now",
+     "s": 105200,
+     "e": 105760
+    },
+    {
+     "w": "own",
+     "s": 105760,
+     "e": 106060
+    },
+    {
+     "w": "an",
+     "s": 106060,
+     "e": 106200
+    },
+    {
+     "w": "asset",
+     "s": 106200,
+     "e": 106600
+    },
+    {
+     "w": "whose",
+     "s": 106600,
+     "e": 106900
+    },
+    {
+     "w": "value",
+     "s": 106900,
+     "e": 107260
+    },
+    {
+     "w": "depends",
+     "s": 107260,
+     "e": 107640
+    },
+    {
+     "w": "on",
+     "s": 107640,
+     "e": 107900
+    },
+    {
+     "w": "a",
+     "s": 107900,
+     "e": 108020
+    },
+    {
+     "w": "preference",
+     "s": 108020,
+     "e": 108360
+    },
+    {
+     "w": "that",
+     "s": 108360,
+     "e": 108640
+    },
+    {
+     "w": "has",
+     "s": 108640,
+     "e": 108710
+    },
+    {
+     "w": "halved.",
+     "s": 108780,
+     "e": 109300
+    }
+   ]
+  },
+  {
+   "text": "The ones that used the tools to make real people's work cheaper and faster kept the trust and lost the cost.",
+   "s": 110200,
+   "e": 115980,
+   "words": [
+    {
+     "w": "The",
+     "s": 110200,
+     "e": 110320
+    },
+    {
+     "w": "ones",
+     "s": 110320,
+     "e": 110500
+    },
+    {
+     "w": "that",
+     "s": 110500,
+     "e": 110680
+    },
+    {
+     "w": "used",
+     "s": 110680,
+     "e": 110790
+    },
+    {
+     "w": "the",
+     "s": 110900,
+     "e": 111080
+    },
+    {
+     "w": "tools",
+     "s": 111080,
+     "e": 111360
+    },
+    {
+     "w": "to",
+     "s": 111360,
+     "e": 111560
+    },
+    {
+     "w": "make",
+     "s": 111560,
+     "e": 111700
+    },
+    {
+     "w": "real",
+     "s": 111700,
+     "e": 111960
+    },
+    {
+     "w": "people's",
+     "s": 111960,
+     "e": 112420
+    },
+    {
+     "w": "work",
+     "s": 112420,
+     "e": 112600
+    },
+    {
+     "w": "cheaper",
+     "s": 112600,
+     "e": 113000
+    },
+    {
+     "w": "and",
+     "s": 113000,
+     "e": 113260
+    },
+    {
+     "w": "faster",
+     "s": 113260,
+     "e": 113700
+    },
+    {
+     "w": "kept",
+     "s": 113700,
+     "e": 114300
+    },
+    {
+     "w": "the",
+     "s": 114300,
+     "e": 114500
+    },
+    {
+     "w": "trust",
+     "s": 114500,
+     "e": 114820
+    },
+    {
+     "w": "and",
+     "s": 114820,
+     "e": 115200
+    },
+    {
+     "w": "lost",
+     "s": 115200,
+     "e": 115480
+    },
+    {
+     "w": "the",
+     "s": 115480,
+     "e": 115680
+    },
+    {
+     "w": "cost.",
+     "s": 115680,
+     "e": 115980
+    }
+   ]
+  },
+  {
+   "text": "That is the version that survives contact with an audience, and it was always going to be.",
+   "s": 116900,
+   "e": 121680,
+   "words": [
+    {
+     "w": "That",
+     "s": 116900,
+     "e": 117240
+    },
+    {
+     "w": "is",
+     "s": 117240,
+     "e": 117440
+    },
+    {
+     "w": "the",
+     "s": 117440,
+     "e": 117580
+    },
+    {
+     "w": "version",
+     "s": 117580,
+     "e": 117840
+    },
+    {
+     "w": "that",
+     "s": 117840,
+     "e": 118080
+    },
+    {
+     "w": "survives",
+     "s": 118080,
+     "e": 118420
+    },
+    {
+     "w": "contact",
+     "s": 118420,
+     "e": 118940
+    },
+    {
+     "w": "with",
+     "s": 118940,
+     "e": 119200
+    },
+    {
+     "w": "an",
+     "s": 119200,
+     "e": 119320
+    },
+    {
+     "w": "audience,",
+     "s": 119320,
+     "e": 119700
+    },
+    {
+     "w": "and",
+     "s": 119700,
+     "e": 120300
+    },
+    {
+     "w": "it",
+     "s": 120300,
+     "e": 120420
+    },
+    {
+     "w": "was",
+     "s": 120420,
+     "e": 120600
+    },
+    {
+     "w": "always",
+     "s": 120600,
+     "e": 121080
+    },
+    {
+     "w": "going",
+     "s": 121080,
+     "e": 121360
+    },
+    {
+     "w": "to",
+     "s": 121360,
+     "e": 121560
+    },
+    {
+     "w": "be.",
+     "s": 121560,
+     "e": 121680
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "synthetic",
+   "en": "made artificially rather than by a person",
+   "ar": "مصنّع/مصطنع",
+   "ex": "a synthetic face was the cheapest attention"
+  },
+  {
+   "w": "novelty",
+   "en": "the quality of being new",
+   "ar": "جدة/طزاجة",
+   "ex": "the end of a novelty premium"
+  },
+  {
+   "w": "premium",
+   "en": "an extra amount paid for something special",
+   "ar": "علاوة",
+   "ex": "the end of a novelty premium"
+  },
+  {
+   "w": "audience",
+   "en": "the people who watch or read",
+   "ar": "الجمهور",
+   "ex": "the audience has changed its mind"
+  },
+  {
+   "w": "tracked",
+   "en": "followed and measured over time",
+   "ar": "متابع/مرصود",
+   "ex": "seventy-three tracked synthetic influencers"
+  },
+  {
+   "w": "stake",
+   "en": "something a person can lose or gain",
+   "ar": "مصلحة/شيء على المحك",
+   "ex": "something is at stake for that person"
+  },
+  {
+   "w": "imitate",
+   "en": "to copy the way something is done",
+   "ar": "يقلّد",
+   "ex": "can imitate the voice"
+  },
+  {
+   "w": "variants",
+   "en": "different versions of the same thing",
+   "ar": "نسخ مختلفة",
+   "ex": "fifty variants of a product shot"
+  },
+  {
+   "w": "asset",
+   "en": "something of value that is owned",
+   "ar": "أصل",
+   "ex": "now own an asset whose value depends"
+  },
+  {
+   "w": "halved",
+   "en": "cut to half its size",
+   "ar": "اتنصّف",
+   "ex": "a preference that has halved"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What has happened to consumer preference for content made by artificial creators?",
+   "options": [
+    "a) It fell to twenty-six per cent from sixty per cent in twenty twenty-three",
+    "b) It doubled in two years",
+    "c) It stayed exactly the same"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say audiences leave on the second visit?",
+   "options": [
+    "a) Because the technology is expensive",
+    "b) Because they come for the newness the first time and for the thing itself afterwards, and a face with no life behind it has nothing to offer",
+    "c) Because the posts are too short"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Where does the piece say the technology is most useful?",
+   "options": [
+    "a) In front of the camera, replacing people",
+    "b) In advertising regulation",
+    "c) Behind the camera, making real people's work cheaper and faster"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.22,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 880,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 122.12,
+  "word_count": 335
+ }
+}
