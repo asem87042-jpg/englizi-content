@@ -1,0 +1,2070 @@
+{
+ "id": "c1-the-markdown-on-ad-tech",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Markdown on Ad Tech",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-markdown-on-ad-tech.mp3",
+ "duration_s": 119.36,
+ "sentences": [
+  {
+   "text": "The Markdown on Ad Tech",
+   "s": 0,
+   "e": 1920,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Markdown",
+     "s": 380,
+     "e": 960
+    },
+    {
+     "w": "on",
+     "s": 960,
+     "e": 1300
+    },
+    {
+     "w": "Ad",
+     "s": 1300,
+     "e": 1600
+    },
+    {
+     "w": "Tech",
+     "s": 1600,
+     "e": 1920
+    }
+   ]
+  },
+  {
+   "text": "An industry that once sold for extraordinary multiples is now selling at a discount, and the count of deals is down too.",
+   "s": 2780,
+   "e": 9740,
+   "words": [
+    {
+     "w": "An",
+     "s": 2780,
+     "e": 2900
+    },
+    {
+     "w": "industry",
+     "s": 2900,
+     "e": 3260
+    },
+    {
+     "w": "that",
+     "s": 3260,
+     "e": 3540
+    },
+    {
+     "w": "once",
+     "s": 3540,
+     "e": 3780
+    },
+    {
+     "w": "sold",
+     "s": 3780,
+     "e": 4080
+    },
+    {
+     "w": "for",
+     "s": 4080,
+     "e": 4340
+    },
+    {
+     "w": "extraordinary",
+     "s": 4340,
+     "e": 5040
+    },
+    {
+     "w": "multiples",
+     "s": 5040,
+     "e": 5720
+    },
+    {
+     "w": "is",
+     "s": 5720,
+     "e": 6080
+    },
+    {
+     "w": "now",
+     "s": 6080,
+     "e": 6340
+    },
+    {
+     "w": "selling",
+     "s": 6340,
+     "e": 6740
+    },
+    {
+     "w": "at",
+     "s": 6740,
+     "e": 6960
+    },
+    {
+     "w": "a",
+     "s": 6960,
+     "e": 7120
+    },
+    {
+     "w": "discount,",
+     "s": 7120,
+     "e": 7480
+    },
+    {
+     "w": "and",
+     "s": 8060,
+     "e": 8200
+    },
+    {
+     "w": "the",
+     "s": 8200,
+     "e": 8320
+    },
+    {
+     "w": "count",
+     "s": 8320,
+     "e": 8520
+    },
+    {
+     "w": "of",
+     "s": 8520,
+     "e": 8720
+    },
+    {
+     "w": "deals",
+     "s": 8720,
+     "e": 8960
+    },
+    {
+     "w": "is",
+     "s": 8960,
+     "e": 9220
+    },
+    {
+     "w": "down",
+     "s": 9220,
+     "e": 9440
+    },
+    {
+     "w": "too.",
+     "s": 9440,
+     "e": 9740
+    }
+   ]
+  },
+  {
+   "text": "One independent tally puts the number of advertising technology deals at two hundred and sixty-four through early December, eleven per cent below the year before, with prices far under the peaks of a few years ago.",
+   "s": 10920,
+   "e": 22820,
+   "words": [
+    {
+     "w": "One",
+     "s": 10920,
+     "e": 11160
+    },
+    {
+     "w": "independent",
+     "s": 11160,
+     "e": 11700
+    },
+    {
+     "w": "tally",
+     "s": 11700,
+     "e": 12120
+    },
+    {
+     "w": "puts",
+     "s": 12120,
+     "e": 12380
+    },
+    {
+     "w": "the",
+     "s": 12380,
+     "e": 12600
+    },
+    {
+     "w": "number",
+     "s": 12600,
+     "e": 12720
+    },
+    {
+     "w": "of",
+     "s": 12720,
+     "e": 12960
+    },
+    {
+     "w": "advertising",
+     "s": 12960,
+     "e": 13480
+    },
+    {
+     "w": "technology",
+     "s": 13480,
+     "e": 14040
+    },
+    {
+     "w": "deals",
+     "s": 14040,
+     "e": 14560
+    },
+    {
+     "w": "at",
+     "s": 14560,
+     "e": 14880
+    },
+    {
+     "w": "two",
+     "s": 14880,
+     "e": 15060
+    },
+    {
+     "w": "hundred",
+     "s": 15060,
+     "e": 15240
+    },
+    {
+     "w": "and",
+     "s": 15240,
+     "e": 15420
+    },
+    {
+     "w": "sixty-four",
+     "s": 15420,
+     "e": 15600
+    },
+    {
+     "w": "through",
+     "s": 15780,
+     "e": 16620
+    },
+    {
+     "w": "early",
+     "s": 16620,
+     "e": 16940
+    },
+    {
+     "w": "December,",
+     "s": 16940,
+     "e": 17400
+    },
+    {
+     "w": "eleven",
+     "s": 17400,
+     "e": 17700
+    },
+    {
+     "w": "per",
+     "s": 17700,
+     "e": 18000
+    },
+    {
+     "w": "cent",
+     "s": 18000,
+     "e": 18300
+    },
+    {
+     "w": "below",
+     "s": 18600,
+     "e": 18980
+    },
+    {
+     "w": "the",
+     "s": 18980,
+     "e": 19240
+    },
+    {
+     "w": "year",
+     "s": 19240,
+     "e": 19380
+    },
+    {
+     "w": "before,",
+     "s": 19380,
+     "e": 19780
+    },
+    {
+     "w": "with",
+     "s": 20120,
+     "e": 20380
+    },
+    {
+     "w": "prices",
+     "s": 20380,
+     "e": 20760
+    },
+    {
+     "w": "far",
+     "s": 20760,
+     "e": 21220
+    },
+    {
+     "w": "under",
+     "s": 21220,
+     "e": 21480
+    },
+    {
+     "w": "the",
+     "s": 21480,
+     "e": 21600
+    },
+    {
+     "w": "peaks",
+     "s": 21600,
+     "e": 21840
+    },
+    {
+     "w": "of",
+     "s": 21840,
+     "e": 22020
+    },
+    {
+     "w": "a",
+     "s": 22020,
+     "e": 22140
+    },
+    {
+     "w": "few",
+     "s": 22140,
+     "e": 22280
+    },
+    {
+     "w": "years",
+     "s": 22280,
+     "e": 22500
+    },
+    {
+     "w": "ago.",
+     "s": 22500,
+     "e": 22820
+    }
+   ]
+  },
+  {
+   "text": "The easy reading is that the sector fell out of fashion.",
+   "s": 23680,
+   "e": 26580,
+   "words": [
+    {
+     "w": "The",
+     "s": 23680,
+     "e": 24080
+    },
+    {
+     "w": "easy",
+     "s": 24080,
+     "e": 24400
+    },
+    {
+     "w": "reading",
+     "s": 24400,
+     "e": 24760
+    },
+    {
+     "w": "is",
+     "s": 24760,
+     "e": 25040
+    },
+    {
+     "w": "that",
+     "s": 25040,
+     "e": 25180
+    },
+    {
+     "w": "the",
+     "s": 25180,
+     "e": 25320
+    },
+    {
+     "w": "sector",
+     "s": 25320,
+     "e": 25620
+    },
+    {
+     "w": "fell",
+     "s": 25620,
+     "e": 25900
+    },
+    {
+     "w": "out",
+     "s": 25900,
+     "e": 26080
+    },
+    {
+     "w": "of",
+     "s": 26080,
+     "e": 26200
+    },
+    {
+     "w": "fashion.",
+     "s": 26200,
+     "e": 26580
+    }
+   ]
+  },
+  {
+   "text": "The more useful reading is that the buyer changed.",
+   "s": 27100,
+   "e": 30160,
+   "words": [
+    {
+     "w": "The",
+     "s": 27100,
+     "e": 27580
+    },
+    {
+     "w": "more",
+     "s": 27580,
+     "e": 27740
+    },
+    {
+     "w": "useful",
+     "s": 27740,
+     "e": 28140
+    },
+    {
+     "w": "reading",
+     "s": 28140,
+     "e": 28480
+    },
+    {
+     "w": "is",
+     "s": 28480,
+     "e": 28960
+    },
+    {
+     "w": "that",
+     "s": 28960,
+     "e": 29080
+    },
+    {
+     "w": "the",
+     "s": 29080,
+     "e": 29200
+    },
+    {
+     "w": "buyer",
+     "s": 29200,
+     "e": 29540
+    },
+    {
+     "w": "changed.",
+     "s": 29540,
+     "e": 30160
+    }
+   ]
+  },
+  {
+   "text": "When money is cheap, the buyer is financial: a fund that needs the company to grow quickly so it can be sold again.",
+   "s": 31080,
+   "e": 37100,
+   "words": [
+    {
+     "w": "When",
+     "s": 31080,
+     "e": 31140
+    },
+    {
+     "w": "money",
+     "s": 31140,
+     "e": 31320
+    },
+    {
+     "w": "is",
+     "s": 31320,
+     "e": 31540
+    },
+    {
+     "w": "cheap,",
+     "s": 31540,
+     "e": 31800
+    },
+    {
+     "w": "the",
+     "s": 32180,
+     "e": 32300
+    },
+    {
+     "w": "buyer",
+     "s": 32300,
+     "e": 32580
+    },
+    {
+     "w": "is",
+     "s": 32580,
+     "e": 32780
+    },
+    {
+     "w": "financial:",
+     "s": 32780,
+     "e": 33280
+    },
+    {
+     "w": "a",
+     "s": 33840,
+     "e": 33960
+    },
+    {
+     "w": "fund",
+     "s": 33960,
+     "e": 34180
+    },
+    {
+     "w": "that",
+     "s": 34180,
+     "e": 34380
+    },
+    {
+     "w": "needs",
+     "s": 34380,
+     "e": 34560
+    },
+    {
+     "w": "the",
+     "s": 34560,
+     "e": 34780
+    },
+    {
+     "w": "company",
+     "s": 34780,
+     "e": 35020
+    },
+    {
+     "w": "to",
+     "s": 35020,
+     "e": 35240
+    },
+    {
+     "w": "grow",
+     "s": 35240,
+     "e": 35480
+    },
+    {
+     "w": "quickly",
+     "s": 35480,
+     "e": 35860
+    },
+    {
+     "w": "so",
+     "s": 35860,
+     "e": 36160
+    },
+    {
+     "w": "it",
+     "s": 36160,
+     "e": 36280
+    },
+    {
+     "w": "can",
+     "s": 36280,
+     "e": 36380
+    },
+    {
+     "w": "be",
+     "s": 36380,
+     "e": 36520
+    },
+    {
+     "w": "sold",
+     "s": 36520,
+     "e": 36720
+    },
+    {
+     "w": "again.",
+     "s": 36720,
+     "e": 37100
+    }
+   ]
+  },
+  {
+   "text": "When money is expensive, that buyer disappears, and what is left is the strategic buyer, a company that wants the asset inside its own business.",
+   "s": 38140,
+   "e": 46280,
+   "words": [
+    {
+     "w": "When",
+     "s": 38140,
+     "e": 38320
+    },
+    {
+     "w": "money",
+     "s": 38320,
+     "e": 38520
+    },
+    {
+     "w": "is",
+     "s": 38520,
+     "e": 38700
+    },
+    {
+     "w": "expensive,",
+     "s": 38700,
+     "e": 39140
+    },
+    {
+     "w": "that",
+     "s": 39560,
+     "e": 39740
+    },
+    {
+     "w": "buyer",
+     "s": 39740,
+     "e": 40040
+    },
+    {
+     "w": "disappears,",
+     "s": 40040,
+     "e": 40580
+    },
+    {
+     "w": "and",
+     "s": 41040,
+     "e": 41260
+    },
+    {
+     "w": "what",
+     "s": 41260,
+     "e": 41400
+    },
+    {
+     "w": "is",
+     "s": 41400,
+     "e": 41500
+    },
+    {
+     "w": "left",
+     "s": 41500,
+     "e": 41780
+    },
+    {
+     "w": "is",
+     "s": 41780,
+     "e": 42020
+    },
+    {
+     "w": "the",
+     "s": 42020,
+     "e": 42200
+    },
+    {
+     "w": "strategic",
+     "s": 42200,
+     "e": 42640
+    },
+    {
+     "w": "buyer,",
+     "s": 42640,
+     "e": 43080
+    },
+    {
+     "w": "a",
+     "s": 43580,
+     "e": 43720
+    },
+    {
+     "w": "company",
+     "s": 43720,
+     "e": 43920
+    },
+    {
+     "w": "that",
+     "s": 43920,
+     "e": 44180
+    },
+    {
+     "w": "wants",
+     "s": 44180,
+     "e": 44440
+    },
+    {
+     "w": "the",
+     "s": 44440,
+     "e": 44640
+    },
+    {
+     "w": "asset",
+     "s": 44640,
+     "e": 44980
+    },
+    {
+     "w": "inside",
+     "s": 44980,
+     "e": 45440
+    },
+    {
+     "w": "its",
+     "s": 45440,
+     "e": 45700
+    },
+    {
+     "w": "own",
+     "s": 45700,
+     "e": 45900
+    },
+    {
+     "w": "business.",
+     "s": 45900,
+     "e": 46280
+    }
+   ]
+  },
+  {
+   "text": "Strategic buyers do not pay for growth in the same way.",
+   "s": 47520,
+   "e": 50160,
+   "words": [
+    {
+     "w": "Strategic",
+     "s": 47520,
+     "e": 47680
+    },
+    {
+     "w": "buyers",
+     "s": 47680,
+     "e": 48160
+    },
+    {
+     "w": "do",
+     "s": 48160,
+     "e": 48380
+    },
+    {
+     "w": "not",
+     "s": 48380,
+     "e": 48520
+    },
+    {
+     "w": "pay",
+     "s": 48520,
+     "e": 48820
+    },
+    {
+     "w": "for",
+     "s": 48820,
+     "e": 49020
+    },
+    {
+     "w": "growth",
+     "s": 49020,
+     "e": 49320
+    },
+    {
+     "w": "in",
+     "s": 49320,
+     "e": 49520
+    },
+    {
+     "w": "the",
+     "s": 49520,
+     "e": 49640
+    },
+    {
+     "w": "same",
+     "s": 49640,
+     "e": 49780
+    },
+    {
+     "w": "way.",
+     "s": 49780,
+     "e": 50160
+    }
+   ]
+  },
+  {
+   "text": "They pay for a capability they would otherwise have to build, a customer list they cannot reach, or a piece of plumbing that makes their own product work.",
+   "s": 50160,
+   "e": 58360,
+   "words": [
+    {
+     "w": "They",
+     "s": 50160,
+     "e": 50880
+    },
+    {
+     "w": "pay",
+     "s": 50880,
+     "e": 51060
+    },
+    {
+     "w": "for",
+     "s": 51060,
+     "e": 51260
+    },
+    {
+     "w": "a",
+     "s": 51260,
+     "e": 51420
+    },
+    {
+     "w": "capability",
+     "s": 51420,
+     "e": 51860
+    },
+    {
+     "w": "they",
+     "s": 51860,
+     "e": 52200
+    },
+    {
+     "w": "would",
+     "s": 52200,
+     "e": 52320
+    },
+    {
+     "w": "otherwise",
+     "s": 52320,
+     "e": 52640
+    },
+    {
+     "w": "have",
+     "s": 52640,
+     "e": 52920
+    },
+    {
+     "w": "to",
+     "s": 52920,
+     "e": 53080
+    },
+    {
+     "w": "build,",
+     "s": 53080,
+     "e": 53380
+    },
+    {
+     "w": "a",
+     "s": 53920,
+     "e": 54080
+    },
+    {
+     "w": "customer",
+     "s": 54080,
+     "e": 54380
+    },
+    {
+     "w": "list",
+     "s": 54380,
+     "e": 54660
+    },
+    {
+     "w": "they",
+     "s": 54660,
+     "e": 54900
+    },
+    {
+     "w": "cannot",
+     "s": 54900,
+     "e": 55120
+    },
+    {
+     "w": "reach,",
+     "s": 55120,
+     "e": 55460
+    },
+    {
+     "w": "or",
+     "s": 55860,
+     "e": 56100
+    },
+    {
+     "w": "a",
+     "s": 56100,
+     "e": 56280
+    },
+    {
+     "w": "piece",
+     "s": 56280,
+     "e": 56460
+    },
+    {
+     "w": "of",
+     "s": 56460,
+     "e": 56620
+    },
+    {
+     "w": "plumbing",
+     "s": 56620,
+     "e": 56880
+    },
+    {
+     "w": "that",
+     "s": 56880,
+     "e": 57140
+    },
+    {
+     "w": "makes",
+     "s": 57140,
+     "e": 57320
+    },
+    {
+     "w": "their",
+     "s": 57320,
+     "e": 57500
+    },
+    {
+     "w": "own",
+     "s": 57500,
+     "e": 57680
+    },
+    {
+     "w": "product",
+     "s": 57680,
+     "e": 58020
+    },
+    {
+     "w": "work.",
+     "s": 58020,
+     "e": 58360
+    }
+   ]
+  },
+  {
+   "text": "That is why the multiples fall faster than the revenues do.",
+   "s": 59340,
+   "e": 62100,
+   "words": [
+    {
+     "w": "That",
+     "s": 59340,
+     "e": 59580
+    },
+    {
+     "w": "is",
+     "s": 59580,
+     "e": 59720
+    },
+    {
+     "w": "why",
+     "s": 59720,
+     "e": 59880
+    },
+    {
+     "w": "the",
+     "s": 59880,
+     "e": 60040
+    },
+    {
+     "w": "multiples",
+     "s": 60040,
+     "e": 60460
+    },
+    {
+     "w": "fall",
+     "s": 60460,
+     "e": 60720
+    },
+    {
+     "w": "faster",
+     "s": 60720,
+     "e": 61080
+    },
+    {
+     "w": "than",
+     "s": 61080,
+     "e": 61440
+    },
+    {
+     "w": "the",
+     "s": 61440,
+     "e": 61540
+    },
+    {
+     "w": "revenues",
+     "s": 61540,
+     "e": 61820
+    },
+    {
+     "w": "do.",
+     "s": 61820,
+     "e": 62100
+    }
+   ]
+  },
+  {
+   "text": "Nothing about the revenue changed; the reason for owning it did.",
+   "s": 62780,
+   "e": 66080,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 62780,
+     "e": 63080
+    },
+    {
+     "w": "about",
+     "s": 63080,
+     "e": 63300
+    },
+    {
+     "w": "the",
+     "s": 63300,
+     "e": 63460
+    },
+    {
+     "w": "revenue",
+     "s": 63460,
+     "e": 63760
+    },
+    {
+     "w": "changed;",
+     "s": 63760,
+     "e": 64280
+    },
+    {
+     "w": "the",
+     "s": 64700,
+     "e": 64840
+    },
+    {
+     "w": "reason",
+     "s": 64840,
+     "e": 65100
+    },
+    {
+     "w": "for",
+     "s": 65100,
+     "e": 65340
+    },
+    {
+     "w": "owning",
+     "s": 65340,
+     "e": 65620
+    },
+    {
+     "w": "it",
+     "s": 65620,
+     "e": 65820
+    },
+    {
+     "w": "did.",
+     "s": 65820,
+     "e": 66080
+    }
+   ]
+  },
+  {
+   "text": "For a founder this is an uncomfortable but not hopeless position.",
+   "s": 67200,
+   "e": 70620,
+   "words": [
+    {
+     "w": "For",
+     "s": 67200,
+     "e": 67440
+    },
+    {
+     "w": "a",
+     "s": 67440,
+     "e": 67580
+    },
+    {
+     "w": "founder",
+     "s": 67580,
+     "e": 67840
+    },
+    {
+     "w": "this",
+     "s": 68080,
+     "e": 68180
+    },
+    {
+     "w": "is",
+     "s": 68180,
+     "e": 68300
+    },
+    {
+     "w": "an",
+     "s": 68300,
+     "e": 68460
+    },
+    {
+     "w": "uncomfortable",
+     "s": 68460,
+     "e": 69020
+    },
+    {
+     "w": "but",
+     "s": 69340,
+     "e": 69460
+    },
+    {
+     "w": "not",
+     "s": 69460,
+     "e": 69700
+    },
+    {
+     "w": "hopeless",
+     "s": 69700,
+     "e": 70120
+    },
+    {
+     "w": "position.",
+     "s": 70120,
+     "e": 70620
+    }
+   ]
+  },
+  {
+   "text": "A markdown is not a verdict on the business, it is a verdict on the previous price.",
+   "s": 71300,
+   "e": 75720,
+   "words": [
+    {
+     "w": "A",
+     "s": 71300,
+     "e": 71520
+    },
+    {
+     "w": "markdown",
+     "s": 71520,
+     "e": 71940
+    },
+    {
+     "w": "is",
+     "s": 71940,
+     "e": 72380
+    },
+    {
+     "w": "not",
+     "s": 72380,
+     "e": 72540
+    },
+    {
+     "w": "a",
+     "s": 72540,
+     "e": 72660
+    },
+    {
+     "w": "verdict",
+     "s": 72660,
+     "e": 72880
+    },
+    {
+     "w": "on",
+     "s": 72880,
+     "e": 73080
+    },
+    {
+     "w": "the",
+     "s": 73080,
+     "e": 73220
+    },
+    {
+     "w": "business,",
+     "s": 73220,
+     "e": 73540
+    },
+    {
+     "w": "it",
+     "s": 74000,
+     "e": 74180
+    },
+    {
+     "w": "is",
+     "s": 74180,
+     "e": 74280
+    },
+    {
+     "w": "a",
+     "s": 74280,
+     "e": 74420
+    },
+    {
+     "w": "verdict",
+     "s": 74420,
+     "e": 74640
+    },
+    {
+     "w": "on",
+     "s": 74640,
+     "e": 74880
+    },
+    {
+     "w": "the",
+     "s": 74880,
+     "e": 75000
+    },
+    {
+     "w": "previous",
+     "s": 75000,
+     "e": 75340
+    },
+    {
+     "w": "price.",
+     "s": 75340,
+     "e": 75720
+    }
+   ]
+  },
+  {
+   "text": "The question worth asking is which of the three things a buyer would pay for is actually in the company.",
+   "s": 76540,
+   "e": 81860,
+   "words": [
+    {
+     "w": "The",
+     "s": 76540,
+     "e": 77020
+    },
+    {
+     "w": "question",
+     "s": 77020,
+     "e": 77260
+    },
+    {
+     "w": "worth",
+     "s": 77260,
+     "e": 77500
+    },
+    {
+     "w": "asking",
+     "s": 77500,
+     "e": 77940
+    },
+    {
+     "w": "is",
+     "s": 77940,
+     "e": 78200
+    },
+    {
+     "w": "which",
+     "s": 78200,
+     "e": 78420
+    },
+    {
+     "w": "of",
+     "s": 78420,
+     "e": 78600
+    },
+    {
+     "w": "the",
+     "s": 78600,
+     "e": 78720
+    },
+    {
+     "w": "three",
+     "s": 78720,
+     "e": 78980
+    },
+    {
+     "w": "things",
+     "s": 78980,
+     "e": 79320
+    },
+    {
+     "w": "a",
+     "s": 79320,
+     "e": 79500
+    },
+    {
+     "w": "buyer",
+     "s": 79500,
+     "e": 79700
+    },
+    {
+     "w": "would",
+     "s": 79700,
+     "e": 79920
+    },
+    {
+     "w": "pay",
+     "s": 79920,
+     "e": 80100
+    },
+    {
+     "w": "for",
+     "s": 80100,
+     "e": 80420
+    },
+    {
+     "w": "is",
+     "s": 80420,
+     "e": 80640
+    },
+    {
+     "w": "actually",
+     "s": 80640,
+     "e": 81140
+    },
+    {
+     "w": "in",
+     "s": 81140,
+     "e": 81400
+    },
+    {
+     "w": "the",
+     "s": 81400,
+     "e": 81540
+    },
+    {
+     "w": "company.",
+     "s": 81540,
+     "e": 81860
+    }
+   ]
+  },
+  {
+   "text": "If the answer is a capability, the sale is a talent acquisition with a product attached, and the price will reflect how hard the team would be to rebuild.",
+   "s": 82640,
+   "e": 90420,
+   "words": [
+    {
+     "w": "If",
+     "s": 82640,
+     "e": 82860
+    },
+    {
+     "w": "the",
+     "s": 82860,
+     "e": 83000
+    },
+    {
+     "w": "answer",
+     "s": 83000,
+     "e": 83180
+    },
+    {
+     "w": "is",
+     "s": 83180,
+     "e": 83360
+    },
+    {
+     "w": "a",
+     "s": 83360,
+     "e": 83480
+    },
+    {
+     "w": "capability,",
+     "s": 83480,
+     "e": 83860
+    },
+    {
+     "w": "the",
+     "s": 84480,
+     "e": 84520
+    },
+    {
+     "w": "sale",
+     "s": 84520,
+     "e": 84700
+    },
+    {
+     "w": "is",
+     "s": 84700,
+     "e": 84960
+    },
+    {
+     "w": "a",
+     "s": 84960,
+     "e": 85120
+    },
+    {
+     "w": "talent",
+     "s": 85120,
+     "e": 85360
+    },
+    {
+     "w": "acquisition",
+     "s": 85360,
+     "e": 85840
+    },
+    {
+     "w": "with",
+     "s": 85840,
+     "e": 86240
+    },
+    {
+     "w": "a",
+     "s": 86240,
+     "e": 86360
+    },
+    {
+     "w": "product",
+     "s": 86360,
+     "e": 86640
+    },
+    {
+     "w": "attached,",
+     "s": 86640,
+     "e": 87080
+    },
+    {
+     "w": "and",
+     "s": 87520,
+     "e": 87720
+    },
+    {
+     "w": "the",
+     "s": 87720,
+     "e": 87800
+    },
+    {
+     "w": "price",
+     "s": 87800,
+     "e": 88000
+    },
+    {
+     "w": "will",
+     "s": 88000,
+     "e": 88240
+    },
+    {
+     "w": "reflect",
+     "s": 88240,
+     "e": 88560
+    },
+    {
+     "w": "how",
+     "s": 88560,
+     "e": 88840
+    },
+    {
+     "w": "hard",
+     "s": 88840,
+     "e": 89060
+    },
+    {
+     "w": "the",
+     "s": 89060,
+     "e": 89260
+    },
+    {
+     "w": "team",
+     "s": 89260,
+     "e": 89540
+    },
+    {
+     "w": "would",
+     "s": 89540,
+     "e": 89740
+    },
+    {
+     "w": "be",
+     "s": 89740,
+     "e": 89920
+    },
+    {
+     "w": "to",
+     "s": 89920,
+     "e": 90080
+    },
+    {
+     "w": "rebuild.",
+     "s": 90080,
+     "e": 90420
+    }
+   ]
+  },
+  {
+   "text": "If the answer is plumbing, the price reflects how many other companies need that plumbing to work.",
+   "s": 91200,
+   "e": 95640,
+   "words": [
+    {
+     "w": "If",
+     "s": 91200,
+     "e": 91460
+    },
+    {
+     "w": "the",
+     "s": 91460,
+     "e": 91600
+    },
+    {
+     "w": "answer",
+     "s": 91600,
+     "e": 91800
+    },
+    {
+     "w": "is",
+     "s": 91800,
+     "e": 91980
+    },
+    {
+     "w": "plumbing,",
+     "s": 91980,
+     "e": 92220
+    },
+    {
+     "w": "the",
+     "s": 92700,
+     "e": 92820
+    },
+    {
+     "w": "price",
+     "s": 92820,
+     "e": 93020
+    },
+    {
+     "w": "reflects",
+     "s": 93020,
+     "e": 93380
+    },
+    {
+     "w": "how",
+     "s": 93380,
+     "e": 93640
+    },
+    {
+     "w": "many",
+     "s": 93640,
+     "e": 93760
+    },
+    {
+     "w": "other",
+     "s": 93760,
+     "e": 94020
+    },
+    {
+     "w": "companies",
+     "s": 94020,
+     "e": 94360
+    },
+    {
+     "w": "need",
+     "s": 94360,
+     "e": 94700
+    },
+    {
+     "w": "that",
+     "s": 94700,
+     "e": 94920
+    },
+    {
+     "w": "plumbing",
+     "s": 94920,
+     "e": 95200
+    },
+    {
+     "w": "to",
+     "s": 95200,
+     "e": 95400
+    },
+    {
+     "w": "work.",
+     "s": 95400,
+     "e": 95640
+    }
+   ]
+  },
+  {
+   "text": "And if the answer is none of them, the markdown is accurate, and the useful move is to stop shopping the company and start building one of the three.",
+   "s": 96440,
+   "e": 104020,
+   "words": [
+    {
+     "w": "And",
+     "s": 96440,
+     "e": 96700
+    },
+    {
+     "w": "if",
+     "s": 96700,
+     "e": 96780
+    },
+    {
+     "w": "the",
+     "s": 96780,
+     "e": 96900
+    },
+    {
+     "w": "answer",
+     "s": 96900,
+     "e": 97120
+    },
+    {
+     "w": "is",
+     "s": 97120,
+     "e": 97280
+    },
+    {
+     "w": "none",
+     "s": 97280,
+     "e": 97440
+    },
+    {
+     "w": "of",
+     "s": 97440,
+     "e": 97540
+    },
+    {
+     "w": "them,",
+     "s": 97540,
+     "e": 97760
+    },
+    {
+     "w": "the",
+     "s": 98100,
+     "e": 98260
+    },
+    {
+     "w": "markdown",
+     "s": 98260,
+     "e": 98660
+    },
+    {
+     "w": "is",
+     "s": 98660,
+     "e": 98920
+    },
+    {
+     "w": "accurate,",
+     "s": 98920,
+     "e": 99400
+    },
+    {
+     "w": "and",
+     "s": 99780,
+     "e": 100040
+    },
+    {
+     "w": "the",
+     "s": 100040,
+     "e": 100120
+    },
+    {
+     "w": "useful",
+     "s": 100120,
+     "e": 100400
+    },
+    {
+     "w": "move",
+     "s": 100400,
+     "e": 100680
+    },
+    {
+     "w": "is",
+     "s": 100680,
+     "e": 100940
+    },
+    {
+     "w": "to",
+     "s": 100940,
+     "e": 101160
+    },
+    {
+     "w": "stop",
+     "s": 101160,
+     "e": 101380
+    },
+    {
+     "w": "shopping",
+     "s": 101380,
+     "e": 101740
+    },
+    {
+     "w": "the",
+     "s": 101740,
+     "e": 101960
+    },
+    {
+     "w": "company",
+     "s": 101960,
+     "e": 102260
+    },
+    {
+     "w": "and",
+     "s": 102260,
+     "e": 102700
+    },
+    {
+     "w": "start",
+     "s": 102700,
+     "e": 102920
+    },
+    {
+     "w": "building",
+     "s": 102920,
+     "e": 103300
+    },
+    {
+     "w": "one",
+     "s": 103300,
+     "e": 103560
+    },
+    {
+     "w": "of",
+     "s": 103560,
+     "e": 103680
+    },
+    {
+     "w": "the",
+     "s": 103680,
+     "e": 103780
+    },
+    {
+     "w": "three.",
+     "s": 103780,
+     "e": 104020
+    }
+   ]
+  },
+  {
+   "text": "The pattern is older than this industry.",
+   "s": 104880,
+   "e": 107020,
+   "words": [
+    {
+     "w": "The",
+     "s": 104880,
+     "e": 105360
+    },
+    {
+     "w": "pattern",
+     "s": 105360,
+     "e": 105620
+    },
+    {
+     "w": "is",
+     "s": 105620,
+     "e": 105860
+    },
+    {
+     "w": "older",
+     "s": 105860,
+     "e": 106160
+    },
+    {
+     "w": "than",
+     "s": 106160,
+     "e": 106380
+    },
+    {
+     "w": "this",
+     "s": 106380,
+     "e": 106560
+    },
+    {
+     "w": "industry.",
+     "s": 106560,
+     "e": 107020
+    }
+   ]
+  },
+  {
+   "text": "Every category that was priced as a growth story eventually gets priced as a set of assets.",
+   "s": 107740,
+   "e": 112260,
+   "words": [
+    {
+     "w": "Every",
+     "s": 107740,
+     "e": 107960
+    },
+    {
+     "w": "category",
+     "s": 107960,
+     "e": 108400
+    },
+    {
+     "w": "that",
+     "s": 108400,
+     "e": 108620
+    },
+    {
+     "w": "was",
+     "s": 108620,
+     "e": 108780
+    },
+    {
+     "w": "priced",
+     "s": 108780,
+     "e": 109040
+    },
+    {
+     "w": "as",
+     "s": 109040,
+     "e": 109220
+    },
+    {
+     "w": "a",
+     "s": 109220,
+     "e": 109360
+    },
+    {
+     "w": "growth",
+     "s": 109360,
+     "e": 109540
+    },
+    {
+     "w": "story",
+     "s": 109540,
+     "e": 109980
+    },
+    {
+     "w": "eventually",
+     "s": 109980,
+     "e": 110500
+    },
+    {
+     "w": "gets",
+     "s": 110500,
+     "e": 110880
+    },
+    {
+     "w": "priced",
+     "s": 110880,
+     "e": 111200
+    },
+    {
+     "w": "as",
+     "s": 111200,
+     "e": 111500
+    },
+    {
+     "w": "a",
+     "s": 111500,
+     "e": 111600
+    },
+    {
+     "w": "set",
+     "s": 111600,
+     "e": 111780
+    },
+    {
+     "w": "of",
+     "s": 111780,
+     "e": 111940
+    },
+    {
+     "w": "assets.",
+     "s": 111940,
+     "e": 112260
+    }
+   ]
+  },
+  {
+   "text": "The companies that do well in the second phase are the ones that worked out which asset they were before somebody else told them.",
+   "s": 113140,
+   "e": 119060,
+   "words": [
+    {
+     "w": "The",
+     "s": 113140,
+     "e": 113260
+    },
+    {
+     "w": "companies",
+     "s": 113260,
+     "e": 113540
+    },
+    {
+     "w": "that",
+     "s": 113540,
+     "e": 113800
+    },
+    {
+     "w": "do",
+     "s": 113800,
+     "e": 113940
+    },
+    {
+     "w": "well",
+     "s": 113940,
+     "e": 114160
+    },
+    {
+     "w": "in",
+     "s": 114160,
+     "e": 114360
+    },
+    {
+     "w": "the",
+     "s": 114360,
+     "e": 114460
+    },
+    {
+     "w": "second",
+     "s": 114460,
+     "e": 114680
+    },
+    {
+     "w": "phase",
+     "s": 114680,
+     "e": 115020
+    },
+    {
+     "w": "are",
+     "s": 115020,
+     "e": 115420
+    },
+    {
+     "w": "the",
+     "s": 115420,
+     "e": 115540
+    },
+    {
+     "w": "ones",
+     "s": 115540,
+     "e": 115680
+    },
+    {
+     "w": "that",
+     "s": 115680,
+     "e": 115880
+    },
+    {
+     "w": "worked",
+     "s": 115880,
+     "e": 116100
+    },
+    {
+     "w": "out",
+     "s": 116100,
+     "e": 116340
+    },
+    {
+     "w": "which",
+     "s": 116340,
+     "e": 116580
+    },
+    {
+     "w": "asset",
+     "s": 116580,
+     "e": 116940
+    },
+    {
+     "w": "they",
+     "s": 116940,
+     "e": 117140
+    },
+    {
+     "w": "were",
+     "s": 117140,
+     "e": 117460
+    },
+    {
+     "w": "before",
+     "s": 117460,
+     "e": 117960
+    },
+    {
+     "w": "somebody",
+     "s": 117960,
+     "e": 118280
+    },
+    {
+     "w": "else",
+     "s": 118280,
+     "e": 118560
+    },
+    {
+     "w": "told",
+     "s": 118560,
+     "e": 118840
+    },
+    {
+     "w": "them.",
+     "s": 118840,
+     "e": 119060
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "multiples",
+   "en": "the ratio used to value a company against its earnings",
+   "ar": "مضاعفات التقييم",
+   "ex": "extraordinary multiples"
+  },
+  {
+   "w": "tally",
+   "en": "a count kept of something",
+   "ar": "إحصاء",
+   "ex": "One independent tally puts the number"
+  },
+  {
+   "w": "sector",
+   "en": "an area of the economy",
+   "ar": "قطاع",
+   "ex": "the sector fell out of fashion"
+  },
+  {
+   "w": "strategic",
+   "en": "done for business reasons rather than financial ones",
+   "ar": "استراتيجي",
+   "ex": "the strategic buyer"
+  },
+  {
+   "w": "capability",
+   "en": "the power to do something",
+   "ar": "قدرة",
+   "ex": "a capability they would otherwise have to build"
+  },
+  {
+   "w": "plumbing",
+   "en": "the hidden infrastructure that makes things work",
+   "ar": "البنية التحتية",
+   "ex": "a piece of plumbing"
+  },
+  {
+   "w": "verdict",
+   "en": "a judgement or decision",
+   "ar": "حكم",
+   "ex": "A markdown is not a verdict on the business"
+  },
+  {
+   "w": "accurate",
+   "en": "correct and exact",
+   "ar": "دقيق",
+   "ex": "the markdown is accurate"
+  },
+  {
+   "w": "category",
+   "en": "a type of product or business",
+   "ar": "فئة",
+   "ex": "Every category that was priced as a growth story"
+  },
+  {
+   "w": "phase",
+   "en": "a stage in a process",
+   "ar": "مرحلة",
+   "ex": "in the second phase"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What happened to the number of ad tech deals in 2026?",
+   "options": [
+    "a) It fell eleven per cent, with two hundred and sixty-four deals through early December",
+    "b) It doubled",
+    "c) It stayed at the same level as the peak"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why do multiples fall faster than revenues?",
+   "options": [
+    "a) Because revenues were never real",
+    "b) Because the reason for owning the business changed when the financial buyer disappeared",
+    "c) Because taxes rose"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What should a founder ask in this situation?",
+   "options": [
+    "a) How can we hide the revenue decline?",
+    "b) Which investor will pay the old price?",
+    "c) Which of the three things a buyer pays for, capability, customers or plumbing, is actually in the company"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.18,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 119.36,
+  "word_count": 363
+ }
+}
