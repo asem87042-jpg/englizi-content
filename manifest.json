@@ -1455,12 +1455,26 @@
    "audio": "audio/c1-the-markdown-on-ad-tech.mp3",
    "audioSha256": "966edf586d1c1a7cfb13d3939e50524c2e3ff4bd26247f7b9777ebe593cc936c",
    "image": "images/c1-the-markdown-on-ad-tech.jpg"
+  },
+  {
+   "id": "a1-die-waesche",
+   "ver": 1,
+   "level": "A1",
+   "title": "Die Wäsche",
+   "category": "Daily Life",
+   "date": "2026-12-30",
+   "words": 93,
+   "durationS": 39.96,
+   "file": "articles/a1-die-waesche.json",
+   "audio": "audio/a1-die-waesche.mp3",
+   "audioSha256": "112009df911c77e0eaf9865fd40040168edc3e66e117685da547836174905e28",
+   "image": "images/a1-die-waesche.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
  "updatedAt": "2026-12-30",
- "version": 105,
+ "version": 106,
  "series": [
   {
    "id": "series-phrasal-verbs",
