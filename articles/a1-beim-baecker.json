@@ -1,0 +1,698 @@
+{
+ "id": "a1-beim-baecker",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Beim Bäcker",
+ "voice": "male (DE)",
+ "audio": "audio/a1-beim-baecker.mp3",
+ "duration_s": 48.8,
+ "sentences": [
+  {
+   "text": "Beim Bäcker",
+   "s": 0,
+   "e": 1080,
+   "words": [
+    {
+     "w": "Beim",
+     "s": 0,
+     "e": 620
+    },
+    {
+     "w": "Bäcker",
+     "s": 620,
+     "e": 1080
+    }
+   ]
+  },
+  {
+   "text": "Am Samstagmorgen gehe ich zum Bäcker.",
+   "s": 2500,
+   "e": 4960,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2500,
+     "e": 3140
+    },
+    {
+     "w": "Samstagmorgen",
+     "s": 3140,
+     "e": 3780
+    },
+    {
+     "w": "gehe",
+     "s": 3780,
+     "e": 4120
+    },
+    {
+     "w": "ich",
+     "s": 4120,
+     "e": 4380
+    },
+    {
+     "w": "zum",
+     "s": 4380,
+     "e": 4580
+    },
+    {
+     "w": "Bäcker.",
+     "s": 4580,
+     "e": 4960
+    }
+   ]
+  },
+  {
+   "text": "Es riecht gut und es ist warm.",
+   "s": 5380,
+   "e": 7900,
+   "words": [
+    {
+     "w": "Es",
+     "s": 5380,
+     "e": 5980
+    },
+    {
+     "w": "riecht",
+     "s": 5980,
+     "e": 6340
+    },
+    {
+     "w": "gut",
+     "s": 6340,
+     "e": 6680
+    },
+    {
+     "w": "und",
+     "s": 6680,
+     "e": 7280
+    },
+    {
+     "w": "es",
+     "s": 7280,
+     "e": 7400
+    },
+    {
+     "w": "ist",
+     "s": 7400,
+     "e": 7600
+    },
+    {
+     "w": "warm.",
+     "s": 7600,
+     "e": 7900
+    }
+   ]
+  },
+  {
+   "text": "Viele Menschen stehen in der kleinen Bäckerei.",
+   "s": 8940,
+   "e": 11160,
+   "words": [
+    {
+     "w": "Viele",
+     "s": 8940,
+     "e": 9260
+    },
+    {
+     "w": "Menschen",
+     "s": 9260,
+     "e": 9600
+    },
+    {
+     "w": "stehen",
+     "s": 9600,
+     "e": 10000
+    },
+    {
+     "w": "in",
+     "s": 10000,
+     "e": 10240
+    },
+    {
+     "w": "der",
+     "s": 10240,
+     "e": 10360
+    },
+    {
+     "w": "kleinen",
+     "s": 10360,
+     "e": 10680
+    },
+    {
+     "w": "Bäckerei.",
+     "s": 10680,
+     "e": 11160
+    }
+   ]
+  },
+  {
+   "text": "Der Bäcker ist freundlich und schnell.",
+   "s": 12560,
+   "e": 14680,
+   "words": [
+    {
+     "w": "Der",
+     "s": 12560,
+     "e": 12760
+    },
+    {
+     "w": "Bäcker",
+     "s": 12760,
+     "e": 13040
+    },
+    {
+     "w": "ist",
+     "s": 13040,
+     "e": 13380
+    },
+    {
+     "w": "freundlich",
+     "s": 13380,
+     "e": 14080
+    },
+    {
+     "w": "und",
+     "s": 14080,
+     "e": 14360
+    },
+    {
+     "w": "schnell.",
+     "s": 14360,
+     "e": 14680
+    }
+   ]
+  },
+  {
+   "text": "Eine Frau steht vor mir und kauft Brot.",
+   "s": 16260,
+   "e": 18640,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 16260,
+     "e": 16400
+    },
+    {
+     "w": "Frau",
+     "s": 16400,
+     "e": 16680
+    },
+    {
+     "w": "steht",
+     "s": 16680,
+     "e": 16980
+    },
+    {
+     "w": "vor",
+     "s": 16980,
+     "e": 17260
+    },
+    {
+     "w": "mir",
+     "s": 17260,
+     "e": 17500
+    },
+    {
+     "w": "und",
+     "s": 17500,
+     "e": 17860
+    },
+    {
+     "w": "kauft",
+     "s": 17860,
+     "e": 18180
+    },
+    {
+     "w": "Brot.",
+     "s": 18180,
+     "e": 18640
+    }
+   ]
+  },
+  {
+   "text": "Dann bin ich dran.",
+   "s": 19640,
+   "e": 20620,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 19640,
+     "e": 19960
+    },
+    {
+     "w": "bin",
+     "s": 19960,
+     "e": 20160
+    },
+    {
+     "w": "ich",
+     "s": 20160,
+     "e": 20380
+    },
+    {
+     "w": "dran.",
+     "s": 20380,
+     "e": 20620
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Guten Morgen! Ich möchte ein Brot und sechs Brötchen, bitte.“",
+   "s": 21500,
+   "e": 26200,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 21500,
+     "e": 21680
+    },
+    {
+     "w": "sage:",
+     "s": 21680,
+     "e": 21920
+    },
+    {
+     "w": "„Guten",
+     "s": 22520,
+     "e": 22680
+    },
+    {
+     "w": "Morgen!",
+     "s": 22680,
+     "e": 23000
+    },
+    {
+     "w": "Ich",
+     "s": 23700,
+     "e": 23800
+    },
+    {
+     "w": "möchte",
+     "s": 23800,
+     "e": 24000
+    },
+    {
+     "w": "ein",
+     "s": 24000,
+     "e": 24320
+    },
+    {
+     "w": "Brot",
+     "s": 24320,
+     "e": 24740
+    },
+    {
+     "w": "und",
+     "s": 24740,
+     "e": 25200
+    },
+    {
+     "w": "sechs",
+     "s": 25200,
+     "e": 25520
+    },
+    {
+     "w": "Brötchen,",
+     "s": 25520,
+     "e": 26000
+    },
+    {
+     "w": "bitte.“",
+     "s": 26000,
+     "e": 26200
+    }
+   ]
+  },
+  {
+   "text": "Der Bäcker sagt: „Gern. Möchten Sie auch Kuchen?“",
+   "s": 27100,
+   "e": 30720,
+   "words": [
+    {
+     "w": "Der",
+     "s": 27100,
+     "e": 27700
+    },
+    {
+     "w": "Bäcker",
+     "s": 27700,
+     "e": 27940
+    },
+    {
+     "w": "sagt:",
+     "s": 27940,
+     "e": 28220
+    },
+    {
+     "w": "„Gern.",
+     "s": 28780,
+     "e": 28940
+    },
+    {
+     "w": "Möchten",
+     "s": 29740,
+     "e": 30020
+    },
+    {
+     "w": "Sie",
+     "s": 30020,
+     "e": 30220
+    },
+    {
+     "w": "auch",
+     "s": 30220,
+     "e": 30360
+    },
+    {
+     "w": "Kuchen?“",
+     "s": 30360,
+     "e": 30720
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Nein danke. Was kostet das?“",
+   "s": 31860,
+   "e": 34540,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 31860,
+     "e": 32060
+    },
+    {
+     "w": "sage:",
+     "s": 32060,
+     "e": 32320
+    },
+    {
+     "w": "„Nein",
+     "s": 32860,
+     "e": 32980
+    },
+    {
+     "w": "danke.",
+     "s": 33060,
+     "e": 33280
+    },
+    {
+     "w": "Was",
+     "s": 33880,
+     "e": 34040
+    },
+    {
+     "w": "kostet",
+     "s": 34040,
+     "e": 34380
+    },
+    {
+     "w": "das?“",
+     "s": 34380,
+     "e": 34540
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Vier Euro fünfzig.“",
+   "s": 35660,
+   "e": 37820,
+   "words": [
+    {
+     "w": "Er",
+     "s": 35660,
+     "e": 35860
+    },
+    {
+     "w": "sagt:",
+     "s": 35860,
+     "e": 36120
+    },
+    {
+     "w": "„Vier",
+     "s": 36660,
+     "e": 36920
+    },
+    {
+     "w": "Euro",
+     "s": 36920,
+     "e": 37220
+    },
+    {
+     "w": "fünfzig.“",
+     "s": 37220,
+     "e": 37820
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihm das Geld und nehme die Tüte.",
+   "s": 38960,
+   "e": 41420,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 38960,
+     "e": 39320
+    },
+    {
+     "w": "gebe",
+     "s": 39320,
+     "e": 39500
+    },
+    {
+     "w": "ihm",
+     "s": 39500,
+     "e": 39700
+    },
+    {
+     "w": "das",
+     "s": 39700,
+     "e": 39860
+    },
+    {
+     "w": "Geld",
+     "s": 39860,
+     "e": 40140
+    },
+    {
+     "w": "und",
+     "s": 40140,
+     "e": 40520
+    },
+    {
+     "w": "nehme",
+     "s": 40520,
+     "e": 40840
+    },
+    {
+     "w": "die",
+     "s": 40840,
+     "e": 41080
+    },
+    {
+     "w": "Tüte.",
+     "s": 41080,
+     "e": 41420
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause esse ich ein Brötchen mit Butter und trinke Kaffee.",
+   "s": 42440,
+   "e": 46000,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 42440,
+     "e": 42680
+    },
+    {
+     "w": "Hause",
+     "s": 42680,
+     "e": 42960
+    },
+    {
+     "w": "esse",
+     "s": 42960,
+     "e": 43520
+    },
+    {
+     "w": "ich",
+     "s": 43520,
+     "e": 43700
+    },
+    {
+     "w": "ein",
+     "s": 43700,
+     "e": 43880
+    },
+    {
+     "w": "Brötchen",
+     "s": 43880,
+     "e": 44320
+    },
+    {
+     "w": "mit",
+     "s": 44320,
+     "e": 44480
+    },
+    {
+     "w": "Butter",
+     "s": 44480,
+     "e": 44780
+    },
+    {
+     "w": "und",
+     "s": 44780,
+     "e": 45200
+    },
+    {
+     "w": "trinke",
+     "s": 45200,
+     "e": 45560
+    },
+    {
+     "w": "Kaffee.",
+     "s": 45560,
+     "e": 46000
+    }
+   ]
+  },
+  {
+   "text": "Das Brot ist noch warm.",
+   "s": 46740,
+   "e": 48340,
+   "words": [
+    {
+     "w": "Das",
+     "s": 46740,
+     "e": 47060
+    },
+    {
+     "w": "Brot",
+     "s": 47060,
+     "e": 47500
+    },
+    {
+     "w": "ist",
+     "s": 47500,
+     "e": 47840
+    },
+    {
+     "w": "noch",
+     "s": 47840,
+     "e": 48040
+    },
+    {
+     "w": "warm.",
+     "s": 48040,
+     "e": 48340
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Bäcker",
+   "en": "baker, bakery",
+   "ar": "الفرّان",
+   "ex": "Am Samstagmorgen gehe ich zum Bäcker."
+  },
+  {
+   "w": "riecht",
+   "en": "smells",
+   "ar": "ريحته",
+   "ex": "Es riecht gut"
+  },
+  {
+   "w": "Brot",
+   "en": "bread",
+   "ar": "عيش",
+   "ex": "Ich möchte ein Brot"
+  },
+  {
+   "w": "Brötchen",
+   "en": "rolls",
+   "ar": "عيش صغير",
+   "ex": "sechs Brötchen, bitte"
+  },
+  {
+   "w": "Kuchen",
+   "en": "cake",
+   "ar": "كيك",
+   "ex": "Möchten Sie auch Kuchen?"
+  },
+  {
+   "w": "kostet",
+   "en": "costs",
+   "ar": "بيكلف",
+   "ex": "Was kostet das?"
+  },
+  {
+   "w": "Geld",
+   "en": "money",
+   "ar": "فلوس",
+   "ex": "Ich gebe ihm das Geld"
+  },
+  {
+   "w": "Tüte",
+   "en": "bag",
+   "ar": "كيس",
+   "ex": "und nehme die Tüte"
+  },
+  {
+   "w": "Butter",
+   "en": "butter",
+   "ar": "زبدة",
+   "ex": "ein Brötchen mit Butter"
+  },
+  {
+   "w": "warm",
+   "en": "warm",
+   "ar": "دافي",
+   "ex": "Das Brot ist noch warm."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was kauft die Person?",
+   "options": [
+    "a) Ein Brot und sechs Brötchen",
+    "b) Nur Kuchen",
+    "c) Zwei Brote"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was kostet alles zusammen?",
+   "options": [
+    "a) Sechs Euro",
+    "b) Vier Euro fünfzig",
+    "c) Zehn Euro"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was isst die Person zu Hause?",
+   "options": [
+    "a) Kuchen",
+    "b) Ein Brot mit Käse",
+    "c) Ein Brötchen mit Butter"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 800,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 48.8,
+  "word_count": 97
+ }
+}
