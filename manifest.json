@@ -1399,12 +1399,26 @@
    "audio": "audio/c1-marketing-capsule-ep13.mp3",
    "audioSha256": "b1f474f62b6be00f9c05781c7ef2ba17fa536c2cb0aa3c62fe4f1e5c07ea3e93",
    "image": "images/c1-marketing-capsule-ep13.jpg"
+  },
+  {
+   "id": "c1-the-agent-with-the-delete-key",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Agent With the Delete Key",
+   "category": "Deep Dive",
+   "date": "2026-12-30",
+   "words": 359,
+   "durationS": 128.12,
+   "file": "articles/c1-the-agent-with-the-delete-key.json",
+   "audio": "audio/c1-the-agent-with-the-delete-key.mp3",
+   "audioSha256": "f9db0b362845a9ac85b613d7595122787a7643a38f847f4b88cbe61c3d2efc7b",
+   "image": "images/c1-the-agent-with-the-delete-key.jpg"
   }
  ],
  "minAppVersion": 1,
  "retracted": [],
- "updatedAt": "2026-12-29",
- "version": 101,
+ "updatedAt": "2026-12-30",
+ "version": 102,
  "series": [
   {
    "id": "series-phrasal-verbs",
