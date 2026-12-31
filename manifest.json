@@ -1539,6 +1539,20 @@
    "audio": "audio/c1-the-floor-under-the-form.mp3",
    "audioSha256": "d74cfa4356a4dcda1f7abda204e2fc3fe7e4217b50d87c54fb19216f2b7c80b7",
    "image": "images/c1-the-floor-under-the-form.jpg"
+  },
+  {
+   "id": "c1-the-directory-that-lost-its-place",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Directory That Lost Its Place",
+   "category": "Deep Dive",
+   "date": "2026-12-31",
+   "words": 342,
+   "durationS": 124.48,
+   "file": "articles/c1-the-directory-that-lost-its-place.json",
+   "audio": "audio/c1-the-directory-that-lost-its-place.mp3",
+   "audioSha256": "20ac85ffe2f956c5fb02c3f53e80b49a67d92b70f25414c386ee4bf8ba512a51",
+   "image": "images/c1-the-directory-that-lost-its-place.jpg"
   }
  ],
  "books": [
@@ -1706,5 +1720,5 @@
   }
  ],
  "updatedAt": "2026-12-31",
- "version": 111
+ "version": 112
 }
