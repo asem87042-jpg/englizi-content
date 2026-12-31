@@ -1567,6 +1567,20 @@
    "audio": "audio/c1-the-name-you-can-change-once.mp3",
    "audioSha256": "0cfc7be9a6073859912f82673e836e49c79827c4c04cd472c571820f1985cab3",
    "image": "images/c1-the-name-you-can-change-once.jpg"
+  },
+  {
+   "id": "c1-the-year-the-middle-layer-moved",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Year the Middle Layer Moved",
+   "category": "Deep Dive",
+   "date": "2026-12-31",
+   "words": 401,
+   "durationS": 142.32,
+   "file": "articles/c1-the-year-the-middle-layer-moved.json",
+   "audio": "audio/c1-the-year-the-middle-layer-moved.mp3",
+   "audioSha256": "2b539dc63a7501c0961f8a7bda2c0a2cf6ef7676241f316800ad614efd2c0883",
+   "image": "images/c1-the-year-the-middle-layer-moved.jpg"
   }
  ],
  "books": [
@@ -1734,5 +1748,5 @@
   }
  ],
  "updatedAt": "2026-12-31",
- "version": 113
+ "version": 114
 }
