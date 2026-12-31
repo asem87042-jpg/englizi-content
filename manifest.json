@@ -1595,6 +1595,20 @@
    "audio": "audio/a1-silvester.mp3",
    "audioSha256": "8468aae0decfe6e720572e9015e65d72f41f8b76bad684db1e9db24bc1fc864b",
    "image": "images/a1-silvester.jpg"
+  },
+  {
+   "id": "a1-die-bibliothek",
+   "ver": 1,
+   "level": "A1",
+   "title": "Die Bibliothek",
+   "category": "Daily Life",
+   "date": "2026-12-31",
+   "words": 101,
+   "durationS": 48.6,
+   "file": "articles/a1-die-bibliothek.json",
+   "audio": "audio/a1-die-bibliothek.mp3",
+   "audioSha256": "d20c5475bd8d1700542ff8b22750963a1395a78c1150d33ab5c746328310c586",
+   "image": "images/a1-die-bibliothek.jpg"
   }
  ],
  "books": [
@@ -1762,5 +1776,5 @@
   }
  ],
  "updatedAt": "2026-12-31",
- "version": 115
+ "version": 116
 }
