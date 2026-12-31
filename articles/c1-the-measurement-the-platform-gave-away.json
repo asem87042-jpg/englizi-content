@@ -1,0 +1,2189 @@
+{
+ "id": "c1-the-measurement-the-platform-gave-away",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Measurement the Platform Gave Away",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-measurement-the-platform-gave-away.mp3",
+ "duration_s": 134.92,
+ "sentences": [
+  {
+   "text": "The Measurement the Platform Gave Away",
+   "s": 0,
+   "e": 2560,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Measurement",
+     "s": 380,
+     "e": 800
+    },
+    {
+     "w": "the",
+     "s": 800,
+     "e": 1260
+    },
+    {
+     "w": "Platform",
+     "s": 1260,
+     "e": 1800
+    },
+    {
+     "w": "Gave",
+     "s": 1800,
+     "e": 2160
+    },
+    {
+     "w": "Away",
+     "s": 2160,
+     "e": 2560
+    }
+   ]
+  },
+  {
+   "text": "For three years, a small industry sold brands a mirror.",
+   "s": 3280,
+   "e": 6560,
+   "words": [
+    {
+     "w": "For",
+     "s": 3280,
+     "e": 3480
+    },
+    {
+     "w": "three",
+     "s": 3480,
+     "e": 3740
+    },
+    {
+     "w": "years,",
+     "s": 3740,
+     "e": 4100
+    },
+    {
+     "w": "a",
+     "s": 4280,
+     "e": 4420
+    },
+    {
+     "w": "small",
+     "s": 4420,
+     "e": 4720
+    },
+    {
+     "w": "industry",
+     "s": 4720,
+     "e": 5120
+    },
+    {
+     "w": "sold",
+     "s": 5120,
+     "e": 5500
+    },
+    {
+     "w": "brands",
+     "s": 5500,
+     "e": 6040
+    },
+    {
+     "w": "a",
+     "s": 6040,
+     "e": 6340
+    },
+    {
+     "w": "mirror.",
+     "s": 6340,
+     "e": 6560
+    }
+   ]
+  },
+  {
+   "text": "The mirror showed a company what the machines were saying about it: which pages the answers quoted, which competitors got named instead, and how the picture changed from week to week.",
+   "s": 7300,
+   "e": 17680,
+   "words": [
+    {
+     "w": "The",
+     "s": 7300,
+     "e": 7500
+    },
+    {
+     "w": "mirror",
+     "s": 7500,
+     "e": 7720
+    },
+    {
+     "w": "showed",
+     "s": 7720,
+     "e": 8080
+    },
+    {
+     "w": "a",
+     "s": 8080,
+     "e": 8240
+    },
+    {
+     "w": "company",
+     "s": 8240,
+     "e": 8540
+    },
+    {
+     "w": "what",
+     "s": 8540,
+     "e": 8860
+    },
+    {
+     "w": "the",
+     "s": 8860,
+     "e": 9000
+    },
+    {
+     "w": "machines",
+     "s": 9000,
+     "e": 9300
+    },
+    {
+     "w": "were",
+     "s": 9300,
+     "e": 9540
+    },
+    {
+     "w": "saying",
+     "s": 9540,
+     "e": 9880
+    },
+    {
+     "w": "about",
+     "s": 9880,
+     "e": 10200
+    },
+    {
+     "w": "it:",
+     "s": 10200,
+     "e": 10640
+    },
+    {
+     "w": "which",
+     "s": 10820,
+     "e": 11100
+    },
+    {
+     "w": "pages",
+     "s": 11100,
+     "e": 11460
+    },
+    {
+     "w": "the",
+     "s": 11460,
+     "e": 11680
+    },
+    {
+     "w": "answers",
+     "s": 11680,
+     "e": 11960
+    },
+    {
+     "w": "quoted,",
+     "s": 11960,
+     "e": 12360
+    },
+    {
+     "w": "which",
+     "s": 12980,
+     "e": 13140
+    },
+    {
+     "w": "competitors",
+     "s": 13140,
+     "e": 13700
+    },
+    {
+     "w": "got",
+     "s": 13700,
+     "e": 14040
+    },
+    {
+     "w": "named",
+     "s": 14040,
+     "e": 14400
+    },
+    {
+     "w": "instead,",
+     "s": 14400,
+     "e": 14900
+    },
+    {
+     "w": "and",
+     "s": 15400,
+     "e": 15580
+    },
+    {
+     "w": "how",
+     "s": 15580,
+     "e": 15760
+    },
+    {
+     "w": "the",
+     "s": 15760,
+     "e": 15900
+    },
+    {
+     "w": "picture",
+     "s": 15900,
+     "e": 16140
+    },
+    {
+     "w": "changed",
+     "s": 16140,
+     "e": 16660
+    },
+    {
+     "w": "from",
+     "s": 16660,
+     "e": 17060
+    },
+    {
+     "w": "week",
+     "s": 17060,
+     "e": 17260
+    },
+    {
+     "w": "to",
+     "s": 17260,
+     "e": 17440
+    },
+    {
+     "w": "week.",
+     "s": 17440,
+     "e": 17680
+    }
+   ]
+  },
+  {
+   "text": "It was a real business because the platforms said nothing.",
+   "s": 18380,
+   "e": 21760,
+   "words": [
+    {
+     "w": "It",
+     "s": 18380,
+     "e": 18600
+    },
+    {
+     "w": "was",
+     "s": 18600,
+     "e": 18720
+    },
+    {
+     "w": "a",
+     "s": 18720,
+     "e": 18880
+    },
+    {
+     "w": "real",
+     "s": 18880,
+     "e": 19120
+    },
+    {
+     "w": "business",
+     "s": 19120,
+     "e": 19500
+    },
+    {
+     "w": "because",
+     "s": 19880,
+     "e": 20260
+    },
+    {
+     "w": "the",
+     "s": 20260,
+     "e": 20420
+    },
+    {
+     "w": "platforms",
+     "s": 20420,
+     "e": 20860
+    },
+    {
+     "w": "said",
+     "s": 20860,
+     "e": 21360
+    },
+    {
+     "w": "nothing.",
+     "s": 21360,
+     "e": 21760
+    }
+   ]
+  },
+  {
+   "text": "Everything the mirror showed had to be guessed from the outside, by asking the same questions a customer would ask and reading the answers carefully.",
+   "s": 22520,
+   "e": 29880,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 22520,
+     "e": 22860
+    },
+    {
+     "w": "the",
+     "s": 22860,
+     "e": 23080
+    },
+    {
+     "w": "mirror",
+     "s": 23080,
+     "e": 23280
+    },
+    {
+     "w": "showed",
+     "s": 23280,
+     "e": 23620
+    },
+    {
+     "w": "had",
+     "s": 23620,
+     "e": 23880
+    },
+    {
+     "w": "to",
+     "s": 23880,
+     "e": 24000
+    },
+    {
+     "w": "be",
+     "s": 24000,
+     "e": 24120
+    },
+    {
+     "w": "guessed",
+     "s": 24120,
+     "e": 24400
+    },
+    {
+     "w": "from",
+     "s": 24400,
+     "e": 24680
+    },
+    {
+     "w": "the",
+     "s": 24680,
+     "e": 24840
+    },
+    {
+     "w": "outside,",
+     "s": 24840,
+     "e": 25360
+    },
+    {
+     "w": "by",
+     "s": 25360,
+     "e": 25940
+    },
+    {
+     "w": "asking",
+     "s": 25940,
+     "e": 26240
+    },
+    {
+     "w": "the",
+     "s": 26240,
+     "e": 26440
+    },
+    {
+     "w": "same",
+     "s": 26440,
+     "e": 26640
+    },
+    {
+     "w": "questions",
+     "s": 26640,
+     "e": 27080
+    },
+    {
+     "w": "a",
+     "s": 27080,
+     "e": 27320
+    },
+    {
+     "w": "customer",
+     "s": 27320,
+     "e": 27680
+    },
+    {
+     "w": "would",
+     "s": 27680,
+     "e": 27900
+    },
+    {
+     "w": "ask",
+     "s": 27900,
+     "e": 28220
+    },
+    {
+     "w": "and",
+     "s": 28560,
+     "e": 28720
+    },
+    {
+     "w": "reading",
+     "s": 28720,
+     "e": 28920
+    },
+    {
+     "w": "the",
+     "s": 28920,
+     "e": 29160
+    },
+    {
+     "w": "answers",
+     "s": 29160,
+     "e": 29400
+    },
+    {
+     "w": "carefully.",
+     "s": 29400,
+     "e": 29880
+    }
+   ]
+  },
+  {
+   "text": "Then the source started talking.",
+   "s": 30820,
+   "e": 32940,
+   "words": [
+    {
+     "w": "Then",
+     "s": 30820,
+     "e": 31060
+    },
+    {
+     "w": "the",
+     "s": 31060,
+     "e": 31480
+    },
+    {
+     "w": "source",
+     "s": 31480,
+     "e": 31780
+    },
+    {
+     "w": "started",
+     "s": 31780,
+     "e": 32340
+    },
+    {
+     "w": "talking.",
+     "s": 32340,
+     "e": 32940
+    }
+   ]
+  },
+  {
+   "text": "In June, the search company began showing businesses how its generative answers were driving traffic to their sites.",
+   "s": 33560,
+   "e": 39220,
+   "words": [
+    {
+     "w": "In",
+     "s": 33560,
+     "e": 33780
+    },
+    {
+     "w": "June,",
+     "s": 33780,
+     "e": 34040
+    },
+    {
+     "w": "the",
+     "s": 34600,
+     "e": 34680
+    },
+    {
+     "w": "search",
+     "s": 34680,
+     "e": 34780
+    },
+    {
+     "w": "company",
+     "s": 34780,
+     "e": 35120
+    },
+    {
+     "w": "began",
+     "s": 35120,
+     "e": 35420
+    },
+    {
+     "w": "showing",
+     "s": 35420,
+     "e": 35780
+    },
+    {
+     "w": "businesses",
+     "s": 35780,
+     "e": 36240
+    },
+    {
+     "w": "how",
+     "s": 36240,
+     "e": 36620
+    },
+    {
+     "w": "its",
+     "s": 36620,
+     "e": 36820
+    },
+    {
+     "w": "generative",
+     "s": 36820,
+     "e": 37260
+    },
+    {
+     "w": "answers",
+     "s": 37260,
+     "e": 37580
+    },
+    {
+     "w": "were",
+     "s": 37580,
+     "e": 37880
+    },
+    {
+     "w": "driving",
+     "s": 37880,
+     "e": 38180
+    },
+    {
+     "w": "traffic",
+     "s": 38180,
+     "e": 38560
+    },
+    {
+     "w": "to",
+     "s": 38560,
+     "e": 38780
+    },
+    {
+     "w": "their",
+     "s": 38780,
+     "e": 38900
+    },
+    {
+     "w": "sites.",
+     "s": 38900,
+     "e": 39220
+    }
+   ]
+  },
+  {
+   "text": "In November, the assistant company added a counter to its business dashboard for the number of times its answers mentioned a brand.",
+   "s": 39880,
+   "e": 46320,
+   "words": [
+    {
+     "w": "In",
+     "s": 39880,
+     "e": 40120
+    },
+    {
+     "w": "November,",
+     "s": 40120,
+     "e": 40460
+    },
+    {
+     "w": "the",
+     "s": 40840,
+     "e": 40880
+    },
+    {
+     "w": "assistant",
+     "s": 40880,
+     "e": 41180
+    },
+    {
+     "w": "company",
+     "s": 41180,
+     "e": 41620
+    },
+    {
+     "w": "added",
+     "s": 41620,
+     "e": 41940
+    },
+    {
+     "w": "a",
+     "s": 41940,
+     "e": 42120
+    },
+    {
+     "w": "counter",
+     "s": 42120,
+     "e": 42420
+    },
+    {
+     "w": "to",
+     "s": 42420,
+     "e": 42740
+    },
+    {
+     "w": "its",
+     "s": 42740,
+     "e": 42920
+    },
+    {
+     "w": "business",
+     "s": 42920,
+     "e": 43240
+    },
+    {
+     "w": "dashboard",
+     "s": 43240,
+     "e": 43720
+    },
+    {
+     "w": "for",
+     "s": 43720,
+     "e": 44000
+    },
+    {
+     "w": "the",
+     "s": 44000,
+     "e": 44120
+    },
+    {
+     "w": "number",
+     "s": 44120,
+     "e": 44320
+    },
+    {
+     "w": "of",
+     "s": 44320,
+     "e": 44600
+    },
+    {
+     "w": "times",
+     "s": 44600,
+     "e": 44860
+    },
+    {
+     "w": "its",
+     "s": 44860,
+     "e": 45120
+    },
+    {
+     "w": "answers",
+     "s": 45120,
+     "e": 45480
+    },
+    {
+     "w": "mentioned",
+     "s": 45480,
+     "e": 45860
+    },
+    {
+     "w": "a",
+     "s": 45860,
+     "e": 46040
+    },
+    {
+     "w": "brand.",
+     "s": 46040,
+     "e": 46320
+    }
+   ]
+  },
+  {
+   "text": "In December, the search company took the reporting worldwide after a regulator ruled on the question.",
+   "s": 47020,
+   "e": 52360,
+   "words": [
+    {
+     "w": "In",
+     "s": 47020,
+     "e": 47280
+    },
+    {
+     "w": "December,",
+     "s": 47280,
+     "e": 47620
+    },
+    {
+     "w": "the",
+     "s": 48100,
+     "e": 48220
+    },
+    {
+     "w": "search",
+     "s": 48220,
+     "e": 48400
+    },
+    {
+     "w": "company",
+     "s": 48400,
+     "e": 48760
+    },
+    {
+     "w": "took",
+     "s": 48760,
+     "e": 48980
+    },
+    {
+     "w": "the",
+     "s": 48980,
+     "e": 49160
+    },
+    {
+     "w": "reporting",
+     "s": 49160,
+     "e": 49540
+    },
+    {
+     "w": "worldwide",
+     "s": 49540,
+     "e": 50120
+    },
+    {
+     "w": "after",
+     "s": 50120,
+     "e": 50640
+    },
+    {
+     "w": "a",
+     "s": 50640,
+     "e": 50860
+    },
+    {
+     "w": "regulator",
+     "s": 50860,
+     "e": 51240
+    },
+    {
+     "w": "ruled",
+     "s": 51240,
+     "e": 51700
+    },
+    {
+     "w": "on",
+     "s": 51700,
+     "e": 51920
+    },
+    {
+     "w": "the",
+     "s": 51920,
+     "e": 52020
+    },
+    {
+     "w": "question.",
+     "s": 52020,
+     "e": 52360
+    }
+   ]
+  },
+  {
+   "text": "None of that ended the industry overnight.",
+   "s": 52360,
+   "e": 54840,
+   "words": [
+    {
+     "w": "None",
+     "s": 52360,
+     "e": 53240
+    },
+    {
+     "w": "of",
+     "s": 53240,
+     "e": 53360
+    },
+    {
+     "w": "that",
+     "s": 53360,
+     "e": 53520
+    },
+    {
+     "w": "ended",
+     "s": 53520,
+     "e": 53860
+    },
+    {
+     "w": "the",
+     "s": 53860,
+     "e": 54040
+    },
+    {
+     "w": "industry",
+     "s": 54040,
+     "e": 54400
+    },
+    {
+     "w": "overnight.",
+     "s": 54400,
+     "e": 54840
+    }
+   ]
+  },
+  {
+   "text": "But it changed what the industry is selling.",
+   "s": 55600,
+   "e": 57620,
+   "words": [
+    {
+     "w": "But",
+     "s": 55600,
+     "e": 55680
+    },
+    {
+     "w": "it",
+     "s": 55680,
+     "e": 55820
+    },
+    {
+     "w": "changed",
+     "s": 55820,
+     "e": 56200
+    },
+    {
+     "w": "what",
+     "s": 56200,
+     "e": 56500
+    },
+    {
+     "w": "the",
+     "s": 56500,
+     "e": 56640
+    },
+    {
+     "w": "industry",
+     "s": 56640,
+     "e": 56960
+    },
+    {
+     "w": "is",
+     "s": 56960,
+     "e": 57220
+    },
+    {
+     "w": "selling.",
+     "s": 57220,
+     "e": 57620
+    }
+   ]
+  },
+  {
+   "text": "Access to a fact is a business only while the fact is hard to get.",
+   "s": 58740,
+   "e": 61960,
+   "words": [
+    {
+     "w": "Access",
+     "s": 58740,
+     "e": 58820
+    },
+    {
+     "w": "to",
+     "s": 58820,
+     "e": 58980
+    },
+    {
+     "w": "a",
+     "s": 58980,
+     "e": 59120
+    },
+    {
+     "w": "fact",
+     "s": 59120,
+     "e": 59320
+    },
+    {
+     "w": "is",
+     "s": 59320,
+     "e": 59600
+    },
+    {
+     "w": "a",
+     "s": 59600,
+     "e": 59740
+    },
+    {
+     "w": "business",
+     "s": 59740,
+     "e": 59980
+    },
+    {
+     "w": "only",
+     "s": 59980,
+     "e": 60380
+    },
+    {
+     "w": "while",
+     "s": 60380,
+     "e": 60680
+    },
+    {
+     "w": "the",
+     "s": 60680,
+     "e": 60820
+    },
+    {
+     "w": "fact",
+     "s": 60820,
+     "e": 61060
+    },
+    {
+     "w": "is",
+     "s": 61060,
+     "e": 61280
+    },
+    {
+     "w": "hard",
+     "s": 61280,
+     "e": 61500
+    },
+    {
+     "w": "to",
+     "s": 61500,
+     "e": 61700
+    },
+    {
+     "w": "get.",
+     "s": 61700,
+     "e": 61960
+    }
+   ]
+  },
+  {
+   "text": "Once the platform publishes the number itself, the reseller is no longer selling access; it is selling interpretation, and interpretation has to be worth more than the free number next to it.",
+   "s": 62640,
+   "e": 73280,
+   "words": [
+    {
+     "w": "Once",
+     "s": 62640,
+     "e": 62780
+    },
+    {
+     "w": "the",
+     "s": 62780,
+     "e": 62940
+    },
+    {
+     "w": "platform",
+     "s": 62940,
+     "e": 63300
+    },
+    {
+     "w": "publishes",
+     "s": 63300,
+     "e": 63780
+    },
+    {
+     "w": "the",
+     "s": 63780,
+     "e": 64060
+    },
+    {
+     "w": "number",
+     "s": 64060,
+     "e": 64220
+    },
+    {
+     "w": "itself,",
+     "s": 64220,
+     "e": 64640
+    },
+    {
+     "w": "the",
+     "s": 65200,
+     "e": 65240
+    },
+    {
+     "w": "reseller",
+     "s": 65240,
+     "e": 65700
+    },
+    {
+     "w": "is",
+     "s": 65700,
+     "e": 65920
+    },
+    {
+     "w": "no",
+     "s": 65920,
+     "e": 66120
+    },
+    {
+     "w": "longer",
+     "s": 66120,
+     "e": 66380
+    },
+    {
+     "w": "selling",
+     "s": 66380,
+     "e": 66740
+    },
+    {
+     "w": "access;",
+     "s": 66740,
+     "e": 67240
+    },
+    {
+     "w": "it",
+     "s": 67740,
+     "e": 67860
+    },
+    {
+     "w": "is",
+     "s": 67860,
+     "e": 67980
+    },
+    {
+     "w": "selling",
+     "s": 67980,
+     "e": 68300
+    },
+    {
+     "w": "interpretation,",
+     "s": 68300,
+     "e": 68980
+    },
+    {
+     "w": "and",
+     "s": 68980,
+     "e": 69450
+    },
+    {
+     "w": "interpretation",
+     "s": 69920,
+     "e": 70400
+    },
+    {
+     "w": "has",
+     "s": 70400,
+     "e": 70840
+    },
+    {
+     "w": "to",
+     "s": 70840,
+     "e": 71000
+    },
+    {
+     "w": "be",
+     "s": 71000,
+     "e": 71100
+    },
+    {
+     "w": "worth",
+     "s": 71100,
+     "e": 71300
+    },
+    {
+     "w": "more",
+     "s": 71300,
+     "e": 71660
+    },
+    {
+     "w": "than",
+     "s": 71660,
+     "e": 71980
+    },
+    {
+     "w": "the",
+     "s": 71980,
+     "e": 72120
+    },
+    {
+     "w": "free",
+     "s": 72120,
+     "e": 72340
+    },
+    {
+     "w": "number",
+     "s": 72340,
+     "e": 72600
+    },
+    {
+     "w": "next",
+     "s": 72600,
+     "e": 72880
+    },
+    {
+     "w": "to",
+     "s": 72880,
+     "e": 73120
+    },
+    {
+     "w": "it.",
+     "s": 73120,
+     "e": 73280
+    }
+   ]
+  },
+  {
+   "text": "The prices paid this year suggest the market has not finished deciding.",
+   "s": 74000,
+   "e": 77480,
+   "words": [
+    {
+     "w": "The",
+     "s": 74000,
+     "e": 74260
+    },
+    {
+     "w": "prices",
+     "s": 74260,
+     "e": 74520
+    },
+    {
+     "w": "paid",
+     "s": 74520,
+     "e": 74820
+    },
+    {
+     "w": "this",
+     "s": 74820,
+     "e": 75000
+    },
+    {
+     "w": "year",
+     "s": 75000,
+     "e": 75240
+    },
+    {
+     "w": "suggest",
+     "s": 75240,
+     "e": 75620
+    },
+    {
+     "w": "the",
+     "s": 75620,
+     "e": 75920
+    },
+    {
+     "w": "market",
+     "s": 75920,
+     "e": 76160
+    },
+    {
+     "w": "has",
+     "s": 76160,
+     "e": 76420
+    },
+    {
+     "w": "not",
+     "s": 76420,
+     "e": 76660
+    },
+    {
+     "w": "finished",
+     "s": 76660,
+     "e": 77020
+    },
+    {
+     "w": "deciding.",
+     "s": 77020,
+     "e": 77480
+    }
+   ]
+  },
+  {
+   "text": "One software company paid one point nine billion dollars for a search visibility platform, and a newer analytics firm was valued at one point eight billion in a September funding round.",
+   "s": 77480,
+   "e": 88220,
+   "words": [
+    {
+     "w": "One",
+     "s": 77480,
+     "e": 78440
+    },
+    {
+     "w": "software",
+     "s": 78440,
+     "e": 78880
+    },
+    {
+     "w": "company",
+     "s": 78880,
+     "e": 79240
+    },
+    {
+     "w": "paid",
+     "s": 79240,
+     "e": 79540
+    },
+    {
+     "w": "one",
+     "s": 79540,
+     "e": 79755
+    },
+    {
+     "w": "point",
+     "s": 79755,
+     "e": 79970
+    },
+    {
+     "w": "nine",
+     "s": 79970,
+     "e": 80185
+    },
+    {
+     "w": "billion",
+     "s": 80400,
+     "e": 80760
+    },
+    {
+     "w": "dollars",
+     "s": 80760,
+     "e": 80840
+    },
+    {
+     "w": "for",
+     "s": 80840,
+     "e": 81500
+    },
+    {
+     "w": "a",
+     "s": 81500,
+     "e": 81680
+    },
+    {
+     "w": "search",
+     "s": 81680,
+     "e": 81860
+    },
+    {
+     "w": "visibility",
+     "s": 81860,
+     "e": 82340
+    },
+    {
+     "w": "platform,",
+     "s": 82340,
+     "e": 82980
+    },
+    {
+     "w": "and",
+     "s": 83320,
+     "e": 83640
+    },
+    {
+     "w": "a",
+     "s": 83640,
+     "e": 83740
+    },
+    {
+     "w": "newer",
+     "s": 83740,
+     "e": 84000
+    },
+    {
+     "w": "analytics",
+     "s": 84000,
+     "e": 84460
+    },
+    {
+     "w": "firm",
+     "s": 84460,
+     "e": 84760
+    },
+    {
+     "w": "was",
+     "s": 84760,
+     "e": 84960
+    },
+    {
+     "w": "valued",
+     "s": 84960,
+     "e": 85260
+    },
+    {
+     "w": "at",
+     "s": 85260,
+     "e": 85520
+    },
+    {
+     "w": "one",
+     "s": 85520,
+     "e": 85720
+    },
+    {
+     "w": "point",
+     "s": 85720,
+     "e": 85920
+    },
+    {
+     "w": "eight",
+     "s": 85920,
+     "e": 86120
+    },
+    {
+     "w": "billion",
+     "s": 86320,
+     "e": 86560
+    },
+    {
+     "w": "in",
+     "s": 86560,
+     "e": 86960
+    },
+    {
+     "w": "a",
+     "s": 86960,
+     "e": 87080
+    },
+    {
+     "w": "September",
+     "s": 87080,
+     "e": 87440
+    },
+    {
+     "w": "funding",
+     "s": 87440,
+     "e": 87820
+    },
+    {
+     "w": "round.",
+     "s": 87820,
+     "e": 88220
+    }
+   ]
+  },
+  {
+   "text": "At the same time, a consultancy and an advertiser body reported that marketers are struggling to connect AI visibility to revenue, and that procurement teams have started asking for the justification.",
+   "s": 88900,
+   "e": 99860,
+   "words": [
+    {
+     "w": "At",
+     "s": 88900,
+     "e": 89020
+    },
+    {
+     "w": "the",
+     "s": 89020,
+     "e": 89140
+    },
+    {
+     "w": "same",
+     "s": 89140,
+     "e": 89300
+    },
+    {
+     "w": "time,",
+     "s": 89300,
+     "e": 89640
+    },
+    {
+     "w": "a",
+     "s": 89980,
+     "e": 90100
+    },
+    {
+     "w": "consultancy",
+     "s": 90100,
+     "e": 90560
+    },
+    {
+     "w": "and",
+     "s": 90560,
+     "e": 90960
+    },
+    {
+     "w": "an",
+     "s": 90960,
+     "e": 91080
+    },
+    {
+     "w": "advertiser",
+     "s": 91080,
+     "e": 91740
+    },
+    {
+     "w": "body",
+     "s": 91740,
+     "e": 92000
+    },
+    {
+     "w": "reported",
+     "s": 92000,
+     "e": 92440
+    },
+    {
+     "w": "that",
+     "s": 92440,
+     "e": 92720
+    },
+    {
+     "w": "marketers",
+     "s": 92720,
+     "e": 93100
+    },
+    {
+     "w": "are",
+     "s": 93100,
+     "e": 93420
+    },
+    {
+     "w": "struggling",
+     "s": 93420,
+     "e": 93820
+    },
+    {
+     "w": "to",
+     "s": 93820,
+     "e": 94160
+    },
+    {
+     "w": "connect",
+     "s": 94160,
+     "e": 94520
+    },
+    {
+     "w": "AI",
+     "s": 94520,
+     "e": 94980
+    },
+    {
+     "w": "visibility",
+     "s": 94980,
+     "e": 95400
+    },
+    {
+     "w": "to",
+     "s": 95400,
+     "e": 95900
+    },
+    {
+     "w": "revenue,",
+     "s": 95900,
+     "e": 96280
+    },
+    {
+     "w": "and",
+     "s": 96720,
+     "e": 97000
+    },
+    {
+     "w": "that",
+     "s": 97000,
+     "e": 97100
+    },
+    {
+     "w": "procurement",
+     "s": 97100,
+     "e": 97440
+    },
+    {
+     "w": "teams",
+     "s": 97440,
+     "e": 97880
+    },
+    {
+     "w": "have",
+     "s": 97880,
+     "e": 98060
+    },
+    {
+     "w": "started",
+     "s": 98060,
+     "e": 98340
+    },
+    {
+     "w": "asking",
+     "s": 98340,
+     "e": 98840
+    },
+    {
+     "w": "for",
+     "s": 98840,
+     "e": 99240
+    },
+    {
+     "w": "the",
+     "s": 99240,
+     "e": 99360
+    },
+    {
+     "w": "justification.",
+     "s": 99360,
+     "e": 99860
+    }
+   ]
+  },
+  {
+   "text": "Both things can be true at once, and they usually are at the top of a cycle.",
+   "s": 100740,
+   "e": 104480,
+   "words": [
+    {
+     "w": "Both",
+     "s": 100740,
+     "e": 101040
+    },
+    {
+     "w": "things",
+     "s": 101040,
+     "e": 101280
+    },
+    {
+     "w": "can",
+     "s": 101280,
+     "e": 101500
+    },
+    {
+     "w": "be",
+     "s": 101500,
+     "e": 101600
+    },
+    {
+     "w": "true",
+     "s": 101600,
+     "e": 101780
+    },
+    {
+     "w": "at",
+     "s": 101780,
+     "e": 101920
+    },
+    {
+     "w": "once,",
+     "s": 101920,
+     "e": 102200
+    },
+    {
+     "w": "and",
+     "s": 102500,
+     "e": 102760
+    },
+    {
+     "w": "they",
+     "s": 102760,
+     "e": 102860
+    },
+    {
+     "w": "usually",
+     "s": 102860,
+     "e": 103100
+    },
+    {
+     "w": "are",
+     "s": 103100,
+     "e": 103480
+    },
+    {
+     "w": "at",
+     "s": 103480,
+     "e": 103700
+    },
+    {
+     "w": "the",
+     "s": 103700,
+     "e": 103800
+    },
+    {
+     "w": "top",
+     "s": 103800,
+     "e": 103980
+    },
+    {
+     "w": "of",
+     "s": 103980,
+     "e": 104120
+    },
+    {
+     "w": "a",
+     "s": 104120,
+     "e": 104220
+    },
+    {
+     "w": "cycle.",
+     "s": 104220,
+     "e": 104480
+    }
+   ]
+  },
+  {
+   "text": "The tools are being bought for the data they hold, while the buyers of the service are being asked a harder question than the tools answer.",
+   "s": 104480,
+   "e": 111880,
+   "words": [
+    {
+     "w": "The",
+     "s": 104480,
+     "e": 105280
+    },
+    {
+     "w": "tools",
+     "s": 105280,
+     "e": 105600
+    },
+    {
+     "w": "are",
+     "s": 105600,
+     "e": 105820
+    },
+    {
+     "w": "being",
+     "s": 105820,
+     "e": 105980
+    },
+    {
+     "w": "bought",
+     "s": 105980,
+     "e": 106240
+    },
+    {
+     "w": "for",
+     "s": 106240,
+     "e": 106440
+    },
+    {
+     "w": "the",
+     "s": 106440,
+     "e": 106580
+    },
+    {
+     "w": "data",
+     "s": 106580,
+     "e": 106800
+    },
+    {
+     "w": "they",
+     "s": 106800,
+     "e": 106980
+    },
+    {
+     "w": "hold,",
+     "s": 106980,
+     "e": 107340
+    },
+    {
+     "w": "while",
+     "s": 107820,
+     "e": 107960
+    },
+    {
+     "w": "the",
+     "s": 107960,
+     "e": 108100
+    },
+    {
+     "w": "buyers",
+     "s": 108100,
+     "e": 108400
+    },
+    {
+     "w": "of",
+     "s": 108400,
+     "e": 108580
+    },
+    {
+     "w": "the",
+     "s": 108580,
+     "e": 108700
+    },
+    {
+     "w": "service",
+     "s": 108700,
+     "e": 108980
+    },
+    {
+     "w": "are",
+     "s": 108980,
+     "e": 109300
+    },
+    {
+     "w": "being",
+     "s": 109300,
+     "e": 109460
+    },
+    {
+     "w": "asked",
+     "s": 109460,
+     "e": 109780
+    },
+    {
+     "w": "a",
+     "s": 109780,
+     "e": 110020
+    },
+    {
+     "w": "harder",
+     "s": 110020,
+     "e": 110280
+    },
+    {
+     "w": "question",
+     "s": 110280,
+     "e": 110720
+    },
+    {
+     "w": "than",
+     "s": 110720,
+     "e": 111060
+    },
+    {
+     "w": "the",
+     "s": 111060,
+     "e": 111200
+    },
+    {
+     "w": "tools",
+     "s": 111200,
+     "e": 111460
+    },
+    {
+     "w": "answer.",
+     "s": 111460,
+     "e": 111880
+    }
+   ]
+  },
+  {
+   "text": "There is a general lesson in this, and it is not about search.",
+   "s": 112880,
+   "e": 115520,
+   "words": [
+    {
+     "w": "There",
+     "s": 112880,
+     "e": 112960
+    },
+    {
+     "w": "is",
+     "s": 112960,
+     "e": 113040
+    },
+    {
+     "w": "a",
+     "s": 113040,
+     "e": 113120
+    },
+    {
+     "w": "general",
+     "s": 113120,
+     "e": 113220
+    },
+    {
+     "w": "lesson",
+     "s": 113220,
+     "e": 113500
+    },
+    {
+     "w": "in",
+     "s": 113500,
+     "e": 113720
+    },
+    {
+     "w": "this,",
+     "s": 113720,
+     "e": 113980
+    },
+    {
+     "w": "and",
+     "s": 114500,
+     "e": 114620
+    },
+    {
+     "w": "it",
+     "s": 114620,
+     "e": 114740
+    },
+    {
+     "w": "is",
+     "s": 114740,
+     "e": 114840
+    },
+    {
+     "w": "not",
+     "s": 114840,
+     "e": 115020
+    },
+    {
+     "w": "about",
+     "s": 115020,
+     "e": 115280
+    },
+    {
+     "w": "search.",
+     "s": 115280,
+     "e": 115520
+    }
+   ]
+  },
+  {
+   "text": "A metric that the platform defines is a metric the platform can change, publish, or give away.",
+   "s": 116060,
+   "e": 122760,
+   "words": [
+    {
+     "w": "A",
+     "s": 116060,
+     "e": 116180
+    },
+    {
+     "w": "metric",
+     "s": 116180,
+     "e": 116520
+    },
+    {
+     "w": "that",
+     "s": 116520,
+     "e": 116820
+    },
+    {
+     "w": "the",
+     "s": 116820,
+     "e": 116980
+    },
+    {
+     "w": "platform",
+     "s": 116980,
+     "e": 117540
+    },
+    {
+     "w": "defines",
+     "s": 117540,
+     "e": 118100
+    },
+    {
+     "w": "is",
+     "s": 118100,
+     "e": 118800
+    },
+    {
+     "w": "a",
+     "s": 118800,
+     "e": 118940
+    },
+    {
+     "w": "metric",
+     "s": 118940,
+     "e": 119280
+    },
+    {
+     "w": "the",
+     "s": 119280,
+     "e": 119540
+    },
+    {
+     "w": "platform",
+     "s": 119540,
+     "e": 120040
+    },
+    {
+     "w": "can",
+     "s": 120040,
+     "e": 120320
+    },
+    {
+     "w": "change,",
+     "s": 120320,
+     "e": 120880
+    },
+    {
+     "w": "publish,",
+     "s": 121260,
+     "e": 121480
+    },
+    {
+     "w": "or",
+     "s": 121980,
+     "e": 122140
+    },
+    {
+     "w": "give",
+     "s": 122140,
+     "e": 122420
+    },
+    {
+     "w": "away.",
+     "s": 122420,
+     "e": 122760
+    }
+   ]
+  },
+  {
+   "text": "If your product is that metric, you are renting it.",
+   "s": 123620,
+   "e": 126900,
+   "words": [
+    {
+     "w": "If",
+     "s": 123620,
+     "e": 123880
+    },
+    {
+     "w": "your",
+     "s": 123880,
+     "e": 124040
+    },
+    {
+     "w": "product",
+     "s": 124040,
+     "e": 124420
+    },
+    {
+     "w": "is",
+     "s": 124420,
+     "e": 124740
+    },
+    {
+     "w": "that",
+     "s": 124740,
+     "e": 124960
+    },
+    {
+     "w": "metric,",
+     "s": 124960,
+     "e": 125440
+    },
+    {
+     "w": "you",
+     "s": 125800,
+     "e": 126040
+    },
+    {
+     "w": "are",
+     "s": 126040,
+     "e": 126180
+    },
+    {
+     "w": "renting",
+     "s": 126180,
+     "e": 126480
+    },
+    {
+     "w": "it.",
+     "s": 126480,
+     "e": 126900
+    }
+   ]
+  },
+  {
+   "text": "If your product is the decision the metric informs, you own something the platform has no reason to hand out for free.",
+   "s": 126900,
+   "e": 134560,
+   "words": [
+    {
+     "w": "If",
+     "s": 126900,
+     "e": 127580
+    },
+    {
+     "w": "your",
+     "s": 127580,
+     "e": 127740
+    },
+    {
+     "w": "product",
+     "s": 127740,
+     "e": 128100
+    },
+    {
+     "w": "is",
+     "s": 128100,
+     "e": 128420
+    },
+    {
+     "w": "the",
+     "s": 128420,
+     "e": 128640
+    },
+    {
+     "w": "decision",
+     "s": 128640,
+     "e": 129140
+    },
+    {
+     "w": "the",
+     "s": 129140,
+     "e": 129420
+    },
+    {
+     "w": "metric",
+     "s": 129420,
+     "e": 129720
+    },
+    {
+     "w": "informs,",
+     "s": 129720,
+     "e": 130240
+    },
+    {
+     "w": "you",
+     "s": 130900,
+     "e": 130960
+    },
+    {
+     "w": "own",
+     "s": 130960,
+     "e": 131260
+    },
+    {
+     "w": "something",
+     "s": 131260,
+     "e": 131700
+    },
+    {
+     "w": "the",
+     "s": 131700,
+     "e": 131980
+    },
+    {
+     "w": "platform",
+     "s": 131980,
+     "e": 132360
+    },
+    {
+     "w": "has",
+     "s": 132360,
+     "e": 132720
+    },
+    {
+     "w": "no",
+     "s": 132720,
+     "e": 133040
+    },
+    {
+     "w": "reason",
+     "s": 133040,
+     "e": 133300
+    },
+    {
+     "w": "to",
+     "s": 133300,
+     "e": 133720
+    },
+    {
+     "w": "hand",
+     "s": 133720,
+     "e": 133900
+    },
+    {
+     "w": "out",
+     "s": 133900,
+     "e": 134100
+    },
+    {
+     "w": "for",
+     "s": 134100,
+     "e": 134320
+    },
+    {
+     "w": "free.",
+     "s": 134320,
+     "e": 134560
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "mirror",
+   "en": "something that shows you how you appear",
+   "ar": "مراية",
+   "ex": "sold brands a mirror"
+  },
+  {
+   "w": "quoted",
+   "en": "repeated exactly by an answer or a person",
+   "ar": "مقتبس",
+   "ex": "which pages the answers quoted"
+  },
+  {
+   "w": "dashboard",
+   "en": "a screen that gathers key numbers",
+   "ar": "لوحة معلومات",
+   "ex": "a counter to its business dashboard"
+  },
+  {
+   "w": "regulator",
+   "en": "an official body that supervises an industry",
+   "ar": "جهة تنظيمية",
+   "ex": "after a regulator ruled on the question"
+  },
+  {
+   "w": "reseller",
+   "en": "a business that sells something it did not make",
+   "ar": "بائع وسيط",
+   "ex": "the reseller is no longer selling access"
+  },
+  {
+   "w": "interpretation",
+   "en": "an explanation of what something means",
+   "ar": "تفسير",
+   "ex": "it is selling interpretation"
+  },
+  {
+   "w": "valued",
+   "en": "given a price by the market",
+   "ar": "متقيّم",
+   "ex": "valued at one point eight billion"
+  },
+  {
+   "w": "procurement",
+   "en": "the department that buys on behalf of a company",
+   "ar": "المشتريات",
+   "ex": "procurement teams have started asking"
+  },
+  {
+   "w": "justification",
+   "en": "a reason that shows a cost is worth it",
+   "ar": "مبرر",
+   "ex": "asking for the justification"
+  },
+  {
+   "w": "cycle",
+   "en": "a repeating pattern in a market",
+   "ar": "دورة",
+   "ex": "at the top of a cycle"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did the visibility industry exist in the first place?",
+   "options": [
+    "a) Because the platforms published the data and someone had to explain it",
+    "b) Because the platforms said nothing and everything had to be guessed from the outside",
+    "c) Because brands were not allowed to use search engines"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What changed in 2026?",
+   "options": [
+    "a) The platforms began publishing some of that data themselves",
+    "b) The platforms banned third-party tools",
+    "c) Brands stopped caring about AI answers"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the piece say a reseller is left selling once the fact is public?",
+   "options": [
+    "a) Access to the fact",
+    "b) Nothing at all",
+    "c) Interpretation, which must be worth more than the free number"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.96,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 134.92,
+  "word_count": 384
+ }
+}
