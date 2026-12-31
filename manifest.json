@@ -1525,6 +1525,20 @@
    "audio": "audio/c1-the-measurement-the-platform-gave-away.mp3",
    "audioSha256": "84c54bb874b6ae67a0e8b1d4aa9b35e5dba99116a08fd7280b7f0f0f2731bf85",
    "image": "images/c1-the-measurement-the-platform-gave-away.jpg"
+  },
+  {
+   "id": "c1-the-floor-under-the-form",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Floor Under the Form",
+   "category": "Deep Dive",
+   "date": "2026-12-31",
+   "words": 350,
+   "durationS": 119.48,
+   "file": "articles/c1-the-floor-under-the-form.json",
+   "audio": "audio/c1-the-floor-under-the-form.mp3",
+   "audioSha256": "d74cfa4356a4dcda1f7abda204e2fc3fe7e4217b50d87c54fb19216f2b7c80b7",
+   "image": "images/c1-the-floor-under-the-form.jpg"
   }
  ],
  "books": [
@@ -1692,5 +1706,5 @@
   }
  ],
  "updatedAt": "2026-12-31",
- "version": 110
+ "version": 111
 }
