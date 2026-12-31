@@ -1,0 +1,1986 @@
+{
+ "id": "c1-the-directory-that-lost-its-place",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Directory That Lost Its Place",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-directory-that-lost-its-place.mp3",
+ "duration_s": 124.48,
+ "sentences": [
+  {
+   "text": "The Directory That Lost Its Place",
+   "s": 0,
+   "e": 2360,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 440
+    },
+    {
+     "w": "Directory",
+     "s": 440,
+     "e": 920
+    },
+    {
+     "w": "That",
+     "s": 920,
+     "e": 1360
+    },
+    {
+     "w": "Lost",
+     "s": 1360,
+     "e": 1680
+    },
+    {
+     "w": "Its",
+     "s": 1680,
+     "e": 1980
+    },
+    {
+     "w": "Place",
+     "s": 1980,
+     "e": 2360
+    }
+   ]
+  },
+  {
+   "text": "A directory looks like a product made of information.",
+   "s": 3640,
+   "e": 6060,
+   "words": [
+    {
+     "w": "A",
+     "s": 3640,
+     "e": 3660
+    },
+    {
+     "w": "directory",
+     "s": 3660,
+     "e": 4000
+    },
+    {
+     "w": "looks",
+     "s": 4000,
+     "e": 4400
+    },
+    {
+     "w": "like",
+     "s": 4400,
+     "e": 4720
+    },
+    {
+     "w": "a",
+     "s": 4720,
+     "e": 4900
+    },
+    {
+     "w": "product",
+     "s": 4900,
+     "e": 5220
+    },
+    {
+     "w": "made",
+     "s": 5220,
+     "e": 5480
+    },
+    {
+     "w": "of",
+     "s": 5480,
+     "e": 5640
+    },
+    {
+     "w": "information.",
+     "s": 5640,
+     "e": 6060
+    }
+   ]
+  },
+  {
+   "text": "It is not.",
+   "s": 6740,
+   "e": 7300,
+   "words": [
+    {
+     "w": "It",
+     "s": 6740,
+     "e": 6900
+    },
+    {
+     "w": "is",
+     "s": 6900,
+     "e": 7020
+    },
+    {
+     "w": "not.",
+     "s": 7020,
+     "e": 7300
+    }
+   ]
+  },
+  {
+   "text": "It is a product made of placement.",
+   "s": 7980,
+   "e": 9640,
+   "words": [
+    {
+     "w": "It",
+     "s": 7980,
+     "e": 8080
+    },
+    {
+     "w": "is",
+     "s": 8080,
+     "e": 8180
+    },
+    {
+     "w": "a",
+     "s": 8180,
+     "e": 8320
+    },
+    {
+     "w": "product",
+     "s": 8320,
+     "e": 8700
+    },
+    {
+     "w": "made",
+     "s": 8700,
+     "e": 8980
+    },
+    {
+     "w": "of",
+     "s": 8980,
+     "e": 9260
+    },
+    {
+     "w": "placement.",
+     "s": 9260,
+     "e": 9640
+    }
+   ]
+  },
+  {
+   "text": "The information in a directory of company pages is mostly public: a name, a description, an address, a link.",
+   "s": 10600,
+   "e": 18000,
+   "words": [
+    {
+     "w": "The",
+     "s": 10600,
+     "e": 10800
+    },
+    {
+     "w": "information",
+     "s": 10800,
+     "e": 11060
+    },
+    {
+     "w": "in",
+     "s": 11060,
+     "e": 11460
+    },
+    {
+     "w": "a",
+     "s": 11460,
+     "e": 11580
+    },
+    {
+     "w": "directory",
+     "s": 11580,
+     "e": 11860
+    },
+    {
+     "w": "of",
+     "s": 11860,
+     "e": 12180
+    },
+    {
+     "w": "company",
+     "s": 12180,
+     "e": 12500
+    },
+    {
+     "w": "pages",
+     "s": 12500,
+     "e": 12900
+    },
+    {
+     "w": "is",
+     "s": 12900,
+     "e": 13340
+    },
+    {
+     "w": "mostly",
+     "s": 13340,
+     "e": 13700
+    },
+    {
+     "w": "public:",
+     "s": 13700,
+     "e": 14100
+    },
+    {
+     "w": "a",
+     "s": 14640,
+     "e": 14780
+    },
+    {
+     "w": "name,",
+     "s": 14780,
+     "e": 15060
+    },
+    {
+     "w": "a",
+     "s": 15560,
+     "e": 15600
+    },
+    {
+     "w": "description,",
+     "s": 15600,
+     "e": 15940
+    },
+    {
+     "w": "an",
+     "s": 16520,
+     "e": 16720
+    },
+    {
+     "w": "address,",
+     "s": 16720,
+     "e": 17160
+    },
+    {
+     "w": "a",
+     "s": 17560,
+     "e": 17780
+    },
+    {
+     "w": "link.",
+     "s": 17780,
+     "e": 18000
+    }
+   ]
+  },
+  {
+   "text": "What a directory actually sells, to the companies listed in it and to the people searching, is the fact that it ranks.",
+   "s": 18900,
+   "e": 25320,
+   "words": [
+    {
+     "w": "What",
+     "s": 18900,
+     "e": 19100
+    },
+    {
+     "w": "a",
+     "s": 19100,
+     "e": 19220
+    },
+    {
+     "w": "directory",
+     "s": 19220,
+     "e": 19560
+    },
+    {
+     "w": "actually",
+     "s": 19560,
+     "e": 20120
+    },
+    {
+     "w": "sells,",
+     "s": 20120,
+     "e": 20540
+    },
+    {
+     "w": "to",
+     "s": 20540,
+     "e": 21160
+    },
+    {
+     "w": "the",
+     "s": 21160,
+     "e": 21280
+    },
+    {
+     "w": "companies",
+     "s": 21280,
+     "e": 21560
+    },
+    {
+     "w": "listed",
+     "s": 21560,
+     "e": 21920
+    },
+    {
+     "w": "in",
+     "s": 21920,
+     "e": 22160
+    },
+    {
+     "w": "it",
+     "s": 22160,
+     "e": 22340
+    },
+    {
+     "w": "and",
+     "s": 22340,
+     "e": 22620
+    },
+    {
+     "w": "to",
+     "s": 22620,
+     "e": 22820
+    },
+    {
+     "w": "the",
+     "s": 22820,
+     "e": 22940
+    },
+    {
+     "w": "people",
+     "s": 22940,
+     "e": 23160
+    },
+    {
+     "w": "searching,",
+     "s": 23160,
+     "e": 23560
+    },
+    {
+     "w": "is",
+     "s": 23560,
+     "e": 24160
+    },
+    {
+     "w": "the",
+     "s": 24160,
+     "e": 24340
+    },
+    {
+     "w": "fact",
+     "s": 24340,
+     "e": 24560
+    },
+    {
+     "w": "that",
+     "s": 24560,
+     "e": 24840
+    },
+    {
+     "w": "it",
+     "s": 24840,
+     "e": 24960
+    },
+    {
+     "w": "ranks.",
+     "s": 24960,
+     "e": 25320
+    }
+   ]
+  },
+  {
+   "text": "Take the ranking away and the same information is still there, worth very little.",
+   "s": 26220,
+   "e": 30640,
+   "words": [
+    {
+     "w": "Take",
+     "s": 26220,
+     "e": 26460
+    },
+    {
+     "w": "the",
+     "s": 26460,
+     "e": 26600
+    },
+    {
+     "w": "ranking",
+     "s": 26600,
+     "e": 26820
+    },
+    {
+     "w": "away",
+     "s": 26820,
+     "e": 27200
+    },
+    {
+     "w": "and",
+     "s": 27540,
+     "e": 27720
+    },
+    {
+     "w": "the",
+     "s": 27720,
+     "e": 27860
+    },
+    {
+     "w": "same",
+     "s": 27860,
+     "e": 28060
+    },
+    {
+     "w": "information",
+     "s": 28060,
+     "e": 28440
+    },
+    {
+     "w": "is",
+     "s": 28440,
+     "e": 28740
+    },
+    {
+     "w": "still",
+     "s": 28740,
+     "e": 28960
+    },
+    {
+     "w": "there,",
+     "s": 28960,
+     "e": 29380
+    },
+    {
+     "w": "worth",
+     "s": 29380,
+     "e": 29880
+    },
+    {
+     "w": "very",
+     "s": 29880,
+     "e": 30360
+    },
+    {
+     "w": "little.",
+     "s": 30360,
+     "e": 30640
+    }
+   ]
+  },
+  {
+   "text": "That is what happened to a large professional network this quarter.",
+   "s": 31460,
+   "e": 34560,
+   "words": [
+    {
+     "w": "That",
+     "s": 31460,
+     "e": 31700
+    },
+    {
+     "w": "is",
+     "s": 31700,
+     "e": 31820
+    },
+    {
+     "w": "what",
+     "s": 31820,
+     "e": 31960
+    },
+    {
+     "w": "happened",
+     "s": 31960,
+     "e": 32260
+    },
+    {
+     "w": "to",
+     "s": 32260,
+     "e": 32500
+    },
+    {
+     "w": "a",
+     "s": 32500,
+     "e": 32640
+    },
+    {
+     "w": "large",
+     "s": 32640,
+     "e": 32920
+    },
+    {
+     "w": "professional",
+     "s": 32920,
+     "e": 33420
+    },
+    {
+     "w": "network",
+     "s": 33420,
+     "e": 33900
+    },
+    {
+     "w": "this",
+     "s": 33900,
+     "e": 34220
+    },
+    {
+     "w": "quarter.",
+     "s": 34220,
+     "e": 34560
+    }
+   ]
+  },
+  {
+   "text": "Search consultants tracking the change found that two core updates in November and December cut the organic distribution of its company page directories sharply.",
+   "s": 35580,
+   "e": 44120,
+   "words": [
+    {
+     "w": "Search",
+     "s": 35580,
+     "e": 35640
+    },
+    {
+     "w": "consultants",
+     "s": 35640,
+     "e": 36040
+    },
+    {
+     "w": "tracking",
+     "s": 36040,
+     "e": 36500
+    },
+    {
+     "w": "the",
+     "s": 36500,
+     "e": 36760
+    },
+    {
+     "w": "change",
+     "s": 36760,
+     "e": 37140
+    },
+    {
+     "w": "found",
+     "s": 37140,
+     "e": 37740
+    },
+    {
+     "w": "that",
+     "s": 37740,
+     "e": 37940
+    },
+    {
+     "w": "two",
+     "s": 37940,
+     "e": 38240
+    },
+    {
+     "w": "core",
+     "s": 38240,
+     "e": 38520
+    },
+    {
+     "w": "updates",
+     "s": 38520,
+     "e": 38940
+    },
+    {
+     "w": "in",
+     "s": 38940,
+     "e": 39160
+    },
+    {
+     "w": "November",
+     "s": 39160,
+     "e": 39440
+    },
+    {
+     "w": "and",
+     "s": 39440,
+     "e": 39740
+    },
+    {
+     "w": "December",
+     "s": 39740,
+     "e": 40160
+    },
+    {
+     "w": "cut",
+     "s": 40160,
+     "e": 40700
+    },
+    {
+     "w": "the",
+     "s": 40700,
+     "e": 40880
+    },
+    {
+     "w": "organic",
+     "s": 40880,
+     "e": 41340
+    },
+    {
+     "w": "distribution",
+     "s": 41340,
+     "e": 41880
+    },
+    {
+     "w": "of",
+     "s": 41880,
+     "e": 42220
+    },
+    {
+     "w": "its",
+     "s": 42220,
+     "e": 42360
+    },
+    {
+     "w": "company",
+     "s": 42360,
+     "e": 42640
+    },
+    {
+     "w": "page",
+     "s": 42640,
+     "e": 42940
+    },
+    {
+     "w": "directories",
+     "s": 42940,
+     "e": 43560
+    },
+    {
+     "w": "sharply.",
+     "s": 43560,
+     "e": 44120
+    }
+   ]
+  },
+  {
+   "text": "The losses removed business profile pages from ordinary search results and from the AI summaries that now sit above them, including for branded queries where those pages had held a place for years.",
+   "s": 45120,
+   "e": 55940,
+   "words": [
+    {
+     "w": "The",
+     "s": 45120,
+     "e": 45380
+    },
+    {
+     "w": "losses",
+     "s": 45380,
+     "e": 45680
+    },
+    {
+     "w": "removed",
+     "s": 45680,
+     "e": 46200
+    },
+    {
+     "w": "business",
+     "s": 46200,
+     "e": 46640
+    },
+    {
+     "w": "profile",
+     "s": 46640,
+     "e": 47000
+    },
+    {
+     "w": "pages",
+     "s": 47000,
+     "e": 47440
+    },
+    {
+     "w": "from",
+     "s": 47440,
+     "e": 47680
+    },
+    {
+     "w": "ordinary",
+     "s": 47680,
+     "e": 48140
+    },
+    {
+     "w": "search",
+     "s": 48140,
+     "e": 48460
+    },
+    {
+     "w": "results",
+     "s": 48460,
+     "e": 48880
+    },
+    {
+     "w": "and",
+     "s": 48880,
+     "e": 49480
+    },
+    {
+     "w": "from",
+     "s": 49480,
+     "e": 49660
+    },
+    {
+     "w": "the",
+     "s": 49660,
+     "e": 49780
+    },
+    {
+     "w": "AI",
+     "s": 49780,
+     "e": 50080
+    },
+    {
+     "w": "summaries",
+     "s": 50080,
+     "e": 50520
+    },
+    {
+     "w": "that",
+     "s": 50520,
+     "e": 50800
+    },
+    {
+     "w": "now",
+     "s": 50800,
+     "e": 51020
+    },
+    {
+     "w": "sit",
+     "s": 51020,
+     "e": 51280
+    },
+    {
+     "w": "above",
+     "s": 51280,
+     "e": 51560
+    },
+    {
+     "w": "them,",
+     "s": 51560,
+     "e": 52020
+    },
+    {
+     "w": "including",
+     "s": 52220,
+     "e": 52600
+    },
+    {
+     "w": "for",
+     "s": 52600,
+     "e": 52880
+    },
+    {
+     "w": "branded",
+     "s": 52880,
+     "e": 53220
+    },
+    {
+     "w": "queries",
+     "s": 53220,
+     "e": 53660
+    },
+    {
+     "w": "where",
+     "s": 53660,
+     "e": 54040
+    },
+    {
+     "w": "those",
+     "s": 54040,
+     "e": 54220
+    },
+    {
+     "w": "pages",
+     "s": 54220,
+     "e": 54540
+    },
+    {
+     "w": "had",
+     "s": 54540,
+     "e": 54760
+    },
+    {
+     "w": "held",
+     "s": 54760,
+     "e": 54980
+    },
+    {
+     "w": "a",
+     "s": 54980,
+     "e": 55120
+    },
+    {
+     "w": "place",
+     "s": 55120,
+     "e": 55340
+    },
+    {
+     "w": "for",
+     "s": 55340,
+     "e": 55660
+    },
+    {
+     "w": "years.",
+     "s": 55660,
+     "e": 55940
+    }
+   ]
+  },
+  {
+   "text": "The company did not lose its data.",
+   "s": 56560,
+   "e": 58780,
+   "words": [
+    {
+     "w": "The",
+     "s": 56560,
+     "e": 57160
+    },
+    {
+     "w": "company",
+     "s": 57160,
+     "e": 57440
+    },
+    {
+     "w": "did",
+     "s": 57440,
+     "e": 57780
+    },
+    {
+     "w": "not",
+     "s": 57780,
+     "e": 58040
+    },
+    {
+     "w": "lose",
+     "s": 58040,
+     "e": 58300
+    },
+    {
+     "w": "its",
+     "s": 58300,
+     "e": 58500
+    },
+    {
+     "w": "data.",
+     "s": 58500,
+     "e": 58780
+    }
+   ]
+  },
+  {
+   "text": "It lost the position that made the data useful.",
+   "s": 59260,
+   "e": 61780,
+   "words": [
+    {
+     "w": "It",
+     "s": 59260,
+     "e": 59440
+    },
+    {
+     "w": "lost",
+     "s": 59440,
+     "e": 59680
+    },
+    {
+     "w": "the",
+     "s": 59680,
+     "e": 59920
+    },
+    {
+     "w": "position",
+     "s": 59920,
+     "e": 60300
+    },
+    {
+     "w": "that",
+     "s": 60300,
+     "e": 60600
+    },
+    {
+     "w": "made",
+     "s": 60600,
+     "e": 60920
+    },
+    {
+     "w": "the",
+     "s": 60920,
+     "e": 61120
+    },
+    {
+     "w": "data",
+     "s": 61120,
+     "e": 61380
+    },
+    {
+     "w": "useful.",
+     "s": 61380,
+     "e": 61780
+    }
+   ]
+  },
+  {
+   "text": "For a business listed in a directory, the lesson is uncomfortable but simple.",
+   "s": 62920,
+   "e": 67020,
+   "words": [
+    {
+     "w": "For",
+     "s": 62920,
+     "e": 62980
+    },
+    {
+     "w": "a",
+     "s": 62980,
+     "e": 63100
+    },
+    {
+     "w": "business",
+     "s": 63100,
+     "e": 63320
+    },
+    {
+     "w": "listed",
+     "s": 63320,
+     "e": 63620
+    },
+    {
+     "w": "in",
+     "s": 63620,
+     "e": 63880
+    },
+    {
+     "w": "a",
+     "s": 63880,
+     "e": 64020
+    },
+    {
+     "w": "directory,",
+     "s": 64020,
+     "e": 64380
+    },
+    {
+     "w": "the",
+     "s": 64960,
+     "e": 65040
+    },
+    {
+     "w": "lesson",
+     "s": 65040,
+     "e": 65260
+    },
+    {
+     "w": "is",
+     "s": 65260,
+     "e": 65520
+    },
+    {
+     "w": "uncomfortable",
+     "s": 65520,
+     "e": 66040
+    },
+    {
+     "w": "but",
+     "s": 66040,
+     "e": 66660
+    },
+    {
+     "w": "simple.",
+     "s": 66660,
+     "e": 67020
+    }
+   ]
+  },
+  {
+   "text": "Being listed is not distribution.",
+   "s": 67860,
+   "e": 69520,
+   "words": [
+    {
+     "w": "Being",
+     "s": 67860,
+     "e": 67980
+    },
+    {
+     "w": "listed",
+     "s": 67980,
+     "e": 68320
+    },
+    {
+     "w": "is",
+     "s": 68320,
+     "e": 68660
+    },
+    {
+     "w": "not",
+     "s": 68660,
+     "e": 68980
+    },
+    {
+     "w": "distribution.",
+     "s": 68980,
+     "e": 69520
+    }
+   ]
+  },
+  {
+   "text": "If your only presence on a platform is a profile page that somebody else's algorithm decides to show, you are borrowing a position, and positions get revalued without a phone call.",
+   "s": 70380,
+   "e": 80760,
+   "words": [
+    {
+     "w": "If",
+     "s": 70380,
+     "e": 70560
+    },
+    {
+     "w": "your",
+     "s": 70560,
+     "e": 70700
+    },
+    {
+     "w": "only",
+     "s": 70700,
+     "e": 71000
+    },
+    {
+     "w": "presence",
+     "s": 71000,
+     "e": 71300
+    },
+    {
+     "w": "on",
+     "s": 71300,
+     "e": 71540
+    },
+    {
+     "w": "a",
+     "s": 71540,
+     "e": 71700
+    },
+    {
+     "w": "platform",
+     "s": 71700,
+     "e": 72000
+    },
+    {
+     "w": "is",
+     "s": 72000,
+     "e": 72360
+    },
+    {
+     "w": "a",
+     "s": 72360,
+     "e": 72480
+    },
+    {
+     "w": "profile",
+     "s": 72480,
+     "e": 72840
+    },
+    {
+     "w": "page",
+     "s": 72840,
+     "e": 73200
+    },
+    {
+     "w": "that",
+     "s": 73200,
+     "e": 73460
+    },
+    {
+     "w": "somebody",
+     "s": 73460,
+     "e": 73840
+    },
+    {
+     "w": "else's",
+     "s": 73840,
+     "e": 74240
+    },
+    {
+     "w": "algorithm",
+     "s": 74240,
+     "e": 74620
+    },
+    {
+     "w": "decides",
+     "s": 74620,
+     "e": 75140
+    },
+    {
+     "w": "to",
+     "s": 75140,
+     "e": 75460
+    },
+    {
+     "w": "show,",
+     "s": 75460,
+     "e": 75740
+    },
+    {
+     "w": "you",
+     "s": 76320,
+     "e": 76520
+    },
+    {
+     "w": "are",
+     "s": 76520,
+     "e": 76620
+    },
+    {
+     "w": "borrowing",
+     "s": 76620,
+     "e": 77100
+    },
+    {
+     "w": "a",
+     "s": 77100,
+     "e": 77360
+    },
+    {
+     "w": "position,",
+     "s": 77360,
+     "e": 77700
+    },
+    {
+     "w": "and",
+     "s": 78440,
+     "e": 78520
+    },
+    {
+     "w": "positions",
+     "s": 78520,
+     "e": 78860
+    },
+    {
+     "w": "get",
+     "s": 78860,
+     "e": 79180
+    },
+    {
+     "w": "revalued",
+     "s": 79180,
+     "e": 79740
+    },
+    {
+     "w": "without",
+     "s": 79740,
+     "e": 80240
+    },
+    {
+     "w": "a",
+     "s": 80240,
+     "e": 80400
+    },
+    {
+     "w": "phone",
+     "s": 80400,
+     "e": 80560
+    },
+    {
+     "w": "call.",
+     "s": 80560,
+     "e": 80760
+    }
+   ]
+  },
+  {
+   "text": "For the directory itself, the lesson is harder.",
+   "s": 81340,
+   "e": 84080,
+   "words": [
+    {
+     "w": "For",
+     "s": 81340,
+     "e": 81860
+    },
+    {
+     "w": "the",
+     "s": 81860,
+     "e": 82000
+    },
+    {
+     "w": "directory",
+     "s": 82000,
+     "e": 82340
+    },
+    {
+     "w": "itself,",
+     "s": 82340,
+     "e": 82740
+    },
+    {
+     "w": "the",
+     "s": 83260,
+     "e": 83340
+    },
+    {
+     "w": "lesson",
+     "s": 83340,
+     "e": 83580
+    },
+    {
+     "w": "is",
+     "s": 83580,
+     "e": 83800
+    },
+    {
+     "w": "harder.",
+     "s": 83800,
+     "e": 84080
+    }
+   ]
+  },
+  {
+   "text": "A product whose entire value is a ranking has to assume that the ranking will change.",
+   "s": 84940,
+   "e": 89180,
+   "words": [
+    {
+     "w": "A",
+     "s": 84940,
+     "e": 85060
+    },
+    {
+     "w": "product",
+     "s": 85060,
+     "e": 85320
+    },
+    {
+     "w": "whose",
+     "s": 85320,
+     "e": 85560
+    },
+    {
+     "w": "entire",
+     "s": 85560,
+     "e": 86000
+    },
+    {
+     "w": "value",
+     "s": 86000,
+     "e": 86420
+    },
+    {
+     "w": "is",
+     "s": 86420,
+     "e": 86600
+    },
+    {
+     "w": "a",
+     "s": 86600,
+     "e": 86720
+    },
+    {
+     "w": "ranking",
+     "s": 86720,
+     "e": 87000
+    },
+    {
+     "w": "has",
+     "s": 87000,
+     "e": 87640
+    },
+    {
+     "w": "to",
+     "s": 87640,
+     "e": 87820
+    },
+    {
+     "w": "assume",
+     "s": 87820,
+     "e": 88120
+    },
+    {
+     "w": "that",
+     "s": 88120,
+     "e": 88300
+    },
+    {
+     "w": "the",
+     "s": 88300,
+     "e": 88420
+    },
+    {
+     "w": "ranking",
+     "s": 88420,
+     "e": 88620
+    },
+    {
+     "w": "will",
+     "s": 88620,
+     "e": 88860
+    },
+    {
+     "w": "change.",
+     "s": 88860,
+     "e": 89180
+    }
+   ]
+  },
+  {
+   "text": "It has to build something the ranking cannot remove.",
+   "s": 90040,
+   "e": 92260,
+   "words": [
+    {
+     "w": "It",
+     "s": 90040,
+     "e": 90120
+    },
+    {
+     "w": "has",
+     "s": 90120,
+     "e": 90300
+    },
+    {
+     "w": "to",
+     "s": 90300,
+     "e": 90460
+    },
+    {
+     "w": "build",
+     "s": 90460,
+     "e": 90600
+    },
+    {
+     "w": "something",
+     "s": 90600,
+     "e": 90860
+    },
+    {
+     "w": "the",
+     "s": 90860,
+     "e": 91100
+    },
+    {
+     "w": "ranking",
+     "s": 91100,
+     "e": 91380
+    },
+    {
+     "w": "cannot",
+     "s": 91380,
+     "e": 91820
+    },
+    {
+     "w": "remove.",
+     "s": 91820,
+     "e": 92260
+    }
+   ]
+  },
+  {
+   "text": "A reason for the visitor to come back to the directory directly, a relationship with the companies that does not depend on traffic, a piece of work that only the directory can do.",
+   "s": 93040,
+   "e": 102660,
+   "words": [
+    {
+     "w": "A",
+     "s": 93040,
+     "e": 93220
+    },
+    {
+     "w": "reason",
+     "s": 93220,
+     "e": 93400
+    },
+    {
+     "w": "for",
+     "s": 93400,
+     "e": 93680
+    },
+    {
+     "w": "the",
+     "s": 93680,
+     "e": 93760
+    },
+    {
+     "w": "visitor",
+     "s": 93760,
+     "e": 93980
+    },
+    {
+     "w": "to",
+     "s": 93980,
+     "e": 94200
+    },
+    {
+     "w": "come",
+     "s": 94200,
+     "e": 94360
+    },
+    {
+     "w": "back",
+     "s": 94360,
+     "e": 94600
+    },
+    {
+     "w": "to",
+     "s": 94600,
+     "e": 94780
+    },
+    {
+     "w": "the",
+     "s": 94780,
+     "e": 94920
+    },
+    {
+     "w": "directory",
+     "s": 94920,
+     "e": 95320
+    },
+    {
+     "w": "directly,",
+     "s": 95320,
+     "e": 95840
+    },
+    {
+     "w": "a",
+     "s": 96520,
+     "e": 96680
+    },
+    {
+     "w": "relationship",
+     "s": 96680,
+     "e": 97020
+    },
+    {
+     "w": "with",
+     "s": 97020,
+     "e": 97360
+    },
+    {
+     "w": "the",
+     "s": 97360,
+     "e": 97460
+    },
+    {
+     "w": "companies",
+     "s": 97460,
+     "e": 97760
+    },
+    {
+     "w": "that",
+     "s": 97760,
+     "e": 98020
+    },
+    {
+     "w": "does",
+     "s": 98020,
+     "e": 98200
+    },
+    {
+     "w": "not",
+     "s": 98200,
+     "e": 98440
+    },
+    {
+     "w": "depend",
+     "s": 98440,
+     "e": 98820
+    },
+    {
+     "w": "on",
+     "s": 98820,
+     "e": 99060
+    },
+    {
+     "w": "traffic,",
+     "s": 99060,
+     "e": 99440
+    },
+    {
+     "w": "a",
+     "s": 100120,
+     "e": 100360
+    },
+    {
+     "w": "piece",
+     "s": 100360,
+     "e": 100540
+    },
+    {
+     "w": "of",
+     "s": 100540,
+     "e": 100700
+    },
+    {
+     "w": "work",
+     "s": 100700,
+     "e": 100940
+    },
+    {
+     "w": "that",
+     "s": 100940,
+     "e": 101180
+    },
+    {
+     "w": "only",
+     "s": 101180,
+     "e": 101440
+    },
+    {
+     "w": "the",
+     "s": 101440,
+     "e": 101760
+    },
+    {
+     "w": "directory",
+     "s": 101760,
+     "e": 102100
+    },
+    {
+     "w": "can",
+     "s": 102100,
+     "e": 102400
+    },
+    {
+     "w": "do.",
+     "s": 102400,
+     "e": 102660
+    }
+   ]
+  },
+  {
+   "text": "Most directories do not do this, because the ranking is so profitable while it lasts.",
+   "s": 103440,
+   "e": 107840,
+   "words": [
+    {
+     "w": "Most",
+     "s": 103440,
+     "e": 103720
+    },
+    {
+     "w": "directories",
+     "s": 103720,
+     "e": 104140
+    },
+    {
+     "w": "do",
+     "s": 104140,
+     "e": 104400
+    },
+    {
+     "w": "not",
+     "s": 104400,
+     "e": 104600
+    },
+    {
+     "w": "do",
+     "s": 104600,
+     "e": 104780
+    },
+    {
+     "w": "this,",
+     "s": 104780,
+     "e": 105040
+    },
+    {
+     "w": "because",
+     "s": 105160,
+     "e": 105660
+    },
+    {
+     "w": "the",
+     "s": 105660,
+     "e": 105800
+    },
+    {
+     "w": "ranking",
+     "s": 105800,
+     "e": 106020
+    },
+    {
+     "w": "is",
+     "s": 106020,
+     "e": 106340
+    },
+    {
+     "w": "so",
+     "s": 106340,
+     "e": 106540
+    },
+    {
+     "w": "profitable",
+     "s": 106540,
+     "e": 107000
+    },
+    {
+     "w": "while",
+     "s": 107000,
+     "e": 107340
+    },
+    {
+     "w": "it",
+     "s": 107340,
+     "e": 107500
+    },
+    {
+     "w": "lasts.",
+     "s": 107500,
+     "e": 107840
+    }
+   ]
+  },
+  {
+   "text": "Which is why they are the clearest example of the oldest rule in platform economics.",
+   "s": 108680,
+   "e": 112740,
+   "words": [
+    {
+     "w": "Which",
+     "s": 108680,
+     "e": 108900
+    },
+    {
+     "w": "is",
+     "s": 108900,
+     "e": 109020
+    },
+    {
+     "w": "why",
+     "s": 109020,
+     "e": 109240
+    },
+    {
+     "w": "they",
+     "s": 109240,
+     "e": 109400
+    },
+    {
+     "w": "are",
+     "s": 109400,
+     "e": 109480
+    },
+    {
+     "w": "the",
+     "s": 109480,
+     "e": 109620
+    },
+    {
+     "w": "clearest",
+     "s": 109620,
+     "e": 110000
+    },
+    {
+     "w": "example",
+     "s": 110000,
+     "e": 110300
+    },
+    {
+     "w": "of",
+     "s": 110300,
+     "e": 110680
+    },
+    {
+     "w": "the",
+     "s": 110680,
+     "e": 110800
+    },
+    {
+     "w": "oldest",
+     "s": 110800,
+     "e": 111160
+    },
+    {
+     "w": "rule",
+     "s": 111160,
+     "e": 111500
+    },
+    {
+     "w": "in",
+     "s": 111500,
+     "e": 111760
+    },
+    {
+     "w": "platform",
+     "s": 111760,
+     "e": 112160
+    },
+    {
+     "w": "economics.",
+     "s": 112160,
+     "e": 112740
+    }
+   ]
+  },
+  {
+   "text": "If your product is a position on somebody else's shelf, then your product is not yours.",
+   "s": 113720,
+   "e": 118320,
+   "words": [
+    {
+     "w": "If",
+     "s": 113720,
+     "e": 113860
+    },
+    {
+     "w": "your",
+     "s": 113860,
+     "e": 114000
+    },
+    {
+     "w": "product",
+     "s": 114000,
+     "e": 114280
+    },
+    {
+     "w": "is",
+     "s": 114280,
+     "e": 114520
+    },
+    {
+     "w": "a",
+     "s": 114520,
+     "e": 114640
+    },
+    {
+     "w": "position",
+     "s": 114640,
+     "e": 114900
+    },
+    {
+     "w": "on",
+     "s": 114900,
+     "e": 115200
+    },
+    {
+     "w": "somebody",
+     "s": 115200,
+     "e": 115520
+    },
+    {
+     "w": "else's",
+     "s": 115520,
+     "e": 115920
+    },
+    {
+     "w": "shelf,",
+     "s": 115920,
+     "e": 116180
+    },
+    {
+     "w": "then",
+     "s": 116860,
+     "e": 116920
+    },
+    {
+     "w": "your",
+     "s": 116920,
+     "e": 117060
+    },
+    {
+     "w": "product",
+     "s": 117060,
+     "e": 117460
+    },
+    {
+     "w": "is",
+     "s": 117460,
+     "e": 117840
+    },
+    {
+     "w": "not",
+     "s": 117840,
+     "e": 118100
+    },
+    {
+     "w": "yours.",
+     "s": 118100,
+     "e": 118320
+    }
+   ]
+  },
+  {
+   "text": "The shelf can be rearranged on a Tuesday, and the rearrangement will be described as an improvement.",
+   "s": 119200,
+   "e": 123920,
+   "words": [
+    {
+     "w": "The",
+     "s": 119200,
+     "e": 119360
+    },
+    {
+     "w": "shelf",
+     "s": 119360,
+     "e": 119540
+    },
+    {
+     "w": "can",
+     "s": 119540,
+     "e": 119720
+    },
+    {
+     "w": "be",
+     "s": 119720,
+     "e": 119840
+    },
+    {
+     "w": "rearranged",
+     "s": 119840,
+     "e": 120420
+    },
+    {
+     "w": "on",
+     "s": 120420,
+     "e": 120560
+    },
+    {
+     "w": "a",
+     "s": 120560,
+     "e": 120680
+    },
+    {
+     "w": "Tuesday,",
+     "s": 120680,
+     "e": 120960
+    },
+    {
+     "w": "and",
+     "s": 121640,
+     "e": 121680
+    },
+    {
+     "w": "the",
+     "s": 121680,
+     "e": 121780
+    },
+    {
+     "w": "rearrangement",
+     "s": 121780,
+     "e": 122380
+    },
+    {
+     "w": "will",
+     "s": 122380,
+     "e": 122580
+    },
+    {
+     "w": "be",
+     "s": 122580,
+     "e": 122720
+    },
+    {
+     "w": "described",
+     "s": 122720,
+     "e": 123140
+    },
+    {
+     "w": "as",
+     "s": 123140,
+     "e": 123500
+    },
+    {
+     "w": "an",
+     "s": 123500,
+     "e": 123600
+    },
+    {
+     "w": "improvement.",
+     "s": 123600,
+     "e": 123920
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "directory",
+   "en": "an organised list of people or companies",
+   "ar": "دليل",
+   "ex": "A directory looks like a product made of information"
+  },
+  {
+   "w": "placement",
+   "en": "the position where something appears",
+   "ar": "مكان الظهور",
+   "ex": "a product made of placement"
+  },
+  {
+   "w": "ranks",
+   "en": "appears at a particular position in search results",
+   "ar": "بيترتب",
+   "ex": "the fact that it ranks"
+  },
+  {
+   "w": "organic",
+   "en": "unpaid search results",
+   "ar": "نتائج غير مدفوعة",
+   "ex": "cut the organic distribution"
+  },
+  {
+   "w": "distribution",
+   "en": "the reach that puts something in front of people",
+   "ar": "انتشار",
+   "ex": "cut the organic distribution"
+  },
+  {
+   "w": "branded",
+   "en": "searches that include a specific company's name",
+   "ar": "بحث باسم البراند",
+   "ex": "including for branded queries"
+  },
+  {
+   "w": "revalued",
+   "en": "given a new value",
+   "ar": "يعاد تقييمه",
+   "ex": "positions get revalued"
+  },
+  {
+   "w": "assume",
+   "en": "to accept that something is likely",
+   "ar": "يفترض",
+   "ex": "has to assume that the ranking will change"
+  },
+  {
+   "w": "profitable",
+   "en": "making money",
+   "ar": "مربح",
+   "ex": "the ranking is so profitable"
+  },
+  {
+   "w": "rearranged",
+   "en": "moved into a different order",
+   "ar": "يعاد ترتيبه",
+   "ex": "The shelf can be rearranged"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the piece say a directory actually sells?",
+   "options": [
+    "a) Placement, not information",
+    "b) Advertising space on its home page",
+    "c) Software licences"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What happened to the professional network's directories?",
+   "options": [
+    "a) They were deleted by the company",
+    "b) Two core updates sharply cut their organic distribution",
+    "c) They were moved behind a paywall"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What should a product whose value is a ranking build instead?",
+   "options": [
+    "a) More profile pages",
+    "b) A second ranking",
+    "c) Something the ranking cannot remove, such as a direct relationship with the visitor or the companies"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 124.48,
+  "word_count": 342
+ }
+}
