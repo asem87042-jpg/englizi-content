@@ -1,0 +1,725 @@
+{
+ "id": "a1-die-bibliothek",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Die Bibliothek",
+ "voice": "male (DE)",
+ "audio": "audio/a1-die-bibliothek.mp3",
+ "duration_s": 48.6,
+ "sentences": [
+  {
+   "text": "Die Bibliothek",
+   "s": 0,
+   "e": 1440,
+   "words": [
+    {
+     "w": "Die",
+     "s": 0,
+     "e": 420
+    },
+    {
+     "w": "Bibliothek",
+     "s": 420,
+     "e": 1440
+    }
+   ]
+  },
+  {
+   "text": "Am Dienstag gehe ich in die Bibliothek.",
+   "s": 2020,
+   "e": 4980,
+   "words": [
+    {
+     "w": "Am",
+     "s": 2020,
+     "e": 2660
+    },
+    {
+     "w": "Dienstag",
+     "s": 2660,
+     "e": 3400
+    },
+    {
+     "w": "gehe",
+     "s": 3400,
+     "e": 3740
+    },
+    {
+     "w": "ich",
+     "s": 3740,
+     "e": 3980
+    },
+    {
+     "w": "in",
+     "s": 3980,
+     "e": 4120
+    },
+    {
+     "w": "die",
+     "s": 4120,
+     "e": 4240
+    },
+    {
+     "w": "Bibliothek.",
+     "s": 4240,
+     "e": 4980
+    }
+   ]
+  },
+  {
+   "text": "Die Bibliothek ist groß und sehr ruhig.",
+   "s": 5600,
+   "e": 8860,
+   "words": [
+    {
+     "w": "Die",
+     "s": 5600,
+     "e": 5960
+    },
+    {
+     "w": "Bibliothek",
+     "s": 5960,
+     "e": 6760
+    },
+    {
+     "w": "ist",
+     "s": 6760,
+     "e": 7000
+    },
+    {
+     "w": "groß",
+     "s": 7000,
+     "e": 7420
+    },
+    {
+     "w": "und",
+     "s": 7420,
+     "e": 7800
+    },
+    {
+     "w": "sehr",
+     "s": 7800,
+     "e": 8260
+    },
+    {
+     "w": "ruhig.",
+     "s": 8260,
+     "e": 8860
+    }
+   ]
+  },
+  {
+   "text": "Eine Frau arbeitet am Computer.",
+   "s": 9920,
+   "e": 11700,
+   "words": [
+    {
+     "w": "Eine",
+     "s": 9920,
+     "e": 10060
+    },
+    {
+     "w": "Frau",
+     "s": 10060,
+     "e": 10340
+    },
+    {
+     "w": "arbeitet",
+     "s": 10340,
+     "e": 10980
+    },
+    {
+     "w": "am",
+     "s": 10980,
+     "e": 11260
+    },
+    {
+     "w": "Computer.",
+     "s": 11260,
+     "e": 11700
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Guten Tag! Ich möchte einen Ausweis.“",
+   "s": 12620,
+   "e": 15740,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 12620,
+     "e": 12740
+    },
+    {
+     "w": "sage:",
+     "s": 12740,
+     "e": 12940
+    },
+    {
+     "w": "„Guten",
+     "s": 13600,
+     "e": 13820
+    },
+    {
+     "w": "Tag!",
+     "s": 13820,
+     "e": 14140
+    },
+    {
+     "w": "Ich",
+     "s": 14520,
+     "e": 14660
+    },
+    {
+     "w": "möchte",
+     "s": 14660,
+     "e": 14880
+    },
+    {
+     "w": "einen",
+     "s": 14880,
+     "e": 15180
+    },
+    {
+     "w": "Ausweis.“",
+     "s": 15180,
+     "e": 15740
+    }
+   ]
+  },
+  {
+   "text": "Sie fragt: „Haben Sie einen Pass?“",
+   "s": 16580,
+   "e": 18680,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 16580,
+     "e": 16780
+    },
+    {
+     "w": "fragt:",
+     "s": 16780,
+     "e": 17380
+    },
+    {
+     "w": "„Haben",
+     "s": 17660,
+     "e": 17960
+    },
+    {
+     "w": "Sie",
+     "s": 17960,
+     "e": 18180
+    },
+    {
+     "w": "einen",
+     "s": 18180,
+     "e": 18400
+    },
+    {
+     "w": "Pass?“",
+     "s": 18400,
+     "e": 18680
+    }
+   ]
+  },
+  {
+   "text": "Ich gebe ihr meinen Pass.",
+   "s": 19660,
+   "e": 20880,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 19660,
+     "e": 19960
+    },
+    {
+     "w": "gebe",
+     "s": 19960,
+     "e": 20200
+    },
+    {
+     "w": "ihr",
+     "s": 20200,
+     "e": 20380
+    },
+    {
+     "w": "meinen",
+     "s": 20380,
+     "e": 20560
+    },
+    {
+     "w": "Pass.",
+     "s": 20560,
+     "e": 20880
+    }
+   ]
+  },
+  {
+   "text": "Nach fünf Minuten habe ich den Ausweis.",
+   "s": 21900,
+   "e": 24420,
+   "words": [
+    {
+     "w": "Nach",
+     "s": 21900,
+     "e": 22120
+    },
+    {
+     "w": "fünf",
+     "s": 22120,
+     "e": 22420
+    },
+    {
+     "w": "Minuten",
+     "s": 22420,
+     "e": 22840
+    },
+    {
+     "w": "habe",
+     "s": 22840,
+     "e": 23560
+    },
+    {
+     "w": "ich",
+     "s": 23560,
+     "e": 23800
+    },
+    {
+     "w": "den",
+     "s": 23800,
+     "e": 23960
+    },
+    {
+     "w": "Ausweis.",
+     "s": 23960,
+     "e": 24420
+    }
+   ]
+  },
+  {
+   "text": "Ich suche zwei Bücher: einen Roman und ein Buch über Geschichte.",
+   "s": 25460,
+   "e": 29920,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 25460,
+     "e": 25760
+    },
+    {
+     "w": "suche",
+     "s": 25760,
+     "e": 26100
+    },
+    {
+     "w": "zwei",
+     "s": 26100,
+     "e": 26480
+    },
+    {
+     "w": "Bücher:",
+     "s": 26480,
+     "e": 26940
+    },
+    {
+     "w": "einen",
+     "s": 27540,
+     "e": 27740
+    },
+    {
+     "w": "Roman",
+     "s": 27740,
+     "e": 28080
+    },
+    {
+     "w": "und",
+     "s": 28080,
+     "e": 28820
+    },
+    {
+     "w": "ein",
+     "s": 28820,
+     "e": 29060
+    },
+    {
+     "w": "Buch",
+     "s": 29060,
+     "e": 29340
+    },
+    {
+     "w": "über",
+     "s": 29340,
+     "e": 29620
+    },
+    {
+     "w": "Geschichte.",
+     "s": 29620,
+     "e": 29920
+    }
+   ]
+  },
+  {
+   "text": "Die Frau sagt: „Die Bücher sind vier Wochen bei Ihnen.“",
+   "s": 30980,
+   "e": 34140,
+   "words": [
+    {
+     "w": "Die",
+     "s": 30980,
+     "e": 31140
+    },
+    {
+     "w": "Frau",
+     "s": 31140,
+     "e": 31280
+    },
+    {
+     "w": "sagt:",
+     "s": 31280,
+     "e": 31580
+    },
+    {
+     "w": "„Die",
+     "s": 32220,
+     "e": 32340
+    },
+    {
+     "w": "Bücher",
+     "s": 32340,
+     "e": 32680
+    },
+    {
+     "w": "sind",
+     "s": 32680,
+     "e": 32840
+    },
+    {
+     "w": "vier",
+     "s": 32840,
+     "e": 33260
+    },
+    {
+     "w": "Wochen",
+     "s": 33260,
+     "e": 33520
+    },
+    {
+     "w": "bei",
+     "s": 33520,
+     "e": 33860
+    },
+    {
+     "w": "Ihnen.“",
+     "s": 33860,
+     "e": 34140
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause lese ich am Abend den Roman.",
+   "s": 35280,
+   "e": 37980,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 35280,
+     "e": 35560
+    },
+    {
+     "w": "Hause",
+     "s": 35560,
+     "e": 35860
+    },
+    {
+     "w": "lese",
+     "s": 35860,
+     "e": 36540
+    },
+    {
+     "w": "ich",
+     "s": 36540,
+     "e": 36720
+    },
+    {
+     "w": "am",
+     "s": 36720,
+     "e": 36860
+    },
+    {
+     "w": "Abend",
+     "s": 36860,
+     "e": 37380
+    },
+    {
+     "w": "den",
+     "s": 37380,
+     "e": 37620
+    },
+    {
+     "w": "Roman.",
+     "s": 37620,
+     "e": 37980
+    }
+   ]
+  },
+  {
+   "text": "Er ist sehr gut.",
+   "s": 38920,
+   "e": 39720,
+   "words": [
+    {
+     "w": "Er",
+     "s": 38920,
+     "e": 39000
+    },
+    {
+     "w": "ist",
+     "s": 39000,
+     "e": 39140
+    },
+    {
+     "w": "sehr",
+     "s": 39140,
+     "e": 39460
+    },
+    {
+     "w": "gut.",
+     "s": 39460,
+     "e": 39720
+    }
+   ]
+  },
+  {
+   "text": "Am Abend lese ich noch zehn Seiten.",
+   "s": 40620,
+   "e": 42560,
+   "words": [
+    {
+     "w": "Am",
+     "s": 40620,
+     "e": 40840
+    },
+    {
+     "w": "Abend",
+     "s": 40840,
+     "e": 41200
+    },
+    {
+     "w": "lese",
+     "s": 41200,
+     "e": 41500
+    },
+    {
+     "w": "ich",
+     "s": 41500,
+     "e": 41680
+    },
+    {
+     "w": "noch",
+     "s": 41680,
+     "e": 41860
+    },
+    {
+     "w": "zehn",
+     "s": 41860,
+     "e": 42220
+    },
+    {
+     "w": "Seiten.",
+     "s": 42220,
+     "e": 42560
+    }
+   ]
+  },
+  {
+   "text": "Nächste Woche gehe ich wieder in die Bibliothek.",
+   "s": 43440,
+   "e": 46100,
+   "words": [
+    {
+     "w": "Nächste",
+     "s": 43440,
+     "e": 44040
+    },
+    {
+     "w": "Woche",
+     "s": 44040,
+     "e": 44220
+    },
+    {
+     "w": "gehe",
+     "s": 44220,
+     "e": 44760
+    },
+    {
+     "w": "ich",
+     "s": 44760,
+     "e": 44940
+    },
+    {
+     "w": "wieder",
+     "s": 44940,
+     "e": 45180
+    },
+    {
+     "w": "in",
+     "s": 45180,
+     "e": 45360
+    },
+    {
+     "w": "die",
+     "s": 45360,
+     "e": 45460
+    },
+    {
+     "w": "Bibliothek.",
+     "s": 45460,
+     "e": 46100
+    }
+   ]
+  },
+  {
+   "text": "Dann bringe ich die Bücher zurück.",
+   "s": 46640,
+   "e": 48220,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 46640,
+     "e": 46860
+    },
+    {
+     "w": "bringe",
+     "s": 47080,
+     "e": 47320
+    },
+    {
+     "w": "ich",
+     "s": 47320,
+     "e": 47420
+    },
+    {
+     "w": "die",
+     "s": 47420,
+     "e": 47560
+    },
+    {
+     "w": "Bücher",
+     "s": 47560,
+     "e": 47920
+    },
+    {
+     "w": "zurück.",
+     "s": 47920,
+     "e": 48220
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Bibliothek",
+   "en": "library",
+   "ar": "مكتبة",
+   "ex": "Am Dienstag gehe ich in die Bibliothek."
+  },
+  {
+   "w": "ruhig",
+   "en": "quiet",
+   "ar": "هادي",
+   "ex": "groß und sehr ruhig"
+  },
+  {
+   "w": "Ausweis",
+   "en": "card, ID",
+   "ar": "كارنيه",
+   "ex": "Ich möchte einen Ausweis."
+  },
+  {
+   "w": "Pass",
+   "en": "passport",
+   "ar": "باسبور",
+   "ex": "Haben Sie einen Pass?"
+  },
+  {
+   "w": "Bücher",
+   "en": "books",
+   "ar": "كتب",
+   "ex": "Ich suche zwei Bücher"
+  },
+  {
+   "w": "Roman",
+   "en": "novel",
+   "ar": "رواية",
+   "ex": "einen Roman und ein Buch über Geschichte"
+  },
+  {
+   "w": "Geschichte",
+   "en": "history",
+   "ar": "تاريخ",
+   "ex": "ein Buch über Geschichte"
+  },
+  {
+   "w": "Wochen",
+   "en": "weeks",
+   "ar": "أسابيع",
+   "ex": "vier Wochen bei Ihnen"
+  },
+  {
+   "w": "lese",
+   "en": "I read",
+   "ar": "بقرأ",
+   "ex": "Zu Hause lese ich am Abend den Roman."
+  },
+  {
+   "w": "wieder",
+   "en": "again",
+   "ar": "تاني",
+   "ex": "Nächste Woche gehe ich wieder in die Bibliothek."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was möchte die Person in der Bibliothek?",
+   "options": [
+    "a) Einen Ausweis",
+    "b) Einen Kaffee",
+    "c) Einen Computer"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was gibt die Person der Frau?",
+   "options": [
+    "a) Ein Foto",
+    "b) Ihren Pass",
+    "c) Ein Buch"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie lange sind die Bücher bei ihr?",
+   "options": [
+    "a) Zwei Tage",
+    "b) Eine Woche",
+    "c) Vier Wochen"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.01,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 660,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 48.6,
+  "word_count": 101
+ }
+}
