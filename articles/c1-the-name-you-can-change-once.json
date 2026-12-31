@@ -1,0 +1,2060 @@
+{
+ "id": "c1-the-name-you-can-change-once",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Name You Can Change Once",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-name-you-can-change-once.mp3",
+ "duration_s": 126.36,
+ "sentences": [
+  {
+   "text": "The Name You Can Change Once",
+   "s": 0,
+   "e": 1880,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Name",
+     "s": 380,
+     "e": 620
+    },
+    {
+     "w": "You",
+     "s": 620,
+     "e": 780
+    },
+    {
+     "w": "Can",
+     "s": 780,
+     "e": 960
+    },
+    {
+     "w": "Change",
+     "s": 960,
+     "e": 1440
+    },
+    {
+     "w": "Once",
+     "s": 1440,
+     "e": 1880
+    }
+   ]
+  },
+  {
+   "text": "An assistant company has confirmed a small rule with a large implication.",
+   "s": 2880,
+   "e": 6680,
+   "words": [
+    {
+     "w": "An",
+     "s": 2880,
+     "e": 2920
+    },
+    {
+     "w": "assistant",
+     "s": 2920,
+     "e": 3220
+    },
+    {
+     "w": "company",
+     "s": 3220,
+     "e": 3640
+    },
+    {
+     "w": "has",
+     "s": 3640,
+     "e": 3880
+    },
+    {
+     "w": "confirmed",
+     "s": 3880,
+     "e": 4380
+    },
+    {
+     "w": "a",
+     "s": 4380,
+     "e": 4660
+    },
+    {
+     "w": "small",
+     "s": 4660,
+     "e": 5000
+    },
+    {
+     "w": "rule",
+     "s": 5000,
+     "e": 5380
+    },
+    {
+     "w": "with",
+     "s": 5380,
+     "e": 5720
+    },
+    {
+     "w": "a",
+     "s": 5720,
+     "e": 5860
+    },
+    {
+     "w": "large",
+     "s": 5860,
+     "e": 6140
+    },
+    {
+     "w": "implication.",
+     "s": 6140,
+     "e": 6680
+    }
+   ]
+  },
+  {
+   "text": "A business using its dashboard can change its public name once every sixty days, and the new name has to stay related to the one it registered with.",
+   "s": 7700,
+   "e": 16060,
+   "words": [
+    {
+     "w": "A",
+     "s": 7700,
+     "e": 7780
+    },
+    {
+     "w": "business",
+     "s": 7780,
+     "e": 7940
+    },
+    {
+     "w": "using",
+     "s": 7940,
+     "e": 8280
+    },
+    {
+     "w": "its",
+     "s": 8280,
+     "e": 8540
+    },
+    {
+     "w": "dashboard",
+     "s": 8540,
+     "e": 9040
+    },
+    {
+     "w": "can",
+     "s": 9040,
+     "e": 9360
+    },
+    {
+     "w": "change",
+     "s": 9360,
+     "e": 9760
+    },
+    {
+     "w": "its",
+     "s": 9760,
+     "e": 9940
+    },
+    {
+     "w": "public",
+     "s": 9940,
+     "e": 10260
+    },
+    {
+     "w": "name",
+     "s": 10260,
+     "e": 10640
+    },
+    {
+     "w": "once",
+     "s": 10640,
+     "e": 11020
+    },
+    {
+     "w": "every",
+     "s": 11020,
+     "e": 11380
+    },
+    {
+     "w": "sixty",
+     "s": 11380,
+     "e": 11570
+    },
+    {
+     "w": "days,",
+     "s": 11760,
+     "e": 12080
+    },
+    {
+     "w": "and",
+     "s": 12700,
+     "e": 12920
+    },
+    {
+     "w": "the",
+     "s": 12920,
+     "e": 13020
+    },
+    {
+     "w": "new",
+     "s": 13020,
+     "e": 13180
+    },
+    {
+     "w": "name",
+     "s": 13180,
+     "e": 13460
+    },
+    {
+     "w": "has",
+     "s": 13460,
+     "e": 13720
+    },
+    {
+     "w": "to",
+     "s": 13720,
+     "e": 13900
+    },
+    {
+     "w": "stay",
+     "s": 13900,
+     "e": 14120
+    },
+    {
+     "w": "related",
+     "s": 14120,
+     "e": 14560
+    },
+    {
+     "w": "to",
+     "s": 14560,
+     "e": 14800
+    },
+    {
+     "w": "the",
+     "s": 14800,
+     "e": 14940
+    },
+    {
+     "w": "one",
+     "s": 14940,
+     "e": 15100
+    },
+    {
+     "w": "it",
+     "s": 15100,
+     "e": 15220
+    },
+    {
+     "w": "registered",
+     "s": 15220,
+     "e": 15640
+    },
+    {
+     "w": "with.",
+     "s": 15640,
+     "e": 16060
+    }
+   ]
+  },
+  {
+   "text": "Read quickly, that sounds like housekeeping.",
+   "s": 16900,
+   "e": 19000,
+   "words": [
+    {
+     "w": "Read",
+     "s": 16900,
+     "e": 17140
+    },
+    {
+     "w": "quickly,",
+     "s": 17140,
+     "e": 17500
+    },
+    {
+     "w": "that",
+     "s": 17760,
+     "e": 17860
+    },
+    {
+     "w": "sounds",
+     "s": 17860,
+     "e": 18160
+    },
+    {
+     "w": "like",
+     "s": 18160,
+     "e": 18400
+    },
+    {
+     "w": "housekeeping.",
+     "s": 18400,
+     "e": 19000
+    }
+   ]
+  },
+  {
+   "text": "Read carefully, it is a statement about who owns a company's identity in a world where the first thing a customer meets is a machine's summary of you.",
+   "s": 19680,
+   "e": 27500,
+   "words": [
+    {
+     "w": "Read",
+     "s": 19680,
+     "e": 19840
+    },
+    {
+     "w": "carefully,",
+     "s": 19840,
+     "e": 20320
+    },
+    {
+     "w": "it",
+     "s": 20840,
+     "e": 20940
+    },
+    {
+     "w": "is",
+     "s": 20940,
+     "e": 21040
+    },
+    {
+     "w": "a",
+     "s": 21040,
+     "e": 21200
+    },
+    {
+     "w": "statement",
+     "s": 21200,
+     "e": 21360
+    },
+    {
+     "w": "about",
+     "s": 21360,
+     "e": 21680
+    },
+    {
+     "w": "who",
+     "s": 21680,
+     "e": 21900
+    },
+    {
+     "w": "owns",
+     "s": 21900,
+     "e": 22260
+    },
+    {
+     "w": "a",
+     "s": 22260,
+     "e": 22400
+    },
+    {
+     "w": "company's",
+     "s": 22400,
+     "e": 22820
+    },
+    {
+     "w": "identity",
+     "s": 22820,
+     "e": 23160
+    },
+    {
+     "w": "in",
+     "s": 23160,
+     "e": 23580
+    },
+    {
+     "w": "a",
+     "s": 23580,
+     "e": 23660
+    },
+    {
+     "w": "world",
+     "s": 23660,
+     "e": 23820
+    },
+    {
+     "w": "where",
+     "s": 23820,
+     "e": 24000
+    },
+    {
+     "w": "the",
+     "s": 24000,
+     "e": 24160
+    },
+    {
+     "w": "first",
+     "s": 24160,
+     "e": 24380
+    },
+    {
+     "w": "thing",
+     "s": 24380,
+     "e": 24620
+    },
+    {
+     "w": "a",
+     "s": 24620,
+     "e": 24760
+    },
+    {
+     "w": "customer",
+     "s": 24760,
+     "e": 25080
+    },
+    {
+     "w": "meets",
+     "s": 25080,
+     "e": 25440
+    },
+    {
+     "w": "is",
+     "s": 25440,
+     "e": 25800
+    },
+    {
+     "w": "a",
+     "s": 25800,
+     "e": 25960
+    },
+    {
+     "w": "machine's",
+     "s": 25960,
+     "e": 26620
+    },
+    {
+     "w": "summary",
+     "s": 26620,
+     "e": 26980
+    },
+    {
+     "w": "of",
+     "s": 26980,
+     "e": 27320
+    },
+    {
+     "w": "you.",
+     "s": 27320,
+     "e": 27500
+    }
+   ]
+  },
+  {
+   "text": "For most of commercial history, a name was something a company owned and could change at will, at whatever speed its lawyers and its signage allowed.",
+   "s": 27500,
+   "e": 35880,
+   "words": [
+    {
+     "w": "For",
+     "s": 27500,
+     "e": 28440
+    },
+    {
+     "w": "most",
+     "s": 28440,
+     "e": 28620
+    },
+    {
+     "w": "of",
+     "s": 28620,
+     "e": 28820
+    },
+    {
+     "w": "commercial",
+     "s": 28820,
+     "e": 29120
+    },
+    {
+     "w": "history,",
+     "s": 29120,
+     "e": 29620
+    },
+    {
+     "w": "a",
+     "s": 29820,
+     "e": 29880
+    },
+    {
+     "w": "name",
+     "s": 29880,
+     "e": 30100
+    },
+    {
+     "w": "was",
+     "s": 30100,
+     "e": 30340
+    },
+    {
+     "w": "something",
+     "s": 30340,
+     "e": 30680
+    },
+    {
+     "w": "a",
+     "s": 30680,
+     "e": 30840
+    },
+    {
+     "w": "company",
+     "s": 30840,
+     "e": 31080
+    },
+    {
+     "w": "owned",
+     "s": 31080,
+     "e": 31480
+    },
+    {
+     "w": "and",
+     "s": 31480,
+     "e": 31820
+    },
+    {
+     "w": "could",
+     "s": 31820,
+     "e": 32080
+    },
+    {
+     "w": "change",
+     "s": 32080,
+     "e": 32420
+    },
+    {
+     "w": "at",
+     "s": 32420,
+     "e": 32580
+    },
+    {
+     "w": "will,",
+     "s": 32580,
+     "e": 32800
+    },
+    {
+     "w": "at",
+     "s": 33200,
+     "e": 33240
+    },
+    {
+     "w": "whatever",
+     "s": 33240,
+     "e": 33560
+    },
+    {
+     "w": "speed",
+     "s": 33560,
+     "e": 33860
+    },
+    {
+     "w": "its",
+     "s": 33860,
+     "e": 34080
+    },
+    {
+     "w": "lawyers",
+     "s": 34080,
+     "e": 34500
+    },
+    {
+     "w": "and",
+     "s": 34500,
+     "e": 34800
+    },
+    {
+     "w": "its",
+     "s": 34800,
+     "e": 34980
+    },
+    {
+     "w": "signage",
+     "s": 34980,
+     "e": 35380
+    },
+    {
+     "w": "allowed.",
+     "s": 35380,
+     "e": 35880
+    }
+   ]
+  },
+  {
+   "text": "Registration was a formality, and a rebrand was a decision.",
+   "s": 37160,
+   "e": 40140,
+   "words": [
+    {
+     "w": "Registration",
+     "s": 37160,
+     "e": 37240
+    },
+    {
+     "w": "was",
+     "s": 37240,
+     "e": 37520
+    },
+    {
+     "w": "a",
+     "s": 37520,
+     "e": 37640
+    },
+    {
+     "w": "formality,",
+     "s": 37640,
+     "e": 38200
+    },
+    {
+     "w": "and",
+     "s": 38620,
+     "e": 38740
+    },
+    {
+     "w": "a",
+     "s": 38740,
+     "e": 38840
+    },
+    {
+     "w": "rebrand",
+     "s": 38840,
+     "e": 39240
+    },
+    {
+     "w": "was",
+     "s": 39240,
+     "e": 39640
+    },
+    {
+     "w": "a",
+     "s": 39640,
+     "e": 39780
+    },
+    {
+     "w": "decision.",
+     "s": 39780,
+     "e": 40140
+    }
+   ]
+  },
+  {
+   "text": "On a platform, a name is a field in a database, and the platform decides how often the field can be written.",
+   "s": 40880,
+   "e": 46560,
+   "words": [
+    {
+     "w": "On",
+     "s": 40880,
+     "e": 41060
+    },
+    {
+     "w": "a",
+     "s": 41060,
+     "e": 41240
+    },
+    {
+     "w": "platform,",
+     "s": 41240,
+     "e": 41620
+    },
+    {
+     "w": "a",
+     "s": 41900,
+     "e": 41960
+    },
+    {
+     "w": "name",
+     "s": 41960,
+     "e": 42160
+    },
+    {
+     "w": "is",
+     "s": 42160,
+     "e": 42320
+    },
+    {
+     "w": "a",
+     "s": 42320,
+     "e": 42520
+    },
+    {
+     "w": "field",
+     "s": 42520,
+     "e": 42760
+    },
+    {
+     "w": "in",
+     "s": 42760,
+     "e": 42920
+    },
+    {
+     "w": "a",
+     "s": 42920,
+     "e": 43060
+    },
+    {
+     "w": "database,",
+     "s": 43060,
+     "e": 43440
+    },
+    {
+     "w": "and",
+     "s": 43920,
+     "e": 44040
+    },
+    {
+     "w": "the",
+     "s": 44040,
+     "e": 44140
+    },
+    {
+     "w": "platform",
+     "s": 44140,
+     "e": 44520
+    },
+    {
+     "w": "decides",
+     "s": 44520,
+     "e": 44900
+    },
+    {
+     "w": "how",
+     "s": 44900,
+     "e": 45180
+    },
+    {
+     "w": "often",
+     "s": 45180,
+     "e": 45520
+    },
+    {
+     "w": "the",
+     "s": 45520,
+     "e": 45700
+    },
+    {
+     "w": "field",
+     "s": 45700,
+     "e": 45940
+    },
+    {
+     "w": "can",
+     "s": 45940,
+     "e": 46140
+    },
+    {
+     "w": "be",
+     "s": 46140,
+     "e": 46260
+    },
+    {
+     "w": "written.",
+     "s": 46260,
+     "e": 46560
+    }
+   ]
+  },
+  {
+   "text": "The reason is not unreasonable.",
+   "s": 47360,
+   "e": 49020,
+   "words": [
+    {
+     "w": "The",
+     "s": 47360,
+     "e": 47580
+    },
+    {
+     "w": "reason",
+     "s": 47580,
+     "e": 47800
+    },
+    {
+     "w": "is",
+     "s": 47800,
+     "e": 48120
+    },
+    {
+     "w": "not",
+     "s": 48120,
+     "e": 48440
+    },
+    {
+     "w": "unreasonable.",
+     "s": 48440,
+     "e": 49020
+    }
+   ]
+  },
+  {
+   "text": "A name that changes freely is a name that can be used to impersonate, to dodge a reputation, or to sell the same audience twice under two identities.",
+   "s": 49020,
+   "e": 58180,
+   "words": [
+    {
+     "w": "A",
+     "s": 49020,
+     "e": 49840
+    },
+    {
+     "w": "name",
+     "s": 49840,
+     "e": 50020
+    },
+    {
+     "w": "that",
+     "s": 50020,
+     "e": 50220
+    },
+    {
+     "w": "changes",
+     "s": 50220,
+     "e": 50560
+    },
+    {
+     "w": "freely",
+     "s": 50560,
+     "e": 50960
+    },
+    {
+     "w": "is",
+     "s": 50960,
+     "e": 51260
+    },
+    {
+     "w": "a",
+     "s": 51260,
+     "e": 51400
+    },
+    {
+     "w": "name",
+     "s": 51400,
+     "e": 51540
+    },
+    {
+     "w": "that",
+     "s": 51540,
+     "e": 51740
+    },
+    {
+     "w": "can",
+     "s": 51740,
+     "e": 51860
+    },
+    {
+     "w": "be",
+     "s": 51860,
+     "e": 52000
+    },
+    {
+     "w": "used",
+     "s": 52000,
+     "e": 52240
+    },
+    {
+     "w": "to",
+     "s": 52240,
+     "e": 52420
+    },
+    {
+     "w": "impersonate,",
+     "s": 52420,
+     "e": 53100
+    },
+    {
+     "w": "to",
+     "s": 53600,
+     "e": 53660
+    },
+    {
+     "w": "dodge",
+     "s": 53660,
+     "e": 53920
+    },
+    {
+     "w": "a",
+     "s": 53920,
+     "e": 54060
+    },
+    {
+     "w": "reputation,",
+     "s": 54060,
+     "e": 54540
+    },
+    {
+     "w": "or",
+     "s": 55060,
+     "e": 55340
+    },
+    {
+     "w": "to",
+     "s": 55340,
+     "e": 55500
+    },
+    {
+     "w": "sell",
+     "s": 55500,
+     "e": 55720
+    },
+    {
+     "w": "the",
+     "s": 55720,
+     "e": 55880
+    },
+    {
+     "w": "same",
+     "s": 55880,
+     "e": 56140
+    },
+    {
+     "w": "audience",
+     "s": 56140,
+     "e": 56560
+    },
+    {
+     "w": "twice",
+     "s": 56560,
+     "e": 57000
+    },
+    {
+     "w": "under",
+     "s": 57000,
+     "e": 57460
+    },
+    {
+     "w": "two",
+     "s": 57460,
+     "e": 57700
+    },
+    {
+     "w": "identities.",
+     "s": 57700,
+     "e": 58180
+    }
+   ]
+  },
+  {
+   "text": "Every open field becomes an attack surface, and every platform learns that the hard way.",
+   "s": 59020,
+   "e": 63840,
+   "words": [
+    {
+     "w": "Every",
+     "s": 59020,
+     "e": 59240
+    },
+    {
+     "w": "open",
+     "s": 59240,
+     "e": 59520
+    },
+    {
+     "w": "field",
+     "s": 59520,
+     "e": 59920
+    },
+    {
+     "w": "becomes",
+     "s": 59920,
+     "e": 60260
+    },
+    {
+     "w": "an",
+     "s": 60260,
+     "e": 60460
+    },
+    {
+     "w": "attack",
+     "s": 60460,
+     "e": 60760
+    },
+    {
+     "w": "surface,",
+     "s": 60760,
+     "e": 61140
+    },
+    {
+     "w": "and",
+     "s": 61580,
+     "e": 61840
+    },
+    {
+     "w": "every",
+     "s": 61840,
+     "e": 62200
+    },
+    {
+     "w": "platform",
+     "s": 62200,
+     "e": 62680
+    },
+    {
+     "w": "learns",
+     "s": 62680,
+     "e": 62960
+    },
+    {
+     "w": "that",
+     "s": 62960,
+     "e": 63280
+    },
+    {
+     "w": "the",
+     "s": 63280,
+     "e": 63400
+    },
+    {
+     "w": "hard",
+     "s": 63400,
+     "e": 63600
+    },
+    {
+     "w": "way.",
+     "s": 63600,
+     "e": 63840
+    }
+   ]
+  },
+  {
+   "text": "But the rule has a cost that the platform does not carry.",
+   "s": 64440,
+   "e": 67420,
+   "words": [
+    {
+     "w": "But",
+     "s": 64440,
+     "e": 64660
+    },
+    {
+     "w": "the",
+     "s": 64660,
+     "e": 64820
+    },
+    {
+     "w": "rule",
+     "s": 64820,
+     "e": 64980
+    },
+    {
+     "w": "has",
+     "s": 64980,
+     "e": 65180
+    },
+    {
+     "w": "a",
+     "s": 65180,
+     "e": 65400
+    },
+    {
+     "w": "cost",
+     "s": 65400,
+     "e": 65700
+    },
+    {
+     "w": "that",
+     "s": 65700,
+     "e": 66000
+    },
+    {
+     "w": "the",
+     "s": 66000,
+     "e": 66140
+    },
+    {
+     "w": "platform",
+     "s": 66140,
+     "e": 66520
+    },
+    {
+     "w": "does",
+     "s": 66520,
+     "e": 66720
+    },
+    {
+     "w": "not",
+     "s": 66720,
+     "e": 67020
+    },
+    {
+     "w": "carry.",
+     "s": 67020,
+     "e": 67420
+    }
+   ]
+  },
+  {
+   "text": "A company that has to rename quickly, because it merged, because a trademark dispute landed, because a founder's name became a liability, now discovers that its identity moves at the speed of somebody else's abuse prevention.",
+   "s": 68020,
+   "e": 80400,
+   "words": [
+    {
+     "w": "A",
+     "s": 68020,
+     "e": 68300
+    },
+    {
+     "w": "company",
+     "s": 68300,
+     "e": 68460
+    },
+    {
+     "w": "that",
+     "s": 68460,
+     "e": 68740
+    },
+    {
+     "w": "has",
+     "s": 68740,
+     "e": 68900
+    },
+    {
+     "w": "to",
+     "s": 68900,
+     "e": 69100
+    },
+    {
+     "w": "rename",
+     "s": 69100,
+     "e": 69400
+    },
+    {
+     "w": "quickly,",
+     "s": 69400,
+     "e": 69920
+    },
+    {
+     "w": "because",
+     "s": 70260,
+     "e": 70480
+    },
+    {
+     "w": "it",
+     "s": 70480,
+     "e": 70640
+    },
+    {
+     "w": "merged,",
+     "s": 70640,
+     "e": 71080
+    },
+    {
+     "w": "because",
+     "s": 71480,
+     "e": 71620
+    },
+    {
+     "w": "a",
+     "s": 71620,
+     "e": 71800
+    },
+    {
+     "w": "trademark",
+     "s": 71800,
+     "e": 72220
+    },
+    {
+     "w": "dispute",
+     "s": 72220,
+     "e": 72620
+    },
+    {
+     "w": "landed,",
+     "s": 72620,
+     "e": 72980
+    },
+    {
+     "w": "because",
+     "s": 73500,
+     "e": 73720
+    },
+    {
+     "w": "a",
+     "s": 73720,
+     "e": 73860
+    },
+    {
+     "w": "founder's",
+     "s": 73860,
+     "e": 74320
+    },
+    {
+     "w": "name",
+     "s": 74320,
+     "e": 74540
+    },
+    {
+     "w": "became",
+     "s": 74540,
+     "e": 74860
+    },
+    {
+     "w": "a",
+     "s": 74860,
+     "e": 75040
+    },
+    {
+     "w": "liability,",
+     "s": 75040,
+     "e": 75560
+    },
+    {
+     "w": "now",
+     "s": 76020,
+     "e": 76300
+    },
+    {
+     "w": "discovers",
+     "s": 76300,
+     "e": 76620
+    },
+    {
+     "w": "that",
+     "s": 76620,
+     "e": 76900
+    },
+    {
+     "w": "its",
+     "s": 76900,
+     "e": 77040
+    },
+    {
+     "w": "identity",
+     "s": 77040,
+     "e": 77440
+    },
+    {
+     "w": "moves",
+     "s": 77440,
+     "e": 77860
+    },
+    {
+     "w": "at",
+     "s": 77860,
+     "e": 78120
+    },
+    {
+     "w": "the",
+     "s": 78120,
+     "e": 78240
+    },
+    {
+     "w": "speed",
+     "s": 78240,
+     "e": 78500
+    },
+    {
+     "w": "of",
+     "s": 78500,
+     "e": 78680
+    },
+    {
+     "w": "somebody",
+     "s": 78680,
+     "e": 79040
+    },
+    {
+     "w": "else's",
+     "s": 79040,
+     "e": 79500
+    },
+    {
+     "w": "abuse",
+     "s": 79500,
+     "e": 79800
+    },
+    {
+     "w": "prevention.",
+     "s": 79800,
+     "e": 80400
+    }
+   ]
+  },
+  {
+   "text": "Sixty days is not a long time in a boardroom and it is an eternity in a crisis.",
+   "s": 81500,
+   "e": 85520,
+   "words": [
+    {
+     "w": "Sixty",
+     "s": 81500,
+     "e": 81580
+    },
+    {
+     "w": "days",
+     "s": 81580,
+     "e": 81700
+    },
+    {
+     "w": "is",
+     "s": 81700,
+     "e": 81980
+    },
+    {
+     "w": "not",
+     "s": 81980,
+     "e": 82200
+    },
+    {
+     "w": "a",
+     "s": 82200,
+     "e": 82340
+    },
+    {
+     "w": "long",
+     "s": 82340,
+     "e": 82500
+    },
+    {
+     "w": "time",
+     "s": 82500,
+     "e": 82800
+    },
+    {
+     "w": "in",
+     "s": 82800,
+     "e": 82960
+    },
+    {
+     "w": "a",
+     "s": 82960,
+     "e": 83080
+    },
+    {
+     "w": "boardroom",
+     "s": 83080,
+     "e": 83560
+    },
+    {
+     "w": "and",
+     "s": 83900,
+     "e": 83960
+    },
+    {
+     "w": "it",
+     "s": 83960,
+     "e": 84080
+    },
+    {
+     "w": "is",
+     "s": 84080,
+     "e": 84260
+    },
+    {
+     "w": "an",
+     "s": 84260,
+     "e": 84380
+    },
+    {
+     "w": "eternity",
+     "s": 84380,
+     "e": 84860
+    },
+    {
+     "w": "in",
+     "s": 84860,
+     "e": 85140
+    },
+    {
+     "w": "a",
+     "s": 85140,
+     "e": 85260
+    },
+    {
+     "w": "crisis.",
+     "s": 85260,
+     "e": 85520
+    }
+   ]
+  },
+  {
+   "text": "This is the part of platform dependence that is hardest to see in advance, because it looks like an administrative detail until the day it is the only thing standing between you and a mistake you cannot explain to customers.",
+   "s": 86480,
+   "e": 97460,
+   "words": [
+    {
+     "w": "This",
+     "s": 86480,
+     "e": 86620
+    },
+    {
+     "w": "is",
+     "s": 86620,
+     "e": 86740
+    },
+    {
+     "w": "the",
+     "s": 86740,
+     "e": 86860
+    },
+    {
+     "w": "part",
+     "s": 86860,
+     "e": 87000
+    },
+    {
+     "w": "of",
+     "s": 87000,
+     "e": 87160
+    },
+    {
+     "w": "platform",
+     "s": 87160,
+     "e": 87460
+    },
+    {
+     "w": "dependence",
+     "s": 87460,
+     "e": 87840
+    },
+    {
+     "w": "that",
+     "s": 87840,
+     "e": 88100
+    },
+    {
+     "w": "is",
+     "s": 88100,
+     "e": 88220
+    },
+    {
+     "w": "hardest",
+     "s": 88220,
+     "e": 88520
+    },
+    {
+     "w": "to",
+     "s": 88520,
+     "e": 88800
+    },
+    {
+     "w": "see",
+     "s": 88800,
+     "e": 88980
+    },
+    {
+     "w": "in",
+     "s": 88980,
+     "e": 89080
+    },
+    {
+     "w": "advance,",
+     "s": 89080,
+     "e": 89480
+    },
+    {
+     "w": "because",
+     "s": 89820,
+     "e": 90120
+    },
+    {
+     "w": "it",
+     "s": 90120,
+     "e": 90280
+    },
+    {
+     "w": "looks",
+     "s": 90280,
+     "e": 90480
+    },
+    {
+     "w": "like",
+     "s": 90480,
+     "e": 90740
+    },
+    {
+     "w": "an",
+     "s": 90740,
+     "e": 90940
+    },
+    {
+     "w": "administrative",
+     "s": 90940,
+     "e": 91500
+    },
+    {
+     "w": "detail",
+     "s": 91500,
+     "e": 92100
+    },
+    {
+     "w": "until",
+     "s": 92100,
+     "e": 92600
+    },
+    {
+     "w": "the",
+     "s": 92600,
+     "e": 92740
+    },
+    {
+     "w": "day",
+     "s": 92740,
+     "e": 92900
+    },
+    {
+     "w": "it",
+     "s": 92900,
+     "e": 93000
+    },
+    {
+     "w": "is",
+     "s": 93000,
+     "e": 93100
+    },
+    {
+     "w": "the",
+     "s": 93100,
+     "e": 93240
+    },
+    {
+     "w": "only",
+     "s": 93240,
+     "e": 93500
+    },
+    {
+     "w": "thing",
+     "s": 93500,
+     "e": 93800
+    },
+    {
+     "w": "standing",
+     "s": 93800,
+     "e": 94220
+    },
+    {
+     "w": "between",
+     "s": 94220,
+     "e": 94600
+    },
+    {
+     "w": "you",
+     "s": 94600,
+     "e": 95020
+    },
+    {
+     "w": "and",
+     "s": 95020,
+     "e": 95580
+    },
+    {
+     "w": "a",
+     "s": 95580,
+     "e": 95680
+    },
+    {
+     "w": "mistake",
+     "s": 95680,
+     "e": 95960
+    },
+    {
+     "w": "you",
+     "s": 95960,
+     "e": 96200
+    },
+    {
+     "w": "cannot",
+     "s": 96200,
+     "e": 96500
+    },
+    {
+     "w": "explain",
+     "s": 96500,
+     "e": 96920
+    },
+    {
+     "w": "to",
+     "s": 96920,
+     "e": 97100
+    },
+    {
+     "w": "customers.",
+     "s": 97100,
+     "e": 97460
+    }
+   ]
+  },
+  {
+   "text": "The practical advice is unglamorous and worth writing down.",
+   "s": 98300,
+   "e": 101400,
+   "words": [
+    {
+     "w": "The",
+     "s": 98300,
+     "e": 98480
+    },
+    {
+     "w": "practical",
+     "s": 98480,
+     "e": 98780
+    },
+    {
+     "w": "advice",
+     "s": 98780,
+     "e": 99140
+    },
+    {
+     "w": "is",
+     "s": 99140,
+     "e": 99440
+    },
+    {
+     "w": "unglamorous",
+     "s": 99440,
+     "e": 100160
+    },
+    {
+     "w": "and",
+     "s": 100160,
+     "e": 100540
+    },
+    {
+     "w": "worth",
+     "s": 100540,
+     "e": 100760
+    },
+    {
+     "w": "writing",
+     "s": 100760,
+     "e": 101100
+    },
+    {
+     "w": "down.",
+     "s": 101100,
+     "e": 101400
+    }
+   ]
+  },
+  {
+   "text": "Keep a list of every place your name is a field, not a brand: dashboards, directories, registries, app stores, payment processors.",
+   "s": 102060,
+   "e": 110700,
+   "words": [
+    {
+     "w": "Keep",
+     "s": 102060,
+     "e": 102220
+    },
+    {
+     "w": "a",
+     "s": 102220,
+     "e": 102400
+    },
+    {
+     "w": "list",
+     "s": 102400,
+     "e": 102540
+    },
+    {
+     "w": "of",
+     "s": 102540,
+     "e": 102720
+    },
+    {
+     "w": "every",
+     "s": 102720,
+     "e": 103020
+    },
+    {
+     "w": "place",
+     "s": 103020,
+     "e": 103240
+    },
+    {
+     "w": "your",
+     "s": 103240,
+     "e": 103440
+    },
+    {
+     "w": "name",
+     "s": 103440,
+     "e": 103680
+    },
+    {
+     "w": "is",
+     "s": 103680,
+     "e": 103860
+    },
+    {
+     "w": "a",
+     "s": 103860,
+     "e": 104020
+    },
+    {
+     "w": "field,",
+     "s": 104020,
+     "e": 104340
+    },
+    {
+     "w": "not",
+     "s": 104340,
+     "e": 104840
+    },
+    {
+     "w": "a",
+     "s": 104840,
+     "e": 104980
+    },
+    {
+     "w": "brand:",
+     "s": 104980,
+     "e": 105360
+    },
+    {
+     "w": "dashboards,",
+     "s": 106060,
+     "e": 106500
+    },
+    {
+     "w": "directories,",
+     "s": 106920,
+     "e": 107340
+    },
+    {
+     "w": "registries,",
+     "s": 107700,
+     "e": 108320
+    },
+    {
+     "w": "app",
+     "s": 108760,
+     "e": 108880
+    },
+    {
+     "w": "stores,",
+     "s": 108880,
+     "e": 109240
+    },
+    {
+     "w": "payment",
+     "s": 109820,
+     "e": 110020
+    },
+    {
+     "w": "processors.",
+     "s": 110020,
+     "e": 110700
+    }
+   ]
+  },
+  {
+   "text": "Know the change rules before you need them, and know who inside the company can actually press the button.",
+   "s": 111500,
+   "e": 116540,
+   "words": [
+    {
+     "w": "Know",
+     "s": 111500,
+     "e": 111720
+    },
+    {
+     "w": "the",
+     "s": 111720,
+     "e": 111880
+    },
+    {
+     "w": "change",
+     "s": 111880,
+     "e": 112120
+    },
+    {
+     "w": "rules",
+     "s": 112120,
+     "e": 112400
+    },
+    {
+     "w": "before",
+     "s": 112400,
+     "e": 112760
+    },
+    {
+     "w": "you",
+     "s": 112760,
+     "e": 112920
+    },
+    {
+     "w": "need",
+     "s": 112920,
+     "e": 113080
+    },
+    {
+     "w": "them,",
+     "s": 113080,
+     "e": 113320
+    },
+    {
+     "w": "and",
+     "s": 113480,
+     "e": 113820
+    },
+    {
+     "w": "know",
+     "s": 113820,
+     "e": 114020
+    },
+    {
+     "w": "who",
+     "s": 114020,
+     "e": 114200
+    },
+    {
+     "w": "inside",
+     "s": 114200,
+     "e": 114600
+    },
+    {
+     "w": "the",
+     "s": 114600,
+     "e": 114780
+    },
+    {
+     "w": "company",
+     "s": 114780,
+     "e": 115080
+    },
+    {
+     "w": "can",
+     "s": 115080,
+     "e": 115320
+    },
+    {
+     "w": "actually",
+     "s": 115320,
+     "e": 115740
+    },
+    {
+     "w": "press",
+     "s": 115740,
+     "e": 116040
+    },
+    {
+     "w": "the",
+     "s": 116040,
+     "e": 116260
+    },
+    {
+     "w": "button.",
+     "s": 116260,
+     "e": 116540
+    }
+   ]
+  },
+  {
+   "text": "A rebrand is a project.",
+   "s": 117480,
+   "e": 118920,
+   "words": [
+    {
+     "w": "A",
+     "s": 117480,
+     "e": 117560
+    },
+    {
+     "w": "rebrand",
+     "s": 117560,
+     "e": 117920
+    },
+    {
+     "w": "is",
+     "s": 117920,
+     "e": 118320
+    },
+    {
+     "w": "a",
+     "s": 118320,
+     "e": 118500
+    },
+    {
+     "w": "project.",
+     "s": 118500,
+     "e": 118920
+    }
+   ]
+  },
+  {
+   "text": "A rename on a platform is a permission, and permissions arrive on somebody else's schedule.",
+   "s": 119540,
+   "e": 125820,
+   "words": [
+    {
+     "w": "A",
+     "s": 119540,
+     "e": 119580
+    },
+    {
+     "w": "rename",
+     "s": 119580,
+     "e": 119980
+    },
+    {
+     "w": "on",
+     "s": 119980,
+     "e": 120340
+    },
+    {
+     "w": "a",
+     "s": 120340,
+     "e": 120460
+    },
+    {
+     "w": "platform",
+     "s": 120460,
+     "e": 120840
+    },
+    {
+     "w": "is",
+     "s": 120840,
+     "e": 121460
+    },
+    {
+     "w": "a",
+     "s": 121460,
+     "e": 121620
+    },
+    {
+     "w": "permission,",
+     "s": 121620,
+     "e": 122020
+    },
+    {
+     "w": "and",
+     "s": 122880,
+     "e": 123000
+    },
+    {
+     "w": "permissions",
+     "s": 123000,
+     "e": 123520
+    },
+    {
+     "w": "arrive",
+     "s": 123520,
+     "e": 124180
+    },
+    {
+     "w": "on",
+     "s": 124180,
+     "e": 124520
+    },
+    {
+     "w": "somebody",
+     "s": 124520,
+     "e": 125000
+    },
+    {
+     "w": "else's",
+     "s": 125000,
+     "e": 125500
+    },
+    {
+     "w": "schedule.",
+     "s": 125500,
+     "e": 125820
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "implication",
+   "en": "something that follows from a fact",
+   "ar": "تبعات",
+   "ex": "a small rule with a large implication"
+  },
+  {
+   "w": "registered",
+   "en": "officially recorded",
+   "ar": "مسجل",
+   "ex": "related to the one it registered with"
+  },
+  {
+   "w": "housekeeping",
+   "en": "small routine maintenance",
+   "ar": "ترتيبات روتينية",
+   "ex": "that sounds like housekeeping"
+  },
+  {
+   "w": "formality",
+   "en": "a step taken because rules require it",
+   "ar": "إجراء شكلي",
+   "ex": "Registration was a formality"
+  },
+  {
+   "w": "rebrand",
+   "en": "changing a company's name and identity",
+   "ar": "تغيير الهوية",
+   "ex": "a rebrand was a decision"
+  },
+  {
+   "w": "impersonate",
+   "en": "to pretend to be someone else",
+   "ar": "ينتحل شخصية",
+   "ex": "used to impersonate"
+  },
+  {
+   "w": "dodge",
+   "en": "to avoid something dishonestly",
+   "ar": "يتفادى",
+   "ex": "to dodge a reputation"
+  },
+  {
+   "w": "liability",
+   "en": "something that creates risk or responsibility",
+   "ar": "عبء/مسؤولية",
+   "ex": "became a liability"
+  },
+  {
+   "w": "abuse",
+   "en": "wrong use of a system",
+   "ar": "إساءة استخدام",
+   "ex": "somebody else's abuse prevention"
+  },
+  {
+   "w": "unglamorous",
+   "en": "dull but useful",
+   "ar": "مش لامع",
+   "ex": "unglamorous and worth writing down"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the platform's rule allow?",
+   "options": [
+    "a) A public business name change once every sixty days, staying related to the original",
+    "b) Unlimited name changes",
+    "c) One name change in total"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say the rule exists?",
+   "options": [
+    "a) To increase advertising revenue",
+    "b) Because an open field becomes an attack surface for impersonation and reputation laundering",
+    "c) To keep names short"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What does the piece advise a company to do?",
+   "options": [
+    "a) Avoid platforms entirely",
+    "b) Change its name early, before a crisis",
+    "c) Keep a list of every place its name is a field, and know the change rules before it needs them"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 860,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 126.36,
+  "word_count": 361
+ }
+}
