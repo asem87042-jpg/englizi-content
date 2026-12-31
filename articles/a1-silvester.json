@@ -1,0 +1,692 @@
+{
+ "id": "a1-silvester",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Silvester",
+ "voice": "male (DE)",
+ "audio": "audio/a1-silvester.mp3",
+ "duration_s": 48.68,
+ "sentences": [
+  {
+   "text": "Silvester",
+   "s": 0,
+   "e": 1000,
+   "words": [
+    {
+     "w": "Silvester",
+     "s": 0,
+     "e": 1000
+    }
+   ]
+  },
+  {
+   "text": "Heute ist der letzte Tag im Jahr.",
+   "s": 1800,
+   "e": 4040,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 1800,
+     "e": 2380
+    },
+    {
+     "w": "ist",
+     "s": 2380,
+     "e": 2680
+    },
+    {
+     "w": "der",
+     "s": 2680,
+     "e": 2840
+    },
+    {
+     "w": "letzte",
+     "s": 2840,
+     "e": 3180
+    },
+    {
+     "w": "Tag",
+     "s": 3180,
+     "e": 3620
+    },
+    {
+     "w": "im",
+     "s": 3620,
+     "e": 3820
+    },
+    {
+     "w": "Jahr.",
+     "s": 3820,
+     "e": 4040
+    }
+   ]
+  },
+  {
+   "text": "Ich bin zu Hause mit meiner Familie.",
+   "s": 5080,
+   "e": 7140,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 5080,
+     "e": 5240
+    },
+    {
+     "w": "bin",
+     "s": 5240,
+     "e": 5400
+    },
+    {
+     "w": "zu",
+     "s": 5400,
+     "e": 5600
+    },
+    {
+     "w": "Hause",
+     "s": 5600,
+     "e": 5940
+    },
+    {
+     "w": "mit",
+     "s": 5940,
+     "e": 6300
+    },
+    {
+     "w": "meiner",
+     "s": 6300,
+     "e": 6640
+    },
+    {
+     "w": "Familie.",
+     "s": 6640,
+     "e": 7140
+    }
+   ]
+  },
+  {
+   "text": "Wir kochen eine Suppe und essen zusammen.",
+   "s": 8120,
+   "e": 10820,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 8120,
+     "e": 8300
+    },
+    {
+     "w": "kochen",
+     "s": 8300,
+     "e": 8660
+    },
+    {
+     "w": "eine",
+     "s": 8660,
+     "e": 8940
+    },
+    {
+     "w": "Suppe",
+     "s": 8940,
+     "e": 9380
+    },
+    {
+     "w": "und",
+     "s": 9380,
+     "e": 9940
+    },
+    {
+     "w": "essen",
+     "s": 9940,
+     "e": 10420
+    },
+    {
+     "w": "zusammen.",
+     "s": 10420,
+     "e": 10820
+    }
+   ]
+  },
+  {
+   "text": "Am Abend kommt mein Bruder mit seiner Frau.",
+   "s": 12160,
+   "e": 14520,
+   "words": [
+    {
+     "w": "Am",
+     "s": 12160,
+     "e": 12360
+    },
+    {
+     "w": "Abend",
+     "s": 12360,
+     "e": 12780
+    },
+    {
+     "w": "kommt",
+     "s": 12780,
+     "e": 13080
+    },
+    {
+     "w": "mein",
+     "s": 13080,
+     "e": 13340
+    },
+    {
+     "w": "Bruder",
+     "s": 13340,
+     "e": 13720
+    },
+    {
+     "w": "mit",
+     "s": 13720,
+     "e": 13940
+    },
+    {
+     "w": "seiner",
+     "s": 13940,
+     "e": 14160
+    },
+    {
+     "w": "Frau.",
+     "s": 14160,
+     "e": 14520
+    }
+   ]
+  },
+  {
+   "text": "Wir sitzen am Tisch und sprechen viel.",
+   "s": 15600,
+   "e": 17880,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 15600,
+     "e": 15780
+    },
+    {
+     "w": "sitzen",
+     "s": 15780,
+     "e": 16020
+    },
+    {
+     "w": "am",
+     "s": 16020,
+     "e": 16300
+    },
+    {
+     "w": "Tisch",
+     "s": 16300,
+     "e": 16620
+    },
+    {
+     "w": "und",
+     "s": 16620,
+     "e": 17140
+    },
+    {
+     "w": "sprechen",
+     "s": 17140,
+     "e": 17540
+    },
+    {
+     "w": "viel.",
+     "s": 17540,
+     "e": 17880
+    }
+   ]
+  },
+  {
+   "text": "Um zwölf Uhr gehen wir zum Fenster.",
+   "s": 19240,
+   "e": 21760,
+   "words": [
+    {
+     "w": "Um",
+     "s": 19240,
+     "e": 19520
+    },
+    {
+     "w": "zwölf",
+     "s": 19520,
+     "e": 19720
+    },
+    {
+     "w": "Uhr",
+     "s": 19920,
+     "e": 20320
+    },
+    {
+     "w": "gehen",
+     "s": 20320,
+     "e": 20880
+    },
+    {
+     "w": "wir",
+     "s": 20880,
+     "e": 21060
+    },
+    {
+     "w": "zum",
+     "s": 21060,
+     "e": 21320
+    },
+    {
+     "w": "Fenster.",
+     "s": 21320,
+     "e": 21760
+    }
+   ]
+  },
+  {
+   "text": "Die Feuerwerke sind laut und bunt.",
+   "s": 22820,
+   "e": 25140,
+   "words": [
+    {
+     "w": "Die",
+     "s": 22820,
+     "e": 23000
+    },
+    {
+     "w": "Feuerwerke",
+     "s": 23000,
+     "e": 23740
+    },
+    {
+     "w": "sind",
+     "s": 23740,
+     "e": 24040
+    },
+    {
+     "w": "laut",
+     "s": 24040,
+     "e": 24440
+    },
+    {
+     "w": "und",
+     "s": 24440,
+     "e": 24780
+    },
+    {
+     "w": "bunt.",
+     "s": 24780,
+     "e": 25140
+    }
+   ]
+  },
+  {
+   "text": "Mein Bruder sagt: „Frohes neues Jahr!“",
+   "s": 25140,
+   "e": 28700,
+   "words": [
+    {
+     "w": "Mein",
+     "s": 25140,
+     "e": 26420
+    },
+    {
+     "w": "Bruder",
+     "s": 26420,
+     "e": 26780
+    },
+    {
+     "w": "sagt:",
+     "s": 26780,
+     "e": 27080
+    },
+    {
+     "w": "„Frohes",
+     "s": 27080,
+     "e": 28000
+    },
+    {
+     "w": "neues",
+     "s": 28000,
+     "e": 28300
+    },
+    {
+     "w": "Jahr!“",
+     "s": 28300,
+     "e": 28700
+    }
+   ]
+  },
+  {
+   "text": "Wir trinken Saft und lachen.",
+   "s": 29580,
+   "e": 31620,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 29580,
+     "e": 30080
+    },
+    {
+     "w": "trinken",
+     "s": 30080,
+     "e": 30360
+    },
+    {
+     "w": "Saft",
+     "s": 30360,
+     "e": 30800
+    },
+    {
+     "w": "und",
+     "s": 30800,
+     "e": 31280
+    },
+    {
+     "w": "lachen.",
+     "s": 31280,
+     "e": 31620
+    }
+   ]
+  },
+  {
+   "text": "Die Nachbarn stehen auch am Fenster.",
+   "s": 32760,
+   "e": 34620,
+   "words": [
+    {
+     "w": "Die",
+     "s": 32760,
+     "e": 33020
+    },
+    {
+     "w": "Nachbarn",
+     "s": 33020,
+     "e": 33460
+    },
+    {
+     "w": "stehen",
+     "s": 33460,
+     "e": 33860
+    },
+    {
+     "w": "auch",
+     "s": 33860,
+     "e": 34100
+    },
+    {
+     "w": "am",
+     "s": 34100,
+     "e": 34280
+    },
+    {
+     "w": "Fenster.",
+     "s": 34280,
+     "e": 34620
+    }
+   ]
+  },
+  {
+   "text": "Wir sagen: „Frohes neues Jahr!“",
+   "s": 35700,
+   "e": 37720,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 35700,
+     "e": 35820
+    },
+    {
+     "w": "sagen:",
+     "s": 35820,
+     "e": 36100
+    },
+    {
+     "w": "„Frohes",
+     "s": 36100,
+     "e": 37000
+    },
+    {
+     "w": "neues",
+     "s": 37000,
+     "e": 37280
+    },
+    {
+     "w": "Jahr!“",
+     "s": 37280,
+     "e": 37720
+    }
+   ]
+  },
+  {
+   "text": "Um zwei Uhr gehe ich ins Bett.",
+   "s": 39000,
+   "e": 41080,
+   "words": [
+    {
+     "w": "Um",
+     "s": 39000,
+     "e": 39440
+    },
+    {
+     "w": "zwei",
+     "s": 39440,
+     "e": 39600
+    },
+    {
+     "w": "Uhr",
+     "s": 39760,
+     "e": 40140
+    },
+    {
+     "w": "gehe",
+     "s": 40140,
+     "e": 40460
+    },
+    {
+     "w": "ich",
+     "s": 40460,
+     "e": 40660
+    },
+    {
+     "w": "ins",
+     "s": 40660,
+     "e": 40840
+    },
+    {
+     "w": "Bett.",
+     "s": 40840,
+     "e": 41080
+    }
+   ]
+  },
+  {
+   "text": "Die Stadt ist dann still.",
+   "s": 42200,
+   "e": 43080,
+   "words": [
+    {
+     "w": "Die",
+     "s": 42200,
+     "e": 42320
+    },
+    {
+     "w": "Stadt",
+     "s": 42320,
+     "e": 42500
+    },
+    {
+     "w": "ist",
+     "s": 42500,
+     "e": 42700
+    },
+    {
+     "w": "dann",
+     "s": 42700,
+     "e": 42840
+    },
+    {
+     "w": "still.",
+     "s": 42840,
+     "e": 43080
+    }
+   ]
+  },
+  {
+   "text": "Morgen ist ein neues Jahr.",
+   "s": 44260,
+   "e": 45880,
+   "words": [
+    {
+     "w": "Morgen",
+     "s": 44260,
+     "e": 44660
+    },
+    {
+     "w": "ist",
+     "s": 44660,
+     "e": 45160
+    },
+    {
+     "w": "ein",
+     "s": 45160,
+     "e": 45360
+    },
+    {
+     "w": "neues",
+     "s": 45360,
+     "e": 45560
+    },
+    {
+     "w": "Jahr.",
+     "s": 45560,
+     "e": 45880
+    }
+   ]
+  },
+  {
+   "text": "Ich schlafe sehr gut.",
+   "s": 47080,
+   "e": 48200,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 47080,
+     "e": 47260
+    },
+    {
+     "w": "schlafe",
+     "s": 47260,
+     "e": 47680
+    },
+    {
+     "w": "sehr",
+     "s": 47680,
+     "e": 47960
+    },
+    {
+     "w": "gut.",
+     "s": 47960,
+     "e": 48200
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "letzte",
+   "en": "last",
+   "ar": "آخر",
+   "ex": "Heute ist der letzte Tag im Jahr."
+  },
+  {
+   "w": "Familie",
+   "en": "family",
+   "ar": "عيلة",
+   "ex": "Ich bin zu Hause mit meiner Familie."
+  },
+  {
+   "w": "kochen",
+   "en": "to cook",
+   "ar": "نطبخ",
+   "ex": "Wir kochen eine Suppe"
+  },
+  {
+   "w": "Bruder",
+   "en": "brother",
+   "ar": "أخ",
+   "ex": "Am Abend kommt mein Bruder"
+  },
+  {
+   "w": "Fenster",
+   "en": "window",
+   "ar": "شباك",
+   "ex": "gehen wir zum Fenster"
+  },
+  {
+   "w": "Feuerwerke",
+   "en": "fireworks",
+   "ar": "ألعاب نارية",
+   "ex": "Die Feuerwerke sind laut und bunt."
+  },
+  {
+   "w": "laut",
+   "en": "loud",
+   "ar": "عالي",
+   "ex": "Die Feuerwerke sind laut und bunt."
+  },
+  {
+   "w": "bunt",
+   "en": "colourful",
+   "ar": "ملون",
+   "ex": "laut und bunt"
+  },
+  {
+   "w": "Nachbarn",
+   "en": "neighbours",
+   "ar": "الجيران",
+   "ex": "Die Nachbarn stehen auch am Fenster."
+  },
+  {
+   "w": "Jahr",
+   "en": "year",
+   "ar": "سنة",
+   "ex": "Morgen ist ein neues Jahr."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wo ist die Person am letzten Tag im Jahr?",
+   "options": [
+    "a) Zu Hause mit der Familie",
+    "b) Im Büro",
+    "c) Im Park"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was machen sie um zwölf Uhr?",
+   "options": [
+    "a) Sie schlafen",
+    "b) Sie gehen zum Fenster",
+    "c) Sie kochen"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wann geht die Person ins Bett?",
+   "options": [
+    "a) Um zehn Uhr",
+    "b) Um zwölf Uhr",
+    "c) Um zwei Uhr"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 200,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 48.68,
+  "word_count": 93
+ }
+}
