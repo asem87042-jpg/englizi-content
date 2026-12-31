@@ -1581,6 +1581,20 @@
    "audio": "audio/c1-the-year-the-middle-layer-moved.mp3",
    "audioSha256": "2b539dc63a7501c0961f8a7bda2c0a2cf6ef7676241f316800ad614efd2c0883",
    "image": "images/c1-the-year-the-middle-layer-moved.jpg"
+  },
+  {
+   "id": "a1-silvester",
+   "ver": 1,
+   "level": "A1",
+   "title": "Silvester",
+   "category": "Daily Life",
+   "date": "2026-12-31",
+   "words": 93,
+   "durationS": 48.68,
+   "file": "articles/a1-silvester.json",
+   "audio": "audio/a1-silvester.mp3",
+   "audioSha256": "8468aae0decfe6e720572e9015e65d72f41f8b76bad684db1e9db24bc1fc864b",
+   "image": "images/a1-silvester.jpg"
   }
  ],
  "books": [
@@ -1748,5 +1762,5 @@
   }
  ],
  "updatedAt": "2026-12-31",
- "version": 114
+ "version": 115
 }
