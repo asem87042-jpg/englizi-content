@@ -1511,6 +1511,20 @@
    "title": "Marketing Capsule — Ep. 14: Borrowed Ground, Second Chances",
    "ver": 1,
    "words": 1777
+  },
+  {
+   "id": "c1-the-measurement-the-platform-gave-away",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Measurement the Platform Gave Away",
+   "category": "Deep Dive",
+   "date": "2026-12-31",
+   "words": 384,
+   "durationS": 134.92,
+   "file": "articles/c1-the-measurement-the-platform-gave-away.json",
+   "audio": "audio/c1-the-measurement-the-platform-gave-away.mp3",
+   "audioSha256": "84c54bb874b6ae67a0e8b1d4aa9b35e5dba99116a08fd7280b7f0f0f2731bf85",
+   "image": "images/c1-the-measurement-the-platform-gave-away.jpg"
   }
  ],
  "books": [
@@ -1677,6 +1691,6 @@
    "title": "German Practice"
   }
  ],
- "updatedAt": "2026-12-30",
- "version": 109
+ "updatedAt": "2026-12-31",
+ "version": 110
 }
