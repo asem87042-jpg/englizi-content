@@ -1,0 +1,2260 @@
+{
+ "id": "c1-the-year-the-middle-layer-moved",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Year the Middle Layer Moved",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-year-the-middle-layer-moved.mp3",
+ "duration_s": 142.32,
+ "sentences": [
+  {
+   "text": "The Year the Middle Layer Moved",
+   "s": 0,
+   "e": 2200,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Year",
+     "s": 400,
+     "e": 640
+    },
+    {
+     "w": "the",
+     "s": 640,
+     "e": 880
+    },
+    {
+     "w": "Middle",
+     "s": 880,
+     "e": 1160
+    },
+    {
+     "w": "Layer",
+     "s": 1160,
+     "e": 1520
+    },
+    {
+     "w": "Moved",
+     "s": 1520,
+     "e": 2200
+    }
+   ]
+  },
+  {
+   "text": "Every year the platforms take one more piece of the layer above them, and every year the people in that layer explain it as a temporary setback.",
+   "s": 3160,
+   "e": 11940,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3160,
+     "e": 3400
+    },
+    {
+     "w": "year",
+     "s": 3400,
+     "e": 3720
+    },
+    {
+     "w": "the",
+     "s": 3940,
+     "e": 4020
+    },
+    {
+     "w": "platforms",
+     "s": 4020,
+     "e": 4480
+    },
+    {
+     "w": "take",
+     "s": 4480,
+     "e": 4840
+    },
+    {
+     "w": "one",
+     "s": 4840,
+     "e": 5200
+    },
+    {
+     "w": "more",
+     "s": 5200,
+     "e": 5460
+    },
+    {
+     "w": "piece",
+     "s": 5460,
+     "e": 5780
+    },
+    {
+     "w": "of",
+     "s": 5780,
+     "e": 6080
+    },
+    {
+     "w": "the",
+     "s": 6080,
+     "e": 6200
+    },
+    {
+     "w": "layer",
+     "s": 6200,
+     "e": 6440
+    },
+    {
+     "w": "above",
+     "s": 6440,
+     "e": 6780
+    },
+    {
+     "w": "them,",
+     "s": 6780,
+     "e": 7140
+    },
+    {
+     "w": "and",
+     "s": 7720,
+     "e": 7880
+    },
+    {
+     "w": "every",
+     "s": 7880,
+     "e": 8100
+    },
+    {
+     "w": "year",
+     "s": 8100,
+     "e": 8420
+    },
+    {
+     "w": "the",
+     "s": 8620,
+     "e": 8720
+    },
+    {
+     "w": "people",
+     "s": 8720,
+     "e": 9060
+    },
+    {
+     "w": "in",
+     "s": 9060,
+     "e": 9300
+    },
+    {
+     "w": "that",
+     "s": 9300,
+     "e": 9500
+    },
+    {
+     "w": "layer",
+     "s": 9500,
+     "e": 9820
+    },
+    {
+     "w": "explain",
+     "s": 9820,
+     "e": 10340
+    },
+    {
+     "w": "it",
+     "s": 10340,
+     "e": 10520
+    },
+    {
+     "w": "as",
+     "s": 10520,
+     "e": 10700
+    },
+    {
+     "w": "a",
+     "s": 10700,
+     "e": 10920
+    },
+    {
+     "w": "temporary",
+     "s": 10920,
+     "e": 11340
+    },
+    {
+     "w": "setback.",
+     "s": 11340,
+     "e": 11940
+    }
+   ]
+  },
+  {
+   "text": "This year the pattern was unusually easy to see, because so much of it happened in the same few weeks.",
+   "s": 12800,
+   "e": 18540,
+   "words": [
+    {
+     "w": "This",
+     "s": 12800,
+     "e": 13100
+    },
+    {
+     "w": "year",
+     "s": 13100,
+     "e": 13300
+    },
+    {
+     "w": "the",
+     "s": 13460,
+     "e": 13500
+    },
+    {
+     "w": "pattern",
+     "s": 13500,
+     "e": 13780
+    },
+    {
+     "w": "was",
+     "s": 13780,
+     "e": 14040
+    },
+    {
+     "w": "unusually",
+     "s": 14040,
+     "e": 14660
+    },
+    {
+     "w": "easy",
+     "s": 14660,
+     "e": 15060
+    },
+    {
+     "w": "to",
+     "s": 15060,
+     "e": 15260
+    },
+    {
+     "w": "see,",
+     "s": 15260,
+     "e": 15540
+    },
+    {
+     "w": "because",
+     "s": 15980,
+     "e": 16260
+    },
+    {
+     "w": "so",
+     "s": 16260,
+     "e": 16540
+    },
+    {
+     "w": "much",
+     "s": 16540,
+     "e": 16680
+    },
+    {
+     "w": "of",
+     "s": 16680,
+     "e": 16800
+    },
+    {
+     "w": "it",
+     "s": 16800,
+     "e": 16940
+    },
+    {
+     "w": "happened",
+     "s": 16940,
+     "e": 17200
+    },
+    {
+     "w": "in",
+     "s": 17200,
+     "e": 17480
+    },
+    {
+     "w": "the",
+     "s": 17480,
+     "e": 17680
+    },
+    {
+     "w": "same",
+     "s": 17680,
+     "e": 17900
+    },
+    {
+     "w": "few",
+     "s": 17900,
+     "e": 18180
+    },
+    {
+     "w": "weeks.",
+     "s": 18180,
+     "e": 18540
+    }
+   ]
+  },
+  {
+   "text": "The platforms published the visibility data that outside tools used to sell, so a business can now learn from the source what the machines say about it.",
+   "s": 19180,
+   "e": 28220,
+   "words": [
+    {
+     "w": "The",
+     "s": 19180,
+     "e": 19420
+    },
+    {
+     "w": "platforms",
+     "s": 19420,
+     "e": 19880
+    },
+    {
+     "w": "published",
+     "s": 19880,
+     "e": 20380
+    },
+    {
+     "w": "the",
+     "s": 20380,
+     "e": 20640
+    },
+    {
+     "w": "visibility",
+     "s": 20640,
+     "e": 21080
+    },
+    {
+     "w": "data",
+     "s": 21080,
+     "e": 21580
+    },
+    {
+     "w": "that",
+     "s": 21580,
+     "e": 21920
+    },
+    {
+     "w": "outside",
+     "s": 21920,
+     "e": 22360
+    },
+    {
+     "w": "tools",
+     "s": 22360,
+     "e": 22820
+    },
+    {
+     "w": "used",
+     "s": 22820,
+     "e": 23080
+    },
+    {
+     "w": "to",
+     "s": 23080,
+     "e": 23300
+    },
+    {
+     "w": "sell,",
+     "s": 23300,
+     "e": 23600
+    },
+    {
+     "w": "so",
+     "s": 24220,
+     "e": 24460
+    },
+    {
+     "w": "a",
+     "s": 24460,
+     "e": 24660
+    },
+    {
+     "w": "business",
+     "s": 24660,
+     "e": 24940
+    },
+    {
+     "w": "can",
+     "s": 24940,
+     "e": 25260
+    },
+    {
+     "w": "now",
+     "s": 25260,
+     "e": 25480
+    },
+    {
+     "w": "learn",
+     "s": 25480,
+     "e": 25800
+    },
+    {
+     "w": "from",
+     "s": 25800,
+     "e": 26060
+    },
+    {
+     "w": "the",
+     "s": 26060,
+     "e": 26220
+    },
+    {
+     "w": "source",
+     "s": 26220,
+     "e": 26560
+    },
+    {
+     "w": "what",
+     "s": 26560,
+     "e": 26940
+    },
+    {
+     "w": "the",
+     "s": 26940,
+     "e": 27100
+    },
+    {
+     "w": "machines",
+     "s": 27100,
+     "e": 27400
+    },
+    {
+     "w": "say",
+     "s": 27400,
+     "e": 27760
+    },
+    {
+     "w": "about",
+     "s": 27760,
+     "e": 27960
+    },
+    {
+     "w": "it.",
+     "s": 27960,
+     "e": 28220
+    }
+   ]
+  },
+  {
+   "text": "They widened their own assistants' access to advertising accounts while requiring outside agents to ask permission.",
+   "s": 28220,
+   "e": 35260,
+   "words": [
+    {
+     "w": "They",
+     "s": 28220,
+     "e": 29100
+    },
+    {
+     "w": "widened",
+     "s": 29100,
+     "e": 29290
+    },
+    {
+     "w": "their",
+     "s": 29480,
+     "e": 29760
+    },
+    {
+     "w": "own",
+     "s": 29760,
+     "e": 29980
+    },
+    {
+     "w": "assistants'",
+     "s": 29980,
+     "e": 30290
+    },
+    {
+     "w": "access",
+     "s": 30600,
+     "e": 30980
+    },
+    {
+     "w": "to",
+     "s": 30980,
+     "e": 31260
+    },
+    {
+     "w": "advertising",
+     "s": 31260,
+     "e": 31820
+    },
+    {
+     "w": "accounts",
+     "s": 31820,
+     "e": 32400
+    },
+    {
+     "w": "while",
+     "s": 32660,
+     "e": 32820
+    },
+    {
+     "w": "requiring",
+     "s": 32820,
+     "e": 33420
+    },
+    {
+     "w": "outside",
+     "s": 33420,
+     "e": 33920
+    },
+    {
+     "w": "agents",
+     "s": 33920,
+     "e": 34340
+    },
+    {
+     "w": "to",
+     "s": 34340,
+     "e": 34600
+    },
+    {
+     "w": "ask",
+     "s": 34600,
+     "e": 34800
+    },
+    {
+     "w": "permission.",
+     "s": 34800,
+     "e": 35260
+    }
+   ]
+  },
+  {
+   "text": "They set spend floors under formats, which quietly removed the smallest advertisers from the cheapest way to collect an enquiry.",
+   "s": 36040,
+   "e": 42900,
+   "words": [
+    {
+     "w": "They",
+     "s": 36040,
+     "e": 36180
+    },
+    {
+     "w": "set",
+     "s": 36180,
+     "e": 36400
+    },
+    {
+     "w": "spend",
+     "s": 36400,
+     "e": 36800
+    },
+    {
+     "w": "floors",
+     "s": 36800,
+     "e": 37180
+    },
+    {
+     "w": "under",
+     "s": 37180,
+     "e": 37600
+    },
+    {
+     "w": "formats,",
+     "s": 37600,
+     "e": 38060
+    },
+    {
+     "w": "which",
+     "s": 38500,
+     "e": 38620
+    },
+    {
+     "w": "quietly",
+     "s": 38620,
+     "e": 39140
+    },
+    {
+     "w": "removed",
+     "s": 39140,
+     "e": 39800
+    },
+    {
+     "w": "the",
+     "s": 39800,
+     "e": 40020
+    },
+    {
+     "w": "smallest",
+     "s": 40020,
+     "e": 40460
+    },
+    {
+     "w": "advertisers",
+     "s": 40460,
+     "e": 41100
+    },
+    {
+     "w": "from",
+     "s": 41100,
+     "e": 41480
+    },
+    {
+     "w": "the",
+     "s": 41480,
+     "e": 41640
+    },
+    {
+     "w": "cheapest",
+     "s": 41640,
+     "e": 41940
+    },
+    {
+     "w": "way",
+     "s": 41940,
+     "e": 42280
+    },
+    {
+     "w": "to",
+     "s": 42280,
+     "e": 42420
+    },
+    {
+     "w": "collect",
+     "s": 42420,
+     "e": 42660
+    },
+    {
+     "w": "an",
+     "s": 42660,
+     "e": 42820
+    },
+    {
+     "w": "enquiry.",
+     "s": 42820,
+     "e": 42900
+    }
+   ]
+  },
+  {
+   "text": "They limited how often a business can change the name it shows, which turned identity into a field with a write limit.",
+   "s": 44100,
+   "e": 50620,
+   "words": [
+    {
+     "w": "They",
+     "s": 44100,
+     "e": 44360
+    },
+    {
+     "w": "limited",
+     "s": 44360,
+     "e": 44620
+    },
+    {
+     "w": "how",
+     "s": 44620,
+     "e": 44940
+    },
+    {
+     "w": "often",
+     "s": 44940,
+     "e": 45220
+    },
+    {
+     "w": "a",
+     "s": 45220,
+     "e": 45420
+    },
+    {
+     "w": "business",
+     "s": 45420,
+     "e": 45640
+    },
+    {
+     "w": "can",
+     "s": 45640,
+     "e": 45960
+    },
+    {
+     "w": "change",
+     "s": 45960,
+     "e": 46320
+    },
+    {
+     "w": "the",
+     "s": 46320,
+     "e": 46540
+    },
+    {
+     "w": "name",
+     "s": 46540,
+     "e": 46740
+    },
+    {
+     "w": "it",
+     "s": 46740,
+     "e": 46900
+    },
+    {
+     "w": "shows,",
+     "s": 46900,
+     "e": 47220
+    },
+    {
+     "w": "which",
+     "s": 47500,
+     "e": 47760
+    },
+    {
+     "w": "turned",
+     "s": 47760,
+     "e": 48140
+    },
+    {
+     "w": "identity",
+     "s": 48140,
+     "e": 48680
+    },
+    {
+     "w": "into",
+     "s": 48680,
+     "e": 49080
+    },
+    {
+     "w": "a",
+     "s": 49080,
+     "e": 49260
+    },
+    {
+     "w": "field",
+     "s": 49260,
+     "e": 49680
+    },
+    {
+     "w": "with",
+     "s": 49680,
+     "e": 49960
+    },
+    {
+     "w": "a",
+     "s": 49960,
+     "e": 50100
+    },
+    {
+     "w": "write",
+     "s": 50100,
+     "e": 50200
+    },
+    {
+     "w": "limit.",
+     "s": 50300,
+     "e": 50620
+    }
+   ]
+  },
+  {
+   "text": "And they began charging, or preparing to charge, a commission on sales that an assistant completes.",
+   "s": 51620,
+   "e": 56820,
+   "words": [
+    {
+     "w": "And",
+     "s": 51620,
+     "e": 51860
+    },
+    {
+     "w": "they",
+     "s": 51860,
+     "e": 51960
+    },
+    {
+     "w": "began",
+     "s": 51960,
+     "e": 52240
+    },
+    {
+     "w": "charging,",
+     "s": 52240,
+     "e": 52740
+    },
+    {
+     "w": "or",
+     "s": 52740,
+     "e": 53100
+    },
+    {
+     "w": "preparing",
+     "s": 53100,
+     "e": 53600
+    },
+    {
+     "w": "to",
+     "s": 53600,
+     "e": 53880
+    },
+    {
+     "w": "charge,",
+     "s": 53880,
+     "e": 54160
+    },
+    {
+     "w": "a",
+     "s": 54160,
+     "e": 54460
+    },
+    {
+     "w": "commission",
+     "s": 54460,
+     "e": 54780
+    },
+    {
+     "w": "on",
+     "s": 54780,
+     "e": 55100
+    },
+    {
+     "w": "sales",
+     "s": 55100,
+     "e": 55440
+    },
+    {
+     "w": "that",
+     "s": 55440,
+     "e": 55760
+    },
+    {
+     "w": "an",
+     "s": 55760,
+     "e": 55880
+    },
+    {
+     "w": "assistant",
+     "s": 55880,
+     "e": 56320
+    },
+    {
+     "w": "completes.",
+     "s": 56320,
+     "e": 56820
+    }
+   ]
+  },
+  {
+   "text": "Put those five together and a shape appears.",
+   "s": 56820,
+   "e": 59920,
+   "words": [
+    {
+     "w": "Put",
+     "s": 56820,
+     "e": 57880
+    },
+    {
+     "w": "those",
+     "s": 57880,
+     "e": 58080
+    },
+    {
+     "w": "five",
+     "s": 58080,
+     "e": 58340
+    },
+    {
+     "w": "together",
+     "s": 58340,
+     "e": 58700
+    },
+    {
+     "w": "and",
+     "s": 58700,
+     "e": 59100
+    },
+    {
+     "w": "a",
+     "s": 59100,
+     "e": 59220
+    },
+    {
+     "w": "shape",
+     "s": 59220,
+     "e": 59440
+    },
+    {
+     "w": "appears.",
+     "s": 59440,
+     "e": 59920
+    }
+   ]
+  },
+  {
+   "text": "In each case the platform moved from providing a surface to governing what happens on it, and in each case the thing it took was the part that could be expressed as a number, a permission or a fee.",
+   "s": 60820,
+   "e": 72140,
+   "words": [
+    {
+     "w": "In",
+     "s": 60820,
+     "e": 60920
+    },
+    {
+     "w": "each",
+     "s": 60920,
+     "e": 61100
+    },
+    {
+     "w": "case",
+     "s": 61100,
+     "e": 61340
+    },
+    {
+     "w": "the",
+     "s": 61520,
+     "e": 61560
+    },
+    {
+     "w": "platform",
+     "s": 61560,
+     "e": 61940
+    },
+    {
+     "w": "moved",
+     "s": 61940,
+     "e": 62300
+    },
+    {
+     "w": "from",
+     "s": 62300,
+     "e": 62680
+    },
+    {
+     "w": "providing",
+     "s": 62680,
+     "e": 63180
+    },
+    {
+     "w": "a",
+     "s": 63180,
+     "e": 63360
+    },
+    {
+     "w": "surface",
+     "s": 63360,
+     "e": 63680
+    },
+    {
+     "w": "to",
+     "s": 63680,
+     "e": 64080
+    },
+    {
+     "w": "governing",
+     "s": 64080,
+     "e": 64560
+    },
+    {
+     "w": "what",
+     "s": 64560,
+     "e": 64980
+    },
+    {
+     "w": "happens",
+     "s": 64980,
+     "e": 65360
+    },
+    {
+     "w": "on",
+     "s": 65360,
+     "e": 65680
+    },
+    {
+     "w": "it,",
+     "s": 65680,
+     "e": 65940
+    },
+    {
+     "w": "and",
+     "s": 66500,
+     "e": 66720
+    },
+    {
+     "w": "in",
+     "s": 66720,
+     "e": 66840
+    },
+    {
+     "w": "each",
+     "s": 66840,
+     "e": 67020
+    },
+    {
+     "w": "case",
+     "s": 67020,
+     "e": 67300
+    },
+    {
+     "w": "the",
+     "s": 67440,
+     "e": 67540
+    },
+    {
+     "w": "thing",
+     "s": 67540,
+     "e": 67680
+    },
+    {
+     "w": "it",
+     "s": 67680,
+     "e": 67840
+    },
+    {
+     "w": "took",
+     "s": 67840,
+     "e": 68100
+    },
+    {
+     "w": "was",
+     "s": 68100,
+     "e": 68400
+    },
+    {
+     "w": "the",
+     "s": 68400,
+     "e": 68580
+    },
+    {
+     "w": "part",
+     "s": 68580,
+     "e": 68820
+    },
+    {
+     "w": "that",
+     "s": 68820,
+     "e": 69000
+    },
+    {
+     "w": "could",
+     "s": 69000,
+     "e": 69160
+    },
+    {
+     "w": "be",
+     "s": 69160,
+     "e": 69280
+    },
+    {
+     "w": "expressed",
+     "s": 69280,
+     "e": 69700
+    },
+    {
+     "w": "as",
+     "s": 69700,
+     "e": 69960
+    },
+    {
+     "w": "a",
+     "s": 69960,
+     "e": 70180
+    },
+    {
+     "w": "number,",
+     "s": 70180,
+     "e": 70520
+    },
+    {
+     "w": "a",
+     "s": 70860,
+     "e": 70940
+    },
+    {
+     "w": "permission",
+     "s": 70940,
+     "e": 71340
+    },
+    {
+     "w": "or",
+     "s": 71660,
+     "e": 71800
+    },
+    {
+     "w": "a",
+     "s": 71800,
+     "e": 71860
+    },
+    {
+     "w": "fee.",
+     "s": 71860,
+     "e": 72140
+    }
+   ]
+  },
+  {
+   "text": "That is the rule worth carrying into next year.",
+   "s": 72780,
+   "e": 75200,
+   "words": [
+    {
+     "w": "That",
+     "s": 72780,
+     "e": 73140
+    },
+    {
+     "w": "is",
+     "s": 73140,
+     "e": 73280
+    },
+    {
+     "w": "the",
+     "s": 73280,
+     "e": 73420
+    },
+    {
+     "w": "rule",
+     "s": 73420,
+     "e": 73660
+    },
+    {
+     "w": "worth",
+     "s": 73660,
+     "e": 73980
+    },
+    {
+     "w": "carrying",
+     "s": 73980,
+     "e": 74420
+    },
+    {
+     "w": "into",
+     "s": 74420,
+     "e": 74740
+    },
+    {
+     "w": "next",
+     "s": 74740,
+     "e": 74980
+    },
+    {
+     "w": "year.",
+     "s": 74980,
+     "e": 75200
+    }
+   ]
+  },
+  {
+   "text": "The platform takes the measurable part.",
+   "s": 75780,
+   "e": 77820,
+   "words": [
+    {
+     "w": "The",
+     "s": 75780,
+     "e": 76000
+    },
+    {
+     "w": "platform",
+     "s": 76000,
+     "e": 76440
+    },
+    {
+     "w": "takes",
+     "s": 76440,
+     "e": 76760
+    },
+    {
+     "w": "the",
+     "s": 76760,
+     "e": 77020
+    },
+    {
+     "w": "measurable",
+     "s": 77020,
+     "e": 77360
+    },
+    {
+     "w": "part.",
+     "s": 77360,
+     "e": 77820
+    }
+   ]
+  },
+  {
+   "text": "What it leaves is the part that requires judgement: deciding which number matters, explaining a result to a board, choosing a customer, taking responsibility when something goes wrong.",
+   "s": 78500,
+   "e": 89420,
+   "words": [
+    {
+     "w": "What",
+     "s": 78500,
+     "e": 78680
+    },
+    {
+     "w": "it",
+     "s": 78680,
+     "e": 78820
+    },
+    {
+     "w": "leaves",
+     "s": 78820,
+     "e": 79180
+    },
+    {
+     "w": "is",
+     "s": 79180,
+     "e": 79440
+    },
+    {
+     "w": "the",
+     "s": 79440,
+     "e": 79600
+    },
+    {
+     "w": "part",
+     "s": 79600,
+     "e": 79800
+    },
+    {
+     "w": "that",
+     "s": 79800,
+     "e": 79960
+    },
+    {
+     "w": "requires",
+     "s": 79960,
+     "e": 80440
+    },
+    {
+     "w": "judgement:",
+     "s": 80440,
+     "e": 81000
+    },
+    {
+     "w": "deciding",
+     "s": 81560,
+     "e": 81960
+    },
+    {
+     "w": "which",
+     "s": 81960,
+     "e": 82320
+    },
+    {
+     "w": "number",
+     "s": 82320,
+     "e": 82620
+    },
+    {
+     "w": "matters,",
+     "s": 82620,
+     "e": 83140
+    },
+    {
+     "w": "explaining",
+     "s": 83520,
+     "e": 83940
+    },
+    {
+     "w": "a",
+     "s": 83940,
+     "e": 84180
+    },
+    {
+     "w": "result",
+     "s": 84180,
+     "e": 84460
+    },
+    {
+     "w": "to",
+     "s": 84460,
+     "e": 84720
+    },
+    {
+     "w": "a",
+     "s": 84720,
+     "e": 84820
+    },
+    {
+     "w": "board,",
+     "s": 84820,
+     "e": 85080
+    },
+    {
+     "w": "choosing",
+     "s": 85080,
+     "e": 85820
+    },
+    {
+     "w": "a",
+     "s": 85820,
+     "e": 86080
+    },
+    {
+     "w": "customer,",
+     "s": 86080,
+     "e": 86520
+    },
+    {
+     "w": "taking",
+     "s": 87140,
+     "e": 87400
+    },
+    {
+     "w": "responsibility",
+     "s": 87400,
+     "e": 88140
+    },
+    {
+     "w": "when",
+     "s": 88140,
+     "e": 88560
+    },
+    {
+     "w": "something",
+     "s": 88560,
+     "e": 88880
+    },
+    {
+     "w": "goes",
+     "s": 88880,
+     "e": 89120
+    },
+    {
+     "w": "wrong.",
+     "s": 89120,
+     "e": 89420
+    }
+   ]
+  },
+  {
+   "text": "Those are not consolation prizes, and the businesses that treat them as such are the ones that get squeezed.",
+   "s": 90120,
+   "e": 95300,
+   "words": [
+    {
+     "w": "Those",
+     "s": 90120,
+     "e": 90320
+    },
+    {
+     "w": "are",
+     "s": 90320,
+     "e": 90540
+    },
+    {
+     "w": "not",
+     "s": 90540,
+     "e": 90740
+    },
+    {
+     "w": "consolation",
+     "s": 90740,
+     "e": 91220
+    },
+    {
+     "w": "prizes,",
+     "s": 91220,
+     "e": 91700
+    },
+    {
+     "w": "and",
+     "s": 92100,
+     "e": 92480
+    },
+    {
+     "w": "the",
+     "s": 92480,
+     "e": 92600
+    },
+    {
+     "w": "businesses",
+     "s": 92600,
+     "e": 92880
+    },
+    {
+     "w": "that",
+     "s": 92880,
+     "e": 93180
+    },
+    {
+     "w": "treat",
+     "s": 93180,
+     "e": 93440
+    },
+    {
+     "w": "them",
+     "s": 93440,
+     "e": 93600
+    },
+    {
+     "w": "as",
+     "s": 93600,
+     "e": 93760
+    },
+    {
+     "w": "such",
+     "s": 93760,
+     "e": 94000
+    },
+    {
+     "w": "are",
+     "s": 94000,
+     "e": 94300
+    },
+    {
+     "w": "the",
+     "s": 94300,
+     "e": 94420
+    },
+    {
+     "w": "ones",
+     "s": 94420,
+     "e": 94620
+    },
+    {
+     "w": "that",
+     "s": 94620,
+     "e": 94820
+    },
+    {
+     "w": "get",
+     "s": 94820,
+     "e": 94940
+    },
+    {
+     "w": "squeezed.",
+     "s": 94940,
+     "e": 95300
+    }
+   ]
+  },
+  {
+   "text": "The ones that do well are usually doing something slightly unfashionable: they know the customer by name, they can prove what their work changed, and they are willing to be accountable for a decision rather than a dashboard.",
+   "s": 96140,
+   "e": 108080,
+   "words": [
+    {
+     "w": "The",
+     "s": 96140,
+     "e": 96360
+    },
+    {
+     "w": "ones",
+     "s": 96360,
+     "e": 96540
+    },
+    {
+     "w": "that",
+     "s": 96540,
+     "e": 96700
+    },
+    {
+     "w": "do",
+     "s": 96700,
+     "e": 96880
+    },
+    {
+     "w": "well",
+     "s": 96880,
+     "e": 97160
+    },
+    {
+     "w": "are",
+     "s": 97160,
+     "e": 97440
+    },
+    {
+     "w": "usually",
+     "s": 97440,
+     "e": 97740
+    },
+    {
+     "w": "doing",
+     "s": 97740,
+     "e": 98040
+    },
+    {
+     "w": "something",
+     "s": 98040,
+     "e": 98460
+    },
+    {
+     "w": "slightly",
+     "s": 98460,
+     "e": 98960
+    },
+    {
+     "w": "unfashionable:",
+     "s": 98960,
+     "e": 99840
+    },
+    {
+     "w": "they",
+     "s": 100420,
+     "e": 100660
+    },
+    {
+     "w": "know",
+     "s": 100660,
+     "e": 100780
+    },
+    {
+     "w": "the",
+     "s": 100780,
+     "e": 100920
+    },
+    {
+     "w": "customer",
+     "s": 100920,
+     "e": 101240
+    },
+    {
+     "w": "by",
+     "s": 101240,
+     "e": 101460
+    },
+    {
+     "w": "name,",
+     "s": 101460,
+     "e": 101780
+    },
+    {
+     "w": "they",
+     "s": 102200,
+     "e": 102320
+    },
+    {
+     "w": "can",
+     "s": 102320,
+     "e": 102480
+    },
+    {
+     "w": "prove",
+     "s": 102480,
+     "e": 102780
+    },
+    {
+     "w": "what",
+     "s": 102780,
+     "e": 102980
+    },
+    {
+     "w": "their",
+     "s": 102980,
+     "e": 103120
+    },
+    {
+     "w": "work",
+     "s": 103120,
+     "e": 103340
+    },
+    {
+     "w": "changed,",
+     "s": 103340,
+     "e": 103840
+    },
+    {
+     "w": "and",
+     "s": 104520,
+     "e": 104720
+    },
+    {
+     "w": "they",
+     "s": 104720,
+     "e": 104840
+    },
+    {
+     "w": "are",
+     "s": 104840,
+     "e": 104960
+    },
+    {
+     "w": "willing",
+     "s": 104960,
+     "e": 105160
+    },
+    {
+     "w": "to",
+     "s": 105160,
+     "e": 105400
+    },
+    {
+     "w": "be",
+     "s": 105400,
+     "e": 105540
+    },
+    {
+     "w": "accountable",
+     "s": 105540,
+     "e": 105940
+    },
+    {
+     "w": "for",
+     "s": 105940,
+     "e": 106300
+    },
+    {
+     "w": "a",
+     "s": 106300,
+     "e": 106400
+    },
+    {
+     "w": "decision",
+     "s": 106400,
+     "e": 106820
+    },
+    {
+     "w": "rather",
+     "s": 106820,
+     "e": 107280
+    },
+    {
+     "w": "than",
+     "s": 107280,
+     "e": 107560
+    },
+    {
+     "w": "a",
+     "s": 107560,
+     "e": 107680
+    },
+    {
+     "w": "dashboard.",
+     "s": 107680,
+     "e": 108080
+    }
+   ]
+  },
+  {
+   "text": "None of that can be taken by a policy update, because none of it is a field the platform can write to.",
+   "s": 108980,
+   "e": 114260,
+   "words": [
+    {
+     "w": "None",
+     "s": 108980,
+     "e": 109080
+    },
+    {
+     "w": "of",
+     "s": 109080,
+     "e": 109200
+    },
+    {
+     "w": "that",
+     "s": 109200,
+     "e": 109340
+    },
+    {
+     "w": "can",
+     "s": 109340,
+     "e": 109460
+    },
+    {
+     "w": "be",
+     "s": 109460,
+     "e": 109620
+    },
+    {
+     "w": "taken",
+     "s": 109620,
+     "e": 109860
+    },
+    {
+     "w": "by",
+     "s": 109860,
+     "e": 110140
+    },
+    {
+     "w": "a",
+     "s": 110140,
+     "e": 110340
+    },
+    {
+     "w": "policy",
+     "s": 110340,
+     "e": 110640
+    },
+    {
+     "w": "update,",
+     "s": 110640,
+     "e": 111080
+    },
+    {
+     "w": "because",
+     "s": 111440,
+     "e": 111880
+    },
+    {
+     "w": "none",
+     "s": 111880,
+     "e": 112100
+    },
+    {
+     "w": "of",
+     "s": 112100,
+     "e": 112180
+    },
+    {
+     "w": "it",
+     "s": 112180,
+     "e": 112320
+    },
+    {
+     "w": "is",
+     "s": 112320,
+     "e": 112480
+    },
+    {
+     "w": "a",
+     "s": 112480,
+     "e": 112680
+    },
+    {
+     "w": "field",
+     "s": 112680,
+     "e": 112900
+    },
+    {
+     "w": "the",
+     "s": 112900,
+     "e": 113160
+    },
+    {
+     "w": "platform",
+     "s": 113160,
+     "e": 113520
+    },
+    {
+     "w": "can",
+     "s": 113520,
+     "e": 113780
+    },
+    {
+     "w": "write",
+     "s": 113780,
+     "e": 114000
+    },
+    {
+     "w": "to.",
+     "s": 114000,
+     "e": 114260
+    }
+   ]
+  },
+  {
+   "text": "So the question for anyone who works on top of a platform is not how to defend the last thing that was taken.",
+   "s": 114840,
+   "e": 120440,
+   "words": [
+    {
+     "w": "So",
+     "s": 114840,
+     "e": 115080
+    },
+    {
+     "w": "the",
+     "s": 115080,
+     "e": 115220
+    },
+    {
+     "w": "question",
+     "s": 115220,
+     "e": 115480
+    },
+    {
+     "w": "for",
+     "s": 115480,
+     "e": 115740
+    },
+    {
+     "w": "anyone",
+     "s": 115740,
+     "e": 116020
+    },
+    {
+     "w": "who",
+     "s": 116020,
+     "e": 116200
+    },
+    {
+     "w": "works",
+     "s": 116200,
+     "e": 116420
+    },
+    {
+     "w": "on",
+     "s": 116420,
+     "e": 116680
+    },
+    {
+     "w": "top",
+     "s": 116680,
+     "e": 116960
+    },
+    {
+     "w": "of",
+     "s": 116960,
+     "e": 117120
+    },
+    {
+     "w": "a",
+     "s": 117120,
+     "e": 117240
+    },
+    {
+     "w": "platform",
+     "s": 117240,
+     "e": 117620
+    },
+    {
+     "w": "is",
+     "s": 117620,
+     "e": 117860
+    },
+    {
+     "w": "not",
+     "s": 117860,
+     "e": 118160
+    },
+    {
+     "w": "how",
+     "s": 118160,
+     "e": 118440
+    },
+    {
+     "w": "to",
+     "s": 118440,
+     "e": 118660
+    },
+    {
+     "w": "defend",
+     "s": 118660,
+     "e": 119020
+    },
+    {
+     "w": "the",
+     "s": 119020,
+     "e": 119300
+    },
+    {
+     "w": "last",
+     "s": 119300,
+     "e": 119560
+    },
+    {
+     "w": "thing",
+     "s": 119560,
+     "e": 119820
+    },
+    {
+     "w": "that",
+     "s": 119820,
+     "e": 119980
+    },
+    {
+     "w": "was",
+     "s": 119980,
+     "e": 120120
+    },
+    {
+     "w": "taken.",
+     "s": 120120,
+     "e": 120440
+    }
+   ]
+  },
+  {
+   "text": "It is which part of the job is left, whether it is the part that requires judgement, and whether you are actually better at it than the platform is.",
+   "s": 121000,
+   "e": 130320,
+   "words": [
+    {
+     "w": "It",
+     "s": 121000,
+     "e": 121300
+    },
+    {
+     "w": "is",
+     "s": 121300,
+     "e": 121520
+    },
+    {
+     "w": "which",
+     "s": 121520,
+     "e": 121880
+    },
+    {
+     "w": "part",
+     "s": 121880,
+     "e": 122220
+    },
+    {
+     "w": "of",
+     "s": 122220,
+     "e": 122380
+    },
+    {
+     "w": "the",
+     "s": 122380,
+     "e": 122480
+    },
+    {
+     "w": "job",
+     "s": 122480,
+     "e": 122700
+    },
+    {
+     "w": "is",
+     "s": 122700,
+     "e": 122960
+    },
+    {
+     "w": "left,",
+     "s": 122960,
+     "e": 123360
+    },
+    {
+     "w": "whether",
+     "s": 124020,
+     "e": 124300
+    },
+    {
+     "w": "it",
+     "s": 124300,
+     "e": 124540
+    },
+    {
+     "w": "is",
+     "s": 124540,
+     "e": 124680
+    },
+    {
+     "w": "the",
+     "s": 124680,
+     "e": 124840
+    },
+    {
+     "w": "part",
+     "s": 124840,
+     "e": 125040
+    },
+    {
+     "w": "that",
+     "s": 125040,
+     "e": 125260
+    },
+    {
+     "w": "requires",
+     "s": 125260,
+     "e": 125760
+    },
+    {
+     "w": "judgement,",
+     "s": 125760,
+     "e": 126340
+    },
+    {
+     "w": "and",
+     "s": 126920,
+     "e": 127220
+    },
+    {
+     "w": "whether",
+     "s": 127220,
+     "e": 127460
+    },
+    {
+     "w": "you",
+     "s": 127460,
+     "e": 127720
+    },
+    {
+     "w": "are",
+     "s": 127720,
+     "e": 127860
+    },
+    {
+     "w": "actually",
+     "s": 127860,
+     "e": 128360
+    },
+    {
+     "w": "better",
+     "s": 128360,
+     "e": 128700
+    },
+    {
+     "w": "at",
+     "s": 128700,
+     "e": 129020
+    },
+    {
+     "w": "it",
+     "s": 129020,
+     "e": 129200
+    },
+    {
+     "w": "than",
+     "s": 129200,
+     "e": 129480
+    },
+    {
+     "w": "the",
+     "s": 129480,
+     "e": 129620
+    },
+    {
+     "w": "platform",
+     "s": 129620,
+     "e": 129940
+    },
+    {
+     "w": "is.",
+     "s": 129940,
+     "e": 130320
+    }
+   ]
+  },
+  {
+   "text": "The middle layer does not disappear.",
+   "s": 131240,
+   "e": 133360,
+   "words": [
+    {
+     "w": "The",
+     "s": 131240,
+     "e": 131760
+    },
+    {
+     "w": "middle",
+     "s": 131760,
+     "e": 132000
+    },
+    {
+     "w": "layer",
+     "s": 132000,
+     "e": 132300
+    },
+    {
+     "w": "does",
+     "s": 132300,
+     "e": 132540
+    },
+    {
+     "w": "not",
+     "s": 132540,
+     "e": 132840
+    },
+    {
+     "w": "disappear.",
+     "s": 132840,
+     "e": 133360
+    }
+   ]
+  },
+  {
+   "text": "It moves, every year, towards whatever the platform cannot automate, and the people who move with it keep being useful.",
+   "s": 133900,
+   "e": 141920,
+   "words": [
+    {
+     "w": "It",
+     "s": 133900,
+     "e": 134180
+    },
+    {
+     "w": "moves,",
+     "s": 134180,
+     "e": 134660
+    },
+    {
+     "w": "every",
+     "s": 135020,
+     "e": 135380
+    },
+    {
+     "w": "year,",
+     "s": 135380,
+     "e": 135740
+    },
+    {
+     "w": "towards",
+     "s": 136200,
+     "e": 136460
+    },
+    {
+     "w": "whatever",
+     "s": 136460,
+     "e": 136880
+    },
+    {
+     "w": "the",
+     "s": 136880,
+     "e": 137120
+    },
+    {
+     "w": "platform",
+     "s": 137120,
+     "e": 137600
+    },
+    {
+     "w": "cannot",
+     "s": 137600,
+     "e": 138040
+    },
+    {
+     "w": "automate,",
+     "s": 138040,
+     "e": 138560
+    },
+    {
+     "w": "and",
+     "s": 139300,
+     "e": 139540
+    },
+    {
+     "w": "the",
+     "s": 139540,
+     "e": 139640
+    },
+    {
+     "w": "people",
+     "s": 139640,
+     "e": 139860
+    },
+    {
+     "w": "who",
+     "s": 139860,
+     "e": 140040
+    },
+    {
+     "w": "move",
+     "s": 140040,
+     "e": 140240
+    },
+    {
+     "w": "with",
+     "s": 140240,
+     "e": 140500
+    },
+    {
+     "w": "it",
+     "s": 140500,
+     "e": 140800
+    },
+    {
+     "w": "keep",
+     "s": 140800,
+     "e": 141340
+    },
+    {
+     "w": "being",
+     "s": 141340,
+     "e": 141620
+    },
+    {
+     "w": "useful.",
+     "s": 141620,
+     "e": 141920
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "layer",
+   "en": "one level in a stack of businesses or systems",
+   "ar": "طبقة",
+   "ex": "the layer above them"
+  },
+  {
+   "w": "setback",
+   "en": "a problem that delays progress",
+   "ar": "انتكاسة",
+   "ex": "explain it as a temporary setback"
+  },
+  {
+   "w": "visibility",
+   "en": "how prominently something appears",
+   "ar": "ظهور",
+   "ex": "the visibility data that outside tools used to sell"
+  },
+  {
+   "w": "widened",
+   "en": "made larger or broader",
+   "ar": "وسّع",
+   "ex": "widened their own assistants' access"
+  },
+  {
+   "w": "floors",
+   "en": "minimum levels below which something is not allowed",
+   "ar": "حدود دنيا",
+   "ex": "set spend floors under formats"
+  },
+  {
+   "w": "governing",
+   "en": "setting the rules for how something works",
+   "ar": "بيحكم",
+   "ex": "governing what happens on it"
+  },
+  {
+   "w": "expressed",
+   "en": "stated in a particular form",
+   "ar": "معبّر عنه",
+   "ex": "expressed as a number"
+  },
+  {
+   "w": "consolation",
+   "en": "something given to soften a loss",
+   "ar": "تعويض",
+   "ex": "not consolation prizes"
+  },
+  {
+   "w": "accountable",
+   "en": "answerable for what you did",
+   "ar": "مسؤول",
+   "ex": "willing to be accountable"
+  },
+  {
+   "w": "automate",
+   "en": "to make something run without a person",
+   "ar": "يؤتمت",
+   "ex": "whatever the platform cannot automate"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the piece say the platforms took this year?",
+   "options": [
+    "a) The part that can be expressed as a number, a permission or a fee",
+    "b) The customers themselves",
+    "c) The creative work"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is left for the middle layer?",
+   "options": [
+    "a) Nothing of value",
+    "b) The part that requires judgement: deciding what matters, explaining results, being accountable",
+    "c) Only the technical integrations"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What question does the piece say anyone working on a platform should ask?",
+   "options": [
+    "a) How do we defend the last thing that was taken?",
+    "b) Which platform will grow fastest?",
+    "c) Which part of the job is left, and are we actually better at it than the platform"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.5,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 142.32,
+  "word_count": 401
+ }
+}
