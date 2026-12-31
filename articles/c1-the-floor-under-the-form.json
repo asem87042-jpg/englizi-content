@@ -1,0 +1,2026 @@
+{
+ "id": "c1-the-floor-under-the-form",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Floor Under the Form",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-floor-under-the-form.mp3",
+ "duration_s": 119.48,
+ "sentences": [
+  {
+   "text": "The Floor Under the Form",
+   "s": 0,
+   "e": 1720,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 280
+    },
+    {
+     "w": "Floor",
+     "s": 280,
+     "e": 660
+    },
+    {
+     "w": "Under",
+     "s": 660,
+     "e": 1120
+    },
+    {
+     "w": "the",
+     "s": 1120,
+     "e": 1340
+    },
+    {
+     "w": "Form",
+     "s": 1340,
+     "e": 1720
+    }
+   ]
+  },
+  {
+   "text": "An advertising platform has quietly added a threshold to one of its formats.",
+   "s": 2360,
+   "e": 6780,
+   "words": [
+    {
+     "w": "An",
+     "s": 2360,
+     "e": 2520
+    },
+    {
+     "w": "advertising",
+     "s": 2520,
+     "e": 3120
+    },
+    {
+     "w": "platform",
+     "s": 3120,
+     "e": 3700
+    },
+    {
+     "w": "has",
+     "s": 3700,
+     "e": 3960
+    },
+    {
+     "w": "quietly",
+     "s": 3960,
+     "e": 4420
+    },
+    {
+     "w": "added",
+     "s": 4420,
+     "e": 4940
+    },
+    {
+     "w": "a",
+     "s": 4940,
+     "e": 5200
+    },
+    {
+     "w": "threshold",
+     "s": 5200,
+     "e": 5600
+    },
+    {
+     "w": "to",
+     "s": 5600,
+     "e": 5980
+    },
+    {
+     "w": "one",
+     "s": 5980,
+     "e": 6120
+    },
+    {
+     "w": "of",
+     "s": 6120,
+     "e": 6240
+    },
+    {
+     "w": "its",
+     "s": 6240,
+     "e": 6340
+    },
+    {
+     "w": "formats.",
+     "s": 6340,
+     "e": 6780
+    }
+   ]
+  },
+  {
+   "text": "To run lead forms inside responsive search ads, an account now has to spend more than a thousand dollars, or fifteen thousand across several accounts.",
+   "s": 7640,
+   "e": 16480,
+   "words": [
+    {
+     "w": "To",
+     "s": 7640,
+     "e": 7860
+    },
+    {
+     "w": "run",
+     "s": 7860,
+     "e": 8080
+    },
+    {
+     "w": "lead",
+     "s": 8080,
+     "e": 8360
+    },
+    {
+     "w": "forms",
+     "s": 8360,
+     "e": 8800
+    },
+    {
+     "w": "inside",
+     "s": 8800,
+     "e": 9320
+    },
+    {
+     "w": "responsive",
+     "s": 9320,
+     "e": 9920
+    },
+    {
+     "w": "search",
+     "s": 9920,
+     "e": 10260
+    },
+    {
+     "w": "ads,",
+     "s": 10260,
+     "e": 10680
+    },
+    {
+     "w": "an",
+     "s": 11120,
+     "e": 11280
+    },
+    {
+     "w": "account",
+     "s": 11280,
+     "e": 11560
+    },
+    {
+     "w": "now",
+     "s": 11560,
+     "e": 11820
+    },
+    {
+     "w": "has",
+     "s": 11820,
+     "e": 12000
+    },
+    {
+     "w": "to",
+     "s": 12000,
+     "e": 12160
+    },
+    {
+     "w": "spend",
+     "s": 12160,
+     "e": 12420
+    },
+    {
+     "w": "more",
+     "s": 12420,
+     "e": 12660
+    },
+    {
+     "w": "than",
+     "s": 12660,
+     "e": 12840
+    },
+    {
+     "w": "a",
+     "s": 12840,
+     "e": 13145
+    },
+    {
+     "w": "thousand",
+     "s": 13145,
+     "e": 13450
+    },
+    {
+     "w": "dollars,",
+     "s": 13450,
+     "e": 13755
+    },
+    {
+     "w": "or",
+     "s": 14060,
+     "e": 14360
+    },
+    {
+     "w": "fifteen",
+     "s": 14360,
+     "e": 14700
+    },
+    {
+     "w": "thousand",
+     "s": 14700,
+     "e": 15040
+    },
+    {
+     "w": "across",
+     "s": 15380,
+     "e": 15660
+    },
+    {
+     "w": "several",
+     "s": 15660,
+     "e": 16080
+    },
+    {
+     "w": "accounts.",
+     "s": 16080,
+     "e": 16480
+    }
+   ]
+  },
+  {
+   "text": "Nobody is banned.",
+   "s": 17160,
+   "e": 18080,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 17160,
+     "e": 17480
+    },
+    {
+     "w": "is",
+     "s": 17480,
+     "e": 17740
+    },
+    {
+     "w": "banned.",
+     "s": 17740,
+     "e": 18080
+    }
+   ]
+  },
+  {
+   "text": "There is no announcement about who this is for.",
+   "s": 18580,
+   "e": 20600,
+   "words": [
+    {
+     "w": "There",
+     "s": 18580,
+     "e": 18740
+    },
+    {
+     "w": "is",
+     "s": 18740,
+     "e": 18840
+    },
+    {
+     "w": "no",
+     "s": 18840,
+     "e": 19040
+    },
+    {
+     "w": "announcement",
+     "s": 19040,
+     "e": 19480
+    },
+    {
+     "w": "about",
+     "s": 19480,
+     "e": 19800
+    },
+    {
+     "w": "who",
+     "s": 19800,
+     "e": 19980
+    },
+    {
+     "w": "this",
+     "s": 19980,
+     "e": 20140
+    },
+    {
+     "w": "is",
+     "s": 20140,
+     "e": 20300
+    },
+    {
+     "w": "for.",
+     "s": 20300,
+     "e": 20600
+    }
+   ]
+  },
+  {
+   "text": "There is just a number, and below it the format is unavailable.",
+   "s": 21120,
+   "e": 24280,
+   "words": [
+    {
+     "w": "There",
+     "s": 21120,
+     "e": 21300
+    },
+    {
+     "w": "is",
+     "s": 21300,
+     "e": 21440
+    },
+    {
+     "w": "just",
+     "s": 21440,
+     "e": 21640
+    },
+    {
+     "w": "a",
+     "s": 21640,
+     "e": 21860
+    },
+    {
+     "w": "number,",
+     "s": 21860,
+     "e": 22060
+    },
+    {
+     "w": "and",
+     "s": 22440,
+     "e": 22600
+    },
+    {
+     "w": "below",
+     "s": 22600,
+     "e": 22860
+    },
+    {
+     "w": "it",
+     "s": 22860,
+     "e": 23040
+    },
+    {
+     "w": "the",
+     "s": 23120,
+     "e": 23240
+    },
+    {
+     "w": "format",
+     "s": 23240,
+     "e": 23600
+    },
+    {
+     "w": "is",
+     "s": 23600,
+     "e": 23840
+    },
+    {
+     "w": "unavailable.",
+     "s": 23840,
+     "e": 24280
+    }
+   ]
+  },
+  {
+   "text": "That is how a great deal of platform policy actually arrives.",
+   "s": 25100,
+   "e": 28900,
+   "words": [
+    {
+     "w": "That",
+     "s": 25100,
+     "e": 25460
+    },
+    {
+     "w": "is",
+     "s": 25460,
+     "e": 25580
+    },
+    {
+     "w": "how",
+     "s": 25580,
+     "e": 25760
+    },
+    {
+     "w": "a",
+     "s": 25760,
+     "e": 25900
+    },
+    {
+     "w": "great",
+     "s": 25900,
+     "e": 26240
+    },
+    {
+     "w": "deal",
+     "s": 26240,
+     "e": 26580
+    },
+    {
+     "w": "of",
+     "s": 26580,
+     "e": 26820
+    },
+    {
+     "w": "platform",
+     "s": 26820,
+     "e": 27260
+    },
+    {
+     "w": "policy",
+     "s": 27260,
+     "e": 27860
+    },
+    {
+     "w": "actually",
+     "s": 27860,
+     "e": 28340
+    },
+    {
+     "w": "arrives.",
+     "s": 28340,
+     "e": 28900
+    }
+   ]
+  },
+  {
+   "text": "A threshold is easier to administer than a rule, because it needs no judgement, no appeals and no explanation.",
+   "s": 30020,
+   "e": 36060,
+   "words": [
+    {
+     "w": "A",
+     "s": 30020,
+     "e": 30120
+    },
+    {
+     "w": "threshold",
+     "s": 30120,
+     "e": 30420
+    },
+    {
+     "w": "is",
+     "s": 30420,
+     "e": 30760
+    },
+    {
+     "w": "easier",
+     "s": 30760,
+     "e": 31100
+    },
+    {
+     "w": "to",
+     "s": 31100,
+     "e": 31340
+    },
+    {
+     "w": "administer",
+     "s": 31340,
+     "e": 31660
+    },
+    {
+     "w": "than",
+     "s": 31660,
+     "e": 32040
+    },
+    {
+     "w": "a",
+     "s": 32040,
+     "e": 32180
+    },
+    {
+     "w": "rule,",
+     "s": 32180,
+     "e": 32500
+    },
+    {
+     "w": "because",
+     "s": 32740,
+     "e": 32960
+    },
+    {
+     "w": "it",
+     "s": 32960,
+     "e": 33060
+    },
+    {
+     "w": "needs",
+     "s": 33060,
+     "e": 33280
+    },
+    {
+     "w": "no",
+     "s": 33280,
+     "e": 33520
+    },
+    {
+     "w": "judgement,",
+     "s": 33520,
+     "e": 34010
+    },
+    {
+     "w": "no",
+     "s": 34500,
+     "e": 34560
+    },
+    {
+     "w": "appeals",
+     "s": 34560,
+     "e": 35020
+    },
+    {
+     "w": "and",
+     "s": 35280,
+     "e": 35380
+    },
+    {
+     "w": "no",
+     "s": 35380,
+     "e": 35560
+    },
+    {
+     "w": "explanation.",
+     "s": 35560,
+     "e": 36060
+    }
+   ]
+  },
+  {
+   "text": "It is also a way of choosing your customers without saying so.",
+   "s": 37040,
+   "e": 40260,
+   "words": [
+    {
+     "w": "It",
+     "s": 37040,
+     "e": 37220
+    },
+    {
+     "w": "is",
+     "s": 37220,
+     "e": 37340
+    },
+    {
+     "w": "also",
+     "s": 37340,
+     "e": 37640
+    },
+    {
+     "w": "a",
+     "s": 37640,
+     "e": 37800
+    },
+    {
+     "w": "way",
+     "s": 37800,
+     "e": 37920
+    },
+    {
+     "w": "of",
+     "s": 37920,
+     "e": 38100
+    },
+    {
+     "w": "choosing",
+     "s": 38100,
+     "e": 38420
+    },
+    {
+     "w": "your",
+     "s": 38420,
+     "e": 38740
+    },
+    {
+     "w": "customers",
+     "s": 38740,
+     "e": 39180
+    },
+    {
+     "w": "without",
+     "s": 39180,
+     "e": 39540
+    },
+    {
+     "w": "saying",
+     "s": 39540,
+     "e": 39900
+    },
+    {
+     "w": "so.",
+     "s": 39900,
+     "e": 40260
+    }
+   ]
+  },
+  {
+   "text": "A spend floor does three things at once.",
+   "s": 40900,
+   "e": 43180,
+   "words": [
+    {
+     "w": "A",
+     "s": 40900,
+     "e": 41040
+    },
+    {
+     "w": "spend",
+     "s": 41040,
+     "e": 41360
+    },
+    {
+     "w": "floor",
+     "s": 41360,
+     "e": 41700
+    },
+    {
+     "w": "does",
+     "s": 41700,
+     "e": 42000
+    },
+    {
+     "w": "three",
+     "s": 42000,
+     "e": 42360
+    },
+    {
+     "w": "things",
+     "s": 42360,
+     "e": 42600
+    },
+    {
+     "w": "at",
+     "s": 42600,
+     "e": 42800
+    },
+    {
+     "w": "once.",
+     "s": 42800,
+     "e": 43180
+    }
+   ]
+  },
+  {
+   "text": "It removes a format from the smallest advertisers, who are the most numerous and the least profitable to support.",
+   "s": 43700,
+   "e": 49180,
+   "words": [
+    {
+     "w": "It",
+     "s": 43700,
+     "e": 44000
+    },
+    {
+     "w": "removes",
+     "s": 44000,
+     "e": 44360
+    },
+    {
+     "w": "a",
+     "s": 44360,
+     "e": 44560
+    },
+    {
+     "w": "format",
+     "s": 44560,
+     "e": 44900
+    },
+    {
+     "w": "from",
+     "s": 44900,
+     "e": 45140
+    },
+    {
+     "w": "the",
+     "s": 45140,
+     "e": 45280
+    },
+    {
+     "w": "smallest",
+     "s": 45280,
+     "e": 45600
+    },
+    {
+     "w": "advertisers,",
+     "s": 45600,
+     "e": 46120
+    },
+    {
+     "w": "who",
+     "s": 46480,
+     "e": 46700
+    },
+    {
+     "w": "are",
+     "s": 46700,
+     "e": 46800
+    },
+    {
+     "w": "the",
+     "s": 46800,
+     "e": 46900
+    },
+    {
+     "w": "most",
+     "s": 46900,
+     "e": 47040
+    },
+    {
+     "w": "numerous",
+     "s": 47040,
+     "e": 47480
+    },
+    {
+     "w": "and",
+     "s": 47480,
+     "e": 47800
+    },
+    {
+     "w": "the",
+     "s": 47800,
+     "e": 47920
+    },
+    {
+     "w": "least",
+     "s": 47920,
+     "e": 48080
+    },
+    {
+     "w": "profitable",
+     "s": 48080,
+     "e": 48520
+    },
+    {
+     "w": "to",
+     "s": 48520,
+     "e": 48780
+    },
+    {
+     "w": "support.",
+     "s": 48780,
+     "e": 49180
+    }
+   ]
+  },
+  {
+   "text": "It rewards the agencies that consolidate spending across accounts, because the higher tier is measured across them.",
+   "s": 50100,
+   "e": 56320,
+   "words": [
+    {
+     "w": "It",
+     "s": 50100,
+     "e": 50240
+    },
+    {
+     "w": "rewards",
+     "s": 50240,
+     "e": 50600
+    },
+    {
+     "w": "the",
+     "s": 50600,
+     "e": 50780
+    },
+    {
+     "w": "agencies",
+     "s": 50780,
+     "e": 51240
+    },
+    {
+     "w": "that",
+     "s": 51240,
+     "e": 51540
+    },
+    {
+     "w": "consolidate",
+     "s": 51540,
+     "e": 52100
+    },
+    {
+     "w": "spending",
+     "s": 52100,
+     "e": 52660
+    },
+    {
+     "w": "across",
+     "s": 52660,
+     "e": 53120
+    },
+    {
+     "w": "accounts,",
+     "s": 53120,
+     "e": 53740
+    },
+    {
+     "w": "because",
+     "s": 54020,
+     "e": 54340
+    },
+    {
+     "w": "the",
+     "s": 54340,
+     "e": 54560
+    },
+    {
+     "w": "higher",
+     "s": 54560,
+     "e": 54800
+    },
+    {
+     "w": "tier",
+     "s": 54800,
+     "e": 55060
+    },
+    {
+     "w": "is",
+     "s": 55060,
+     "e": 55300
+    },
+    {
+     "w": "measured",
+     "s": 55300,
+     "e": 55540
+    },
+    {
+     "w": "across",
+     "s": 55540,
+     "e": 55900
+    },
+    {
+     "w": "them.",
+     "s": 55900,
+     "e": 56320
+    }
+   ]
+  },
+  {
+   "text": "And it protects the quality of a format that depends on having enough volume to learn from.",
+   "s": 57000,
+   "e": 61480,
+   "words": [
+    {
+     "w": "And",
+     "s": 57000,
+     "e": 57060
+    },
+    {
+     "w": "it",
+     "s": 57060,
+     "e": 57160
+    },
+    {
+     "w": "protects",
+     "s": 57160,
+     "e": 57480
+    },
+    {
+     "w": "the",
+     "s": 57480,
+     "e": 57740
+    },
+    {
+     "w": "quality",
+     "s": 57740,
+     "e": 58080
+    },
+    {
+     "w": "of",
+     "s": 58080,
+     "e": 58320
+    },
+    {
+     "w": "a",
+     "s": 58320,
+     "e": 58460
+    },
+    {
+     "w": "format",
+     "s": 58460,
+     "e": 58840
+    },
+    {
+     "w": "that",
+     "s": 58840,
+     "e": 59100
+    },
+    {
+     "w": "depends",
+     "s": 59100,
+     "e": 59440
+    },
+    {
+     "w": "on",
+     "s": 59440,
+     "e": 59700
+    },
+    {
+     "w": "having",
+     "s": 59700,
+     "e": 59980
+    },
+    {
+     "w": "enough",
+     "s": 59980,
+     "e": 60200
+    },
+    {
+     "w": "volume",
+     "s": 60200,
+     "e": 60700
+    },
+    {
+     "w": "to",
+     "s": 60700,
+     "e": 60960
+    },
+    {
+     "w": "learn",
+     "s": 60960,
+     "e": 61180
+    },
+    {
+     "w": "from.",
+     "s": 61180,
+     "e": 61480
+    }
+   ]
+  },
+  {
+   "text": "All three of those can be good reasons.",
+   "s": 62280,
+   "e": 64080,
+   "words": [
+    {
+     "w": "All",
+     "s": 62280,
+     "e": 62620
+    },
+    {
+     "w": "three",
+     "s": 62620,
+     "e": 62880
+    },
+    {
+     "w": "of",
+     "s": 62880,
+     "e": 63000
+    },
+    {
+     "w": "those",
+     "s": 63000,
+     "e": 63180
+    },
+    {
+     "w": "can",
+     "s": 63180,
+     "e": 63360
+    },
+    {
+     "w": "be",
+     "s": 63360,
+     "e": 63540
+    },
+    {
+     "w": "good",
+     "s": 63540,
+     "e": 63700
+    },
+    {
+     "w": "reasons.",
+     "s": 63700,
+     "e": 64080
+    }
+   ]
+  },
+  {
+   "text": "The trouble is that none of them is stated, so the advertiser cannot tell which one is operating.",
+   "s": 64760,
+   "e": 69820,
+   "words": [
+    {
+     "w": "The",
+     "s": 64760,
+     "e": 64940
+    },
+    {
+     "w": "trouble",
+     "s": 64940,
+     "e": 65140
+    },
+    {
+     "w": "is",
+     "s": 65140,
+     "e": 65480
+    },
+    {
+     "w": "that",
+     "s": 65480,
+     "e": 65740
+    },
+    {
+     "w": "none",
+     "s": 65740,
+     "e": 66020
+    },
+    {
+     "w": "of",
+     "s": 66020,
+     "e": 66160
+    },
+    {
+     "w": "them",
+     "s": 66160,
+     "e": 66300
+    },
+    {
+     "w": "is",
+     "s": 66300,
+     "e": 66440
+    },
+    {
+     "w": "stated,",
+     "s": 66440,
+     "e": 66800
+    },
+    {
+     "w": "so",
+     "s": 67200,
+     "e": 67460
+    },
+    {
+     "w": "the",
+     "s": 67460,
+     "e": 67580
+    },
+    {
+     "w": "advertiser",
+     "s": 67580,
+     "e": 68200
+    },
+    {
+     "w": "cannot",
+     "s": 68200,
+     "e": 68400
+    },
+    {
+     "w": "tell",
+     "s": 68400,
+     "e": 68700
+    },
+    {
+     "w": "which",
+     "s": 68700,
+     "e": 68980
+    },
+    {
+     "w": "one",
+     "s": 68980,
+     "e": 69220
+    },
+    {
+     "w": "is",
+     "s": 69220,
+     "e": 69360
+    },
+    {
+     "w": "operating.",
+     "s": 69360,
+     "e": 69820
+    }
+   ]
+  },
+  {
+   "text": "For a small business the practical effect is simple and slightly cruel.",
+   "s": 70840,
+   "e": 74460,
+   "words": [
+    {
+     "w": "For",
+     "s": 70840,
+     "e": 71020
+    },
+    {
+     "w": "a",
+     "s": 71020,
+     "e": 71140
+    },
+    {
+     "w": "small",
+     "s": 71140,
+     "e": 71340
+    },
+    {
+     "w": "business",
+     "s": 71340,
+     "e": 71700
+    },
+    {
+     "w": "the",
+     "s": 71840,
+     "e": 71960
+    },
+    {
+     "w": "practical",
+     "s": 71960,
+     "e": 72360
+    },
+    {
+     "w": "effect",
+     "s": 72360,
+     "e": 72720
+    },
+    {
+     "w": "is",
+     "s": 72720,
+     "e": 72980
+    },
+    {
+     "w": "simple",
+     "s": 72980,
+     "e": 73400
+    },
+    {
+     "w": "and",
+     "s": 73400,
+     "e": 73740
+    },
+    {
+     "w": "slightly",
+     "s": 73740,
+     "e": 74080
+    },
+    {
+     "w": "cruel.",
+     "s": 74080,
+     "e": 74460
+    }
+   ]
+  },
+  {
+   "text": "The lead form was the cheap way to collect an enquiry without building a landing page.",
+   "s": 75260,
+   "e": 79360,
+   "words": [
+    {
+     "w": "The",
+     "s": 75260,
+     "e": 75500
+    },
+    {
+     "w": "lead",
+     "s": 75500,
+     "e": 75700
+    },
+    {
+     "w": "form",
+     "s": 75700,
+     "e": 76000
+    },
+    {
+     "w": "was",
+     "s": 76000,
+     "e": 76220
+    },
+    {
+     "w": "the",
+     "s": 76220,
+     "e": 76400
+    },
+    {
+     "w": "cheap",
+     "s": 76400,
+     "e": 76620
+    },
+    {
+     "w": "way",
+     "s": 76620,
+     "e": 76840
+    },
+    {
+     "w": "to",
+     "s": 76840,
+     "e": 77000
+    },
+    {
+     "w": "collect",
+     "s": 77000,
+     "e": 77220
+    },
+    {
+     "w": "an",
+     "s": 77220,
+     "e": 77400
+    },
+    {
+     "w": "enquiry",
+     "s": 77400,
+     "e": 77600
+    },
+    {
+     "w": "without",
+     "s": 77800,
+     "e": 78180
+    },
+    {
+     "w": "building",
+     "s": 78180,
+     "e": 78540
+    },
+    {
+     "w": "a",
+     "s": 78540,
+     "e": 78720
+    },
+    {
+     "w": "landing",
+     "s": 78720,
+     "e": 78920
+    },
+    {
+     "w": "page.",
+     "s": 78920,
+     "e": 79360
+    }
+   ]
+  },
+  {
+   "text": "Now the cheap way costs a thousand dollars of commitment first, and the business that cannot promise that volume is left with the more expensive method.",
+   "s": 80060,
+   "e": 87420,
+   "words": [
+    {
+     "w": "Now",
+     "s": 80060,
+     "e": 80280
+    },
+    {
+     "w": "the",
+     "s": 80280,
+     "e": 80460
+    },
+    {
+     "w": "cheap",
+     "s": 80460,
+     "e": 80620
+    },
+    {
+     "w": "way",
+     "s": 80620,
+     "e": 80840
+    },
+    {
+     "w": "costs",
+     "s": 80840,
+     "e": 81100
+    },
+    {
+     "w": "a",
+     "s": 81100,
+     "e": 81270
+    },
+    {
+     "w": "thousand",
+     "s": 81270,
+     "e": 81440
+    },
+    {
+     "w": "dollars",
+     "s": 81440,
+     "e": 81610
+    },
+    {
+     "w": "of",
+     "s": 81780,
+     "e": 82200
+    },
+    {
+     "w": "commitment",
+     "s": 82200,
+     "e": 82500
+    },
+    {
+     "w": "first,",
+     "s": 82500,
+     "e": 83000
+    },
+    {
+     "w": "and",
+     "s": 83260,
+     "e": 83680
+    },
+    {
+     "w": "the",
+     "s": 83680,
+     "e": 83760
+    },
+    {
+     "w": "business",
+     "s": 83760,
+     "e": 84040
+    },
+    {
+     "w": "that",
+     "s": 84040,
+     "e": 84280
+    },
+    {
+     "w": "cannot",
+     "s": 84280,
+     "e": 84580
+    },
+    {
+     "w": "promise",
+     "s": 84580,
+     "e": 85040
+    },
+    {
+     "w": "that",
+     "s": 85040,
+     "e": 85240
+    },
+    {
+     "w": "volume",
+     "s": 85240,
+     "e": 85620
+    },
+    {
+     "w": "is",
+     "s": 85620,
+     "e": 85840
+    },
+    {
+     "w": "left",
+     "s": 85840,
+     "e": 86080
+    },
+    {
+     "w": "with",
+     "s": 86080,
+     "e": 86320
+    },
+    {
+     "w": "the",
+     "s": 86320,
+     "e": 86440
+    },
+    {
+     "w": "more",
+     "s": 86440,
+     "e": 86620
+    },
+    {
+     "w": "expensive",
+     "s": 86620,
+     "e": 86960
+    },
+    {
+     "w": "method.",
+     "s": 86960,
+     "e": 87420
+    }
+   ]
+  },
+  {
+   "text": "This is not unique to advertising, and it is worth recognising the pattern wherever it appears.",
+   "s": 88220,
+   "e": 92780,
+   "words": [
+    {
+     "w": "This",
+     "s": 88220,
+     "e": 88300
+    },
+    {
+     "w": "is",
+     "s": 88300,
+     "e": 88460
+    },
+    {
+     "w": "not",
+     "s": 88460,
+     "e": 88680
+    },
+    {
+     "w": "unique",
+     "s": 88680,
+     "e": 89000
+    },
+    {
+     "w": "to",
+     "s": 89000,
+     "e": 89200
+    },
+    {
+     "w": "advertising,",
+     "s": 89200,
+     "e": 89700
+    },
+    {
+     "w": "and",
+     "s": 90280,
+     "e": 90340
+    },
+    {
+     "w": "it",
+     "s": 90340,
+     "e": 90440
+    },
+    {
+     "w": "is",
+     "s": 90440,
+     "e": 90560
+    },
+    {
+     "w": "worth",
+     "s": 90560,
+     "e": 90760
+    },
+    {
+     "w": "recognising",
+     "s": 90760,
+     "e": 91060
+    },
+    {
+     "w": "the",
+     "s": 91360,
+     "e": 91620
+    },
+    {
+     "w": "pattern",
+     "s": 91620,
+     "e": 91920
+    },
+    {
+     "w": "wherever",
+     "s": 91920,
+     "e": 92220
+    },
+    {
+     "w": "it",
+     "s": 92220,
+     "e": 92440
+    },
+    {
+     "w": "appears.",
+     "s": 92440,
+     "e": 92780
+    }
+   ]
+  },
+  {
+   "text": "Platforms rarely say no to small customers.",
+   "s": 93920,
+   "e": 96260,
+   "words": [
+    {
+     "w": "Platforms",
+     "s": 93920,
+     "e": 94400
+    },
+    {
+     "w": "rarely",
+     "s": 94400,
+     "e": 94660
+    },
+    {
+     "w": "say",
+     "s": 94660,
+     "e": 95040
+    },
+    {
+     "w": "no",
+     "s": 95040,
+     "e": 95360
+    },
+    {
+     "w": "to",
+     "s": 95360,
+     "e": 95580
+    },
+    {
+     "w": "small",
+     "s": 95580,
+     "e": 95820
+    },
+    {
+     "w": "customers.",
+     "s": 95820,
+     "e": 96260
+    }
+   ]
+  },
+  {
+   "text": "They set a floor, and let the floor do the refusing.",
+   "s": 96840,
+   "e": 99520,
+   "words": [
+    {
+     "w": "They",
+     "s": 96840,
+     "e": 96980
+    },
+    {
+     "w": "set",
+     "s": 96980,
+     "e": 97180
+    },
+    {
+     "w": "a",
+     "s": 97180,
+     "e": 97340
+    },
+    {
+     "w": "floor,",
+     "s": 97340,
+     "e": 97620
+    },
+    {
+     "w": "and",
+     "s": 97620,
+     "e": 98180
+    },
+    {
+     "w": "let",
+     "s": 98180,
+     "e": 98280
+    },
+    {
+     "w": "the",
+     "s": 98280,
+     "e": 98440
+    },
+    {
+     "w": "floor",
+     "s": 98440,
+     "e": 98760
+    },
+    {
+     "w": "do",
+     "s": 98760,
+     "e": 99000
+    },
+    {
+     "w": "the",
+     "s": 99000,
+     "e": 99140
+    },
+    {
+     "w": "refusing.",
+     "s": 99140,
+     "e": 99520
+    }
+   ]
+  },
+  {
+   "text": "The honest response for an advertiser is to read the eligibility rules the way you read a contract, because that is what they are, and to know which of your formats depends on a number you cannot yet reach.",
+   "s": 100420,
+   "e": 111040,
+   "words": [
+    {
+     "w": "The",
+     "s": 100420,
+     "e": 100580
+    },
+    {
+     "w": "honest",
+     "s": 100580,
+     "e": 100860
+    },
+    {
+     "w": "response",
+     "s": 100860,
+     "e": 101300
+    },
+    {
+     "w": "for",
+     "s": 101300,
+     "e": 101580
+    },
+    {
+     "w": "an",
+     "s": 101580,
+     "e": 101680
+    },
+    {
+     "w": "advertiser",
+     "s": 101680,
+     "e": 102340
+    },
+    {
+     "w": "is",
+     "s": 102340,
+     "e": 102640
+    },
+    {
+     "w": "to",
+     "s": 102640,
+     "e": 102820
+    },
+    {
+     "w": "read",
+     "s": 102820,
+     "e": 103020
+    },
+    {
+     "w": "the",
+     "s": 103020,
+     "e": 103180
+    },
+    {
+     "w": "eligibility",
+     "s": 103180,
+     "e": 103600
+    },
+    {
+     "w": "rules",
+     "s": 103600,
+     "e": 104120
+    },
+    {
+     "w": "the",
+     "s": 104120,
+     "e": 104360
+    },
+    {
+     "w": "way",
+     "s": 104360,
+     "e": 104480
+    },
+    {
+     "w": "you",
+     "s": 104480,
+     "e": 104620
+    },
+    {
+     "w": "read",
+     "s": 104620,
+     "e": 104800
+    },
+    {
+     "w": "a",
+     "s": 104800,
+     "e": 104940
+    },
+    {
+     "w": "contract,",
+     "s": 104940,
+     "e": 105460
+    },
+    {
+     "w": "because",
+     "s": 105780,
+     "e": 105980
+    },
+    {
+     "w": "that",
+     "s": 105980,
+     "e": 106180
+    },
+    {
+     "w": "is",
+     "s": 106180,
+     "e": 106260
+    },
+    {
+     "w": "what",
+     "s": 106260,
+     "e": 106380
+    },
+    {
+     "w": "they",
+     "s": 106380,
+     "e": 106520
+    },
+    {
+     "w": "are,",
+     "s": 106520,
+     "e": 106820
+    },
+    {
+     "w": "and",
+     "s": 107220,
+     "e": 107500
+    },
+    {
+     "w": "to",
+     "s": 107500,
+     "e": 107600
+    },
+    {
+     "w": "know",
+     "s": 107600,
+     "e": 107780
+    },
+    {
+     "w": "which",
+     "s": 107780,
+     "e": 108000
+    },
+    {
+     "w": "of",
+     "s": 108000,
+     "e": 108160
+    },
+    {
+     "w": "your",
+     "s": 108160,
+     "e": 108300
+    },
+    {
+     "w": "formats",
+     "s": 108300,
+     "e": 108700
+    },
+    {
+     "w": "depends",
+     "s": 108700,
+     "e": 109200
+    },
+    {
+     "w": "on",
+     "s": 109200,
+     "e": 109480
+    },
+    {
+     "w": "a",
+     "s": 109480,
+     "e": 109640
+    },
+    {
+     "w": "number",
+     "s": 109640,
+     "e": 109820
+    },
+    {
+     "w": "you",
+     "s": 109820,
+     "e": 110060
+    },
+    {
+     "w": "cannot",
+     "s": 110060,
+     "e": 110420
+    },
+    {
+     "w": "yet",
+     "s": 110420,
+     "e": 110660
+    },
+    {
+     "w": "reach.",
+     "s": 110660,
+     "e": 111040
+    }
+   ]
+  },
+  {
+   "text": "The honest response for a platform is to say out loud which of the three reasons it is, because the silence is the part that costs trust.",
+   "s": 111740,
+   "e": 118920,
+   "words": [
+    {
+     "w": "The",
+     "s": 111740,
+     "e": 112220
+    },
+    {
+     "w": "honest",
+     "s": 112220,
+     "e": 112440
+    },
+    {
+     "w": "response",
+     "s": 112440,
+     "e": 112780
+    },
+    {
+     "w": "for",
+     "s": 112780,
+     "e": 113000
+    },
+    {
+     "w": "a",
+     "s": 113000,
+     "e": 113120
+    },
+    {
+     "w": "platform",
+     "s": 113120,
+     "e": 113440
+    },
+    {
+     "w": "is",
+     "s": 113440,
+     "e": 113780
+    },
+    {
+     "w": "to",
+     "s": 113780,
+     "e": 113940
+    },
+    {
+     "w": "say",
+     "s": 113940,
+     "e": 114160
+    },
+    {
+     "w": "out",
+     "s": 114160,
+     "e": 114340
+    },
+    {
+     "w": "loud",
+     "s": 114340,
+     "e": 114580
+    },
+    {
+     "w": "which",
+     "s": 114580,
+     "e": 114880
+    },
+    {
+     "w": "of",
+     "s": 114880,
+     "e": 115040
+    },
+    {
+     "w": "the",
+     "s": 115040,
+     "e": 115160
+    },
+    {
+     "w": "three",
+     "s": 115160,
+     "e": 115360
+    },
+    {
+     "w": "reasons",
+     "s": 115360,
+     "e": 115680
+    },
+    {
+     "w": "it",
+     "s": 115680,
+     "e": 115900
+    },
+    {
+     "w": "is,",
+     "s": 115900,
+     "e": 116220
+    },
+    {
+     "w": "because",
+     "s": 116480,
+     "e": 116920
+    },
+    {
+     "w": "the",
+     "s": 116920,
+     "e": 117080
+    },
+    {
+     "w": "silence",
+     "s": 117080,
+     "e": 117400
+    },
+    {
+     "w": "is",
+     "s": 117400,
+     "e": 117760
+    },
+    {
+     "w": "the",
+     "s": 117760,
+     "e": 117900
+    },
+    {
+     "w": "part",
+     "s": 117900,
+     "e": 118080
+    },
+    {
+     "w": "that",
+     "s": 118080,
+     "e": 118260
+    },
+    {
+     "w": "costs",
+     "s": 118260,
+     "e": 118560
+    },
+    {
+     "w": "trust.",
+     "s": 118560,
+     "e": 118920
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "threshold",
+   "en": "a level that must be reached before something is allowed",
+   "ar": "حد أدنى",
+   "ex": "added a threshold to one of its formats"
+  },
+  {
+   "w": "format",
+   "en": "a particular type of advertisement",
+   "ar": "فورمة إعلانية",
+   "ex": "a format that depends on having enough volume"
+  },
+  {
+   "w": "administer",
+   "en": "to manage and enforce a rule",
+   "ar": "ينفّذ ويدير",
+   "ex": "easier to administer than a rule"
+  },
+  {
+   "w": "appeals",
+   "en": "formal requests to change a decision",
+   "ar": "تظلمات",
+   "ex": "no judgement, no appeals"
+  },
+  {
+   "w": "consolidate",
+   "en": "to bring separate amounts together into one",
+   "ar": "يجمع",
+   "ex": "consolidate spending across accounts"
+  },
+  {
+   "w": "volume",
+   "en": "the total amount of activity",
+   "ar": "حجم",
+   "ex": "enough volume to learn from"
+  },
+  {
+   "w": "commitment",
+   "en": "a promise to spend or do something",
+   "ar": "التزام",
+   "ex": "a thousand dollars of commitment"
+  },
+  {
+   "w": "eligibility",
+   "en": "the conditions that decide who may take part",
+   "ar": "أهلية",
+   "ex": "read the eligibility rules"
+  },
+  {
+   "w": "refusing",
+   "en": "saying no",
+   "ar": "بيرفض",
+   "ex": "let the floor do the refusing"
+  },
+  {
+   "w": "cruel",
+   "en": "harsh in a way that is hard to argue with",
+   "ar": "قاسي",
+   "ex": "slightly cruel"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the new threshold require?",
+   "options": [
+    "a) More than a thousand dollars at account level, or fifteen thousand across accounts",
+    "b) A minimum of ten campaigns",
+    "c) A signed agency contract"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why does the piece say a threshold is easier to administer than a rule?",
+   "options": [
+    "a) Because it needs no judgement, no appeals and no explanation",
+    "b) Because it is cheaper to advertise",
+    "c) Because it applies only to large companies"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What is the honest response the piece asks of a platform?",
+   "options": [
+    "a) To remove the threshold",
+    "b) To publish a list of approved advertisers",
+    "c) To say out loud which of the three reasons it is, because the silence is what costs trust"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 97.71,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 580,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 119.48,
+  "word_count": 350
+ }
+}
