@@ -1637,6 +1637,20 @@
    "audio": "audio/c1-the-fee-that-arrives-by-country.mp3",
    "audioSha256": "358d6db051af31798240f49a6563a564632bdee5dfc02fc6b8a44b3e736fa22b",
    "image": "images/c1-the-fee-that-arrives-by-country.jpg"
+  },
+  {
+   "id": "c1-the-performer-who-was-never-there",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Performer Who Was Never There",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 419,
+   "durationS": 137.0,
+   "file": "articles/c1-the-performer-who-was-never-there.json",
+   "audio": "audio/c1-the-performer-who-was-never-there.mp3",
+   "audioSha256": "4ba7a0f2436a3b2c8238ab4cb18eb09b6c6894358a6f8b3eecca1c5bd0992890",
+   "image": "images/c1-the-performer-who-was-never-there.jpg"
   }
  ],
  "books": [
@@ -1804,5 +1818,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 118
+ "version": 119
 }
