@@ -1707,6 +1707,20 @@
    "audio": "audio/a1-im-restaurant.mp3",
    "audioSha256": "5ba6cce560edb0dd09c2a7fa63ad939741974e8bad1fd632f59694e9ae0f7975",
    "image": "images/a1-im-restaurant.jpg"
+  },
+  {
+   "id": "a1-das-fahrrad-ist-kaputt",
+   "ver": 1,
+   "level": "A1",
+   "title": "Das Fahrrad ist kaputt",
+   "category": "Daily Life",
+   "date": "2027-01-01",
+   "words": 107,
+   "durationS": 53.0,
+   "file": "articles/a1-das-fahrrad-ist-kaputt.json",
+   "audio": "audio/a1-das-fahrrad-ist-kaputt.mp3",
+   "audioSha256": "874970a6784ac06e80edc70996aedd3188de1cd188ae4e2b304e912318881bee",
+   "image": "images/a1-das-fahrrad-ist-kaputt.jpg"
   }
  ],
  "books": [
@@ -1874,5 +1888,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 123
+ "version": 124
 }
