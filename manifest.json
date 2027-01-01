@@ -1623,6 +1623,20 @@
    "title": "Marketing Capsule — Ep. 15: One Ad Can Pause Everything",
    "ver": 1,
    "words": 1760
+  },
+  {
+   "id": "c1-the-fee-that-arrives-by-country",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Fee That Arrives by Country",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 390,
+   "durationS": 135.28,
+   "file": "articles/c1-the-fee-that-arrives-by-country.json",
+   "audio": "audio/c1-the-fee-that-arrives-by-country.mp3",
+   "audioSha256": "358d6db051af31798240f49a6563a564632bdee5dfc02fc6b8a44b3e736fa22b",
+   "image": "images/c1-the-fee-that-arrives-by-country.jpg"
   }
  ],
  "books": [
@@ -1789,6 +1803,6 @@
    "title": "German Practice"
   }
  ],
- "updatedAt": "2026-12-31",
- "version": 117
+ "updatedAt": "2027-01-01",
+ "version": 118
 }
