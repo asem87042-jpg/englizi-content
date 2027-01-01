@@ -1721,6 +1721,20 @@
    "audio": "audio/a1-das-fahrrad-ist-kaputt.mp3",
    "audioSha256": "874970a6784ac06e80edc70996aedd3188de1cd188ae4e2b304e912318881bee",
    "image": "images/a1-das-fahrrad-ist-kaputt.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep16",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 16: Your Instagram Is Not a Landing Page",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 1810,
+   "durationS": 747.6,
+   "file": "articles/c1-marketing-capsule-ep16.json",
+   "audio": "audio/c1-marketing-capsule-ep16.mp3",
+   "audioSha256": "732a89475e62495ea40dd3ab5a7b61184c111c817aead9f080015b7af1f9a64c",
+   "image": "images/c1-marketing-capsule-ep16.jpg"
   }
  ],
  "books": [
@@ -1888,5 +1902,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 124
+ "version": 125
 }
