@@ -1651,6 +1651,20 @@
    "audio": "audio/c1-the-performer-who-was-never-there.mp3",
    "audioSha256": "4ba7a0f2436a3b2c8238ab4cb18eb09b6c6894358a6f8b3eecca1c5bd0992890",
    "image": "images/c1-the-performer-who-was-never-there.jpg"
+  },
+  {
+   "id": "c1-the-shelf-that-charges-rent",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Shelf That Charges Rent",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 376,
+   "durationS": 136.12,
+   "file": "articles/c1-the-shelf-that-charges-rent.json",
+   "audio": "audio/c1-the-shelf-that-charges-rent.mp3",
+   "audioSha256": "52c86b9094a8131a17d1b75e297067de521da5bd2f59258f0945d01ce0411b9f",
+   "image": "images/c1-the-shelf-that-charges-rent.jpg"
   }
  ],
  "books": [
@@ -1818,5 +1832,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 119
+ "version": 120
 }
