@@ -1693,6 +1693,20 @@
    "audio": "audio/c1-the-brand-that-rents-its-own-name.mp3",
    "audioSha256": "cd7057f4c79a0e8ddb91eae5824fb94fd735ca3504dadecb7f55a1a1eeed8005",
    "image": "images/c1-the-brand-that-rents-its-own-name.jpg"
+  },
+  {
+   "id": "a1-im-restaurant",
+   "ver": 1,
+   "level": "A1",
+   "title": "Im Restaurant",
+   "category": "Daily Life",
+   "date": "2027-01-01",
+   "words": 99,
+   "durationS": 56.76,
+   "file": "articles/a1-im-restaurant.json",
+   "audio": "audio/a1-im-restaurant.mp3",
+   "audioSha256": "5ba6cce560edb0dd09c2a7fa63ad939741974e8bad1fd632f59694e9ae0f7975",
+   "image": "images/a1-im-restaurant.jpg"
   }
  ],
  "books": [
@@ -1860,5 +1874,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 122
+ "version": 123
 }
