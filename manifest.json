@@ -1665,6 +1665,20 @@
    "audio": "audio/c1-the-shelf-that-charges-rent.mp3",
    "audioSha256": "52c86b9094a8131a17d1b75e297067de521da5bd2f59258f0945d01ce0411b9f",
    "image": "images/c1-the-shelf-that-charges-rent.jpg"
+  },
+  {
+   "id": "c1-the-coupon-that-expires-in-the-mind",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Coupon That Expires in the Mind",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 343,
+   "durationS": 127.08,
+   "file": "articles/c1-the-coupon-that-expires-in-the-mind.json",
+   "audio": "audio/c1-the-coupon-that-expires-in-the-mind.mp3",
+   "audioSha256": "ae2679b211df58035551bea38179314a3341472c0096179863a96ece29beae99",
+   "image": "images/c1-the-coupon-that-expires-in-the-mind.jpg"
   }
  ],
  "books": [
@@ -1832,5 +1846,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 120
+ "version": 121
 }
