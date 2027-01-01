@@ -1,0 +1,2364 @@
+{
+ "id": "c1-the-performer-who-was-never-there",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Performer Who Was Never There",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-performer-who-was-never-there.mp3",
+ "duration_s": 137.0,
+ "sentences": [
+  {
+   "text": "The Performer Who Was Never There",
+   "s": 0,
+   "e": 2260,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Performer",
+     "s": 380,
+     "e": 840
+    },
+    {
+     "w": "Who",
+     "s": 840,
+     "e": 1240
+    },
+    {
+     "w": "Was",
+     "s": 1240,
+     "e": 1420
+    },
+    {
+     "w": "Never",
+     "s": 1420,
+     "e": 1700
+    },
+    {
+     "w": "There",
+     "s": 1700,
+     "e": 2260
+    }
+   ]
+  },
+  {
+   "text": "A rule that advertising people have discussed for two years became law in one American state today.",
+   "s": 3080,
+   "e": 8700,
+   "words": [
+    {
+     "w": "A",
+     "s": 3080,
+     "e": 3220
+    },
+    {
+     "w": "rule",
+     "s": 3220,
+     "e": 3420
+    },
+    {
+     "w": "that",
+     "s": 3420,
+     "e": 3660
+    },
+    {
+     "w": "advertising",
+     "s": 3660,
+     "e": 4300
+    },
+    {
+     "w": "people",
+     "s": 4300,
+     "e": 4760
+    },
+    {
+     "w": "have",
+     "s": 4760,
+     "e": 4960
+    },
+    {
+     "w": "discussed",
+     "s": 4960,
+     "e": 5380
+    },
+    {
+     "w": "for",
+     "s": 5380,
+     "e": 5640
+    },
+    {
+     "w": "two",
+     "s": 5640,
+     "e": 5920
+    },
+    {
+     "w": "years",
+     "s": 5920,
+     "e": 6380
+    },
+    {
+     "w": "became",
+     "s": 6380,
+     "e": 6780
+    },
+    {
+     "w": "law",
+     "s": 6780,
+     "e": 7180
+    },
+    {
+     "w": "in",
+     "s": 7180,
+     "e": 7420
+    },
+    {
+     "w": "one",
+     "s": 7420,
+     "e": 7640
+    },
+    {
+     "w": "American",
+     "s": 7640,
+     "e": 7960
+    },
+    {
+     "w": "state",
+     "s": 7960,
+     "e": 8340
+    },
+    {
+     "w": "today.",
+     "s": 8340,
+     "e": 8700
+    }
+   ]
+  },
+  {
+   "text": "From the first of January, an ad in California that shows a performer who does not exist has to say so.",
+   "s": 9680,
+   "e": 16080,
+   "words": [
+    {
+     "w": "From",
+     "s": 9680,
+     "e": 9900
+    },
+    {
+     "w": "the",
+     "s": 9900,
+     "e": 10020
+    },
+    {
+     "w": "first",
+     "s": 10020,
+     "e": 10160
+    },
+    {
+     "w": "of",
+     "s": 10300,
+     "e": 10420
+    },
+    {
+     "w": "January,",
+     "s": 10420,
+     "e": 10900
+    },
+    {
+     "w": "an",
+     "s": 11280,
+     "e": 11340
+    },
+    {
+     "w": "ad",
+     "s": 11340,
+     "e": 11620
+    },
+    {
+     "w": "in",
+     "s": 11620,
+     "e": 11800
+    },
+    {
+     "w": "California",
+     "s": 11800,
+     "e": 12240
+    },
+    {
+     "w": "that",
+     "s": 12240,
+     "e": 12620
+    },
+    {
+     "w": "shows",
+     "s": 12620,
+     "e": 12860
+    },
+    {
+     "w": "a",
+     "s": 12860,
+     "e": 13040
+    },
+    {
+     "w": "performer",
+     "s": 13040,
+     "e": 13440
+    },
+    {
+     "w": "who",
+     "s": 13440,
+     "e": 13760
+    },
+    {
+     "w": "does",
+     "s": 13760,
+     "e": 13920
+    },
+    {
+     "w": "not",
+     "s": 13920,
+     "e": 14240
+    },
+    {
+     "w": "exist",
+     "s": 14240,
+     "e": 14700
+    },
+    {
+     "w": "has",
+     "s": 14700,
+     "e": 15420
+    },
+    {
+     "w": "to",
+     "s": 15420,
+     "e": 15640
+    },
+    {
+     "w": "say",
+     "s": 15640,
+     "e": 15800
+    },
+    {
+     "w": "so.",
+     "s": 15800,
+     "e": 16080
+    }
+   ]
+  },
+  {
+   "text": "The rule covers audio, video and the kind of moving image that runs on a screen and speaks.",
+   "s": 16960,
+   "e": 22040,
+   "words": [
+    {
+     "w": "The",
+     "s": 16960,
+     "e": 17140
+    },
+    {
+     "w": "rule",
+     "s": 17140,
+     "e": 17340
+    },
+    {
+     "w": "covers",
+     "s": 17340,
+     "e": 17760
+    },
+    {
+     "w": "audio,",
+     "s": 17760,
+     "e": 18220
+    },
+    {
+     "w": "video",
+     "s": 18580,
+     "e": 18800
+    },
+    {
+     "w": "and",
+     "s": 19100,
+     "e": 19200
+    },
+    {
+     "w": "the",
+     "s": 19200,
+     "e": 19320
+    },
+    {
+     "w": "kind",
+     "s": 19320,
+     "e": 19480
+    },
+    {
+     "w": "of",
+     "s": 19480,
+     "e": 19640
+    },
+    {
+     "w": "moving",
+     "s": 19640,
+     "e": 20040
+    },
+    {
+     "w": "image",
+     "s": 20040,
+     "e": 20380
+    },
+    {
+     "w": "that",
+     "s": 20380,
+     "e": 20660
+    },
+    {
+     "w": "runs",
+     "s": 20660,
+     "e": 20880
+    },
+    {
+     "w": "on",
+     "s": 20880,
+     "e": 21080
+    },
+    {
+     "w": "a",
+     "s": 21080,
+     "e": 21220
+    },
+    {
+     "w": "screen",
+     "s": 21220,
+     "e": 21500
+    },
+    {
+     "w": "and",
+     "s": 21500,
+     "e": 21760
+    },
+    {
+     "w": "speaks.",
+     "s": 21760,
+     "e": 22040
+    }
+   ]
+  },
+  {
+   "text": "It does not care whether the face was assembled from a photograph, a scan, or a description typed into a machine.",
+   "s": 22660,
+   "e": 29180,
+   "words": [
+    {
+     "w": "It",
+     "s": 22660,
+     "e": 23200
+    },
+    {
+     "w": "does",
+     "s": 23200,
+     "e": 23360
+    },
+    {
+     "w": "not",
+     "s": 23360,
+     "e": 23560
+    },
+    {
+     "w": "care",
+     "s": 23560,
+     "e": 23820
+    },
+    {
+     "w": "whether",
+     "s": 23820,
+     "e": 24060
+    },
+    {
+     "w": "the",
+     "s": 24060,
+     "e": 24260
+    },
+    {
+     "w": "face",
+     "s": 24260,
+     "e": 24460
+    },
+    {
+     "w": "was",
+     "s": 24460,
+     "e": 24660
+    },
+    {
+     "w": "assembled",
+     "s": 24660,
+     "e": 25060
+    },
+    {
+     "w": "from",
+     "s": 25060,
+     "e": 25380
+    },
+    {
+     "w": "a",
+     "s": 25380,
+     "e": 25540
+    },
+    {
+     "w": "photograph,",
+     "s": 25540,
+     "e": 25980
+    },
+    {
+     "w": "a",
+     "s": 26320,
+     "e": 26380
+    },
+    {
+     "w": "scan,",
+     "s": 26380,
+     "e": 26820
+    },
+    {
+     "w": "or",
+     "s": 27140,
+     "e": 27260
+    },
+    {
+     "w": "a",
+     "s": 27260,
+     "e": 27420
+    },
+    {
+     "w": "description",
+     "s": 27420,
+     "e": 27900
+    },
+    {
+     "w": "typed",
+     "s": 27900,
+     "e": 28300
+    },
+    {
+     "w": "into",
+     "s": 28300,
+     "e": 28640
+    },
+    {
+     "w": "a",
+     "s": 28640,
+     "e": 28780
+    },
+    {
+     "w": "machine.",
+     "s": 28780,
+     "e": 29180
+    }
+   ]
+  },
+  {
+   "text": "What it cares about is whether a person watching could reasonably believe they were looking at a human being.",
+   "s": 30060,
+   "e": 35300,
+   "words": [
+    {
+     "w": "What",
+     "s": 30060,
+     "e": 30180
+    },
+    {
+     "w": "it",
+     "s": 30180,
+     "e": 30300
+    },
+    {
+     "w": "cares",
+     "s": 30300,
+     "e": 30480
+    },
+    {
+     "w": "about",
+     "s": 30480,
+     "e": 30780
+    },
+    {
+     "w": "is",
+     "s": 30780,
+     "e": 31180
+    },
+    {
+     "w": "whether",
+     "s": 31180,
+     "e": 31380
+    },
+    {
+     "w": "a",
+     "s": 31380,
+     "e": 31580
+    },
+    {
+     "w": "person",
+     "s": 31580,
+     "e": 31860
+    },
+    {
+     "w": "watching",
+     "s": 31860,
+     "e": 32320
+    },
+    {
+     "w": "could",
+     "s": 32320,
+     "e": 32600
+    },
+    {
+     "w": "reasonably",
+     "s": 32600,
+     "e": 33180
+    },
+    {
+     "w": "believe",
+     "s": 33180,
+     "e": 33740
+    },
+    {
+     "w": "they",
+     "s": 33740,
+     "e": 34020
+    },
+    {
+     "w": "were",
+     "s": 34020,
+     "e": 34160
+    },
+    {
+     "w": "looking",
+     "s": 34160,
+     "e": 34420
+    },
+    {
+     "w": "at",
+     "s": 34420,
+     "e": 34580
+    },
+    {
+     "w": "a",
+     "s": 34580,
+     "e": 34680
+    },
+    {
+     "w": "human",
+     "s": 34680,
+     "e": 34920
+    },
+    {
+     "w": "being.",
+     "s": 34920,
+     "e": 35300
+    }
+   ]
+  },
+  {
+   "text": "That is a lower bar than the industry expected.",
+   "s": 35980,
+   "e": 38280,
+   "words": [
+    {
+     "w": "That",
+     "s": 35980,
+     "e": 36340
+    },
+    {
+     "w": "is",
+     "s": 36340,
+     "e": 36440
+    },
+    {
+     "w": "a",
+     "s": 36440,
+     "e": 36580
+    },
+    {
+     "w": "lower",
+     "s": 36580,
+     "e": 36800
+    },
+    {
+     "w": "bar",
+     "s": 36800,
+     "e": 37120
+    },
+    {
+     "w": "than",
+     "s": 37120,
+     "e": 37340
+    },
+    {
+     "w": "the",
+     "s": 37340,
+     "e": 37460
+    },
+    {
+     "w": "industry",
+     "s": 37460,
+     "e": 37820
+    },
+    {
+     "w": "expected.",
+     "s": 37820,
+     "e": 38280
+    }
+   ]
+  },
+  {
+   "text": "Most advertisers assumed the rule would attach to the tool, so that anything made with a particular kind of software would carry a label.",
+   "s": 39280,
+   "e": 46180,
+   "words": [
+    {
+     "w": "Most",
+     "s": 39280,
+     "e": 39480
+    },
+    {
+     "w": "advertisers",
+     "s": 39480,
+     "e": 40000
+    },
+    {
+     "w": "assumed",
+     "s": 40000,
+     "e": 40500
+    },
+    {
+     "w": "the",
+     "s": 40500,
+     "e": 40740
+    },
+    {
+     "w": "rule",
+     "s": 40740,
+     "e": 41000
+    },
+    {
+     "w": "would",
+     "s": 41000,
+     "e": 41180
+    },
+    {
+     "w": "attach",
+     "s": 41180,
+     "e": 41480
+    },
+    {
+     "w": "to",
+     "s": 41480,
+     "e": 41720
+    },
+    {
+     "w": "the",
+     "s": 41720,
+     "e": 41860
+    },
+    {
+     "w": "tool,",
+     "s": 41860,
+     "e": 42200
+    },
+    {
+     "w": "so",
+     "s": 42200,
+     "e": 42780
+    },
+    {
+     "w": "that",
+     "s": 42780,
+     "e": 42960
+    },
+    {
+     "w": "anything",
+     "s": 42960,
+     "e": 43340
+    },
+    {
+     "w": "made",
+     "s": 43340,
+     "e": 43640
+    },
+    {
+     "w": "with",
+     "s": 43640,
+     "e": 43860
+    },
+    {
+     "w": "a",
+     "s": 43860,
+     "e": 43980
+    },
+    {
+     "w": "particular",
+     "s": 43980,
+     "e": 44260
+    },
+    {
+     "w": "kind",
+     "s": 44260,
+     "e": 44620
+    },
+    {
+     "w": "of",
+     "s": 44620,
+     "e": 44780
+    },
+    {
+     "w": "software",
+     "s": 44780,
+     "e": 45220
+    },
+    {
+     "w": "would",
+     "s": 45220,
+     "e": 45460
+    },
+    {
+     "w": "carry",
+     "s": 45460,
+     "e": 45720
+    },
+    {
+     "w": "a",
+     "s": 45720,
+     "e": 45900
+    },
+    {
+     "w": "label.",
+     "s": 45900,
+     "e": 46180
+    }
+   ]
+  },
+  {
+   "text": "Instead it attaches to the result, which means the same studio can produce two ads with the same machine and label only one of them.",
+   "s": 47040,
+   "e": 54400,
+   "words": [
+    {
+     "w": "Instead",
+     "s": 47040,
+     "e": 47420
+    },
+    {
+     "w": "it",
+     "s": 47560,
+     "e": 47700
+    },
+    {
+     "w": "attaches",
+     "s": 47700,
+     "e": 48020
+    },
+    {
+     "w": "to",
+     "s": 48020,
+     "e": 48300
+    },
+    {
+     "w": "the",
+     "s": 48300,
+     "e": 48420
+    },
+    {
+     "w": "result,",
+     "s": 48420,
+     "e": 48800
+    },
+    {
+     "w": "which",
+     "s": 49300,
+     "e": 49420
+    },
+    {
+     "w": "means",
+     "s": 49420,
+     "e": 49600
+    },
+    {
+     "w": "the",
+     "s": 49600,
+     "e": 49820
+    },
+    {
+     "w": "same",
+     "s": 49820,
+     "e": 50020
+    },
+    {
+     "w": "studio",
+     "s": 50020,
+     "e": 50440
+    },
+    {
+     "w": "can",
+     "s": 50440,
+     "e": 50700
+    },
+    {
+     "w": "produce",
+     "s": 50700,
+     "e": 51040
+    },
+    {
+     "w": "two",
+     "s": 51040,
+     "e": 51320
+    },
+    {
+     "w": "ads",
+     "s": 51320,
+     "e": 51720
+    },
+    {
+     "w": "with",
+     "s": 51720,
+     "e": 51920
+    },
+    {
+     "w": "the",
+     "s": 51920,
+     "e": 52100
+    },
+    {
+     "w": "same",
+     "s": 52100,
+     "e": 52300
+    },
+    {
+     "w": "machine",
+     "s": 52300,
+     "e": 52720
+    },
+    {
+     "w": "and",
+     "s": 52720,
+     "e": 53220
+    },
+    {
+     "w": "label",
+     "s": 53220,
+     "e": 53460
+    },
+    {
+     "w": "only",
+     "s": 53460,
+     "e": 53840
+    },
+    {
+     "w": "one",
+     "s": 53840,
+     "e": 54060
+    },
+    {
+     "w": "of",
+     "s": 54060,
+     "e": 54180
+    },
+    {
+     "w": "them.",
+     "s": 54180,
+     "e": 54400
+    }
+   ]
+  },
+  {
+   "text": "The disclosure itself is not specified in detail.",
+   "s": 55220,
+   "e": 57780,
+   "words": [
+    {
+     "w": "The",
+     "s": 55220,
+     "e": 55320
+    },
+    {
+     "w": "disclosure",
+     "s": 55320,
+     "e": 55680
+    },
+    {
+     "w": "itself",
+     "s": 55680,
+     "e": 56120
+    },
+    {
+     "w": "is",
+     "s": 56120,
+     "e": 56440
+    },
+    {
+     "w": "not",
+     "s": 56440,
+     "e": 56660
+    },
+    {
+     "w": "specified",
+     "s": 56660,
+     "e": 57140
+    },
+    {
+     "w": "in",
+     "s": 57140,
+     "e": 57440
+    },
+    {
+     "w": "detail.",
+     "s": 57440,
+     "e": 57780
+    }
+   ]
+  },
+  {
+   "text": "Clear language, placed where a viewer will meet it, is the standard the law sets, and the first enforcement cases will decide what that means in practice.",
+   "s": 58800,
+   "e": 66020,
+   "words": [
+    {
+     "w": "Clear",
+     "s": 58800,
+     "e": 58860
+    },
+    {
+     "w": "language,",
+     "s": 58860,
+     "e": 59300
+    },
+    {
+     "w": "placed",
+     "s": 59600,
+     "e": 59760
+    },
+    {
+     "w": "where",
+     "s": 59760,
+     "e": 60040
+    },
+    {
+     "w": "a",
+     "s": 60040,
+     "e": 60180
+    },
+    {
+     "w": "viewer",
+     "s": 60180,
+     "e": 60380
+    },
+    {
+     "w": "will",
+     "s": 60380,
+     "e": 60680
+    },
+    {
+     "w": "meet",
+     "s": 60680,
+     "e": 60900
+    },
+    {
+     "w": "it,",
+     "s": 60900,
+     "e": 61100
+    },
+    {
+     "w": "is",
+     "s": 61220,
+     "e": 61400
+    },
+    {
+     "w": "the",
+     "s": 61400,
+     "e": 61560
+    },
+    {
+     "w": "standard",
+     "s": 61560,
+     "e": 61920
+    },
+    {
+     "w": "the",
+     "s": 61920,
+     "e": 62120
+    },
+    {
+     "w": "law",
+     "s": 62120,
+     "e": 62280
+    },
+    {
+     "w": "sets,",
+     "s": 62280,
+     "e": 62560
+    },
+    {
+     "w": "and",
+     "s": 62960,
+     "e": 63080
+    },
+    {
+     "w": "the",
+     "s": 63080,
+     "e": 63200
+    },
+    {
+     "w": "first",
+     "s": 63200,
+     "e": 63400
+    },
+    {
+     "w": "enforcement",
+     "s": 63400,
+     "e": 63940
+    },
+    {
+     "w": "cases",
+     "s": 63940,
+     "e": 64320
+    },
+    {
+     "w": "will",
+     "s": 64320,
+     "e": 64520
+    },
+    {
+     "w": "decide",
+     "s": 64520,
+     "e": 64860
+    },
+    {
+     "w": "what",
+     "s": 64860,
+     "e": 65100
+    },
+    {
+     "w": "that",
+     "s": 65100,
+     "e": 65260
+    },
+    {
+     "w": "means",
+     "s": 65260,
+     "e": 65480
+    },
+    {
+     "w": "in",
+     "s": 65480,
+     "e": 65700
+    },
+    {
+     "w": "practice.",
+     "s": 65700,
+     "e": 66020
+    }
+   ]
+  },
+  {
+   "text": "New York has had a version of this since the middle of last year, and the two states do not read identically.",
+   "s": 66900,
+   "e": 72020,
+   "words": [
+    {
+     "w": "New",
+     "s": 66900,
+     "e": 67080
+    },
+    {
+     "w": "York",
+     "s": 67080,
+     "e": 67320
+    },
+    {
+     "w": "has",
+     "s": 67320,
+     "e": 67500
+    },
+    {
+     "w": "had",
+     "s": 67500,
+     "e": 67640
+    },
+    {
+     "w": "a",
+     "s": 67640,
+     "e": 67740
+    },
+    {
+     "w": "version",
+     "s": 67740,
+     "e": 67940
+    },
+    {
+     "w": "of",
+     "s": 67940,
+     "e": 68140
+    },
+    {
+     "w": "this",
+     "s": 68140,
+     "e": 68320
+    },
+    {
+     "w": "since",
+     "s": 68320,
+     "e": 68540
+    },
+    {
+     "w": "the",
+     "s": 68540,
+     "e": 68740
+    },
+    {
+     "w": "middle",
+     "s": 68740,
+     "e": 68860
+    },
+    {
+     "w": "of",
+     "s": 68860,
+     "e": 69060
+    },
+    {
+     "w": "last",
+     "s": 69060,
+     "e": 69280
+    },
+    {
+     "w": "year,",
+     "s": 69280,
+     "e": 69600
+    },
+    {
+     "w": "and",
+     "s": 69900,
+     "e": 70080
+    },
+    {
+     "w": "the",
+     "s": 70080,
+     "e": 70180
+    },
+    {
+     "w": "two",
+     "s": 70180,
+     "e": 70360
+    },
+    {
+     "w": "states",
+     "s": 70360,
+     "e": 70600
+    },
+    {
+     "w": "do",
+     "s": 70600,
+     "e": 70880
+    },
+    {
+     "w": "not",
+     "s": 70880,
+     "e": 71160
+    },
+    {
+     "w": "read",
+     "s": 71160,
+     "e": 71420
+    },
+    {
+     "w": "identically.",
+     "s": 71420,
+     "e": 72020
+    }
+   ]
+  },
+  {
+   "text": "For a brand that runs one campaign across the whole country, the practical answer is the stricter of the two, applied everywhere, because the alternative is a different cut of the same ad for each state.",
+   "s": 72920,
+   "e": 83180,
+   "words": [
+    {
+     "w": "For",
+     "s": 72920,
+     "e": 73140
+    },
+    {
+     "w": "a",
+     "s": 73140,
+     "e": 73260
+    },
+    {
+     "w": "brand",
+     "s": 73260,
+     "e": 73440
+    },
+    {
+     "w": "that",
+     "s": 73440,
+     "e": 73600
+    },
+    {
+     "w": "runs",
+     "s": 73600,
+     "e": 73860
+    },
+    {
+     "w": "one",
+     "s": 73860,
+     "e": 74160
+    },
+    {
+     "w": "campaign",
+     "s": 74160,
+     "e": 74680
+    },
+    {
+     "w": "across",
+     "s": 74680,
+     "e": 75080
+    },
+    {
+     "w": "the",
+     "s": 75080,
+     "e": 75340
+    },
+    {
+     "w": "whole",
+     "s": 75340,
+     "e": 75520
+    },
+    {
+     "w": "country,",
+     "s": 75520,
+     "e": 75960
+    },
+    {
+     "w": "the",
+     "s": 76260,
+     "e": 76460
+    },
+    {
+     "w": "practical",
+     "s": 76460,
+     "e": 76800
+    },
+    {
+     "w": "answer",
+     "s": 76800,
+     "e": 77120
+    },
+    {
+     "w": "is",
+     "s": 77120,
+     "e": 77420
+    },
+    {
+     "w": "the",
+     "s": 77420,
+     "e": 77580
+    },
+    {
+     "w": "stricter",
+     "s": 77580,
+     "e": 77880
+    },
+    {
+     "w": "of",
+     "s": 77880,
+     "e": 78120
+    },
+    {
+     "w": "the",
+     "s": 78120,
+     "e": 78240
+    },
+    {
+     "w": "two,",
+     "s": 78240,
+     "e": 78500
+    },
+    {
+     "w": "applied",
+     "s": 78500,
+     "e": 78940
+    },
+    {
+     "w": "everywhere,",
+     "s": 78940,
+     "e": 79520
+    },
+    {
+     "w": "because",
+     "s": 79760,
+     "e": 80160
+    },
+    {
+     "w": "the",
+     "s": 80160,
+     "e": 80340
+    },
+    {
+     "w": "alternative",
+     "s": 80340,
+     "e": 80640
+    },
+    {
+     "w": "is",
+     "s": 80640,
+     "e": 81000
+    },
+    {
+     "w": "a",
+     "s": 81000,
+     "e": 81180
+    },
+    {
+     "w": "different",
+     "s": 81180,
+     "e": 81460
+    },
+    {
+     "w": "cut",
+     "s": 81460,
+     "e": 81740
+    },
+    {
+     "w": "of",
+     "s": 81740,
+     "e": 81900
+    },
+    {
+     "w": "the",
+     "s": 81900,
+     "e": 82040
+    },
+    {
+     "w": "same",
+     "s": 82040,
+     "e": 82260
+    },
+    {
+     "w": "ad",
+     "s": 82260,
+     "e": 82480
+    },
+    {
+     "w": "for",
+     "s": 82480,
+     "e": 82700
+    },
+    {
+     "w": "each",
+     "s": 82700,
+     "e": 82900
+    },
+    {
+     "w": "state.",
+     "s": 82900,
+     "e": 83180
+    }
+   ]
+  },
+  {
+   "text": "The interesting part is what this does to the craft.",
+   "s": 84020,
+   "e": 86340,
+   "words": [
+    {
+     "w": "The",
+     "s": 84020,
+     "e": 84260
+    },
+    {
+     "w": "interesting",
+     "s": 84260,
+     "e": 84540
+    },
+    {
+     "w": "part",
+     "s": 84540,
+     "e": 84900
+    },
+    {
+     "w": "is",
+     "s": 84900,
+     "e": 85080
+    },
+    {
+     "w": "what",
+     "s": 85080,
+     "e": 85240
+    },
+    {
+     "w": "this",
+     "s": 85240,
+     "e": 85420
+    },
+    {
+     "w": "does",
+     "s": 85420,
+     "e": 85620
+    },
+    {
+     "w": "to",
+     "s": 85620,
+     "e": 85840
+    },
+    {
+     "w": "the",
+     "s": 85840,
+     "e": 86000
+    },
+    {
+     "w": "craft.",
+     "s": 86000,
+     "e": 86340
+    }
+   ]
+  },
+  {
+   "text": "A synthetic performer used to be a production trick, invisible when it worked.",
+   "s": 87080,
+   "e": 91020,
+   "words": [
+    {
+     "w": "A",
+     "s": 87080,
+     "e": 87400
+    },
+    {
+     "w": "synthetic",
+     "s": 87400,
+     "e": 87780
+    },
+    {
+     "w": "performer",
+     "s": 87780,
+     "e": 88260
+    },
+    {
+     "w": "used",
+     "s": 88260,
+     "e": 88600
+    },
+    {
+     "w": "to",
+     "s": 88600,
+     "e": 88760
+    },
+    {
+     "w": "be",
+     "s": 88760,
+     "e": 88860
+    },
+    {
+     "w": "a",
+     "s": 88860,
+     "e": 88940
+    },
+    {
+     "w": "production",
+     "s": 88940,
+     "e": 89280
+    },
+    {
+     "w": "trick,",
+     "s": 89280,
+     "e": 89620
+    },
+    {
+     "w": "invisible",
+     "s": 90000,
+     "e": 90280
+    },
+    {
+     "w": "when",
+     "s": 90280,
+     "e": 90640
+    },
+    {
+     "w": "it",
+     "s": 90640,
+     "e": 90740
+    },
+    {
+     "w": "worked.",
+     "s": 90740,
+     "e": 91020
+    }
+   ]
+  },
+  {
+   "text": "Now it is a fact that has to be admitted at the end of the ad, and an admitted trick is a different thing from a hidden one.",
+   "s": 91720,
+   "e": 98220,
+   "words": [
+    {
+     "w": "Now",
+     "s": 91720,
+     "e": 92120
+    },
+    {
+     "w": "it",
+     "s": 92120,
+     "e": 92340
+    },
+    {
+     "w": "is",
+     "s": 92340,
+     "e": 92460
+    },
+    {
+     "w": "a",
+     "s": 92460,
+     "e": 92580
+    },
+    {
+     "w": "fact",
+     "s": 92580,
+     "e": 92840
+    },
+    {
+     "w": "that",
+     "s": 92840,
+     "e": 93100
+    },
+    {
+     "w": "has",
+     "s": 93100,
+     "e": 93260
+    },
+    {
+     "w": "to",
+     "s": 93260,
+     "e": 93420
+    },
+    {
+     "w": "be",
+     "s": 93420,
+     "e": 93540
+    },
+    {
+     "w": "admitted",
+     "s": 93540,
+     "e": 93860
+    },
+    {
+     "w": "at",
+     "s": 93860,
+     "e": 94120
+    },
+    {
+     "w": "the",
+     "s": 94120,
+     "e": 94240
+    },
+    {
+     "w": "end",
+     "s": 94240,
+     "e": 94380
+    },
+    {
+     "w": "of",
+     "s": 94380,
+     "e": 94500
+    },
+    {
+     "w": "the",
+     "s": 94500,
+     "e": 94620
+    },
+    {
+     "w": "ad,",
+     "s": 94620,
+     "e": 94900
+    },
+    {
+     "w": "and",
+     "s": 95480,
+     "e": 95740
+    },
+    {
+     "w": "an",
+     "s": 95740,
+     "e": 95900
+    },
+    {
+     "w": "admitted",
+     "s": 95900,
+     "e": 96220
+    },
+    {
+     "w": "trick",
+     "s": 96220,
+     "e": 96520
+    },
+    {
+     "w": "is",
+     "s": 96520,
+     "e": 96760
+    },
+    {
+     "w": "a",
+     "s": 96760,
+     "e": 96920
+    },
+    {
+     "w": "different",
+     "s": 96920,
+     "e": 97180
+    },
+    {
+     "w": "thing",
+     "s": 97180,
+     "e": 97440
+    },
+    {
+     "w": "from",
+     "s": 97440,
+     "e": 97680
+    },
+    {
+     "w": "a",
+     "s": 97680,
+     "e": 97780
+    },
+    {
+     "w": "hidden",
+     "s": 97780,
+     "e": 97940
+    },
+    {
+     "w": "one.",
+     "s": 97940,
+     "e": 98220
+    }
+   ]
+  },
+  {
+   "text": "Some brands will use it as a joke, and the disclosure will become part of the creative.",
+   "s": 99020,
+   "e": 103180,
+   "words": [
+    {
+     "w": "Some",
+     "s": 99020,
+     "e": 99300
+    },
+    {
+     "w": "brands",
+     "s": 99300,
+     "e": 99600
+    },
+    {
+     "w": "will",
+     "s": 99600,
+     "e": 99840
+    },
+    {
+     "w": "use",
+     "s": 99840,
+     "e": 100040
+    },
+    {
+     "w": "it",
+     "s": 100040,
+     "e": 100180
+    },
+    {
+     "w": "as",
+     "s": 100180,
+     "e": 100300
+    },
+    {
+     "w": "a",
+     "s": 100300,
+     "e": 100440
+    },
+    {
+     "w": "joke,",
+     "s": 100440,
+     "e": 100680
+    },
+    {
+     "w": "and",
+     "s": 100980,
+     "e": 101200
+    },
+    {
+     "w": "the",
+     "s": 101200,
+     "e": 101300
+    },
+    {
+     "w": "disclosure",
+     "s": 101300,
+     "e": 101640
+    },
+    {
+     "w": "will",
+     "s": 101640,
+     "e": 101960
+    },
+    {
+     "w": "become",
+     "s": 101960,
+     "e": 102240
+    },
+    {
+     "w": "part",
+     "s": 102240,
+     "e": 102560
+    },
+    {
+     "w": "of",
+     "s": 102560,
+     "e": 102680
+    },
+    {
+     "w": "the",
+     "s": 102680,
+     "e": 102800
+    },
+    {
+     "w": "creative.",
+     "s": 102800,
+     "e": 103180
+    }
+   ]
+  },
+  {
+   "text": "Others will find that the label costs them the effect they wanted, and they will go back to hiring a person.",
+   "s": 103180,
+   "e": 109040,
+   "words": [
+    {
+     "w": "Others",
+     "s": 103180,
+     "e": 104000
+    },
+    {
+     "w": "will",
+     "s": 104000,
+     "e": 104360
+    },
+    {
+     "w": "find",
+     "s": 104360,
+     "e": 104580
+    },
+    {
+     "w": "that",
+     "s": 104580,
+     "e": 104760
+    },
+    {
+     "w": "the",
+     "s": 104760,
+     "e": 104880
+    },
+    {
+     "w": "label",
+     "s": 104880,
+     "e": 105140
+    },
+    {
+     "w": "costs",
+     "s": 105140,
+     "e": 105580
+    },
+    {
+     "w": "them",
+     "s": 105580,
+     "e": 105920
+    },
+    {
+     "w": "the",
+     "s": 105920,
+     "e": 106060
+    },
+    {
+     "w": "effect",
+     "s": 106060,
+     "e": 106320
+    },
+    {
+     "w": "they",
+     "s": 106320,
+     "e": 106520
+    },
+    {
+     "w": "wanted,",
+     "s": 106520,
+     "e": 106900
+    },
+    {
+     "w": "and",
+     "s": 106900,
+     "e": 107580
+    },
+    {
+     "w": "they",
+     "s": 107580,
+     "e": 107700
+    },
+    {
+     "w": "will",
+     "s": 107700,
+     "e": 107820
+    },
+    {
+     "w": "go",
+     "s": 107820,
+     "e": 107960
+    },
+    {
+     "w": "back",
+     "s": 107960,
+     "e": 108120
+    },
+    {
+     "w": "to",
+     "s": 108120,
+     "e": 108280
+    },
+    {
+     "w": "hiring",
+     "s": 108280,
+     "e": 108520
+    },
+    {
+     "w": "a",
+     "s": 108520,
+     "e": 108720
+    },
+    {
+     "w": "person.",
+     "s": 108720,
+     "e": 109040
+    }
+   ]
+  },
+  {
+   "text": "Both are reasonable outcomes, and both were impossible before the sentence had to be said out loud.",
+   "s": 110040,
+   "e": 114700,
+   "words": [
+    {
+     "w": "Both",
+     "s": 110040,
+     "e": 110160
+    },
+    {
+     "w": "are",
+     "s": 110160,
+     "e": 110320
+    },
+    {
+     "w": "reasonable",
+     "s": 110320,
+     "e": 110660
+    },
+    {
+     "w": "outcomes,",
+     "s": 110660,
+     "e": 111120
+    },
+    {
+     "w": "and",
+     "s": 111720,
+     "e": 111800
+    },
+    {
+     "w": "both",
+     "s": 111800,
+     "e": 112020
+    },
+    {
+     "w": "were",
+     "s": 112020,
+     "e": 112260
+    },
+    {
+     "w": "impossible",
+     "s": 112260,
+     "e": 112740
+    },
+    {
+     "w": "before",
+     "s": 112740,
+     "e": 113120
+    },
+    {
+     "w": "the",
+     "s": 113120,
+     "e": 113300
+    },
+    {
+     "w": "sentence",
+     "s": 113300,
+     "e": 113560
+    },
+    {
+     "w": "had",
+     "s": 113560,
+     "e": 113800
+    },
+    {
+     "w": "to",
+     "s": 113800,
+     "e": 113920
+    },
+    {
+     "w": "be",
+     "s": 113920,
+     "e": 114020
+    },
+    {
+     "w": "said",
+     "s": 114020,
+     "e": 114220
+    },
+    {
+     "w": "out",
+     "s": 114220,
+     "e": 114400
+    },
+    {
+     "w": "loud.",
+     "s": 114400,
+     "e": 114700
+    }
+   ]
+  },
+  {
+   "text": "The people who lose are the ones who do not know the rule exists.",
+   "s": 115560,
+   "e": 119700,
+   "words": [
+    {
+     "w": "The",
+     "s": 115560,
+     "e": 115580
+    },
+    {
+     "w": "people",
+     "s": 115580,
+     "e": 115880
+    },
+    {
+     "w": "who",
+     "s": 115880,
+     "e": 116120
+    },
+    {
+     "w": "lose",
+     "s": 116120,
+     "e": 116560
+    },
+    {
+     "w": "are",
+     "s": 116560,
+     "e": 117060
+    },
+    {
+     "w": "the",
+     "s": 117060,
+     "e": 117180
+    },
+    {
+     "w": "ones",
+     "s": 117180,
+     "e": 117480
+    },
+    {
+     "w": "who",
+     "s": 117480,
+     "e": 117780
+    },
+    {
+     "w": "do",
+     "s": 117780,
+     "e": 117940
+    },
+    {
+     "w": "not",
+     "s": 117940,
+     "e": 118160
+    },
+    {
+     "w": "know",
+     "s": 118160,
+     "e": 118520
+    },
+    {
+     "w": "the",
+     "s": 118520,
+     "e": 118780
+    },
+    {
+     "w": "rule",
+     "s": 118780,
+     "e": 119040
+    },
+    {
+     "w": "exists.",
+     "s": 119040,
+     "e": 119700
+    }
+   ]
+  },
+  {
+   "text": "They will ship a campaign, watch it run for a month, and learn about the disclosure from a letter.",
+   "s": 120460,
+   "e": 126540,
+   "words": [
+    {
+     "w": "They",
+     "s": 120460,
+     "e": 120700
+    },
+    {
+     "w": "will",
+     "s": 120700,
+     "e": 120940
+    },
+    {
+     "w": "ship",
+     "s": 120940,
+     "e": 121220
+    },
+    {
+     "w": "a",
+     "s": 121220,
+     "e": 121380
+    },
+    {
+     "w": "campaign,",
+     "s": 121380,
+     "e": 121920
+    },
+    {
+     "w": "watch",
+     "s": 122380,
+     "e": 122660
+    },
+    {
+     "w": "it",
+     "s": 122660,
+     "e": 122840
+    },
+    {
+     "w": "run",
+     "s": 122840,
+     "e": 123120
+    },
+    {
+     "w": "for",
+     "s": 123120,
+     "e": 123440
+    },
+    {
+     "w": "a",
+     "s": 123440,
+     "e": 123640
+    },
+    {
+     "w": "month,",
+     "s": 123640,
+     "e": 123920
+    },
+    {
+     "w": "and",
+     "s": 124300,
+     "e": 124580
+    },
+    {
+     "w": "learn",
+     "s": 124580,
+     "e": 124860
+    },
+    {
+     "w": "about",
+     "s": 124860,
+     "e": 125140
+    },
+    {
+     "w": "the",
+     "s": 125140,
+     "e": 125320
+    },
+    {
+     "w": "disclosure",
+     "s": 125320,
+     "e": 125760
+    },
+    {
+     "w": "from",
+     "s": 125760,
+     "e": 126160
+    },
+    {
+     "w": "a",
+     "s": 126160,
+     "e": 126320
+    },
+    {
+     "w": "letter.",
+     "s": 126320,
+     "e": 126540
+    }
+   ]
+  },
+  {
+   "text": "The people who gain are the ones who read the calendar in December and changed one line in a contract while it was still cheap to change.",
+   "s": 126540,
+   "e": 136420,
+   "words": [
+    {
+     "w": "The",
+     "s": 126540,
+     "e": 127600
+    },
+    {
+     "w": "people",
+     "s": 127600,
+     "e": 127860
+    },
+    {
+     "w": "who",
+     "s": 127860,
+     "e": 128040
+    },
+    {
+     "w": "gain",
+     "s": 128040,
+     "e": 128400
+    },
+    {
+     "w": "are",
+     "s": 128400,
+     "e": 128920
+    },
+    {
+     "w": "the",
+     "s": 128920,
+     "e": 129060
+    },
+    {
+     "w": "ones",
+     "s": 129060,
+     "e": 129300
+    },
+    {
+     "w": "who",
+     "s": 129300,
+     "e": 129660
+    },
+    {
+     "w": "read",
+     "s": 129660,
+     "e": 129920
+    },
+    {
+     "w": "the",
+     "s": 129920,
+     "e": 130160
+    },
+    {
+     "w": "calendar",
+     "s": 130160,
+     "e": 130540
+    },
+    {
+     "w": "in",
+     "s": 130540,
+     "e": 130900
+    },
+    {
+     "w": "December",
+     "s": 130900,
+     "e": 131360
+    },
+    {
+     "w": "and",
+     "s": 131360,
+     "e": 132100
+    },
+    {
+     "w": "changed",
+     "s": 132100,
+     "e": 132600
+    },
+    {
+     "w": "one",
+     "s": 132600,
+     "e": 132980
+    },
+    {
+     "w": "line",
+     "s": 132980,
+     "e": 133340
+    },
+    {
+     "w": "in",
+     "s": 133340,
+     "e": 133560
+    },
+    {
+     "w": "a",
+     "s": 133560,
+     "e": 133680
+    },
+    {
+     "w": "contract",
+     "s": 133680,
+     "e": 134200
+    },
+    {
+     "w": "while",
+     "s": 134200,
+     "e": 134720
+    },
+    {
+     "w": "it",
+     "s": 134720,
+     "e": 134880
+    },
+    {
+     "w": "was",
+     "s": 134880,
+     "e": 135000
+    },
+    {
+     "w": "still",
+     "s": 135000,
+     "e": 135320
+    },
+    {
+     "w": "cheap",
+     "s": 135320,
+     "e": 135780
+    },
+    {
+     "w": "to",
+     "s": 135780,
+     "e": 136100
+    },
+    {
+     "w": "change.",
+     "s": 136100,
+     "e": 136420
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "synthetic",
+   "en": "made by a machine rather than by a person",
+   "ar": "مُصنّع آليًا",
+   "ex": "A synthetic performer used to be a production trick"
+  },
+  {
+   "w": "assembled",
+   "en": "put together from parts",
+   "ar": "مُجمّع",
+   "ex": "whether the face was assembled from a photograph"
+  },
+  {
+   "w": "disclosure",
+   "en": "the act of saying something openly",
+   "ar": "إفصاح",
+   "ex": "the disclosure will become part of the creative"
+  },
+  {
+   "w": "enforcement",
+   "en": "the work of making people obey a rule",
+   "ar": "تطبيق القانون",
+   "ex": "the first enforcement cases will decide what that means in practice"
+  },
+  {
+   "w": "label",
+   "en": "a note that says what something is",
+   "ar": "ملصق",
+   "ex": "would carry a label"
+  },
+  {
+   "w": "stricter",
+   "en": "harder to satisfy",
+   "ar": "أكثر صرامة",
+   "ex": "the practical answer is the stricter of the two"
+  },
+  {
+   "w": "campaign",
+   "en": "a planned set of ads",
+   "ar": "حملة إعلانية",
+   "ex": "For a brand that runs one campaign across the whole country"
+  },
+  {
+   "w": "admitted",
+   "en": "said out loud",
+   "ar": "مُعترف به",
+   "ex": "an admitted trick is a different thing from a hidden one"
+  },
+  {
+   "w": "reasonable",
+   "en": "sensible and fair",
+   "ar": "منطقي",
+   "ex": "Both are reasonable outcomes"
+  },
+  {
+   "w": "specified",
+   "en": "named exactly",
+   "ar": "مُحدد بدقة",
+   "ex": "The disclosure itself is not specified in detail."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What must an ad in California do from today?",
+   "options": [
+    "a) Say when a performer in it does not exist",
+    "b) Register with the state before it runs",
+    "c) Use only human performers"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What does the rule attach to?",
+   "options": [
+    "a) A particular kind of software",
+    "b) The result, so two ads made with the same machine can be treated differently",
+    "c) The size of the media budget"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the piece say a national brand should apply the stricter rule everywhere?",
+   "options": [
+    "a) Because it is cheaper",
+    "b) Because the platform requires it",
+    "c) Because the alternative is a different cut of the same ad for each state"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 600,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 137.0,
+  "word_count": 419
+ }
+}
