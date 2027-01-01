@@ -1,0 +1,2163 @@
+{
+ "id": "c1-the-shelf-that-charges-rent",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Shelf That Charges Rent",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-shelf-that-charges-rent.mp3",
+ "duration_s": 136.12,
+ "sentences": [
+  {
+   "text": "The Shelf That Charges Rent",
+   "s": 0,
+   "e": 2000,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Shelf",
+     "s": 360,
+     "e": 840
+    },
+    {
+     "w": "That",
+     "s": 840,
+     "e": 1120
+    },
+    {
+     "w": "Charges",
+     "s": 1120,
+     "e": 1560
+    },
+    {
+     "w": "Rent",
+     "s": 1560,
+     "e": 2000
+    }
+   ]
+  },
+  {
+   "text": "A supermarket used to give its shelves away.",
+   "s": 2660,
+   "e": 5400,
+   "words": [
+    {
+     "w": "A",
+     "s": 2660,
+     "e": 3220
+    },
+    {
+     "w": "supermarket",
+     "s": 3220,
+     "e": 3720
+    },
+    {
+     "w": "used",
+     "s": 3720,
+     "e": 4120
+    },
+    {
+     "w": "to",
+     "s": 4120,
+     "e": 4360
+    },
+    {
+     "w": "give",
+     "s": 4360,
+     "e": 4500
+    },
+    {
+     "w": "its",
+     "s": 4500,
+     "e": 4700
+    },
+    {
+     "w": "shelves",
+     "s": 4700,
+     "e": 4960
+    },
+    {
+     "w": "away.",
+     "s": 4960,
+     "e": 5400
+    }
+   ]
+  },
+  {
+   "text": "The space existed, the products arrived, and the arrangement was simple: the shop sold what the supplier made, and both took a share of the difference.",
+   "s": 6120,
+   "e": 14320,
+   "words": [
+    {
+     "w": "The",
+     "s": 6120,
+     "e": 6220
+    },
+    {
+     "w": "space",
+     "s": 6220,
+     "e": 6500
+    },
+    {
+     "w": "existed,",
+     "s": 6500,
+     "e": 6980
+    },
+    {
+     "w": "the",
+     "s": 7480,
+     "e": 7640
+    },
+    {
+     "w": "products",
+     "s": 7640,
+     "e": 8020
+    },
+    {
+     "w": "arrived,",
+     "s": 8020,
+     "e": 8480
+    },
+    {
+     "w": "and",
+     "s": 8660,
+     "e": 8820
+    },
+    {
+     "w": "the",
+     "s": 8820,
+     "e": 9020
+    },
+    {
+     "w": "arrangement",
+     "s": 9020,
+     "e": 9420
+    },
+    {
+     "w": "was",
+     "s": 9420,
+     "e": 9760
+    },
+    {
+     "w": "simple:",
+     "s": 9760,
+     "e": 10120
+    },
+    {
+     "w": "the",
+     "s": 10780,
+     "e": 10960
+    },
+    {
+     "w": "shop",
+     "s": 10960,
+     "e": 11160
+    },
+    {
+     "w": "sold",
+     "s": 11160,
+     "e": 11500
+    },
+    {
+     "w": "what",
+     "s": 11500,
+     "e": 11760
+    },
+    {
+     "w": "the",
+     "s": 11760,
+     "e": 11900
+    },
+    {
+     "w": "supplier",
+     "s": 11900,
+     "e": 12300
+    },
+    {
+     "w": "made,",
+     "s": 12300,
+     "e": 12660
+    },
+    {
+     "w": "and",
+     "s": 12660,
+     "e": 12920
+    },
+    {
+     "w": "both",
+     "s": 12920,
+     "e": 13180
+    },
+    {
+     "w": "took",
+     "s": 13180,
+     "e": 13420
+    },
+    {
+     "w": "a",
+     "s": 13420,
+     "e": 13600
+    },
+    {
+     "w": "share",
+     "s": 13600,
+     "e": 13780
+    },
+    {
+     "w": "of",
+     "s": 13780,
+     "e": 13920
+    },
+    {
+     "w": "the",
+     "s": 13920,
+     "e": 14000
+    },
+    {
+     "w": "difference.",
+     "s": 14000,
+     "e": 14320
+    }
+   ]
+  },
+  {
+   "text": "Then the shop learned something about the aisle it had been giving away for nothing.",
+   "s": 15400,
+   "e": 19300,
+   "words": [
+    {
+     "w": "Then",
+     "s": 15400,
+     "e": 15640
+    },
+    {
+     "w": "the",
+     "s": 15640,
+     "e": 15820
+    },
+    {
+     "w": "shop",
+     "s": 15820,
+     "e": 16040
+    },
+    {
+     "w": "learned",
+     "s": 16040,
+     "e": 16360
+    },
+    {
+     "w": "something",
+     "s": 16360,
+     "e": 16840
+    },
+    {
+     "w": "about",
+     "s": 16840,
+     "e": 17160
+    },
+    {
+     "w": "the",
+     "s": 17160,
+     "e": 17360
+    },
+    {
+     "w": "aisle",
+     "s": 17360,
+     "e": 17640
+    },
+    {
+     "w": "it",
+     "s": 17640,
+     "e": 17940
+    },
+    {
+     "w": "had",
+     "s": 17940,
+     "e": 18040
+    },
+    {
+     "w": "been",
+     "s": 18040,
+     "e": 18200
+    },
+    {
+     "w": "giving",
+     "s": 18200,
+     "e": 18480
+    },
+    {
+     "w": "away",
+     "s": 18480,
+     "e": 18760
+    },
+    {
+     "w": "for",
+     "s": 18760,
+     "e": 18980
+    },
+    {
+     "w": "nothing.",
+     "s": 18980,
+     "e": 19300
+    }
+   ]
+  },
+  {
+   "text": "It knew, with more certainty than any advertising company, who was walking down it.",
+   "s": 20020,
+   "e": 24900,
+   "words": [
+    {
+     "w": "It",
+     "s": 20020,
+     "e": 20260
+    },
+    {
+     "w": "knew,",
+     "s": 20260,
+     "e": 20500
+    },
+    {
+     "w": "with",
+     "s": 20500,
+     "e": 20840
+    },
+    {
+     "w": "more",
+     "s": 20840,
+     "e": 21140
+    },
+    {
+     "w": "certainty",
+     "s": 21140,
+     "e": 21680
+    },
+    {
+     "w": "than",
+     "s": 21680,
+     "e": 21960
+    },
+    {
+     "w": "any",
+     "s": 21960,
+     "e": 22220
+    },
+    {
+     "w": "advertising",
+     "s": 22220,
+     "e": 22700
+    },
+    {
+     "w": "company,",
+     "s": 22700,
+     "e": 23240
+    },
+    {
+     "w": "who",
+     "s": 23240,
+     "e": 23740
+    },
+    {
+     "w": "was",
+     "s": 23740,
+     "e": 23960
+    },
+    {
+     "w": "walking",
+     "s": 23960,
+     "e": 24280
+    },
+    {
+     "w": "down",
+     "s": 24280,
+     "e": 24600
+    },
+    {
+     "w": "it.",
+     "s": 24600,
+     "e": 24900
+    }
+   ]
+  },
+  {
+   "text": "It knew what they bought last week, what they refused to buy, and how long they stood in front of a shelf before they chose.",
+   "s": 25340,
+   "e": 31300,
+   "words": [
+    {
+     "w": "It",
+     "s": 25340,
+     "e": 25540
+    },
+    {
+     "w": "knew",
+     "s": 25540,
+     "e": 25660
+    },
+    {
+     "w": "what",
+     "s": 25660,
+     "e": 25800
+    },
+    {
+     "w": "they",
+     "s": 25800,
+     "e": 25920
+    },
+    {
+     "w": "bought",
+     "s": 25920,
+     "e": 26080
+    },
+    {
+     "w": "last",
+     "s": 26080,
+     "e": 26380
+    },
+    {
+     "w": "week,",
+     "s": 26380,
+     "e": 26660
+    },
+    {
+     "w": "what",
+     "s": 26980,
+     "e": 27180
+    },
+    {
+     "w": "they",
+     "s": 27180,
+     "e": 27320
+    },
+    {
+     "w": "refused",
+     "s": 27320,
+     "e": 27680
+    },
+    {
+     "w": "to",
+     "s": 27680,
+     "e": 27900
+    },
+    {
+     "w": "buy,",
+     "s": 27900,
+     "e": 28160
+    },
+    {
+     "w": "and",
+     "s": 28160,
+     "e": 28620
+    },
+    {
+     "w": "how",
+     "s": 28620,
+     "e": 28860
+    },
+    {
+     "w": "long",
+     "s": 28860,
+     "e": 29140
+    },
+    {
+     "w": "they",
+     "s": 29140,
+     "e": 29360
+    },
+    {
+     "w": "stood",
+     "s": 29360,
+     "e": 29580
+    },
+    {
+     "w": "in",
+     "s": 29580,
+     "e": 29780
+    },
+    {
+     "w": "front",
+     "s": 29780,
+     "e": 29920
+    },
+    {
+     "w": "of",
+     "s": 29920,
+     "e": 30040
+    },
+    {
+     "w": "a",
+     "s": 30040,
+     "e": 30180
+    },
+    {
+     "w": "shelf",
+     "s": 30180,
+     "e": 30420
+    },
+    {
+     "w": "before",
+     "s": 30420,
+     "e": 30780
+    },
+    {
+     "w": "they",
+     "s": 30780,
+     "e": 30980
+    },
+    {
+     "w": "chose.",
+     "s": 30980,
+     "e": 31300
+    }
+   ]
+  },
+  {
+   "text": "That knowledge turned out to be worth more than the shelf.",
+   "s": 32420,
+   "e": 35500,
+   "words": [
+    {
+     "w": "That",
+     "s": 32420,
+     "e": 32760
+    },
+    {
+     "w": "knowledge",
+     "s": 32760,
+     "e": 33220
+    },
+    {
+     "w": "turned",
+     "s": 33220,
+     "e": 33640
+    },
+    {
+     "w": "out",
+     "s": 33640,
+     "e": 33920
+    },
+    {
+     "w": "to",
+     "s": 33920,
+     "e": 34060
+    },
+    {
+     "w": "be",
+     "s": 34060,
+     "e": 34260
+    },
+    {
+     "w": "worth",
+     "s": 34260,
+     "e": 34460
+    },
+    {
+     "w": "more",
+     "s": 34460,
+     "e": 34840
+    },
+    {
+     "w": "than",
+     "s": 34840,
+     "e": 35060
+    },
+    {
+     "w": "the",
+     "s": 35060,
+     "e": 35220
+    },
+    {
+     "w": "shelf.",
+     "s": 35220,
+     "e": 35500
+    }
+   ]
+  },
+  {
+   "text": "So the shop built a small advertising business inside its own app and its own website, and started selling the space in front of the shopper to the same suppliers who already paid for the physical shelf.",
+   "s": 36520,
+   "e": 47340,
+   "words": [
+    {
+     "w": "So",
+     "s": 36520,
+     "e": 36820
+    },
+    {
+     "w": "the",
+     "s": 36820,
+     "e": 36940
+    },
+    {
+     "w": "shop",
+     "s": 36940,
+     "e": 37080
+    },
+    {
+     "w": "built",
+     "s": 37080,
+     "e": 37300
+    },
+    {
+     "w": "a",
+     "s": 37300,
+     "e": 37480
+    },
+    {
+     "w": "small",
+     "s": 37480,
+     "e": 37740
+    },
+    {
+     "w": "advertising",
+     "s": 37740,
+     "e": 38280
+    },
+    {
+     "w": "business",
+     "s": 38280,
+     "e": 38780
+    },
+    {
+     "w": "inside",
+     "s": 38780,
+     "e": 39220
+    },
+    {
+     "w": "its",
+     "s": 39220,
+     "e": 39420
+    },
+    {
+     "w": "own",
+     "s": 39420,
+     "e": 39580
+    },
+    {
+     "w": "app",
+     "s": 39580,
+     "e": 39840
+    },
+    {
+     "w": "and",
+     "s": 39840,
+     "e": 40060
+    },
+    {
+     "w": "its",
+     "s": 40060,
+     "e": 40200
+    },
+    {
+     "w": "own",
+     "s": 40200,
+     "e": 40360
+    },
+    {
+     "w": "website,",
+     "s": 40360,
+     "e": 40820
+    },
+    {
+     "w": "and",
+     "s": 40820,
+     "e": 41400
+    },
+    {
+     "w": "started",
+     "s": 41400,
+     "e": 41720
+    },
+    {
+     "w": "selling",
+     "s": 41720,
+     "e": 42180
+    },
+    {
+     "w": "the",
+     "s": 42180,
+     "e": 42380
+    },
+    {
+     "w": "space",
+     "s": 42380,
+     "e": 42720
+    },
+    {
+     "w": "in",
+     "s": 42720,
+     "e": 42980
+    },
+    {
+     "w": "front",
+     "s": 42980,
+     "e": 43260
+    },
+    {
+     "w": "of",
+     "s": 43260,
+     "e": 43440
+    },
+    {
+     "w": "the",
+     "s": 43440,
+     "e": 43560
+    },
+    {
+     "w": "shopper",
+     "s": 43560,
+     "e": 43980
+    },
+    {
+     "w": "to",
+     "s": 43980,
+     "e": 44380
+    },
+    {
+     "w": "the",
+     "s": 44380,
+     "e": 44520
+    },
+    {
+     "w": "same",
+     "s": 44520,
+     "e": 44860
+    },
+    {
+     "w": "suppliers",
+     "s": 44860,
+     "e": 45440
+    },
+    {
+     "w": "who",
+     "s": 45440,
+     "e": 45700
+    },
+    {
+     "w": "already",
+     "s": 45700,
+     "e": 46040
+    },
+    {
+     "w": "paid",
+     "s": 46040,
+     "e": 46340
+    },
+    {
+     "w": "for",
+     "s": 46340,
+     "e": 46560
+    },
+    {
+     "w": "the",
+     "s": 46560,
+     "e": 46680
+    },
+    {
+     "w": "physical",
+     "s": 46680,
+     "e": 47000
+    },
+    {
+     "w": "shelf.",
+     "s": 47000,
+     "e": 47340
+    }
+   ]
+  },
+  {
+   "text": "The suppliers had little choice.",
+   "s": 48400,
+   "e": 50080,
+   "words": [
+    {
+     "w": "The",
+     "s": 48400,
+     "e": 48700
+    },
+    {
+     "w": "suppliers",
+     "s": 48700,
+     "e": 49140
+    },
+    {
+     "w": "had",
+     "s": 49140,
+     "e": 49420
+    },
+    {
+     "w": "little",
+     "s": 49420,
+     "e": 49620
+    },
+    {
+     "w": "choice.",
+     "s": 49620,
+     "e": 50080
+    }
+   ]
+  },
+  {
+   "text": "The alternative was to be absent at the moment of decision, in a place where every competitor was present.",
+   "s": 50740,
+   "e": 56100,
+   "words": [
+    {
+     "w": "The",
+     "s": 50740,
+     "e": 50920
+    },
+    {
+     "w": "alternative",
+     "s": 50920,
+     "e": 51200
+    },
+    {
+     "w": "was",
+     "s": 51200,
+     "e": 51600
+    },
+    {
+     "w": "to",
+     "s": 51600,
+     "e": 51740
+    },
+    {
+     "w": "be",
+     "s": 51740,
+     "e": 51860
+    },
+    {
+     "w": "absent",
+     "s": 51860,
+     "e": 52220
+    },
+    {
+     "w": "at",
+     "s": 52220,
+     "e": 52460
+    },
+    {
+     "w": "the",
+     "s": 52460,
+     "e": 52580
+    },
+    {
+     "w": "moment",
+     "s": 52580,
+     "e": 52800
+    },
+    {
+     "w": "of",
+     "s": 52800,
+     "e": 53000
+    },
+    {
+     "w": "decision,",
+     "s": 53000,
+     "e": 53380
+    },
+    {
+     "w": "in",
+     "s": 53800,
+     "e": 54040
+    },
+    {
+     "w": "a",
+     "s": 54040,
+     "e": 54160
+    },
+    {
+     "w": "place",
+     "s": 54160,
+     "e": 54340
+    },
+    {
+     "w": "where",
+     "s": 54340,
+     "e": 54580
+    },
+    {
+     "w": "every",
+     "s": 54580,
+     "e": 55000
+    },
+    {
+     "w": "competitor",
+     "s": 55000,
+     "e": 55380
+    },
+    {
+     "w": "was",
+     "s": 55380,
+     "e": 55720
+    },
+    {
+     "w": "present.",
+     "s": 55720,
+     "e": 56100
+    }
+   ]
+  },
+  {
+   "text": "This is the shape of retail media, and it is the fastest growing part of advertising for a reason that has nothing to do with creativity.",
+   "s": 57000,
+   "e": 64580,
+   "words": [
+    {
+     "w": "This",
+     "s": 57000,
+     "e": 57560
+    },
+    {
+     "w": "is",
+     "s": 57560,
+     "e": 57900
+    },
+    {
+     "w": "the",
+     "s": 57900,
+     "e": 58120
+    },
+    {
+     "w": "shape",
+     "s": 58120,
+     "e": 58360
+    },
+    {
+     "w": "of",
+     "s": 58360,
+     "e": 58580
+    },
+    {
+     "w": "retail",
+     "s": 58580,
+     "e": 59020
+    },
+    {
+     "w": "media,",
+     "s": 59020,
+     "e": 59500
+    },
+    {
+     "w": "and",
+     "s": 59920,
+     "e": 60180
+    },
+    {
+     "w": "it",
+     "s": 60180,
+     "e": 60280
+    },
+    {
+     "w": "is",
+     "s": 60280,
+     "e": 60400
+    },
+    {
+     "w": "the",
+     "s": 60400,
+     "e": 60540
+    },
+    {
+     "w": "fastest",
+     "s": 60540,
+     "e": 60900
+    },
+    {
+     "w": "growing",
+     "s": 60900,
+     "e": 61200
+    },
+    {
+     "w": "part",
+     "s": 61200,
+     "e": 61500
+    },
+    {
+     "w": "of",
+     "s": 61500,
+     "e": 61620
+    },
+    {
+     "w": "advertising",
+     "s": 61620,
+     "e": 62100
+    },
+    {
+     "w": "for",
+     "s": 62100,
+     "e": 62460
+    },
+    {
+     "w": "a",
+     "s": 62460,
+     "e": 62580
+    },
+    {
+     "w": "reason",
+     "s": 62580,
+     "e": 62800
+    },
+    {
+     "w": "that",
+     "s": 62800,
+     "e": 63080
+    },
+    {
+     "w": "has",
+     "s": 63080,
+     "e": 63260
+    },
+    {
+     "w": "nothing",
+     "s": 63260,
+     "e": 63560
+    },
+    {
+     "w": "to",
+     "s": 63560,
+     "e": 63800
+    },
+    {
+     "w": "do",
+     "s": 63800,
+     "e": 63940
+    },
+    {
+     "w": "with",
+     "s": 63940,
+     "e": 64120
+    },
+    {
+     "w": "creativity.",
+     "s": 64120,
+     "e": 64580
+    }
+   ]
+  },
+  {
+   "text": "It is advertising sold by the shop, to the seller, at the point where money changes hands, with a measurement the shop itself owns.",
+   "s": 65600,
+   "e": 73940,
+   "words": [
+    {
+     "w": "It",
+     "s": 65600,
+     "e": 65720
+    },
+    {
+     "w": "is",
+     "s": 65720,
+     "e": 65860
+    },
+    {
+     "w": "advertising",
+     "s": 65860,
+     "e": 66620
+    },
+    {
+     "w": "sold",
+     "s": 66620,
+     "e": 67100
+    },
+    {
+     "w": "by",
+     "s": 67100,
+     "e": 67360
+    },
+    {
+     "w": "the",
+     "s": 67360,
+     "e": 67520
+    },
+    {
+     "w": "shop,",
+     "s": 67520,
+     "e": 67780
+    },
+    {
+     "w": "to",
+     "s": 67780,
+     "e": 68220
+    },
+    {
+     "w": "the",
+     "s": 68220,
+     "e": 68380
+    },
+    {
+     "w": "seller,",
+     "s": 68380,
+     "e": 68680
+    },
+    {
+     "w": "at",
+     "s": 68680,
+     "e": 69320
+    },
+    {
+     "w": "the",
+     "s": 69320,
+     "e": 69440
+    },
+    {
+     "w": "point",
+     "s": 69440,
+     "e": 69660
+    },
+    {
+     "w": "where",
+     "s": 69660,
+     "e": 69860
+    },
+    {
+     "w": "money",
+     "s": 69860,
+     "e": 70140
+    },
+    {
+     "w": "changes",
+     "s": 70140,
+     "e": 70680
+    },
+    {
+     "w": "hands,",
+     "s": 70680,
+     "e": 71160
+    },
+    {
+     "w": "with",
+     "s": 71400,
+     "e": 71800
+    },
+    {
+     "w": "a",
+     "s": 71800,
+     "e": 71940
+    },
+    {
+     "w": "measurement",
+     "s": 71940,
+     "e": 72280
+    },
+    {
+     "w": "the",
+     "s": 72280,
+     "e": 72820
+    },
+    {
+     "w": "shop",
+     "s": 72820,
+     "e": 73060
+    },
+    {
+     "w": "itself",
+     "s": 73060,
+     "e": 73400
+    },
+    {
+     "w": "owns.",
+     "s": 73400,
+     "e": 73940
+    }
+   ]
+  },
+  {
+   "text": "Three things follow from that, and each of them costs somebody money.",
+   "s": 75060,
+   "e": 78420,
+   "words": [
+    {
+     "w": "Three",
+     "s": 75060,
+     "e": 75340
+    },
+    {
+     "w": "things",
+     "s": 75340,
+     "e": 75580
+    },
+    {
+     "w": "follow",
+     "s": 75580,
+     "e": 75880
+    },
+    {
+     "w": "from",
+     "s": 75880,
+     "e": 76100
+    },
+    {
+     "w": "that,",
+     "s": 76100,
+     "e": 76340
+    },
+    {
+     "w": "and",
+     "s": 76800,
+     "e": 76920
+    },
+    {
+     "w": "each",
+     "s": 76920,
+     "e": 77060
+    },
+    {
+     "w": "of",
+     "s": 77060,
+     "e": 77200
+    },
+    {
+     "w": "them",
+     "s": 77200,
+     "e": 77360
+    },
+    {
+     "w": "costs",
+     "s": 77360,
+     "e": 77640
+    },
+    {
+     "w": "somebody",
+     "s": 77640,
+     "e": 78080
+    },
+    {
+     "w": "money.",
+     "s": 78080,
+     "e": 78420
+    }
+   ]
+  },
+  {
+   "text": "First, the shelf is no longer a neutral surface.",
+   "s": 79080,
+   "e": 82240,
+   "words": [
+    {
+     "w": "First,",
+     "s": 79080,
+     "e": 79600
+    },
+    {
+     "w": "the",
+     "s": 80180,
+     "e": 80240
+    },
+    {
+     "w": "shelf",
+     "s": 80240,
+     "e": 80460
+    },
+    {
+     "w": "is",
+     "s": 80460,
+     "e": 80720
+    },
+    {
+     "w": "no",
+     "s": 80720,
+     "e": 80900
+    },
+    {
+     "w": "longer",
+     "s": 80900,
+     "e": 81160
+    },
+    {
+     "w": "a",
+     "s": 81160,
+     "e": 81270
+    },
+    {
+     "w": "neutral",
+     "s": 81380,
+     "e": 81740
+    },
+    {
+     "w": "surface.",
+     "s": 81740,
+     "e": 82240
+    }
+   ]
+  },
+  {
+   "text": "It is inventory, and inventory is priced.",
+   "s": 82940,
+   "e": 85500,
+   "words": [
+    {
+     "w": "It",
+     "s": 82940,
+     "e": 83000
+    },
+    {
+     "w": "is",
+     "s": 83000,
+     "e": 83100
+    },
+    {
+     "w": "inventory,",
+     "s": 83100,
+     "e": 83660
+    },
+    {
+     "w": "and",
+     "s": 84160,
+     "e": 84320
+    },
+    {
+     "w": "inventory",
+     "s": 84320,
+     "e": 84780
+    },
+    {
+     "w": "is",
+     "s": 84780,
+     "e": 85160
+    },
+    {
+     "w": "priced.",
+     "s": 85160,
+     "e": 85500
+    }
+   ]
+  },
+  {
+   "text": "A brand that does not pay is still on the shelf, but it is on the shelf nobody walks past.",
+   "s": 86500,
+   "e": 91320,
+   "words": [
+    {
+     "w": "A",
+     "s": 86500,
+     "e": 86640
+    },
+    {
+     "w": "brand",
+     "s": 86640,
+     "e": 86880
+    },
+    {
+     "w": "that",
+     "s": 86880,
+     "e": 87080
+    },
+    {
+     "w": "does",
+     "s": 87080,
+     "e": 87200
+    },
+    {
+     "w": "not",
+     "s": 87200,
+     "e": 87400
+    },
+    {
+     "w": "pay",
+     "s": 87400,
+     "e": 87660
+    },
+    {
+     "w": "is",
+     "s": 87660,
+     "e": 87880
+    },
+    {
+     "w": "still",
+     "s": 87880,
+     "e": 88140
+    },
+    {
+     "w": "on",
+     "s": 88140,
+     "e": 88280
+    },
+    {
+     "w": "the",
+     "s": 88280,
+     "e": 88420
+    },
+    {
+     "w": "shelf,",
+     "s": 88420,
+     "e": 88720
+    },
+    {
+     "w": "but",
+     "s": 89120,
+     "e": 89280
+    },
+    {
+     "w": "it",
+     "s": 89280,
+     "e": 89400
+    },
+    {
+     "w": "is",
+     "s": 89400,
+     "e": 89500
+    },
+    {
+     "w": "on",
+     "s": 89500,
+     "e": 89620
+    },
+    {
+     "w": "the",
+     "s": 89620,
+     "e": 89760
+    },
+    {
+     "w": "shelf",
+     "s": 89760,
+     "e": 90040
+    },
+    {
+     "w": "nobody",
+     "s": 90040,
+     "e": 90500
+    },
+    {
+     "w": "walks",
+     "s": 90500,
+     "e": 90960
+    },
+    {
+     "w": "past.",
+     "s": 90960,
+     "e": 91320
+    }
+   ]
+  },
+  {
+   "text": "Second, the shop is now both the landlord and the referee.",
+   "s": 92640,
+   "e": 95740,
+   "words": [
+    {
+     "w": "Second,",
+     "s": 92640,
+     "e": 92960
+    },
+    {
+     "w": "the",
+     "s": 93300,
+     "e": 93420
+    },
+    {
+     "w": "shop",
+     "s": 93420,
+     "e": 93620
+    },
+    {
+     "w": "is",
+     "s": 93620,
+     "e": 93840
+    },
+    {
+     "w": "now",
+     "s": 93840,
+     "e": 94100
+    },
+    {
+     "w": "both",
+     "s": 94100,
+     "e": 94320
+    },
+    {
+     "w": "the",
+     "s": 94320,
+     "e": 94400
+    },
+    {
+     "w": "landlord",
+     "s": 94480,
+     "e": 94900
+    },
+    {
+     "w": "and",
+     "s": 94900,
+     "e": 95340
+    },
+    {
+     "w": "the",
+     "s": 95340,
+     "e": 95500
+    },
+    {
+     "w": "referee.",
+     "s": 95500,
+     "e": 95740
+    }
+   ]
+  },
+  {
+   "text": "It decides which products are recommended, and it sells the recommendation, and those two jobs do not sit comfortably in one hand.",
+   "s": 96640,
+   "e": 104080,
+   "words": [
+    {
+     "w": "It",
+     "s": 96640,
+     "e": 96860
+    },
+    {
+     "w": "decides",
+     "s": 96860,
+     "e": 97320
+    },
+    {
+     "w": "which",
+     "s": 97320,
+     "e": 97640
+    },
+    {
+     "w": "products",
+     "s": 97640,
+     "e": 98120
+    },
+    {
+     "w": "are",
+     "s": 98120,
+     "e": 98300
+    },
+    {
+     "w": "recommended,",
+     "s": 98300,
+     "e": 98700
+    },
+    {
+     "w": "and",
+     "s": 99220,
+     "e": 99380
+    },
+    {
+     "w": "it",
+     "s": 99380,
+     "e": 99500
+    },
+    {
+     "w": "sells",
+     "s": 99500,
+     "e": 99740
+    },
+    {
+     "w": "the",
+     "s": 99740,
+     "e": 99940
+    },
+    {
+     "w": "recommendation,",
+     "s": 99940,
+     "e": 100480
+    },
+    {
+     "w": "and",
+     "s": 101100,
+     "e": 101260
+    },
+    {
+     "w": "those",
+     "s": 101260,
+     "e": 101440
+    },
+    {
+     "w": "two",
+     "s": 101440,
+     "e": 101660
+    },
+    {
+     "w": "jobs",
+     "s": 101660,
+     "e": 102020
+    },
+    {
+     "w": "do",
+     "s": 102020,
+     "e": 102260
+    },
+    {
+     "w": "not",
+     "s": 102260,
+     "e": 102500
+    },
+    {
+     "w": "sit",
+     "s": 102500,
+     "e": 102820
+    },
+    {
+     "w": "comfortably",
+     "s": 102820,
+     "e": 103340
+    },
+    {
+     "w": "in",
+     "s": 103340,
+     "e": 103620
+    },
+    {
+     "w": "one",
+     "s": 103620,
+     "e": 103780
+    },
+    {
+     "w": "hand.",
+     "s": 103780,
+     "e": 104080
+    }
+   ]
+  },
+  {
+   "text": "Third, the supplier's own customer data gets weaker every year, because the shop keeps the relationship and shares only the summary.",
+   "s": 104940,
+   "e": 112680,
+   "words": [
+    {
+     "w": "Third,",
+     "s": 104940,
+     "e": 105580
+    },
+    {
+     "w": "the",
+     "s": 105880,
+     "e": 105920
+    },
+    {
+     "w": "supplier's",
+     "s": 105920,
+     "e": 106480
+    },
+    {
+     "w": "own",
+     "s": 106480,
+     "e": 106680
+    },
+    {
+     "w": "customer",
+     "s": 106680,
+     "e": 107120
+    },
+    {
+     "w": "data",
+     "s": 107120,
+     "e": 107440
+    },
+    {
+     "w": "gets",
+     "s": 107440,
+     "e": 107720
+    },
+    {
+     "w": "weaker",
+     "s": 107720,
+     "e": 108040
+    },
+    {
+     "w": "every",
+     "s": 108040,
+     "e": 108440
+    },
+    {
+     "w": "year,",
+     "s": 108440,
+     "e": 108800
+    },
+    {
+     "w": "because",
+     "s": 108800,
+     "e": 109380
+    },
+    {
+     "w": "the",
+     "s": 109380,
+     "e": 109580
+    },
+    {
+     "w": "shop",
+     "s": 109580,
+     "e": 109760
+    },
+    {
+     "w": "keeps",
+     "s": 109760,
+     "e": 110120
+    },
+    {
+     "w": "the",
+     "s": 110120,
+     "e": 110320
+    },
+    {
+     "w": "relationship",
+     "s": 110320,
+     "e": 110860
+    },
+    {
+     "w": "and",
+     "s": 110860,
+     "e": 111420
+    },
+    {
+     "w": "shares",
+     "s": 111420,
+     "e": 111740
+    },
+    {
+     "w": "only",
+     "s": 111740,
+     "e": 112100
+    },
+    {
+     "w": "the",
+     "s": 112100,
+     "e": 112320
+    },
+    {
+     "w": "summary.",
+     "s": 112320,
+     "e": 112680
+    }
+   ]
+  },
+  {
+   "text": "None of this is dishonest.",
+   "s": 113800,
+   "e": 114760,
+   "words": [
+    {
+     "w": "None",
+     "s": 113800,
+     "e": 113860
+    },
+    {
+     "w": "of",
+     "s": 113860,
+     "e": 114000
+    },
+    {
+     "w": "this",
+     "s": 114000,
+     "e": 114120
+    },
+    {
+     "w": "is",
+     "s": 114120,
+     "e": 114280
+    },
+    {
+     "w": "dishonest.",
+     "s": 114280,
+     "e": 114760
+    }
+   ]
+  },
+  {
+   "text": "It is a business discovering that the most valuable thing it owns is the moment before a purchase, and then charging for that moment.",
+   "s": 115540,
+   "e": 122900,
+   "words": [
+    {
+     "w": "It",
+     "s": 115540,
+     "e": 115640
+    },
+    {
+     "w": "is",
+     "s": 115640,
+     "e": 115740
+    },
+    {
+     "w": "a",
+     "s": 115740,
+     "e": 115880
+    },
+    {
+     "w": "business",
+     "s": 115880,
+     "e": 116180
+    },
+    {
+     "w": "discovering",
+     "s": 116180,
+     "e": 116720
+    },
+    {
+     "w": "that",
+     "s": 116720,
+     "e": 117020
+    },
+    {
+     "w": "the",
+     "s": 117020,
+     "e": 117120
+    },
+    {
+     "w": "most",
+     "s": 117120,
+     "e": 117300
+    },
+    {
+     "w": "valuable",
+     "s": 117300,
+     "e": 117800
+    },
+    {
+     "w": "thing",
+     "s": 117800,
+     "e": 118080
+    },
+    {
+     "w": "it",
+     "s": 118080,
+     "e": 118200
+    },
+    {
+     "w": "owns",
+     "s": 118200,
+     "e": 118500
+    },
+    {
+     "w": "is",
+     "s": 118500,
+     "e": 119140
+    },
+    {
+     "w": "the",
+     "s": 119140,
+     "e": 119320
+    },
+    {
+     "w": "moment",
+     "s": 119320,
+     "e": 119640
+    },
+    {
+     "w": "before",
+     "s": 119640,
+     "e": 120140
+    },
+    {
+     "w": "a",
+     "s": 120140,
+     "e": 120320
+    },
+    {
+     "w": "purchase,",
+     "s": 120320,
+     "e": 120660
+    },
+    {
+     "w": "and",
+     "s": 121340,
+     "e": 121600
+    },
+    {
+     "w": "then",
+     "s": 121600,
+     "e": 121780
+    },
+    {
+     "w": "charging",
+     "s": 121780,
+     "e": 122160
+    },
+    {
+     "w": "for",
+     "s": 122160,
+     "e": 122440
+    },
+    {
+     "w": "that",
+     "s": 122440,
+     "e": 122580
+    },
+    {
+     "w": "moment.",
+     "s": 122580,
+     "e": 122900
+    }
+   ]
+  },
+  {
+   "text": "The mistake a brand makes is treating retail media as a cheap channel with good conversion.",
+   "s": 123580,
+   "e": 130020,
+   "words": [
+    {
+     "w": "The",
+     "s": 123580,
+     "e": 123660
+    },
+    {
+     "w": "mistake",
+     "s": 123660,
+     "e": 124180
+    },
+    {
+     "w": "a",
+     "s": 124180,
+     "e": 124440
+    },
+    {
+     "w": "brand",
+     "s": 124440,
+     "e": 124840
+    },
+    {
+     "w": "makes",
+     "s": 124840,
+     "e": 125300
+    },
+    {
+     "w": "is",
+     "s": 125300,
+     "e": 125820
+    },
+    {
+     "w": "treating",
+     "s": 125820,
+     "e": 126260
+    },
+    {
+     "w": "retail",
+     "s": 126260,
+     "e": 126960
+    },
+    {
+     "w": "media",
+     "s": 126960,
+     "e": 127440
+    },
+    {
+     "w": "as",
+     "s": 127440,
+     "e": 127860
+    },
+    {
+     "w": "a",
+     "s": 127860,
+     "e": 128000
+    },
+    {
+     "w": "cheap",
+     "s": 128000,
+     "e": 128340
+    },
+    {
+     "w": "channel",
+     "s": 128340,
+     "e": 128820
+    },
+    {
+     "w": "with",
+     "s": 128820,
+     "e": 129200
+    },
+    {
+     "w": "good",
+     "s": 129200,
+     "e": 129420
+    },
+    {
+     "w": "conversion.",
+     "s": 129420,
+     "e": 130020
+    }
+   ]
+  },
+  {
+   "text": "It is rent.",
+   "s": 130020,
+   "e": 131460,
+   "words": [
+    {
+     "w": "It",
+     "s": 130020,
+     "e": 130980
+    },
+    {
+     "w": "is",
+     "s": 130980,
+     "e": 131100
+    },
+    {
+     "w": "rent.",
+     "s": 131100,
+     "e": 131460
+    }
+   ]
+  },
+  {
+   "text": "And rent rises when the tenant has nowhere else to go.",
+   "s": 132080,
+   "e": 135740,
+   "words": [
+    {
+     "w": "And",
+     "s": 132080,
+     "e": 132340
+    },
+    {
+     "w": "rent",
+     "s": 132340,
+     "e": 132560
+    },
+    {
+     "w": "rises",
+     "s": 132560,
+     "e": 133100
+    },
+    {
+     "w": "when",
+     "s": 133100,
+     "e": 133680
+    },
+    {
+     "w": "the",
+     "s": 133680,
+     "e": 133820
+    },
+    {
+     "w": "tenant",
+     "s": 133820,
+     "e": 134120
+    },
+    {
+     "w": "has",
+     "s": 134120,
+     "e": 134640
+    },
+    {
+     "w": "nowhere",
+     "s": 134640,
+     "e": 134940
+    },
+    {
+     "w": "else",
+     "s": 134940,
+     "e": 135300
+    },
+    {
+     "w": "to",
+     "s": 135300,
+     "e": 135520
+    },
+    {
+     "w": "go.",
+     "s": 135520,
+     "e": 135740
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "aisle",
+   "en": "the walkway between shelves in a shop",
+   "ar": "ممر بين الرفوف",
+   "ex": "the aisle it had been giving away for nothing"
+  },
+  {
+   "w": "supplier",
+   "en": "the company that makes or provides the goods",
+   "ar": "مورّد",
+   "ex": "to the same suppliers who already paid for the physical shelf"
+  },
+  {
+   "w": "inventory",
+   "en": "the stock a business holds and can sell",
+   "ar": "مخزون",
+   "ex": "It is inventory, and inventory is priced."
+  },
+  {
+   "w": "landlord",
+   "en": "the owner who charges others to use the space",
+   "ar": "مالك العقار",
+   "ex": "the shop is now both the landlord and the referee"
+  },
+  {
+   "w": "referee",
+   "en": "the person who enforces the rules of a contest",
+   "ar": "حكم",
+   "ex": "the shop is now both the landlord and the referee"
+  },
+  {
+   "w": "tenant",
+   "en": "the one who pays to use somebody else's space",
+   "ar": "مستأجر",
+   "ex": "rent rises when the tenant has nowhere else to go"
+  },
+  {
+   "w": "neutral",
+   "en": "not taking sides",
+   "ar": "محايد",
+   "ex": "the shelf is no longer a neutral surface"
+  },
+  {
+   "w": "conversion",
+   "en": "the moment a viewer becomes a buyer",
+   "ar": "تحويل إلى شراء",
+   "ex": "a cheap channel with good conversion"
+  },
+  {
+   "w": "certainty",
+   "en": "the state of being sure",
+   "ar": "يقين",
+   "ex": "with more certainty than any advertising company"
+  },
+  {
+   "w": "recommendation",
+   "en": "a suggestion that something is worth choosing",
+   "ar": "توصية",
+   "ex": "it sells the recommendation"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the shop discover it owned?",
+   "options": [
+    "a) The moment before a purchase, and the knowledge of who was in the aisle",
+    "b) A new kind of product",
+    "c) A cheaper way to print coupons"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why do suppliers have little choice but to buy the space?",
+   "options": [
+    "a) Because the shop refuses to stock their products",
+    "b) Because the alternative is to be absent where every competitor is present",
+    "c) Because the law requires it"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What mistake does the piece warn brands about?",
+   "options": [
+    "a) Spending too little on creativity",
+    "b) Ignoring the physical shelf",
+    "c) Treating retail media as a cheap channel rather than as rent"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.47,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 136.12,
+  "word_count": 376
+ }
+}
