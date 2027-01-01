@@ -1679,6 +1679,20 @@
    "audio": "audio/c1-the-coupon-that-expires-in-the-mind.mp3",
    "audioSha256": "ae2679b211df58035551bea38179314a3341472c0096179863a96ece29beae99",
    "image": "images/c1-the-coupon-that-expires-in-the-mind.jpg"
+  },
+  {
+   "id": "c1-the-brand-that-rents-its-own-name",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Brand That Rents Its Own Name",
+   "category": "Deep Dive",
+   "date": "2027-01-01",
+   "words": 329,
+   "durationS": 125.28,
+   "file": "articles/c1-the-brand-that-rents-its-own-name.json",
+   "audio": "audio/c1-the-brand-that-rents-its-own-name.mp3",
+   "audioSha256": "cd7057f4c79a0e8ddb91eae5824fb94fd735ca3504dadecb7f55a1a1eeed8005",
+   "image": "images/c1-the-brand-that-rents-its-own-name.jpg"
   }
  ],
  "books": [
@@ -1846,5 +1860,5 @@
   }
  ],
  "updatedAt": "2027-01-01",
- "version": 121
+ "version": 122
 }
