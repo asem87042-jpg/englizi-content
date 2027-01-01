@@ -1,0 +1,1907 @@
+{
+ "id": "c1-the-brand-that-rents-its-own-name",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Brand That Rents Its Own Name",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-brand-that-rents-its-own-name.mp3",
+ "duration_s": 125.28,
+ "sentences": [
+  {
+   "text": "The Brand That Rents Its Own Name",
+   "s": 0,
+   "e": 2680,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 380
+    },
+    {
+     "w": "Brand",
+     "s": 380,
+     "e": 820
+    },
+    {
+     "w": "That",
+     "s": 820,
+     "e": 1240
+    },
+    {
+     "w": "Rents",
+     "s": 1240,
+     "e": 1640
+    },
+    {
+     "w": "Its",
+     "s": 1640,
+     "e": 1900
+    },
+    {
+     "w": "Own",
+     "s": 1900,
+     "e": 2180
+    },
+    {
+     "w": "Name",
+     "s": 2180,
+     "e": 2680
+    }
+   ]
+  },
+  {
+   "text": "A company builds a name over twenty years and then discovers it can charge for the name alone.",
+   "s": 4020,
+   "e": 9760,
+   "words": [
+    {
+     "w": "A",
+     "s": 4020,
+     "e": 4120
+    },
+    {
+     "w": "company",
+     "s": 4120,
+     "e": 4400
+    },
+    {
+     "w": "builds",
+     "s": 4400,
+     "e": 4900
+    },
+    {
+     "w": "a",
+     "s": 4900,
+     "e": 5100
+    },
+    {
+     "w": "name",
+     "s": 5100,
+     "e": 5320
+    },
+    {
+     "w": "over",
+     "s": 5320,
+     "e": 5620
+    },
+    {
+     "w": "twenty",
+     "s": 5620,
+     "e": 5830
+    },
+    {
+     "w": "years",
+     "s": 6040,
+     "e": 6520
+    },
+    {
+     "w": "and",
+     "s": 6960,
+     "e": 7180
+    },
+    {
+     "w": "then",
+     "s": 7180,
+     "e": 7360
+    },
+    {
+     "w": "discovers",
+     "s": 7360,
+     "e": 7800
+    },
+    {
+     "w": "it",
+     "s": 7800,
+     "e": 8100
+    },
+    {
+     "w": "can",
+     "s": 8100,
+     "e": 8260
+    },
+    {
+     "w": "charge",
+     "s": 8260,
+     "e": 8640
+    },
+    {
+     "w": "for",
+     "s": 8640,
+     "e": 8940
+    },
+    {
+     "w": "the",
+     "s": 8940,
+     "e": 9100
+    },
+    {
+     "w": "name",
+     "s": 9100,
+     "e": 9360
+    },
+    {
+     "w": "alone.",
+     "s": 9360,
+     "e": 9760
+    }
+   ]
+  },
+  {
+   "text": "The mechanism is licensing, and it looks like free money from the inside.",
+   "s": 11000,
+   "e": 15380,
+   "words": [
+    {
+     "w": "The",
+     "s": 11000,
+     "e": 11120
+    },
+    {
+     "w": "mechanism",
+     "s": 11120,
+     "e": 11480
+    },
+    {
+     "w": "is",
+     "s": 11480,
+     "e": 11880
+    },
+    {
+     "w": "licensing,",
+     "s": 11880,
+     "e": 12440
+    },
+    {
+     "w": "and",
+     "s": 13060,
+     "e": 13200
+    },
+    {
+     "w": "it",
+     "s": 13200,
+     "e": 13340
+    },
+    {
+     "w": "looks",
+     "s": 13340,
+     "e": 13620
+    },
+    {
+     "w": "like",
+     "s": 13620,
+     "e": 13980
+    },
+    {
+     "w": "free",
+     "s": 13980,
+     "e": 14380
+    },
+    {
+     "w": "money",
+     "s": 14380,
+     "e": 14640
+    },
+    {
+     "w": "from",
+     "s": 14640,
+     "e": 14860
+    },
+    {
+     "w": "the",
+     "s": 14860,
+     "e": 15020
+    },
+    {
+     "w": "inside.",
+     "s": 15020,
+     "e": 15380
+    }
+   ]
+  },
+  {
+   "text": "Somebody else makes the product, somebody else takes the risk, and the brand collects a percentage of every sale for doing nothing but being known.",
+   "s": 16280,
+   "e": 24940,
+   "words": [
+    {
+     "w": "Somebody",
+     "s": 16280,
+     "e": 16560
+    },
+    {
+     "w": "else",
+     "s": 16560,
+     "e": 16840
+    },
+    {
+     "w": "makes",
+     "s": 16840,
+     "e": 17160
+    },
+    {
+     "w": "the",
+     "s": 17160,
+     "e": 17400
+    },
+    {
+     "w": "product,",
+     "s": 17400,
+     "e": 17780
+    },
+    {
+     "w": "somebody",
+     "s": 18220,
+     "e": 18480
+    },
+    {
+     "w": "else",
+     "s": 18480,
+     "e": 18800
+    },
+    {
+     "w": "takes",
+     "s": 18800,
+     "e": 19080
+    },
+    {
+     "w": "the",
+     "s": 19080,
+     "e": 19380
+    },
+    {
+     "w": "risk,",
+     "s": 19380,
+     "e": 19680
+    },
+    {
+     "w": "and",
+     "s": 20220,
+     "e": 20400
+    },
+    {
+     "w": "the",
+     "s": 20400,
+     "e": 20540
+    },
+    {
+     "w": "brand",
+     "s": 20540,
+     "e": 20900
+    },
+    {
+     "w": "collects",
+     "s": 20900,
+     "e": 21240
+    },
+    {
+     "w": "a",
+     "s": 21240,
+     "e": 21480
+    },
+    {
+     "w": "percentage",
+     "s": 21480,
+     "e": 21860
+    },
+    {
+     "w": "of",
+     "s": 21860,
+     "e": 22140
+    },
+    {
+     "w": "every",
+     "s": 22140,
+     "e": 22540
+    },
+    {
+     "w": "sale",
+     "s": 22540,
+     "e": 22880
+    },
+    {
+     "w": "for",
+     "s": 22880,
+     "e": 23180
+    },
+    {
+     "w": "doing",
+     "s": 23180,
+     "e": 23480
+    },
+    {
+     "w": "nothing",
+     "s": 23480,
+     "e": 23880
+    },
+    {
+     "w": "but",
+     "s": 23880,
+     "e": 24340
+    },
+    {
+     "w": "being",
+     "s": 24340,
+     "e": 24640
+    },
+    {
+     "w": "known.",
+     "s": 24640,
+     "e": 24940
+    }
+   ]
+  },
+  {
+   "text": "The appeal is obvious in a year when growth is hard to find.",
+   "s": 26120,
+   "e": 30460,
+   "words": [
+    {
+     "w": "The",
+     "s": 26120,
+     "e": 26500
+    },
+    {
+     "w": "appeal",
+     "s": 26500,
+     "e": 26860
+    },
+    {
+     "w": "is",
+     "s": 26860,
+     "e": 27200
+    },
+    {
+     "w": "obvious",
+     "s": 27200,
+     "e": 27720
+    },
+    {
+     "w": "in",
+     "s": 27720,
+     "e": 28480
+    },
+    {
+     "w": "a",
+     "s": 28480,
+     "e": 28620
+    },
+    {
+     "w": "year",
+     "s": 28620,
+     "e": 28820
+    },
+    {
+     "w": "when",
+     "s": 28820,
+     "e": 29080
+    },
+    {
+     "w": "growth",
+     "s": 29080,
+     "e": 29360
+    },
+    {
+     "w": "is",
+     "s": 29360,
+     "e": 29560
+    },
+    {
+     "w": "hard",
+     "s": 29560,
+     "e": 29740
+    },
+    {
+     "w": "to",
+     "s": 29740,
+     "e": 29900
+    },
+    {
+     "w": "find.",
+     "s": 29900,
+     "e": 30460
+    }
+   ]
+  },
+  {
+   "text": "A licence adds revenue without adding a factory, a team, or a liability on the balance sheet.",
+   "s": 31180,
+   "e": 37000,
+   "words": [
+    {
+     "w": "A",
+     "s": 31180,
+     "e": 31260
+    },
+    {
+     "w": "licence",
+     "s": 31260,
+     "e": 31340
+    },
+    {
+     "w": "adds",
+     "s": 31500,
+     "e": 32040
+    },
+    {
+     "w": "revenue",
+     "s": 32040,
+     "e": 32500
+    },
+    {
+     "w": "without",
+     "s": 32500,
+     "e": 32880
+    },
+    {
+     "w": "adding",
+     "s": 32880,
+     "e": 33220
+    },
+    {
+     "w": "a",
+     "s": 33220,
+     "e": 33380
+    },
+    {
+     "w": "factory,",
+     "s": 33380,
+     "e": 33780
+    },
+    {
+     "w": "a",
+     "s": 34260,
+     "e": 34400
+    },
+    {
+     "w": "team,",
+     "s": 34400,
+     "e": 34800
+    },
+    {
+     "w": "or",
+     "s": 35100,
+     "e": 35400
+    },
+    {
+     "w": "a",
+     "s": 35400,
+     "e": 35560
+    },
+    {
+     "w": "liability",
+     "s": 35560,
+     "e": 35980
+    },
+    {
+     "w": "on",
+     "s": 35980,
+     "e": 36300
+    },
+    {
+     "w": "the",
+     "s": 36300,
+     "e": 36420
+    },
+    {
+     "w": "balance",
+     "s": 36420,
+     "e": 36660
+    },
+    {
+     "w": "sheet.",
+     "s": 36660,
+     "e": 37000
+    }
+   ]
+  },
+  {
+   "text": "It also adds a promise the brand now has to keep in a place it does not control.",
+   "s": 37720,
+   "e": 43040,
+   "words": [
+    {
+     "w": "It",
+     "s": 37720,
+     "e": 38080
+    },
+    {
+     "w": "also",
+     "s": 38080,
+     "e": 38380
+    },
+    {
+     "w": "adds",
+     "s": 38380,
+     "e": 38660
+    },
+    {
+     "w": "a",
+     "s": 38660,
+     "e": 38840
+    },
+    {
+     "w": "promise",
+     "s": 38840,
+     "e": 39260
+    },
+    {
+     "w": "the",
+     "s": 39260,
+     "e": 39820
+    },
+    {
+     "w": "brand",
+     "s": 39820,
+     "e": 40100
+    },
+    {
+     "w": "now",
+     "s": 40100,
+     "e": 40360
+    },
+    {
+     "w": "has",
+     "s": 40360,
+     "e": 40580
+    },
+    {
+     "w": "to",
+     "s": 40580,
+     "e": 40780
+    },
+    {
+     "w": "keep",
+     "s": 40780,
+     "e": 41060
+    },
+    {
+     "w": "in",
+     "s": 41060,
+     "e": 41260
+    },
+    {
+     "w": "a",
+     "s": 41260,
+     "e": 41400
+    },
+    {
+     "w": "place",
+     "s": 41400,
+     "e": 41660
+    },
+    {
+     "w": "it",
+     "s": 41660,
+     "e": 42020
+    },
+    {
+     "w": "does",
+     "s": 42020,
+     "e": 42280
+    },
+    {
+     "w": "not",
+     "s": 42280,
+     "e": 42500
+    },
+    {
+     "w": "control.",
+     "s": 42500,
+     "e": 43040
+    }
+   ]
+  },
+  {
+   "text": "That is the part the spreadsheet does not show.",
+   "s": 43860,
+   "e": 46620,
+   "words": [
+    {
+     "w": "That",
+     "s": 43860,
+     "e": 44280
+    },
+    {
+     "w": "is",
+     "s": 44280,
+     "e": 44500
+    },
+    {
+     "w": "the",
+     "s": 44500,
+     "e": 44680
+    },
+    {
+     "w": "part",
+     "s": 44680,
+     "e": 44920
+    },
+    {
+     "w": "the",
+     "s": 44920,
+     "e": 45160
+    },
+    {
+     "w": "spreadsheet",
+     "s": 45160,
+     "e": 45700
+    },
+    {
+     "w": "does",
+     "s": 45700,
+     "e": 45980
+    },
+    {
+     "w": "not",
+     "s": 45980,
+     "e": 46260
+    },
+    {
+     "w": "show.",
+     "s": 46260,
+     "e": 46620
+    }
+   ]
+  },
+  {
+   "text": "A name is a set of expectations, and every product that carries it either confirms those expectations or quietly spends them.",
+   "s": 47640,
+   "e": 56100,
+   "words": [
+    {
+     "w": "A",
+     "s": 47640,
+     "e": 47860
+    },
+    {
+     "w": "name",
+     "s": 47860,
+     "e": 48140
+    },
+    {
+     "w": "is",
+     "s": 48140,
+     "e": 48400
+    },
+    {
+     "w": "a",
+     "s": 48400,
+     "e": 48580
+    },
+    {
+     "w": "set",
+     "s": 48580,
+     "e": 48780
+    },
+    {
+     "w": "of",
+     "s": 48780,
+     "e": 48900
+    },
+    {
+     "w": "expectations,",
+     "s": 48900,
+     "e": 49680
+    },
+    {
+     "w": "and",
+     "s": 50300,
+     "e": 50540
+    },
+    {
+     "w": "every",
+     "s": 50540,
+     "e": 50760
+    },
+    {
+     "w": "product",
+     "s": 50760,
+     "e": 51100
+    },
+    {
+     "w": "that",
+     "s": 51100,
+     "e": 51300
+    },
+    {
+     "w": "carries",
+     "s": 51300,
+     "e": 51640
+    },
+    {
+     "w": "it",
+     "s": 51640,
+     "e": 52000
+    },
+    {
+     "w": "either",
+     "s": 52000,
+     "e": 52380
+    },
+    {
+     "w": "confirms",
+     "s": 52380,
+     "e": 53020
+    },
+    {
+     "w": "those",
+     "s": 53020,
+     "e": 53280
+    },
+    {
+     "w": "expectations",
+     "s": 53280,
+     "e": 54040
+    },
+    {
+     "w": "or",
+     "s": 54040,
+     "e": 54780
+    },
+    {
+     "w": "quietly",
+     "s": 54780,
+     "e": 55220
+    },
+    {
+     "w": "spends",
+     "s": 55220,
+     "e": 55700
+    },
+    {
+     "w": "them.",
+     "s": 55700,
+     "e": 56100
+    }
+   ]
+  },
+  {
+   "text": "The licensee has an incentive that the brand does not share.",
+   "s": 56100,
+   "e": 60280,
+   "words": [
+    {
+     "w": "The",
+     "s": 56100,
+     "e": 57300
+    },
+    {
+     "w": "licensee",
+     "s": 57300,
+     "e": 57740
+    },
+    {
+     "w": "has",
+     "s": 57740,
+     "e": 58160
+    },
+    {
+     "w": "an",
+     "s": 58160,
+     "e": 58300
+    },
+    {
+     "w": "incentive",
+     "s": 58300,
+     "e": 58700
+    },
+    {
+     "w": "that",
+     "s": 58700,
+     "e": 59000
+    },
+    {
+     "w": "the",
+     "s": 59000,
+     "e": 59160
+    },
+    {
+     "w": "brand",
+     "s": 59160,
+     "e": 59480
+    },
+    {
+     "w": "does",
+     "s": 59480,
+     "e": 59660
+    },
+    {
+     "w": "not",
+     "s": 59660,
+     "e": 59920
+    },
+    {
+     "w": "share.",
+     "s": 59920,
+     "e": 60280
+    }
+   ]
+  },
+  {
+   "text": "They earn on volume, in the shortest possible time, from customers who arrived because of a promise somebody else made.",
+   "s": 61200,
+   "e": 67980,
+   "words": [
+    {
+     "w": "They",
+     "s": 61200,
+     "e": 61240
+    },
+    {
+     "w": "earn",
+     "s": 61240,
+     "e": 61500
+    },
+    {
+     "w": "on",
+     "s": 61500,
+     "e": 61720
+    },
+    {
+     "w": "volume,",
+     "s": 61720,
+     "e": 62240
+    },
+    {
+     "w": "in",
+     "s": 62240,
+     "e": 62700
+    },
+    {
+     "w": "the",
+     "s": 62700,
+     "e": 62840
+    },
+    {
+     "w": "shortest",
+     "s": 62840,
+     "e": 63180
+    },
+    {
+     "w": "possible",
+     "s": 63180,
+     "e": 63700
+    },
+    {
+     "w": "time,",
+     "s": 63700,
+     "e": 64180
+    },
+    {
+     "w": "from",
+     "s": 64180,
+     "e": 64860
+    },
+    {
+     "w": "customers",
+     "s": 64860,
+     "e": 65320
+    },
+    {
+     "w": "who",
+     "s": 65320,
+     "e": 65560
+    },
+    {
+     "w": "arrived",
+     "s": 65560,
+     "e": 65920
+    },
+    {
+     "w": "because",
+     "s": 65920,
+     "e": 66300
+    },
+    {
+     "w": "of",
+     "s": 66300,
+     "e": 66440
+    },
+    {
+     "w": "a",
+     "s": 66440,
+     "e": 66560
+    },
+    {
+     "w": "promise",
+     "s": 66560,
+     "e": 66900
+    },
+    {
+     "w": "somebody",
+     "s": 66900,
+     "e": 67280
+    },
+    {
+     "w": "else",
+     "s": 67280,
+     "e": 67580
+    },
+    {
+     "w": "made.",
+     "s": 67580,
+     "e": 67980
+    }
+   ]
+  },
+  {
+   "text": "When quality slips, the licensee loses a contract and the brand loses the reason people trusted it.",
+   "s": 69060,
+   "e": 76220,
+   "words": [
+    {
+     "w": "When",
+     "s": 69060,
+     "e": 69220
+    },
+    {
+     "w": "quality",
+     "s": 69220,
+     "e": 69640
+    },
+    {
+     "w": "slips,",
+     "s": 69640,
+     "e": 70080
+    },
+    {
+     "w": "the",
+     "s": 70700,
+     "e": 70740
+    },
+    {
+     "w": "licensee",
+     "s": 70740,
+     "e": 71180
+    },
+    {
+     "w": "loses",
+     "s": 71180,
+     "e": 71700
+    },
+    {
+     "w": "a",
+     "s": 71700,
+     "e": 71960
+    },
+    {
+     "w": "contract",
+     "s": 71960,
+     "e": 72520
+    },
+    {
+     "w": "and",
+     "s": 72520,
+     "e": 73180
+    },
+    {
+     "w": "the",
+     "s": 73180,
+     "e": 73300
+    },
+    {
+     "w": "brand",
+     "s": 73300,
+     "e": 73740
+    },
+    {
+     "w": "loses",
+     "s": 73740,
+     "e": 74420
+    },
+    {
+     "w": "the",
+     "s": 74420,
+     "e": 74720
+    },
+    {
+     "w": "reason",
+     "s": 74720,
+     "e": 75080
+    },
+    {
+     "w": "people",
+     "s": 75080,
+     "e": 75420
+    },
+    {
+     "w": "trusted",
+     "s": 75420,
+     "e": 75680
+    },
+    {
+     "w": "it.",
+     "s": 75940,
+     "e": 76220
+    }
+   ]
+  },
+  {
+   "text": "The damage is slow and it is not visible in the quarter it happens.",
+   "s": 77060,
+   "e": 81180,
+   "words": [
+    {
+     "w": "The",
+     "s": 77060,
+     "e": 77360
+    },
+    {
+     "w": "damage",
+     "s": 77360,
+     "e": 77700
+    },
+    {
+     "w": "is",
+     "s": 77700,
+     "e": 78000
+    },
+    {
+     "w": "slow",
+     "s": 78000,
+     "e": 78440
+    },
+    {
+     "w": "and",
+     "s": 78440,
+     "e": 79160
+    },
+    {
+     "w": "it",
+     "s": 79160,
+     "e": 79260
+    },
+    {
+     "w": "is",
+     "s": 79260,
+     "e": 79400
+    },
+    {
+     "w": "not",
+     "s": 79400,
+     "e": 79620
+    },
+    {
+     "w": "visible",
+     "s": 79620,
+     "e": 80000
+    },
+    {
+     "w": "in",
+     "s": 80000,
+     "e": 80240
+    },
+    {
+     "w": "the",
+     "s": 80240,
+     "e": 80360
+    },
+    {
+     "w": "quarter",
+     "s": 80360,
+     "e": 80600
+    },
+    {
+     "w": "it",
+     "s": 80600,
+     "e": 80780
+    },
+    {
+     "w": "happens.",
+     "s": 80780,
+     "e": 81180
+    }
+   ]
+  },
+  {
+   "text": "It shows up years later, as a customer who cannot say why they stopped choosing the product, only that it stopped feeling like the same thing.",
+   "s": 81180,
+   "e": 90060,
+   "words": [
+    {
+     "w": "It",
+     "s": 81180,
+     "e": 82200
+    },
+    {
+     "w": "shows",
+     "s": 82200,
+     "e": 82400
+    },
+    {
+     "w": "up",
+     "s": 82400,
+     "e": 82640
+    },
+    {
+     "w": "years",
+     "s": 82640,
+     "e": 82920
+    },
+    {
+     "w": "later,",
+     "s": 82920,
+     "e": 83400
+    },
+    {
+     "w": "as",
+     "s": 83400,
+     "e": 84060
+    },
+    {
+     "w": "a",
+     "s": 84060,
+     "e": 84220
+    },
+    {
+     "w": "customer",
+     "s": 84220,
+     "e": 84580
+    },
+    {
+     "w": "who",
+     "s": 84580,
+     "e": 84800
+    },
+    {
+     "w": "cannot",
+     "s": 84800,
+     "e": 85080
+    },
+    {
+     "w": "say",
+     "s": 85080,
+     "e": 85360
+    },
+    {
+     "w": "why",
+     "s": 85360,
+     "e": 85700
+    },
+    {
+     "w": "they",
+     "s": 85700,
+     "e": 85900
+    },
+    {
+     "w": "stopped",
+     "s": 85900,
+     "e": 86180
+    },
+    {
+     "w": "choosing",
+     "s": 86180,
+     "e": 86520
+    },
+    {
+     "w": "the",
+     "s": 86520,
+     "e": 86700
+    },
+    {
+     "w": "product,",
+     "s": 86700,
+     "e": 87100
+    },
+    {
+     "w": "only",
+     "s": 87580,
+     "e": 87920
+    },
+    {
+     "w": "that",
+     "s": 87920,
+     "e": 88120
+    },
+    {
+     "w": "it",
+     "s": 88120,
+     "e": 88260
+    },
+    {
+     "w": "stopped",
+     "s": 88260,
+     "e": 88600
+    },
+    {
+     "w": "feeling",
+     "s": 88600,
+     "e": 89060
+    },
+    {
+     "w": "like",
+     "s": 89060,
+     "e": 89320
+    },
+    {
+     "w": "the",
+     "s": 89320,
+     "e": 89500
+    },
+    {
+     "w": "same",
+     "s": 89500,
+     "e": 89700
+    },
+    {
+     "w": "thing.",
+     "s": 89700,
+     "e": 90060
+    }
+   ]
+  },
+  {
+   "text": "There is a way to license without bleeding the name.",
+   "s": 91180,
+   "e": 93940,
+   "words": [
+    {
+     "w": "There",
+     "s": 91180,
+     "e": 91280
+    },
+    {
+     "w": "is",
+     "s": 91280,
+     "e": 91540
+    },
+    {
+     "w": "a",
+     "s": 91540,
+     "e": 91740
+    },
+    {
+     "w": "way",
+     "s": 91740,
+     "e": 91880
+    },
+    {
+     "w": "to",
+     "s": 91880,
+     "e": 92100
+    },
+    {
+     "w": "license",
+     "s": 92100,
+     "e": 92480
+    },
+    {
+     "w": "without",
+     "s": 92480,
+     "e": 93000
+    },
+    {
+     "w": "bleeding",
+     "s": 93000,
+     "e": 93400
+    },
+    {
+     "w": "the",
+     "s": 93400,
+     "e": 93660
+    },
+    {
+     "w": "name.",
+     "s": 93660,
+     "e": 93940
+    }
+   ]
+  },
+  {
+   "text": "It requires the brand to keep the parts of the product that carry the promise, to audit what it cannot control, and to refuse categories where a failure would be unforgivable.",
+   "s": 94620,
+   "e": 104460,
+   "words": [
+    {
+     "w": "It",
+     "s": 94620,
+     "e": 94900
+    },
+    {
+     "w": "requires",
+     "s": 94900,
+     "e": 95300
+    },
+    {
+     "w": "the",
+     "s": 95300,
+     "e": 95600
+    },
+    {
+     "w": "brand",
+     "s": 95600,
+     "e": 95880
+    },
+    {
+     "w": "to",
+     "s": 95880,
+     "e": 96060
+    },
+    {
+     "w": "keep",
+     "s": 96060,
+     "e": 96220
+    },
+    {
+     "w": "the",
+     "s": 96220,
+     "e": 96400
+    },
+    {
+     "w": "parts",
+     "s": 96400,
+     "e": 96660
+    },
+    {
+     "w": "of",
+     "s": 96660,
+     "e": 96820
+    },
+    {
+     "w": "the",
+     "s": 96820,
+     "e": 96940
+    },
+    {
+     "w": "product",
+     "s": 96940,
+     "e": 97260
+    },
+    {
+     "w": "that",
+     "s": 97260,
+     "e": 97480
+    },
+    {
+     "w": "carry",
+     "s": 97480,
+     "e": 97740
+    },
+    {
+     "w": "the",
+     "s": 97740,
+     "e": 97920
+    },
+    {
+     "w": "promise,",
+     "s": 97920,
+     "e": 98280
+    },
+    {
+     "w": "to",
+     "s": 98820,
+     "e": 98980
+    },
+    {
+     "w": "audit",
+     "s": 98980,
+     "e": 99320
+    },
+    {
+     "w": "what",
+     "s": 99320,
+     "e": 99560
+    },
+    {
+     "w": "it",
+     "s": 99560,
+     "e": 99700
+    },
+    {
+     "w": "cannot",
+     "s": 99700,
+     "e": 99920
+    },
+    {
+     "w": "control,",
+     "s": 99920,
+     "e": 100460
+    },
+    {
+     "w": "and",
+     "s": 100880,
+     "e": 101180
+    },
+    {
+     "w": "to",
+     "s": 101180,
+     "e": 101280
+    },
+    {
+     "w": "refuse",
+     "s": 101280,
+     "e": 101660
+    },
+    {
+     "w": "categories",
+     "s": 101660,
+     "e": 102280
+    },
+    {
+     "w": "where",
+     "s": 102280,
+     "e": 102720
+    },
+    {
+     "w": "a",
+     "s": 102720,
+     "e": 102860
+    },
+    {
+     "w": "failure",
+     "s": 102860,
+     "e": 103260
+    },
+    {
+     "w": "would",
+     "s": 103260,
+     "e": 103520
+    },
+    {
+     "w": "be",
+     "s": 103520,
+     "e": 103720
+    },
+    {
+     "w": "unforgivable.",
+     "s": 103720,
+     "e": 104460
+    }
+   ]
+  },
+  {
+   "text": "That is expensive and slow, which is why it is rare.",
+   "s": 105420,
+   "e": 108300,
+   "words": [
+    {
+     "w": "That",
+     "s": 105420,
+     "e": 105640
+    },
+    {
+     "w": "is",
+     "s": 105640,
+     "e": 105760
+    },
+    {
+     "w": "expensive",
+     "s": 105760,
+     "e": 106160
+    },
+    {
+     "w": "and",
+     "s": 106160,
+     "e": 106440
+    },
+    {
+     "w": "slow,",
+     "s": 106440,
+     "e": 106780
+    },
+    {
+     "w": "which",
+     "s": 107220,
+     "e": 107480
+    },
+    {
+     "w": "is",
+     "s": 107480,
+     "e": 107620
+    },
+    {
+     "w": "why",
+     "s": 107620,
+     "e": 107860
+    },
+    {
+     "w": "it",
+     "s": 107860,
+     "e": 107960
+    },
+    {
+     "w": "is",
+     "s": 107960,
+     "e": 108080
+    },
+    {
+     "w": "rare.",
+     "s": 108080,
+     "e": 108300
+    }
+   ]
+  },
+  {
+   "text": "The alternative is to treat the name as an asset that produces income until it does not, and then to wonder what happened.",
+   "s": 108840,
+   "e": 116500,
+   "words": [
+    {
+     "w": "The",
+     "s": 108840,
+     "e": 109340
+    },
+    {
+     "w": "alternative",
+     "s": 109340,
+     "e": 109700
+    },
+    {
+     "w": "is",
+     "s": 109700,
+     "e": 110140
+    },
+    {
+     "w": "to",
+     "s": 110140,
+     "e": 110320
+    },
+    {
+     "w": "treat",
+     "s": 110320,
+     "e": 110560
+    },
+    {
+     "w": "the",
+     "s": 110560,
+     "e": 110740
+    },
+    {
+     "w": "name",
+     "s": 110740,
+     "e": 110920
+    },
+    {
+     "w": "as",
+     "s": 110920,
+     "e": 111100
+    },
+    {
+     "w": "an",
+     "s": 111100,
+     "e": 111240
+    },
+    {
+     "w": "asset",
+     "s": 111240,
+     "e": 111700
+    },
+    {
+     "w": "that",
+     "s": 111700,
+     "e": 111960
+    },
+    {
+     "w": "produces",
+     "s": 111960,
+     "e": 112400
+    },
+    {
+     "w": "income",
+     "s": 112400,
+     "e": 112960
+    },
+    {
+     "w": "until",
+     "s": 112960,
+     "e": 113440
+    },
+    {
+     "w": "it",
+     "s": 113440,
+     "e": 113600
+    },
+    {
+     "w": "does",
+     "s": 113600,
+     "e": 113720
+    },
+    {
+     "w": "not,",
+     "s": 113720,
+     "e": 114000
+    },
+    {
+     "w": "and",
+     "s": 114760,
+     "e": 114860
+    },
+    {
+     "w": "then",
+     "s": 114860,
+     "e": 115120
+    },
+    {
+     "w": "to",
+     "s": 115420,
+     "e": 115800
+    },
+    {
+     "w": "wonder",
+     "s": 115800,
+     "e": 115960
+    },
+    {
+     "w": "what",
+     "s": 115960,
+     "e": 116160
+    },
+    {
+     "w": "happened.",
+     "s": 116160,
+     "e": 116500
+    }
+   ]
+  },
+  {
+   "text": "A name is not a machine.",
+   "s": 117500,
+   "e": 118960,
+   "words": [
+    {
+     "w": "A",
+     "s": 117500,
+     "e": 117760
+    },
+    {
+     "w": "name",
+     "s": 117760,
+     "e": 117960
+    },
+    {
+     "w": "is",
+     "s": 117960,
+     "e": 118180
+    },
+    {
+     "w": "not",
+     "s": 118180,
+     "e": 118460
+    },
+    {
+     "w": "a",
+     "s": 118460,
+     "e": 118600
+    },
+    {
+     "w": "machine.",
+     "s": 118600,
+     "e": 118960
+    }
+   ]
+  },
+  {
+   "text": "It does not wear out from use.",
+   "s": 119660,
+   "e": 121180,
+   "words": [
+    {
+     "w": "It",
+     "s": 119660,
+     "e": 119860
+    },
+    {
+     "w": "does",
+     "s": 119860,
+     "e": 120060
+    },
+    {
+     "w": "not",
+     "s": 120060,
+     "e": 120300
+    },
+    {
+     "w": "wear",
+     "s": 120300,
+     "e": 120500
+    },
+    {
+     "w": "out",
+     "s": 120500,
+     "e": 120720
+    },
+    {
+     "w": "from",
+     "s": 120720,
+     "e": 120920
+    },
+    {
+     "w": "use.",
+     "s": 120920,
+     "e": 121180
+    }
+   ]
+  },
+  {
+   "text": "It wears out from being attached to things it did not earn.",
+   "s": 121900,
+   "e": 124740,
+   "words": [
+    {
+     "w": "It",
+     "s": 121900,
+     "e": 122000
+    },
+    {
+     "w": "wears",
+     "s": 122000,
+     "e": 122200
+    },
+    {
+     "w": "out",
+     "s": 122200,
+     "e": 122480
+    },
+    {
+     "w": "from",
+     "s": 122480,
+     "e": 122740
+    },
+    {
+     "w": "being",
+     "s": 122740,
+     "e": 122940
+    },
+    {
+     "w": "attached",
+     "s": 122940,
+     "e": 123300
+    },
+    {
+     "w": "to",
+     "s": 123300,
+     "e": 123600
+    },
+    {
+     "w": "things",
+     "s": 123600,
+     "e": 123820
+    },
+    {
+     "w": "it",
+     "s": 123820,
+     "e": 124140
+    },
+    {
+     "w": "did",
+     "s": 124140,
+     "e": 124280
+    },
+    {
+     "w": "not",
+     "s": 124280,
+     "e": 124500
+    },
+    {
+     "w": "earn.",
+     "s": 124500,
+     "e": 124740
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "licensing",
+   "en": "allowing another company to use your property for a fee",
+   "ar": "ترخيص",
+   "ex": "The mechanism is licensing"
+  },
+  {
+   "w": "licensee",
+   "en": "the company that pays to use somebody else's name",
+   "ar": "المرخّص له",
+   "ex": "The licensee has an incentive that the brand does not share."
+  },
+  {
+   "w": "liability",
+   "en": "something you are responsible for and can lose money on",
+   "ar": "التزام مالي",
+   "ex": "a liability on the balance sheet"
+  },
+  {
+   "w": "incentive",
+   "en": "a reason to act in a certain way",
+   "ar": "حافز",
+   "ex": "an incentive that the brand does not share"
+  },
+  {
+   "w": "volume",
+   "en": "the total number of units sold",
+   "ar": "حجم المبيعات",
+   "ex": "They earn on volume"
+  },
+  {
+   "w": "audit",
+   "en": "to check something carefully against a standard",
+   "ar": "يدقق",
+   "ex": "to audit what it cannot control"
+  },
+  {
+   "w": "asset",
+   "en": "something valuable that a business owns",
+   "ar": "أصل",
+   "ex": "treat the name as an asset that produces income"
+  },
+  {
+   "w": "expectations",
+   "en": "what people believe they will get",
+   "ar": "توقعات",
+   "ex": "A name is a set of expectations"
+  },
+  {
+   "w": "unforgivable",
+   "en": "too bad to be excused",
+   "ar": "لا يُغتفر",
+   "ex": "a failure would be unforgivable"
+  },
+  {
+   "w": "bleeding",
+   "en": "losing strength slowly",
+   "ar": "ينزف",
+   "ex": "license without bleeding the name"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does licensing look like free money?",
+   "options": [
+    "a) The brand collects a share of sales without adding a factory, a team, or a liability",
+    "b) The licensee pays all the tax",
+    "c) The product sells itself without a name"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What incentive does the licensee have that the brand does not share?",
+   "options": [
+    "a) To protect the name at any cost",
+    "b) To earn on volume quickly, from customers who came for a promise somebody else made",
+    "c) To reduce the price to zero"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "How does the piece say a name wears out?",
+   "options": [
+    "a) From being used too long",
+    "b) From being advertised too little",
+    "c) From being attached to things it did not earn"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.4,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 760,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 125.28,
+  "word_count": 329
+ }
+}
