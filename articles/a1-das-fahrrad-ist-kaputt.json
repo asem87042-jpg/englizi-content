@@ -1,0 +1,762 @@
+{
+ "id": "a1-das-fahrrad-ist-kaputt",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Das Fahrrad ist kaputt",
+ "voice": "male (DE)",
+ "audio": "audio/a1-das-fahrrad-ist-kaputt.mp3",
+ "duration_s": 53.0,
+ "sentences": [
+  {
+   "text": "Das Fahrrad ist kaputt",
+   "s": 0,
+   "e": 2180,
+   "words": [
+    {
+     "w": "Das",
+     "s": 0,
+     "e": 480
+    },
+    {
+     "w": "Fahrrad",
+     "s": 480,
+     "e": 1260
+    },
+    {
+     "w": "ist",
+     "s": 1260,
+     "e": 1540
+    },
+    {
+     "w": "kaputt",
+     "s": 1540,
+     "e": 2180
+    }
+   ]
+  },
+  {
+   "text": "Am Samstag will ich mit dem Fahrrad zum Markt fahren.",
+   "s": 3100,
+   "e": 7140,
+   "words": [
+    {
+     "w": "Am",
+     "s": 3100,
+     "e": 3800
+    },
+    {
+     "w": "Samstag",
+     "s": 3800,
+     "e": 4280
+    },
+    {
+     "w": "will",
+     "s": 4280,
+     "e": 4900
+    },
+    {
+     "w": "ich",
+     "s": 4900,
+     "e": 5040
+    },
+    {
+     "w": "mit",
+     "s": 5040,
+     "e": 5200
+    },
+    {
+     "w": "dem",
+     "s": 5200,
+     "e": 5360
+    },
+    {
+     "w": "Fahrrad",
+     "s": 5360,
+     "e": 6040
+    },
+    {
+     "w": "zum",
+     "s": 6040,
+     "e": 6300
+    },
+    {
+     "w": "Markt",
+     "s": 6300,
+     "e": 6700
+    },
+    {
+     "w": "fahren.",
+     "s": 6700,
+     "e": 7140
+    }
+   ]
+  },
+  {
+   "text": "Aber das Fahrrad ist kaputt.",
+   "s": 7980,
+   "e": 9960,
+   "words": [
+    {
+     "w": "Aber",
+     "s": 7980,
+     "e": 8220
+    },
+    {
+     "w": "das",
+     "s": 8220,
+     "e": 8580
+    },
+    {
+     "w": "Fahrrad",
+     "s": 8580,
+     "e": 9240
+    },
+    {
+     "w": "ist",
+     "s": 9240,
+     "e": 9480
+    },
+    {
+     "w": "kaputt.",
+     "s": 9480,
+     "e": 9960
+    }
+   ]
+  },
+  {
+   "text": "Das Vorderrad ist platt und die Kette ist alt.",
+   "s": 11080,
+   "e": 14220,
+   "words": [
+    {
+     "w": "Das",
+     "s": 11080,
+     "e": 11240
+    },
+    {
+     "w": "Vorderrad",
+     "s": 11240,
+     "e": 11900
+    },
+    {
+     "w": "ist",
+     "s": 11900,
+     "e": 12160
+    },
+    {
+     "w": "platt",
+     "s": 12160,
+     "e": 12520
+    },
+    {
+     "w": "und",
+     "s": 12520,
+     "e": 13180
+    },
+    {
+     "w": "die",
+     "s": 13180,
+     "e": 13340
+    },
+    {
+     "w": "Kette",
+     "s": 13340,
+     "e": 13680
+    },
+    {
+     "w": "ist",
+     "s": 13680,
+     "e": 13940
+    },
+    {
+     "w": "alt.",
+     "s": 13940,
+     "e": 14220
+    }
+   ]
+  },
+  {
+   "text": "Ich muss zu Fuß gehen.",
+   "s": 15660,
+   "e": 17000,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 15660,
+     "e": 15880
+    },
+    {
+     "w": "muss",
+     "s": 15880,
+     "e": 16060
+    },
+    {
+     "w": "zu",
+     "s": 16060,
+     "e": 16340
+    },
+    {
+     "w": "Fuß",
+     "s": 16340,
+     "e": 16600
+    },
+    {
+     "w": "gehen.",
+     "s": 16600,
+     "e": 17000
+    }
+   ]
+  },
+  {
+   "text": "Am Nachmittag gehe ich mit dem Fahrrad zur Werkstatt.",
+   "s": 18260,
+   "e": 21280,
+   "words": [
+    {
+     "w": "Am",
+     "s": 18260,
+     "e": 18460
+    },
+    {
+     "w": "Nachmittag",
+     "s": 18460,
+     "e": 19140
+    },
+    {
+     "w": "gehe",
+     "s": 19140,
+     "e": 19460
+    },
+    {
+     "w": "ich",
+     "s": 19460,
+     "e": 19740
+    },
+    {
+     "w": "mit",
+     "s": 19740,
+     "e": 19920
+    },
+    {
+     "w": "dem",
+     "s": 19920,
+     "e": 20100
+    },
+    {
+     "w": "Fahrrad",
+     "s": 20100,
+     "e": 20560
+    },
+    {
+     "w": "zur",
+     "s": 20560,
+     "e": 20760
+    },
+    {
+     "w": "Werkstatt.",
+     "s": 20760,
+     "e": 21280
+    }
+   ]
+  },
+  {
+   "text": "Der Mann in der Werkstatt fragt: „Was ist das Problem?“",
+   "s": 22180,
+   "e": 25700,
+   "words": [
+    {
+     "w": "Der",
+     "s": 22180,
+     "e": 22860
+    },
+    {
+     "w": "Mann",
+     "s": 22860,
+     "e": 23060
+    },
+    {
+     "w": "in",
+     "s": 23060,
+     "e": 23280
+    },
+    {
+     "w": "der",
+     "s": 23280,
+     "e": 23400
+    },
+    {
+     "w": "Werkstatt",
+     "s": 23400,
+     "e": 23860
+    },
+    {
+     "w": "fragt:",
+     "s": 23860,
+     "e": 24360
+    },
+    {
+     "w": "„Was",
+     "s": 24860,
+     "e": 25000
+    },
+    {
+     "w": "ist",
+     "s": 25000,
+     "e": 25160
+    },
+    {
+     "w": "das",
+     "s": 25160,
+     "e": 25320
+    },
+    {
+     "w": "Problem?“",
+     "s": 25320,
+     "e": 25700
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Das Vorderrad ist platt.“",
+   "s": 26460,
+   "e": 29260,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 26460,
+     "e": 27060
+    },
+    {
+     "w": "sage:",
+     "s": 27060,
+     "e": 27380
+    },
+    {
+     "w": "„Das",
+     "s": 27960,
+     "e": 28100
+    },
+    {
+     "w": "Vorderrad",
+     "s": 28100,
+     "e": 28740
+    },
+    {
+     "w": "ist",
+     "s": 28740,
+     "e": 28920
+    },
+    {
+     "w": "platt.“",
+     "s": 28920,
+     "e": 29260
+    }
+   ]
+  },
+  {
+   "text": "Er sieht das Fahrrad an und sagt: „Die Kette muss auch neu.“",
+   "s": 30280,
+   "e": 33940,
+   "words": [
+    {
+     "w": "Er",
+     "s": 30280,
+     "e": 30520
+    },
+    {
+     "w": "sieht",
+     "s": 30520,
+     "e": 30680
+    },
+    {
+     "w": "das",
+     "s": 30680,
+     "e": 30900
+    },
+    {
+     "w": "Fahrrad",
+     "s": 30900,
+     "e": 31320
+    },
+    {
+     "w": "an",
+     "s": 31320,
+     "e": 31560
+    },
+    {
+     "w": "und",
+     "s": 31560,
+     "e": 31860
+    },
+    {
+     "w": "sagt:",
+     "s": 31860,
+     "e": 32120
+    },
+    {
+     "w": "„Die",
+     "s": 32860,
+     "e": 32960
+    },
+    {
+     "w": "Kette",
+     "s": 32960,
+     "e": 33220
+    },
+    {
+     "w": "muss",
+     "s": 33220,
+     "e": 33420
+    },
+    {
+     "w": "auch",
+     "s": 33420,
+     "e": 33700
+    },
+    {
+     "w": "neu.“",
+     "s": 33700,
+     "e": 33940
+    }
+   ]
+  },
+  {
+   "text": "Ich frage: „Was kostet das?“",
+   "s": 35160,
+   "e": 37020,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 35160,
+     "e": 35420
+    },
+    {
+     "w": "frage:",
+     "s": 35420,
+     "e": 35760
+    },
+    {
+     "w": "„Was",
+     "s": 36280,
+     "e": 36440
+    },
+    {
+     "w": "kostet",
+     "s": 36440,
+     "e": 36820
+    },
+    {
+     "w": "das?“",
+     "s": 36820,
+     "e": 37020
+    }
+   ]
+  },
+  {
+   "text": "Er sagt: „Zwanzig Euro.“",
+   "s": 37860,
+   "e": 39720,
+   "words": [
+    {
+     "w": "Er",
+     "s": 37860,
+     "e": 38120
+    },
+    {
+     "w": "sagt:",
+     "s": 38120,
+     "e": 38460
+    },
+    {
+     "w": "„Zwanzig",
+     "s": 38460,
+     "e": 38850
+    },
+    {
+     "w": "Euro.“",
+     "s": 39240,
+     "e": 39720
+    }
+   ]
+  },
+  {
+   "text": "Das ist nicht viel.",
+   "s": 40680,
+   "e": 41620,
+   "words": [
+    {
+     "w": "Das",
+     "s": 40680,
+     "e": 40920
+    },
+    {
+     "w": "ist",
+     "s": 40920,
+     "e": 41100
+    },
+    {
+     "w": "nicht",
+     "s": 41100,
+     "e": 41320
+    },
+    {
+     "w": "viel.",
+     "s": 41320,
+     "e": 41620
+    }
+   ]
+  },
+  {
+   "text": "Am Montag hole ich das Fahrrad wieder ab.",
+   "s": 42960,
+   "e": 45280,
+   "words": [
+    {
+     "w": "Am",
+     "s": 42960,
+     "e": 43180
+    },
+    {
+     "w": "Montag",
+     "s": 43180,
+     "e": 43740
+    },
+    {
+     "w": "hole",
+     "s": 43740,
+     "e": 44040
+    },
+    {
+     "w": "ich",
+     "s": 44040,
+     "e": 44240
+    },
+    {
+     "w": "das",
+     "s": 44240,
+     "e": 44400
+    },
+    {
+     "w": "Fahrrad",
+     "s": 44400,
+     "e": 44860
+    },
+    {
+     "w": "wieder",
+     "s": 44860,
+     "e": 45040
+    },
+    {
+     "w": "ab.",
+     "s": 45040,
+     "e": 45280
+    }
+   ]
+  },
+  {
+   "text": "Es fährt jetzt sehr gut.",
+   "s": 46020,
+   "e": 47200,
+   "words": [
+    {
+     "w": "Es",
+     "s": 46020,
+     "e": 46160
+    },
+    {
+     "w": "fährt",
+     "s": 46160,
+     "e": 46380
+    },
+    {
+     "w": "jetzt",
+     "s": 46380,
+     "e": 46620
+    },
+    {
+     "w": "sehr",
+     "s": 46620,
+     "e": 46900
+    },
+    {
+     "w": "gut.",
+     "s": 46900,
+     "e": 47200
+    }
+   ]
+  },
+  {
+   "text": "Ich fahre langsam nach Hause.",
+   "s": 48100,
+   "e": 49760,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 48100,
+     "e": 48400
+    },
+    {
+     "w": "fahre",
+     "s": 48400,
+     "e": 48760
+    },
+    {
+     "w": "langsam",
+     "s": 48760,
+     "e": 49120
+    },
+    {
+     "w": "nach",
+     "s": 49120,
+     "e": 49480
+    },
+    {
+     "w": "Hause.",
+     "s": 49480,
+     "e": 49760
+    }
+   ]
+  },
+  {
+   "text": "Am Abend putze ich das Fahrrad.",
+   "s": 50680,
+   "e": 52660,
+   "words": [
+    {
+     "w": "Am",
+     "s": 50680,
+     "e": 50840
+    },
+    {
+     "w": "Abend",
+     "s": 50840,
+     "e": 51240
+    },
+    {
+     "w": "putze",
+     "s": 51240,
+     "e": 51940
+    },
+    {
+     "w": "ich",
+     "s": 51940,
+     "e": 52060
+    },
+    {
+     "w": "das",
+     "s": 52060,
+     "e": 52240
+    },
+    {
+     "w": "Fahrrad.",
+     "s": 52240,
+     "e": 52660
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Fahrrad",
+   "en": "bicycle",
+   "ar": "عجلة",
+   "ex": "Aber das Fahrrad ist kaputt."
+  },
+  {
+   "w": "kaputt",
+   "en": "broken",
+   "ar": "بايظ",
+   "ex": "Aber das Fahrrad ist kaputt."
+  },
+  {
+   "w": "Vorderrad",
+   "en": "front wheel",
+   "ar": "العجلة الأمامية",
+   "ex": "Das Vorderrad ist platt"
+  },
+  {
+   "w": "platt",
+   "en": "flat (of a tyre)",
+   "ar": "مفروغة",
+   "ex": "Das Vorderrad ist platt"
+  },
+  {
+   "w": "Kette",
+   "en": "chain",
+   "ar": "سلسلة",
+   "ex": "Die Kette muss auch neu."
+  },
+  {
+   "w": "Werkstatt",
+   "en": "repair shop",
+   "ar": "ورشة",
+   "ex": "gehe ich mit dem Fahrrad zur Werkstatt"
+  },
+  {
+   "w": "kostet",
+   "en": "costs",
+   "ar": "يكلف",
+   "ex": "Was kostet das?"
+  },
+  {
+   "w": "neu",
+   "en": "new",
+   "ar": "جديد",
+   "ex": "Die Kette muss auch neu."
+  },
+  {
+   "w": "langsam",
+   "en": "slowly",
+   "ar": "بالراحة",
+   "ex": "Ich fahre langsam nach Hause."
+  },
+  {
+   "w": "putze",
+   "en": "clean",
+   "ar": "أنظف",
+   "ex": "Am Abend putze ich das Fahrrad."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Was ist am Fahrrad kaputt?",
+   "options": [
+    "a) Das Vorderrad und die Kette",
+    "b) Der Sattel",
+    "c) Das Licht"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Wann holt die Person das Fahrrad ab?",
+   "options": [
+    "a) Am Samstag",
+    "b) Am Montag",
+    "c) Am Abend"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Was kostet die Reparatur?",
+   "options": [
+    "a) Zehn Euro",
+    "b) Fünfzig Euro",
+    "c) Zwanzig Euro"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 53.0,
+  "word_count": 107
+ }
+}
