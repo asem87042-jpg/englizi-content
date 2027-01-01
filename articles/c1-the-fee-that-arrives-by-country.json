@@ -1,0 +1,2240 @@
+{
+ "id": "c1-the-fee-that-arrives-by-country",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Fee That Arrives by Country",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-fee-that-arrives-by-country.mp3",
+ "duration_s": 135.28,
+ "sentences": [
+  {
+   "text": "The Fee That Arrives by Country",
+   "s": 0,
+   "e": 2320,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 240
+    },
+    {
+     "w": "Fee",
+     "s": 240,
+     "e": 540
+    },
+    {
+     "w": "That",
+     "s": 540,
+     "e": 820
+    },
+    {
+     "w": "Arrives",
+     "s": 820,
+     "e": 1360
+    },
+    {
+     "w": "by",
+     "s": 1360,
+     "e": 1800
+    },
+    {
+     "w": "Country",
+     "s": 1800,
+     "e": 2320
+    }
+   ]
+  },
+  {
+   "text": "An advertising fee that most advertisers never chose goes up today in two European markets.",
+   "s": 3460,
+   "e": 9320,
+   "words": [
+    {
+     "w": "An",
+     "s": 3460,
+     "e": 3500
+    },
+    {
+     "w": "advertising",
+     "s": 3500,
+     "e": 4040
+    },
+    {
+     "w": "fee",
+     "s": 4040,
+     "e": 4420
+    },
+    {
+     "w": "that",
+     "s": 4420,
+     "e": 4620
+    },
+    {
+     "w": "most",
+     "s": 4620,
+     "e": 4960
+    },
+    {
+     "w": "advertisers",
+     "s": 4960,
+     "e": 5600
+    },
+    {
+     "w": "never",
+     "s": 5600,
+     "e": 6100
+    },
+    {
+     "w": "chose",
+     "s": 6100,
+     "e": 6580
+    },
+    {
+     "w": "goes",
+     "s": 6580,
+     "e": 7080
+    },
+    {
+     "w": "up",
+     "s": 7080,
+     "e": 7280
+    },
+    {
+     "w": "today",
+     "s": 7280,
+     "e": 7660
+    },
+    {
+     "w": "in",
+     "s": 7660,
+     "e": 8060
+    },
+    {
+     "w": "two",
+     "s": 8060,
+     "e": 8320
+    },
+    {
+     "w": "European",
+     "s": 8320,
+     "e": 8840
+    },
+    {
+     "w": "markets.",
+     "s": 8840,
+     "e": 9320
+    }
+   ]
+  },
+  {
+   "text": "From the first day of the year, the search platform adds three percent to ads served in France and Italy, up from two and from two and a half.",
+   "s": 10100,
+   "e": 17660,
+   "words": [
+    {
+     "w": "From",
+     "s": 10100,
+     "e": 10260
+    },
+    {
+     "w": "the",
+     "s": 10260,
+     "e": 10400
+    },
+    {
+     "w": "first",
+     "s": 10400,
+     "e": 10620
+    },
+    {
+     "w": "day",
+     "s": 10620,
+     "e": 10860
+    },
+    {
+     "w": "of",
+     "s": 10860,
+     "e": 10980
+    },
+    {
+     "w": "the",
+     "s": 10980,
+     "e": 11100
+    },
+    {
+     "w": "year,",
+     "s": 11100,
+     "e": 11340
+    },
+    {
+     "w": "the",
+     "s": 11580,
+     "e": 11640
+    },
+    {
+     "w": "search",
+     "s": 11640,
+     "e": 11840
+    },
+    {
+     "w": "platform",
+     "s": 11840,
+     "e": 12320
+    },
+    {
+     "w": "adds",
+     "s": 12320,
+     "e": 12660
+    },
+    {
+     "w": "three",
+     "s": 12660,
+     "e": 12933
+    },
+    {
+     "w": "percent",
+     "s": 12933,
+     "e": 13207
+    },
+    {
+     "w": "to",
+     "s": 13480,
+     "e": 13720
+    },
+    {
+     "w": "ads",
+     "s": 13720,
+     "e": 13960
+    },
+    {
+     "w": "served",
+     "s": 13960,
+     "e": 14360
+    },
+    {
+     "w": "in",
+     "s": 14360,
+     "e": 14580
+    },
+    {
+     "w": "France",
+     "s": 14580,
+     "e": 14860
+    },
+    {
+     "w": "and",
+     "s": 14860,
+     "e": 15120
+    },
+    {
+     "w": "Italy,",
+     "s": 15120,
+     "e": 15440
+    },
+    {
+     "w": "up",
+     "s": 15800,
+     "e": 15980
+    },
+    {
+     "w": "from",
+     "s": 15980,
+     "e": 16180
+    },
+    {
+     "w": "two",
+     "s": 16180,
+     "e": 16480
+    },
+    {
+     "w": "and",
+     "s": 16480,
+     "e": 16820
+    },
+    {
+     "w": "from",
+     "s": 16820,
+     "e": 17000
+    },
+    {
+     "w": "two",
+     "s": 17000,
+     "e": 17200
+    },
+    {
+     "w": "and",
+     "s": 17200,
+     "e": 17340
+    },
+    {
+     "w": "a",
+     "s": 17340,
+     "e": 17440
+    },
+    {
+     "w": "half.",
+     "s": 17440,
+     "e": 17660
+    }
+   ]
+  },
+  {
+   "text": "In Turkey the same fee falls.",
+   "s": 18320,
+   "e": 20260,
+   "words": [
+    {
+     "w": "In",
+     "s": 18320,
+     "e": 18540
+    },
+    {
+     "w": "Turkey",
+     "s": 18540,
+     "e": 18900
+    },
+    {
+     "w": "the",
+     "s": 19180,
+     "e": 19300
+    },
+    {
+     "w": "same",
+     "s": 19300,
+     "e": 19540
+    },
+    {
+     "w": "fee",
+     "s": 19540,
+     "e": 19860
+    },
+    {
+     "w": "falls.",
+     "s": 19860,
+     "e": 20260
+    }
+   ]
+  },
+  {
+   "text": "Nothing about the auction changed.",
+   "s": 21200,
+   "e": 22800,
+   "words": [
+    {
+     "w": "Nothing",
+     "s": 21200,
+     "e": 21440
+    },
+    {
+     "w": "about",
+     "s": 21440,
+     "e": 21740
+    },
+    {
+     "w": "the",
+     "s": 21740,
+     "e": 21900
+    },
+    {
+     "w": "auction",
+     "s": 21900,
+     "e": 22260
+    },
+    {
+     "w": "changed.",
+     "s": 22260,
+     "e": 22800
+    }
+   ]
+  },
+  {
+   "text": "No bid was raised, no keyword was rewritten, no budget was reset.",
+   "s": 23220,
+   "e": 27060,
+   "words": [
+    {
+     "w": "No",
+     "s": 23220,
+     "e": 23360
+    },
+    {
+     "w": "bid",
+     "s": 23360,
+     "e": 23540
+    },
+    {
+     "w": "was",
+     "s": 23540,
+     "e": 23700
+    },
+    {
+     "w": "raised,",
+     "s": 23700,
+     "e": 24120
+    },
+    {
+     "w": "no",
+     "s": 24420,
+     "e": 24540
+    },
+    {
+     "w": "keyword",
+     "s": 24540,
+     "e": 24900
+    },
+    {
+     "w": "was",
+     "s": 24900,
+     "e": 25120
+    },
+    {
+     "w": "rewritten,",
+     "s": 25120,
+     "e": 25500
+    },
+    {
+     "w": "no",
+     "s": 25940,
+     "e": 26080
+    },
+    {
+     "w": "budget",
+     "s": 26080,
+     "e": 26380
+    },
+    {
+     "w": "was",
+     "s": 26380,
+     "e": 26660
+    },
+    {
+     "w": "reset.",
+     "s": 26660,
+     "e": 27060
+    }
+   ]
+  },
+  {
+   "text": "The invoice simply arrives with a larger line on it.",
+   "s": 27500,
+   "e": 31000,
+   "words": [
+    {
+     "w": "The",
+     "s": 27500,
+     "e": 27880
+    },
+    {
+     "w": "invoice",
+     "s": 27880,
+     "e": 28300
+    },
+    {
+     "w": "simply",
+     "s": 28300,
+     "e": 28820
+    },
+    {
+     "w": "arrives",
+     "s": 28820,
+     "e": 29340
+    },
+    {
+     "w": "with",
+     "s": 29340,
+     "e": 29680
+    },
+    {
+     "w": "a",
+     "s": 29680,
+     "e": 29840
+    },
+    {
+     "w": "larger",
+     "s": 29840,
+     "e": 30220
+    },
+    {
+     "w": "line",
+     "s": 30220,
+     "e": 30560
+    },
+    {
+     "w": "on",
+     "s": 30560,
+     "e": 30800
+    },
+    {
+     "w": "it.",
+     "s": 30800,
+     "e": 31000
+    }
+   ]
+  },
+  {
+   "text": "The fee is not a price the platform invented for itself.",
+   "s": 31780,
+   "e": 34740,
+   "words": [
+    {
+     "w": "The",
+     "s": 31780,
+     "e": 32020
+    },
+    {
+     "w": "fee",
+     "s": 32020,
+     "e": 32240
+    },
+    {
+     "w": "is",
+     "s": 32240,
+     "e": 32460
+    },
+    {
+     "w": "not",
+     "s": 32460,
+     "e": 32640
+    },
+    {
+     "w": "a",
+     "s": 32640,
+     "e": 32860
+    },
+    {
+     "w": "price",
+     "s": 32860,
+     "e": 33060
+    },
+    {
+     "w": "the",
+     "s": 33060,
+     "e": 33280
+    },
+    {
+     "w": "platform",
+     "s": 33280,
+     "e": 33660
+    },
+    {
+     "w": "invented",
+     "s": 33660,
+     "e": 34100
+    },
+    {
+     "w": "for",
+     "s": 34100,
+     "e": 34380
+    },
+    {
+     "w": "itself.",
+     "s": 34380,
+     "e": 34740
+    }
+   ]
+  },
+  {
+   "text": "It passes on a tax that those countries charge on digital services, and the platform has decided, as a matter of policy, to collect it from advertisers rather than absorb it.",
+   "s": 35280,
+   "e": 45260,
+   "words": [
+    {
+     "w": "It",
+     "s": 35280,
+     "e": 35500
+    },
+    {
+     "w": "passes",
+     "s": 35500,
+     "e": 35820
+    },
+    {
+     "w": "on",
+     "s": 35820,
+     "e": 36080
+    },
+    {
+     "w": "a",
+     "s": 36080,
+     "e": 36300
+    },
+    {
+     "w": "tax",
+     "s": 36300,
+     "e": 36500
+    },
+    {
+     "w": "that",
+     "s": 36500,
+     "e": 36780
+    },
+    {
+     "w": "those",
+     "s": 36780,
+     "e": 37000
+    },
+    {
+     "w": "countries",
+     "s": 37000,
+     "e": 37360
+    },
+    {
+     "w": "charge",
+     "s": 37360,
+     "e": 37800
+    },
+    {
+     "w": "on",
+     "s": 37800,
+     "e": 38140
+    },
+    {
+     "w": "digital",
+     "s": 38140,
+     "e": 38440
+    },
+    {
+     "w": "services,",
+     "s": 38440,
+     "e": 39020
+    },
+    {
+     "w": "and",
+     "s": 39380,
+     "e": 39620
+    },
+    {
+     "w": "the",
+     "s": 39620,
+     "e": 39740
+    },
+    {
+     "w": "platform",
+     "s": 39740,
+     "e": 40100
+    },
+    {
+     "w": "has",
+     "s": 40100,
+     "e": 40190
+    },
+    {
+     "w": "decided,",
+     "s": 40280,
+     "e": 40760
+    },
+    {
+     "w": "as",
+     "s": 40860,
+     "e": 41080
+    },
+    {
+     "w": "a",
+     "s": 41080,
+     "e": 41200
+    },
+    {
+     "w": "matter",
+     "s": 41200,
+     "e": 41400
+    },
+    {
+     "w": "of",
+     "s": 41400,
+     "e": 41560
+    },
+    {
+     "w": "policy,",
+     "s": 41560,
+     "e": 42040
+    },
+    {
+     "w": "to",
+     "s": 42240,
+     "e": 42540
+    },
+    {
+     "w": "collect",
+     "s": 42540,
+     "e": 42860
+    },
+    {
+     "w": "it",
+     "s": 42860,
+     "e": 43040
+    },
+    {
+     "w": "from",
+     "s": 43040,
+     "e": 43200
+    },
+    {
+     "w": "advertisers",
+     "s": 43200,
+     "e": 43900
+    },
+    {
+     "w": "rather",
+     "s": 43900,
+     "e": 44380
+    },
+    {
+     "w": "than",
+     "s": 44380,
+     "e": 44660
+    },
+    {
+     "w": "absorb",
+     "s": 44660,
+     "e": 44980
+    },
+    {
+     "w": "it.",
+     "s": 44980,
+     "e": 45260
+    }
+   ]
+  },
+  {
+   "text": "That decision is legal, disclosed, and easy to defend in a meeting.",
+   "s": 45840,
+   "e": 49560,
+   "words": [
+    {
+     "w": "That",
+     "s": 45840,
+     "e": 46100
+    },
+    {
+     "w": "decision",
+     "s": 46100,
+     "e": 46400
+    },
+    {
+     "w": "is",
+     "s": 46400,
+     "e": 46780
+    },
+    {
+     "w": "legal,",
+     "s": 46780,
+     "e": 47160
+    },
+    {
+     "w": "disclosed,",
+     "s": 47560,
+     "e": 47900
+    },
+    {
+     "w": "and",
+     "s": 48160,
+     "e": 48240
+    },
+    {
+     "w": "easy",
+     "s": 48240,
+     "e": 48540
+    },
+    {
+     "w": "to",
+     "s": 48540,
+     "e": 48780
+    },
+    {
+     "w": "defend",
+     "s": 48780,
+     "e": 49080
+    },
+    {
+     "w": "in",
+     "s": 49080,
+     "e": 49240
+    },
+    {
+     "w": "a",
+     "s": 49240,
+     "e": 49340
+    },
+    {
+     "w": "meeting.",
+     "s": 49340,
+     "e": 49560
+    }
+   ]
+  },
+  {
+   "text": "It is also invisible in every report an advertiser usually reads.",
+   "s": 50100,
+   "e": 53960,
+   "words": [
+    {
+     "w": "It",
+     "s": 50100,
+     "e": 50280
+    },
+    {
+     "w": "is",
+     "s": 50280,
+     "e": 50400
+    },
+    {
+     "w": "also",
+     "s": 50400,
+     "e": 50680
+    },
+    {
+     "w": "invisible",
+     "s": 50680,
+     "e": 51160
+    },
+    {
+     "w": "in",
+     "s": 51300,
+     "e": 51580
+    },
+    {
+     "w": "every",
+     "s": 51580,
+     "e": 51880
+    },
+    {
+     "w": "report",
+     "s": 51880,
+     "e": 52260
+    },
+    {
+     "w": "an",
+     "s": 52260,
+     "e": 52440
+    },
+    {
+     "w": "advertiser",
+     "s": 52440,
+     "e": 53060
+    },
+    {
+     "w": "usually",
+     "s": 53060,
+     "e": 53400
+    },
+    {
+     "w": "reads.",
+     "s": 53400,
+     "e": 53960
+    }
+   ]
+  },
+  {
+   "text": "Campaign dashboards report cost, clicks and conversions.",
+   "s": 55000,
+   "e": 57840,
+   "words": [
+    {
+     "w": "Campaign",
+     "s": 55000,
+     "e": 55080
+    },
+    {
+     "w": "dashboards",
+     "s": 55080,
+     "e": 55600
+    },
+    {
+     "w": "report",
+     "s": 55600,
+     "e": 56040
+    },
+    {
+     "w": "cost,",
+     "s": 56040,
+     "e": 56520
+    },
+    {
+     "w": "clicks",
+     "s": 56880,
+     "e": 57060
+    },
+    {
+     "w": "and",
+     "s": 57300,
+     "e": 57360
+    },
+    {
+     "w": "conversions.",
+     "s": 57360,
+     "e": 57840
+    }
+   ]
+  },
+  {
+   "text": "They do not report the country surcharge as a separate decision, because it is not a decision the advertiser made.",
+   "s": 58460,
+   "e": 64180,
+   "words": [
+    {
+     "w": "They",
+     "s": 58460,
+     "e": 58540
+    },
+    {
+     "w": "do",
+     "s": 58540,
+     "e": 58660
+    },
+    {
+     "w": "not",
+     "s": 58660,
+     "e": 58840
+    },
+    {
+     "w": "report",
+     "s": 58840,
+     "e": 59180
+    },
+    {
+     "w": "the",
+     "s": 59180,
+     "e": 59400
+    },
+    {
+     "w": "country",
+     "s": 59400,
+     "e": 59620
+    },
+    {
+     "w": "surcharge",
+     "s": 59840,
+     "e": 60300
+    },
+    {
+     "w": "as",
+     "s": 60300,
+     "e": 60680
+    },
+    {
+     "w": "a",
+     "s": 60680,
+     "e": 60880
+    },
+    {
+     "w": "separate",
+     "s": 60880,
+     "e": 61100
+    },
+    {
+     "w": "decision,",
+     "s": 61100,
+     "e": 61580
+    },
+    {
+     "w": "because",
+     "s": 61900,
+     "e": 62220
+    },
+    {
+     "w": "it",
+     "s": 62220,
+     "e": 62420
+    },
+    {
+     "w": "is",
+     "s": 62420,
+     "e": 62540
+    },
+    {
+     "w": "not",
+     "s": 62540,
+     "e": 62700
+    },
+    {
+     "w": "a",
+     "s": 62700,
+     "e": 62840
+    },
+    {
+     "w": "decision",
+     "s": 62840,
+     "e": 63160
+    },
+    {
+     "w": "the",
+     "s": 63160,
+     "e": 63300
+    },
+    {
+     "w": "advertiser",
+     "s": 63300,
+     "e": 63880
+    },
+    {
+     "w": "made.",
+     "s": 63880,
+     "e": 64180
+    }
+   ]
+  },
+  {
+   "text": "So the first thing to notice is not the three percent.",
+   "s": 65040,
+   "e": 67040,
+   "words": [
+    {
+     "w": "So",
+     "s": 65040,
+     "e": 65160
+    },
+    {
+     "w": "the",
+     "s": 65160,
+     "e": 65280
+    },
+    {
+     "w": "first",
+     "s": 65280,
+     "e": 65500
+    },
+    {
+     "w": "thing",
+     "s": 65500,
+     "e": 65700
+    },
+    {
+     "w": "to",
+     "s": 65700,
+     "e": 65840
+    },
+    {
+     "w": "notice",
+     "s": 65840,
+     "e": 66120
+    },
+    {
+     "w": "is",
+     "s": 66120,
+     "e": 66420
+    },
+    {
+     "w": "not",
+     "s": 66420,
+     "e": 66660
+    },
+    {
+     "w": "the",
+     "s": 66660,
+     "e": 66880
+    },
+    {
+     "w": "three",
+     "s": 66880,
+     "e": 66960
+    },
+    {
+     "w": "percent.",
+     "s": 66960,
+     "e": 67040
+    }
+   ]
+  },
+  {
+   "text": "It is that a number moved in a place nobody was watching, and the person who pays for it learns about it from an accountant.",
+   "s": 67620,
+   "e": 74000,
+   "words": [
+    {
+     "w": "It",
+     "s": 67620,
+     "e": 68300
+    },
+    {
+     "w": "is",
+     "s": 68300,
+     "e": 68420
+    },
+    {
+     "w": "that",
+     "s": 68420,
+     "e": 68540
+    },
+    {
+     "w": "a",
+     "s": 68540,
+     "e": 68700
+    },
+    {
+     "w": "number",
+     "s": 68700,
+     "e": 68940
+    },
+    {
+     "w": "moved",
+     "s": 68940,
+     "e": 69340
+    },
+    {
+     "w": "in",
+     "s": 69340,
+     "e": 69560
+    },
+    {
+     "w": "a",
+     "s": 69560,
+     "e": 69660
+    },
+    {
+     "w": "place",
+     "s": 69660,
+     "e": 69900
+    },
+    {
+     "w": "nobody",
+     "s": 69900,
+     "e": 70180
+    },
+    {
+     "w": "was",
+     "s": 70180,
+     "e": 70440
+    },
+    {
+     "w": "watching,",
+     "s": 70440,
+     "e": 70860
+    },
+    {
+     "w": "and",
+     "s": 71240,
+     "e": 71460
+    },
+    {
+     "w": "the",
+     "s": 71460,
+     "e": 71540
+    },
+    {
+     "w": "person",
+     "s": 71540,
+     "e": 71740
+    },
+    {
+     "w": "who",
+     "s": 71740,
+     "e": 71920
+    },
+    {
+     "w": "pays",
+     "s": 71920,
+     "e": 72140
+    },
+    {
+     "w": "for",
+     "s": 72140,
+     "e": 72420
+    },
+    {
+     "w": "it",
+     "s": 72420,
+     "e": 72620
+    },
+    {
+     "w": "learns",
+     "s": 72620,
+     "e": 72900
+    },
+    {
+     "w": "about",
+     "s": 72900,
+     "e": 73180
+    },
+    {
+     "w": "it",
+     "s": 73180,
+     "e": 73340
+    },
+    {
+     "w": "from",
+     "s": 73340,
+     "e": 73500
+    },
+    {
+     "w": "an",
+     "s": 73500,
+     "e": 73620
+    },
+    {
+     "w": "accountant.",
+     "s": 73620,
+     "e": 74000
+    }
+   ]
+  },
+  {
+   "text": "Small advertisers feel this differently from large ones.",
+   "s": 74880,
+   "e": 77420,
+   "words": [
+    {
+     "w": "Small",
+     "s": 74880,
+     "e": 75180
+    },
+    {
+     "w": "advertisers",
+     "s": 75180,
+     "e": 75660
+    },
+    {
+     "w": "feel",
+     "s": 75660,
+     "e": 75980
+    },
+    {
+     "w": "this",
+     "s": 75980,
+     "e": 76160
+    },
+    {
+     "w": "differently",
+     "s": 76160,
+     "e": 76560
+    },
+    {
+     "w": "from",
+     "s": 76560,
+     "e": 76840
+    },
+    {
+     "w": "large",
+     "s": 76840,
+     "e": 77100
+    },
+    {
+     "w": "ones.",
+     "s": 77100,
+     "e": 77420
+    }
+   ]
+  },
+  {
+   "text": "A company that spends a modest budget in one country sees a rounding error.",
+   "s": 77420,
+   "e": 81300,
+   "words": [
+    {
+     "w": "A",
+     "s": 77420,
+     "e": 78000
+    },
+    {
+     "w": "company",
+     "s": 78000,
+     "e": 78220
+    },
+    {
+     "w": "that",
+     "s": 78220,
+     "e": 78420
+    },
+    {
+     "w": "spends",
+     "s": 78420,
+     "e": 78660
+    },
+    {
+     "w": "a",
+     "s": 78660,
+     "e": 78860
+    },
+    {
+     "w": "modest",
+     "s": 78860,
+     "e": 79100
+    },
+    {
+     "w": "budget",
+     "s": 79100,
+     "e": 79460
+    },
+    {
+     "w": "in",
+     "s": 79460,
+     "e": 79680
+    },
+    {
+     "w": "one",
+     "s": 79680,
+     "e": 79880
+    },
+    {
+     "w": "country",
+     "s": 79880,
+     "e": 80280
+    },
+    {
+     "w": "sees",
+     "s": 80280,
+     "e": 80520
+    },
+    {
+     "w": "a",
+     "s": 80520,
+     "e": 80720
+    },
+    {
+     "w": "rounding",
+     "s": 80720,
+     "e": 80920
+    },
+    {
+     "w": "error.",
+     "s": 80920,
+     "e": 81300
+    }
+   ]
+  },
+  {
+   "text": "A company whose margin depends on serving ads in France or Italy sees a real slice of profit leave, at the same moment its competitors see the same slice leave.",
+   "s": 81920,
+   "e": 90500,
+   "words": [
+    {
+     "w": "A",
+     "s": 81920,
+     "e": 82000
+    },
+    {
+     "w": "company",
+     "s": 82000,
+     "e": 82200
+    },
+    {
+     "w": "whose",
+     "s": 82200,
+     "e": 82380
+    },
+    {
+     "w": "margin",
+     "s": 82380,
+     "e": 82740
+    },
+    {
+     "w": "depends",
+     "s": 82740,
+     "e": 83120
+    },
+    {
+     "w": "on",
+     "s": 83120,
+     "e": 83400
+    },
+    {
+     "w": "serving",
+     "s": 83400,
+     "e": 83700
+    },
+    {
+     "w": "ads",
+     "s": 83700,
+     "e": 83920
+    },
+    {
+     "w": "in",
+     "s": 83920,
+     "e": 84140
+    },
+    {
+     "w": "France",
+     "s": 84140,
+     "e": 84420
+    },
+    {
+     "w": "or",
+     "s": 84420,
+     "e": 84640
+    },
+    {
+     "w": "Italy",
+     "s": 84640,
+     "e": 84960
+    },
+    {
+     "w": "sees",
+     "s": 84960,
+     "e": 85440
+    },
+    {
+     "w": "a",
+     "s": 85440,
+     "e": 85640
+    },
+    {
+     "w": "real",
+     "s": 85640,
+     "e": 85900
+    },
+    {
+     "w": "slice",
+     "s": 85900,
+     "e": 86260
+    },
+    {
+     "w": "of",
+     "s": 86260,
+     "e": 86460
+    },
+    {
+     "w": "profit",
+     "s": 86460,
+     "e": 86800
+    },
+    {
+     "w": "leave,",
+     "s": 86800,
+     "e": 87200
+    },
+    {
+     "w": "at",
+     "s": 87520,
+     "e": 87640
+    },
+    {
+     "w": "the",
+     "s": 87640,
+     "e": 87780
+    },
+    {
+     "w": "same",
+     "s": 87780,
+     "e": 87980
+    },
+    {
+     "w": "moment",
+     "s": 87980,
+     "e": 88320
+    },
+    {
+     "w": "its",
+     "s": 88380,
+     "e": 88540
+    },
+    {
+     "w": "competitors",
+     "s": 88540,
+     "e": 89040
+    },
+    {
+     "w": "see",
+     "s": 89040,
+     "e": 89380
+    },
+    {
+     "w": "the",
+     "s": 89380,
+     "e": 89540
+    },
+    {
+     "w": "same",
+     "s": 89540,
+     "e": 89800
+    },
+    {
+     "w": "slice",
+     "s": 89800,
+     "e": 90080
+    },
+    {
+     "w": "leave.",
+     "s": 90080,
+     "e": 90500
+    }
+   ]
+  },
+  {
+   "text": "Nobody gains an advantage, which is the strange comfort of a tax that applies to everyone.",
+   "s": 91280,
+   "e": 95820,
+   "words": [
+    {
+     "w": "Nobody",
+     "s": 91280,
+     "e": 91500
+    },
+    {
+     "w": "gains",
+     "s": 91500,
+     "e": 91840
+    },
+    {
+     "w": "an",
+     "s": 91840,
+     "e": 92020
+    },
+    {
+     "w": "advantage,",
+     "s": 92020,
+     "e": 92480
+    },
+    {
+     "w": "which",
+     "s": 92780,
+     "e": 93060
+    },
+    {
+     "w": "is",
+     "s": 93060,
+     "e": 93200
+    },
+    {
+     "w": "the",
+     "s": 93200,
+     "e": 93380
+    },
+    {
+     "w": "strange",
+     "s": 93380,
+     "e": 93660
+    },
+    {
+     "w": "comfort",
+     "s": 93660,
+     "e": 94020
+    },
+    {
+     "w": "of",
+     "s": 94020,
+     "e": 94260
+    },
+    {
+     "w": "a",
+     "s": 94260,
+     "e": 94380
+    },
+    {
+     "w": "tax",
+     "s": 94380,
+     "e": 94580
+    },
+    {
+     "w": "that",
+     "s": 94580,
+     "e": 94800
+    },
+    {
+     "w": "applies",
+     "s": 94800,
+     "e": 95100
+    },
+    {
+     "w": "to",
+     "s": 95100,
+     "e": 95400
+    },
+    {
+     "w": "everyone.",
+     "s": 95400,
+     "e": 95820
+    }
+   ]
+  },
+  {
+   "text": "The work it creates is administrative rather than strategic.",
+   "s": 96440,
+   "e": 99520,
+   "words": [
+    {
+     "w": "The",
+     "s": 96440,
+     "e": 96820
+    },
+    {
+     "w": "work",
+     "s": 96820,
+     "e": 97000
+    },
+    {
+     "w": "it",
+     "s": 97000,
+     "e": 97140
+    },
+    {
+     "w": "creates",
+     "s": 97140,
+     "e": 97500
+    },
+    {
+     "w": "is",
+     "s": 97500,
+     "e": 97760
+    },
+    {
+     "w": "administrative",
+     "s": 97760,
+     "e": 98380
+    },
+    {
+     "w": "rather",
+     "s": 98380,
+     "e": 98800
+    },
+    {
+     "w": "than",
+     "s": 98800,
+     "e": 99100
+    },
+    {
+     "w": "strategic.",
+     "s": 99100,
+     "e": 99520
+    }
+   ]
+  },
+  {
+   "text": "Someone has to pull a report by country, find the accounts that serve those markets, and decide whether to keep serving them, move the budget, or raise the price of what they sell.",
+   "s": 100260,
+   "e": 109100,
+   "words": [
+    {
+     "w": "Someone",
+     "s": 100260,
+     "e": 100480
+    },
+    {
+     "w": "has",
+     "s": 100480,
+     "e": 100660
+    },
+    {
+     "w": "to",
+     "s": 100660,
+     "e": 100840
+    },
+    {
+     "w": "pull",
+     "s": 100840,
+     "e": 101020
+    },
+    {
+     "w": "a",
+     "s": 101020,
+     "e": 101100
+    },
+    {
+     "w": "report",
+     "s": 101100,
+     "e": 101400
+    },
+    {
+     "w": "by",
+     "s": 101400,
+     "e": 101600
+    },
+    {
+     "w": "country,",
+     "s": 101600,
+     "e": 102000
+    },
+    {
+     "w": "find",
+     "s": 102320,
+     "e": 102560
+    },
+    {
+     "w": "the",
+     "s": 102560,
+     "e": 102720
+    },
+    {
+     "w": "accounts",
+     "s": 102720,
+     "e": 103000
+    },
+    {
+     "w": "that",
+     "s": 103000,
+     "e": 103240
+    },
+    {
+     "w": "serve",
+     "s": 103240,
+     "e": 103520
+    },
+    {
+     "w": "those",
+     "s": 103520,
+     "e": 103780
+    },
+    {
+     "w": "markets,",
+     "s": 103780,
+     "e": 104140
+    },
+    {
+     "w": "and",
+     "s": 104140,
+     "e": 104700
+    },
+    {
+     "w": "decide",
+     "s": 104700,
+     "e": 105020
+    },
+    {
+     "w": "whether",
+     "s": 105020,
+     "e": 105280
+    },
+    {
+     "w": "to",
+     "s": 105280,
+     "e": 105480
+    },
+    {
+     "w": "keep",
+     "s": 105480,
+     "e": 105640
+    },
+    {
+     "w": "serving",
+     "s": 105640,
+     "e": 105980
+    },
+    {
+     "w": "them,",
+     "s": 105980,
+     "e": 106260
+    },
+    {
+     "w": "move",
+     "s": 106660,
+     "e": 106800
+    },
+    {
+     "w": "the",
+     "s": 106800,
+     "e": 106960
+    },
+    {
+     "w": "budget,",
+     "s": 106960,
+     "e": 107260
+    },
+    {
+     "w": "or",
+     "s": 107540,
+     "e": 107700
+    },
+    {
+     "w": "raise",
+     "s": 107700,
+     "e": 107940
+    },
+    {
+     "w": "the",
+     "s": 107940,
+     "e": 108120
+    },
+    {
+     "w": "price",
+     "s": 108120,
+     "e": 108360
+    },
+    {
+     "w": "of",
+     "s": 108360,
+     "e": 108560
+    },
+    {
+     "w": "what",
+     "s": 108560,
+     "e": 108700
+    },
+    {
+     "w": "they",
+     "s": 108700,
+     "e": 108840
+    },
+    {
+     "w": "sell.",
+     "s": 108840,
+     "e": 109100
+    }
+   ]
+  },
+  {
+   "text": "That decision belongs to the advertiser, and it is the only part of this that anyone can control.",
+   "s": 109800,
+   "e": 114660,
+   "words": [
+    {
+     "w": "That",
+     "s": 109800,
+     "e": 110020
+    },
+    {
+     "w": "decision",
+     "s": 110020,
+     "e": 110320
+    },
+    {
+     "w": "belongs",
+     "s": 110320,
+     "e": 110740
+    },
+    {
+     "w": "to",
+     "s": 110740,
+     "e": 111020
+    },
+    {
+     "w": "the",
+     "s": 111020,
+     "e": 111160
+    },
+    {
+     "w": "advertiser,",
+     "s": 111160,
+     "e": 111880
+    },
+    {
+     "w": "and",
+     "s": 112160,
+     "e": 112360
+    },
+    {
+     "w": "it",
+     "s": 112360,
+     "e": 112480
+    },
+    {
+     "w": "is",
+     "s": 112480,
+     "e": 112580
+    },
+    {
+     "w": "the",
+     "s": 112580,
+     "e": 112720
+    },
+    {
+     "w": "only",
+     "s": 112720,
+     "e": 112900
+    },
+    {
+     "w": "part",
+     "s": 112900,
+     "e": 113160
+    },
+    {
+     "w": "of",
+     "s": 113160,
+     "e": 113300
+    },
+    {
+     "w": "this",
+     "s": 113300,
+     "e": 113440
+    },
+    {
+     "w": "that",
+     "s": 113440,
+     "e": 113620
+    },
+    {
+     "w": "anyone",
+     "s": 113620,
+     "e": 113980
+    },
+    {
+     "w": "can",
+     "s": 113980,
+     "e": 114260
+    },
+    {
+     "w": "control.",
+     "s": 114260,
+     "e": 114660
+    }
+   ]
+  },
+  {
+   "text": "The rest is a reminder about where prices actually live.",
+   "s": 115420,
+   "e": 118440,
+   "words": [
+    {
+     "w": "The",
+     "s": 115420,
+     "e": 115580
+    },
+    {
+     "w": "rest",
+     "s": 115580,
+     "e": 115760
+    },
+    {
+     "w": "is",
+     "s": 115760,
+     "e": 116000
+    },
+    {
+     "w": "a",
+     "s": 116000,
+     "e": 116100
+    },
+    {
+     "w": "reminder",
+     "s": 116100,
+     "e": 116440
+    },
+    {
+     "w": "about",
+     "s": 116440,
+     "e": 116880
+    },
+    {
+     "w": "where",
+     "s": 116880,
+     "e": 117100
+    },
+    {
+     "w": "prices",
+     "s": 117100,
+     "e": 117460
+    },
+    {
+     "w": "actually",
+     "s": 117460,
+     "e": 118080
+    },
+    {
+     "w": "live.",
+     "s": 118080,
+     "e": 118440
+    }
+   ]
+  },
+  {
+   "text": "A price is not only the number in the auction.",
+   "s": 119100,
+   "e": 121480,
+   "words": [
+    {
+     "w": "A",
+     "s": 119100,
+     "e": 119280
+    },
+    {
+     "w": "price",
+     "s": 119280,
+     "e": 119540
+    },
+    {
+     "w": "is",
+     "s": 119540,
+     "e": 119900
+    },
+    {
+     "w": "not",
+     "s": 119900,
+     "e": 120140
+    },
+    {
+     "w": "only",
+     "s": 120140,
+     "e": 120500
+    },
+    {
+     "w": "the",
+     "s": 120500,
+     "e": 120660
+    },
+    {
+     "w": "number",
+     "s": 120660,
+     "e": 120840
+    },
+    {
+     "w": "in",
+     "s": 120840,
+     "e": 121060
+    },
+    {
+     "w": "the",
+     "s": 121060,
+     "e": 121200
+    },
+    {
+     "w": "auction.",
+     "s": 121200,
+     "e": 121480
+    }
+   ]
+  },
+  {
+   "text": "It is the number in the auction, plus the fee, plus the currency, plus the country, and a company that watches only the first will keep being surprised by the rest.",
+   "s": 122180,
+   "e": 134740,
+   "words": [
+    {
+     "w": "It",
+     "s": 122180,
+     "e": 122280
+    },
+    {
+     "w": "is",
+     "s": 122280,
+     "e": 122460
+    },
+    {
+     "w": "the",
+     "s": 122460,
+     "e": 122700
+    },
+    {
+     "w": "number",
+     "s": 122700,
+     "e": 122940
+    },
+    {
+     "w": "in",
+     "s": 122940,
+     "e": 123260
+    },
+    {
+     "w": "the",
+     "s": 123260,
+     "e": 123420
+    },
+    {
+     "w": "auction,",
+     "s": 123420,
+     "e": 123840
+    },
+    {
+     "w": "plus",
+     "s": 124380,
+     "e": 124600
+    },
+    {
+     "w": "the",
+     "s": 124600,
+     "e": 125000
+    },
+    {
+     "w": "fee,",
+     "s": 125000,
+     "e": 125340
+    },
+    {
+     "w": "plus",
+     "s": 126080,
+     "e": 126260
+    },
+    {
+     "w": "the",
+     "s": 126260,
+     "e": 126540
+    },
+    {
+     "w": "currency,",
+     "s": 126540,
+     "e": 127060
+    },
+    {
+     "w": "plus",
+     "s": 127740,
+     "e": 127940
+    },
+    {
+     "w": "the",
+     "s": 127940,
+     "e": 128280
+    },
+    {
+     "w": "country,",
+     "s": 128280,
+     "e": 128740
+    },
+    {
+     "w": "and",
+     "s": 128740,
+     "e": 129640
+    },
+    {
+     "w": "a",
+     "s": 129640,
+     "e": 129820
+    },
+    {
+     "w": "company",
+     "s": 129820,
+     "e": 130120
+    },
+    {
+     "w": "that",
+     "s": 130120,
+     "e": 130380
+    },
+    {
+     "w": "watches",
+     "s": 130380,
+     "e": 130700
+    },
+    {
+     "w": "only",
+     "s": 130700,
+     "e": 131200
+    },
+    {
+     "w": "the",
+     "s": 131200,
+     "e": 131440
+    },
+    {
+     "w": "first",
+     "s": 131440,
+     "e": 131920
+    },
+    {
+     "w": "will",
+     "s": 131920,
+     "e": 132600
+    },
+    {
+     "w": "keep",
+     "s": 132600,
+     "e": 132860
+    },
+    {
+     "w": "being",
+     "s": 132860,
+     "e": 133220
+    },
+    {
+     "w": "surprised",
+     "s": 133220,
+     "e": 133900
+    },
+    {
+     "w": "by",
+     "s": 133900,
+     "e": 134360
+    },
+    {
+     "w": "the",
+     "s": 134360,
+     "e": 134500
+    },
+    {
+     "w": "rest.",
+     "s": 134500,
+     "e": 134740
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "surcharge",
+   "en": "an extra amount added to a price",
+   "ar": "رسم إضافي",
+   "ex": "the country surcharge as a separate decision"
+  },
+  {
+   "w": "absorb",
+   "en": "to take a cost yourself instead of passing it on",
+   "ar": "يتحمل على حسابه",
+   "ex": "to collect it from advertisers rather than absorb it"
+  },
+  {
+   "w": "disclosed",
+   "en": "stated openly",
+   "ar": "مُعلن",
+   "ex": "That decision is legal, disclosed, and easy to defend in a meeting."
+  },
+  {
+   "w": "invoice",
+   "en": "the bill a company sends for what it sold",
+   "ar": "فاتورة",
+   "ex": "The invoice simply arrives with a larger line on it."
+  },
+  {
+   "w": "auction",
+   "en": "the process where buyers compete on price",
+   "ar": "مزاد",
+   "ex": "Nothing about the auction changed."
+  },
+  {
+   "w": "margin",
+   "en": "the difference between cost and selling price",
+   "ar": "هامش ربح",
+   "ex": "A company whose margin depends on serving ads in France or Italy"
+  },
+  {
+   "w": "budget",
+   "en": "the money set aside to spend",
+   "ar": "ميزانية",
+   "ex": "no budget was reset"
+  },
+  {
+   "w": "tax",
+   "en": "money a government collects",
+   "ar": "ضريبة",
+   "ex": "It passes on a tax that those countries charge on digital services"
+  },
+  {
+   "w": "dashboards",
+   "en": "screens that show the numbers",
+   "ar": "لوحات معلومات",
+   "ex": "Campaign dashboards report cost, clicks and conversions."
+  },
+  {
+   "w": "invisible",
+   "en": "not able to be seen",
+   "ar": "غير مرئي",
+   "ex": "It is also invisible in every report an advertiser usually reads."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What changes today for ads served in France and Italy?",
+   "options": [
+    "a) The added fee rises to three percent",
+    "b) The auction closes earlier",
+    "c) Keywords are rewritten"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Where does the fee come from?",
+   "options": [
+    "a) From a new auction rule",
+    "b) From a tax those countries charge on digital services, which the platform passes on",
+    "c) From a currency conversion"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What can the advertiser actually control?",
+   "options": [
+    "a) The size of the tax",
+    "b) Whether the platform collects the fee",
+    "c) Whether to keep serving those markets, move the budget, or raise the price of what it sells"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 98.98,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 135.28,
+  "word_count": 390
+ }
+}
