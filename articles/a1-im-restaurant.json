@@ -1,0 +1,722 @@
+{
+ "id": "a1-im-restaurant",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Im Restaurant",
+ "voice": "male (DE)",
+ "audio": "audio/a1-im-restaurant.mp3",
+ "duration_s": 56.76,
+ "sentences": [
+  {
+   "text": "Im Restaurant",
+   "s": 0,
+   "e": 1300,
+   "words": [
+    {
+     "w": "Im",
+     "s": 0,
+     "e": 540
+    },
+    {
+     "w": "Restaurant",
+     "s": 540,
+     "e": 1300
+    }
+   ]
+  },
+  {
+   "text": "Heute ist Freitag.",
+   "s": 2600,
+   "e": 4500,
+   "words": [
+    {
+     "w": "Heute",
+     "s": 2600,
+     "e": 3060
+    },
+    {
+     "w": "ist",
+     "s": 3060,
+     "e": 3720
+    },
+    {
+     "w": "Freitag.",
+     "s": 3720,
+     "e": 4500
+    }
+   ]
+  },
+  {
+   "text": "Am Abend gehe ich mit meiner Frau ins Restaurant.",
+   "s": 5740,
+   "e": 9300,
+   "words": [
+    {
+     "w": "Am",
+     "s": 5740,
+     "e": 5880
+    },
+    {
+     "w": "Abend",
+     "s": 5880,
+     "e": 6480
+    },
+    {
+     "w": "gehe",
+     "s": 6480,
+     "e": 7020
+    },
+    {
+     "w": "ich",
+     "s": 7020,
+     "e": 7280
+    },
+    {
+     "w": "mit",
+     "s": 7280,
+     "e": 7460
+    },
+    {
+     "w": "meiner",
+     "s": 7460,
+     "e": 7740
+    },
+    {
+     "w": "Frau",
+     "s": 7740,
+     "e": 8180
+    },
+    {
+     "w": "ins",
+     "s": 8180,
+     "e": 8660
+    },
+    {
+     "w": "Restaurant.",
+     "s": 8660,
+     "e": 9300
+    }
+   ]
+  },
+  {
+   "text": "Wir haben einen Tisch bestellt.",
+   "s": 10700,
+   "e": 12500,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 10700,
+     "e": 10860
+    },
+    {
+     "w": "haben",
+     "s": 10860,
+     "e": 11200
+    },
+    {
+     "w": "einen",
+     "s": 11200,
+     "e": 11540
+    },
+    {
+     "w": "Tisch",
+     "s": 11540,
+     "e": 11980
+    },
+    {
+     "w": "bestellt.",
+     "s": 11980,
+     "e": 12500
+    }
+   ]
+  },
+  {
+   "text": "Der Kellner bringt die Speisekarte.",
+   "s": 13700,
+   "e": 15880,
+   "words": [
+    {
+     "w": "Der",
+     "s": 13700,
+     "e": 13920
+    },
+    {
+     "w": "Kellner",
+     "s": 13920,
+     "e": 14440
+    },
+    {
+     "w": "bringt",
+     "s": 14440,
+     "e": 14820
+    },
+    {
+     "w": "die",
+     "s": 14820,
+     "e": 15080
+    },
+    {
+     "w": "Speisekarte.",
+     "s": 15080,
+     "e": 15880
+    }
+   ]
+  },
+  {
+   "text": "Ich möchte eine Suppe und einen Fisch.",
+   "s": 17040,
+   "e": 19680,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 17040,
+     "e": 17280
+    },
+    {
+     "w": "möchte",
+     "s": 17280,
+     "e": 17700
+    },
+    {
+     "w": "eine",
+     "s": 17700,
+     "e": 18120
+    },
+    {
+     "w": "Suppe",
+     "s": 18120,
+     "e": 18660
+    },
+    {
+     "w": "und",
+     "s": 18660,
+     "e": 18960
+    },
+    {
+     "w": "einen",
+     "s": 18960,
+     "e": 19240
+    },
+    {
+     "w": "Fisch.",
+     "s": 19240,
+     "e": 19680
+    }
+   ]
+  },
+  {
+   "text": "Meine Frau nimmt einen Salat und ein Glas Wasser.",
+   "s": 20860,
+   "e": 24500,
+   "words": [
+    {
+     "w": "Meine",
+     "s": 20860,
+     "e": 21160
+    },
+    {
+     "w": "Frau",
+     "s": 21160,
+     "e": 21560
+    },
+    {
+     "w": "nimmt",
+     "s": 21560,
+     "e": 22140
+    },
+    {
+     "w": "einen",
+     "s": 22140,
+     "e": 22500
+    },
+    {
+     "w": "Salat",
+     "s": 22500,
+     "e": 23100
+    },
+    {
+     "w": "und",
+     "s": 23100,
+     "e": 23580
+    },
+    {
+     "w": "ein",
+     "s": 23580,
+     "e": 23880
+    },
+    {
+     "w": "Glas",
+     "s": 23880,
+     "e": 24100
+    },
+    {
+     "w": "Wasser.",
+     "s": 24100,
+     "e": 24500
+    }
+   ]
+  },
+  {
+   "text": "Das Essen kommt nach zwanzig Minuten.",
+   "s": 26000,
+   "e": 28480,
+   "words": [
+    {
+     "w": "Das",
+     "s": 26000,
+     "e": 26500
+    },
+    {
+     "w": "Essen",
+     "s": 26500,
+     "e": 26840
+    },
+    {
+     "w": "kommt",
+     "s": 26840,
+     "e": 27320
+    },
+    {
+     "w": "nach",
+     "s": 27320,
+     "e": 27540
+    },
+    {
+     "w": "zwanzig",
+     "s": 27540,
+     "e": 27800
+    },
+    {
+     "w": "Minuten.",
+     "s": 28060,
+     "e": 28480
+    }
+   ]
+  },
+  {
+   "text": "Es riecht sehr gut.",
+   "s": 28480,
+   "e": 30700,
+   "words": [
+    {
+     "w": "Es",
+     "s": 28480,
+     "e": 29740
+    },
+    {
+     "w": "riecht",
+     "s": 29740,
+     "e": 30140
+    },
+    {
+     "w": "sehr",
+     "s": 30140,
+     "e": 30340
+    },
+    {
+     "w": "gut.",
+     "s": 30340,
+     "e": 30700
+    }
+   ]
+  },
+  {
+   "text": "Wir essen langsam und sprechen über die Woche.",
+   "s": 31780,
+   "e": 34640,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 31780,
+     "e": 32060
+    },
+    {
+     "w": "essen",
+     "s": 32060,
+     "e": 32360
+    },
+    {
+     "w": "langsam",
+     "s": 32360,
+     "e": 32940
+    },
+    {
+     "w": "und",
+     "s": 32940,
+     "e": 33380
+    },
+    {
+     "w": "sprechen",
+     "s": 33380,
+     "e": 33800
+    },
+    {
+     "w": "über",
+     "s": 33800,
+     "e": 34220
+    },
+    {
+     "w": "die",
+     "s": 34220,
+     "e": 34380
+    },
+    {
+     "w": "Woche.",
+     "s": 34380,
+     "e": 34640
+    }
+   ]
+  },
+  {
+   "text": "Der Kellner fragt: „Möchten Sie einen Nachtisch?“",
+   "s": 36260,
+   "e": 39380,
+   "words": [
+    {
+     "w": "Der",
+     "s": 36260,
+     "e": 36640
+    },
+    {
+     "w": "Kellner",
+     "s": 36640,
+     "e": 36920
+    },
+    {
+     "w": "fragt:",
+     "s": 36920,
+     "e": 37460
+    },
+    {
+     "w": "„Möchten",
+     "s": 37800,
+     "e": 38140
+    },
+    {
+     "w": "Sie",
+     "s": 38140,
+     "e": 38460
+    },
+    {
+     "w": "einen",
+     "s": 38460,
+     "e": 38720
+    },
+    {
+     "w": "Nachtisch?“",
+     "s": 38720,
+     "e": 39380
+    }
+   ]
+  },
+  {
+   "text": "Ich sage: „Nein, danke. Wir möchten nur die Rechnung.“",
+   "s": 40340,
+   "e": 43900,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 40340,
+     "e": 40720
+    },
+    {
+     "w": "sage:",
+     "s": 40720,
+     "e": 40980
+    },
+    {
+     "w": "„Nein,",
+     "s": 41480,
+     "e": 41620
+    },
+    {
+     "w": "danke.",
+     "s": 41880,
+     "e": 42040
+    },
+    {
+     "w": "Wir",
+     "s": 42640,
+     "e": 42760
+    },
+    {
+     "w": "möchten",
+     "s": 42760,
+     "e": 43040
+    },
+    {
+     "w": "nur",
+     "s": 43040,
+     "e": 43340
+    },
+    {
+     "w": "die",
+     "s": 43340,
+     "e": 43500
+    },
+    {
+     "w": "Rechnung.“",
+     "s": 43500,
+     "e": 43900
+    }
+   ]
+  },
+  {
+   "text": "Die Rechnung ist nicht teuer.",
+   "s": 45020,
+   "e": 46300,
+   "words": [
+    {
+     "w": "Die",
+     "s": 45020,
+     "e": 45180
+    },
+    {
+     "w": "Rechnung",
+     "s": 45180,
+     "e": 45560
+    },
+    {
+     "w": "ist",
+     "s": 45560,
+     "e": 45740
+    },
+    {
+     "w": "nicht",
+     "s": 45740,
+     "e": 45920
+    },
+    {
+     "w": "teuer.",
+     "s": 45920,
+     "e": 46300
+    }
+   ]
+  },
+  {
+   "text": "Ich bezahle mit Karte.",
+   "s": 46860,
+   "e": 48100,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 46860,
+     "e": 47000
+    },
+    {
+     "w": "bezahle",
+     "s": 47000,
+     "e": 47560
+    },
+    {
+     "w": "mit",
+     "s": 47560,
+     "e": 47700
+    },
+    {
+     "w": "Karte.",
+     "s": 47700,
+     "e": 48100
+    }
+   ]
+  },
+  {
+   "text": "Wir sagen: „Das Essen war sehr gut. Auf Wiedersehen!“",
+   "s": 49380,
+   "e": 53100,
+   "words": [
+    {
+     "w": "Wir",
+     "s": 49380,
+     "e": 49600
+    },
+    {
+     "w": "sagen:",
+     "s": 49600,
+     "e": 49860
+    },
+    {
+     "w": "„Das",
+     "s": 50500,
+     "e": 50600
+    },
+    {
+     "w": "Essen",
+     "s": 50600,
+     "e": 50960
+    },
+    {
+     "w": "war",
+     "s": 50960,
+     "e": 51220
+    },
+    {
+     "w": "sehr",
+     "s": 51220,
+     "e": 51480
+    },
+    {
+     "w": "gut.",
+     "s": 51480,
+     "e": 51820
+    },
+    {
+     "w": "Auf",
+     "s": 52300,
+     "e": 52540
+    },
+    {
+     "w": "Wiedersehen!“",
+     "s": 52540,
+     "e": 53100
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause trinken wir noch einen Tee.",
+   "s": 54140,
+   "e": 56640,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 54140,
+     "e": 54380
+    },
+    {
+     "w": "Hause",
+     "s": 54380,
+     "e": 54740
+    },
+    {
+     "w": "trinken",
+     "s": 54740,
+     "e": 55420
+    },
+    {
+     "w": "wir",
+     "s": 55420,
+     "e": 55660
+    },
+    {
+     "w": "noch",
+     "s": 55660,
+     "e": 55940
+    },
+    {
+     "w": "einen",
+     "s": 55940,
+     "e": 56240
+    },
+    {
+     "w": "Tee.",
+     "s": 56240,
+     "e": 56640
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Speisekarte",
+   "en": "menu",
+   "ar": "قائمة الطعام",
+   "ex": "Der Kellner bringt die Speisekarte."
+  },
+  {
+   "w": "Kellner",
+   "en": "waiter",
+   "ar": "الجرسون",
+   "ex": "Der Kellner fragt: „Möchten Sie einen Nachtisch?“"
+  },
+  {
+   "w": "bestellt",
+   "en": "ordered",
+   "ar": "حجزنا/طلبنا",
+   "ex": "Wir haben einen Tisch bestellt."
+  },
+  {
+   "w": "Suppe",
+   "en": "soup",
+   "ar": "شوربة",
+   "ex": "Ich möchte eine Suppe und einen Fisch."
+  },
+  {
+   "w": "Salat",
+   "en": "salad",
+   "ar": "سلطة",
+   "ex": "Meine Frau nimmt einen Salat und ein Glas Wasser."
+  },
+  {
+   "w": "Rechnung",
+   "en": "bill",
+   "ar": "الفاتورة",
+   "ex": "Wir möchten nur die Rechnung."
+  },
+  {
+   "w": "bezahle",
+   "en": "pay",
+   "ar": "أدفع",
+   "ex": "Ich bezahle mit Karte."
+  },
+  {
+   "w": "Nachtisch",
+   "en": "dessert",
+   "ar": "حلويات بعد الأكل",
+   "ex": "Möchten Sie einen Nachtisch?"
+  },
+  {
+   "w": "riecht",
+   "en": "smells",
+   "ar": "ريحته",
+   "ex": "Es riecht sehr gut."
+  },
+  {
+   "w": "Glas",
+   "en": "glass",
+   "ar": "كوب",
+   "ex": "ein Glas Wasser"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Wo ist die Person am Abend?",
+   "options": [
+    "a) Im Restaurant",
+    "b) Im Büro",
+    "c) Im Park"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was möchte die Person essen?",
+   "options": [
+    "a) Nur einen Salat",
+    "b) Eine Suppe und einen Fisch",
+    "c) Nur einen Nachtisch"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wie bezahlt die Person?",
+   "options": [
+    "a) Mit Bargeld",
+    "b) Mit dem Handy",
+    "c) Mit Karte"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 640,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 56.76,
+  "word_count": 99
+ }
+}
