@@ -1805,6 +1805,20 @@
    "audio": "audio/c1-the-partner-who-becomes-the-competitor.mp3",
    "audioSha256": "05cebf8253f7fc6ea0867319906a07b6178ae7ed7393ea99fb5586d0615266d2",
    "image": "images/c1-the-partner-who-becomes-the-competitor.jpg"
+  },
+  {
+   "id": "a1-im-zoo",
+   "ver": 1,
+   "level": "A1",
+   "title": "Im Zoo",
+   "category": "Daily Life",
+   "date": "2027-01-02",
+   "words": 100,
+   "durationS": 51.92,
+   "file": "articles/a1-im-zoo.json",
+   "audio": "audio/a1-im-zoo.mp3",
+   "audioSha256": "e8ae400f71c2f89e85164268d8e1ac9a9cae4db7bf209ea9251cd82a16e57fbf",
+   "image": "images/a1-im-zoo.jpg"
   }
  ],
  "books": [
@@ -1972,5 +1986,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 130
+ "version": 131
 }
