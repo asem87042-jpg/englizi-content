@@ -1,0 +1,1905 @@
+{
+ "id": "c1-the-parameters-that-came-along",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Parameters That Came Along",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-parameters-that-came-along.mp3",
+ "duration_s": 98.08,
+ "sentences": [
+  {
+   "text": "The Parameters That Came Along",
+   "s": 0,
+   "e": 1680,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 320
+    },
+    {
+     "w": "Parameters",
+     "s": 320,
+     "e": 760
+    },
+    {
+     "w": "That",
+     "s": 760,
+     "e": 1100
+    },
+    {
+     "w": "Came",
+     "s": 1100,
+     "e": 1280
+    },
+    {
+     "w": "Along",
+     "s": 1280,
+     "e": 1680
+    }
+   ]
+  },
+  {
+   "text": "A tracking tag that belongs to one company turned up inside the answers of another.",
+   "s": 2780,
+   "e": 6620,
+   "words": [
+    {
+     "w": "A",
+     "s": 2780,
+     "e": 2860
+    },
+    {
+     "w": "tracking",
+     "s": 2860,
+     "e": 3100
+    },
+    {
+     "w": "tag",
+     "s": 3100,
+     "e": 3380
+    },
+    {
+     "w": "that",
+     "s": 3380,
+     "e": 3560
+    },
+    {
+     "w": "belongs",
+     "s": 3560,
+     "e": 3840
+    },
+    {
+     "w": "to",
+     "s": 3840,
+     "e": 4100
+    },
+    {
+     "w": "one",
+     "s": 4100,
+     "e": 4320
+    },
+    {
+     "w": "company",
+     "s": 4320,
+     "e": 4720
+    },
+    {
+     "w": "turned",
+     "s": 4720,
+     "e": 5060
+    },
+    {
+     "w": "up",
+     "s": 5060,
+     "e": 5240
+    },
+    {
+     "w": "inside",
+     "s": 5240,
+     "e": 5560
+    },
+    {
+     "w": "the",
+     "s": 5560,
+     "e": 5740
+    },
+    {
+     "w": "answers",
+     "s": 5740,
+     "e": 6100
+    },
+    {
+     "w": "of",
+     "s": 6100,
+     "e": 6300
+    },
+    {
+     "w": "another.",
+     "s": 6300,
+     "e": 6620
+    }
+   ]
+  },
+  {
+   "text": "The tag is the kind a search engine adds to links inside its own artificial intelligence results, so that it can tell which visits came from those results.",
+   "s": 7260,
+   "e": 14780,
+   "words": [
+    {
+     "w": "The",
+     "s": 7260,
+     "e": 7340
+    },
+    {
+     "w": "tag",
+     "s": 7340,
+     "e": 7640
+    },
+    {
+     "w": "is",
+     "s": 7640,
+     "e": 7820
+    },
+    {
+     "w": "the",
+     "s": 7820,
+     "e": 7980
+    },
+    {
+     "w": "kind",
+     "s": 7980,
+     "e": 8220
+    },
+    {
+     "w": "a",
+     "s": 8220,
+     "e": 8420
+    },
+    {
+     "w": "search",
+     "s": 8420,
+     "e": 8580
+    },
+    {
+     "w": "engine",
+     "s": 8580,
+     "e": 8860
+    },
+    {
+     "w": "adds",
+     "s": 8860,
+     "e": 9180
+    },
+    {
+     "w": "to",
+     "s": 9180,
+     "e": 9440
+    },
+    {
+     "w": "links",
+     "s": 9440,
+     "e": 9660
+    },
+    {
+     "w": "inside",
+     "s": 9660,
+     "e": 10200
+    },
+    {
+     "w": "its",
+     "s": 10200,
+     "e": 10400
+    },
+    {
+     "w": "own",
+     "s": 10400,
+     "e": 10660
+    },
+    {
+     "w": "artificial",
+     "s": 10660,
+     "e": 11020
+    },
+    {
+     "w": "intelligence",
+     "s": 11020,
+     "e": 11640
+    },
+    {
+     "w": "results,",
+     "s": 11640,
+     "e": 12100
+    },
+    {
+     "w": "so",
+     "s": 12100,
+     "e": 12720
+    },
+    {
+     "w": "that",
+     "s": 12720,
+     "e": 12840
+    },
+    {
+     "w": "it",
+     "s": 12840,
+     "e": 12960
+    },
+    {
+     "w": "can",
+     "s": 12960,
+     "e": 13080
+    },
+    {
+     "w": "tell",
+     "s": 13080,
+     "e": 13300
+    },
+    {
+     "w": "which",
+     "s": 13300,
+     "e": 13500
+    },
+    {
+     "w": "visits",
+     "s": 13500,
+     "e": 13800
+    },
+    {
+     "w": "came",
+     "s": 13800,
+     "e": 14020
+    },
+    {
+     "w": "from",
+     "s": 14020,
+     "e": 14220
+    },
+    {
+     "w": "those",
+     "s": 14220,
+     "e": 14400
+    },
+    {
+     "w": "results.",
+     "s": 14400,
+     "e": 14780
+    }
+   ]
+  },
+  {
+   "text": "Last month it appeared in almost none of the answers that a rival assistant gave with sources attached.",
+   "s": 15560,
+   "e": 20380,
+   "words": [
+    {
+     "w": "Last",
+     "s": 15560,
+     "e": 15840
+    },
+    {
+     "w": "month",
+     "s": 15840,
+     "e": 16140
+    },
+    {
+     "w": "it",
+     "s": 16400,
+     "e": 16500
+    },
+    {
+     "w": "appeared",
+     "s": 16500,
+     "e": 16800
+    },
+    {
+     "w": "in",
+     "s": 16800,
+     "e": 16960
+    },
+    {
+     "w": "almost",
+     "s": 16960,
+     "e": 17240
+    },
+    {
+     "w": "none",
+     "s": 17240,
+     "e": 17640
+    },
+    {
+     "w": "of",
+     "s": 17640,
+     "e": 17820
+    },
+    {
+     "w": "the",
+     "s": 17820,
+     "e": 17960
+    },
+    {
+     "w": "answers",
+     "s": 17960,
+     "e": 18240
+    },
+    {
+     "w": "that",
+     "s": 18240,
+     "e": 18440
+    },
+    {
+     "w": "a",
+     "s": 18440,
+     "e": 18540
+    },
+    {
+     "w": "rival",
+     "s": 18540,
+     "e": 18760
+    },
+    {
+     "w": "assistant",
+     "s": 18760,
+     "e": 19060
+    },
+    {
+     "w": "gave",
+     "s": 19060,
+     "e": 19440
+    },
+    {
+     "w": "with",
+     "s": 19440,
+     "e": 19640
+    },
+    {
+     "w": "sources",
+     "s": 19640,
+     "e": 19900
+    },
+    {
+     "w": "attached.",
+     "s": 19900,
+     "e": 20380
+    }
+   ]
+  },
+  {
+   "text": "This month it appears in just under four percent of them, in one country at least.",
+   "s": 20980,
+   "e": 25160,
+   "words": [
+    {
+     "w": "This",
+     "s": 20980,
+     "e": 21260
+    },
+    {
+     "w": "month",
+     "s": 21260,
+     "e": 21520
+    },
+    {
+     "w": "it",
+     "s": 21860,
+     "e": 21960
+    },
+    {
+     "w": "appears",
+     "s": 21960,
+     "e": 22280
+    },
+    {
+     "w": "in",
+     "s": 22280,
+     "e": 22500
+    },
+    {
+     "w": "just",
+     "s": 22500,
+     "e": 22700
+    },
+    {
+     "w": "under",
+     "s": 22700,
+     "e": 23040
+    },
+    {
+     "w": "four",
+     "s": 23040,
+     "e": 23253
+    },
+    {
+     "w": "percent",
+     "s": 23253,
+     "e": 23467
+    },
+    {
+     "w": "of",
+     "s": 23680,
+     "e": 23840
+    },
+    {
+     "w": "them,",
+     "s": 23840,
+     "e": 23980
+    },
+    {
+     "w": "in",
+     "s": 24120,
+     "e": 24320
+    },
+    {
+     "w": "one",
+     "s": 24320,
+     "e": 24500
+    },
+    {
+     "w": "country",
+     "s": 24500,
+     "e": 24740
+    },
+    {
+     "w": "at",
+     "s": 24740,
+     "e": 24920
+    },
+    {
+     "w": "least.",
+     "s": 24920,
+     "e": 25160
+    }
+   ]
+  },
+  {
+   "text": "That is a small number with a large meaning.",
+   "s": 25160,
+   "e": 28040,
+   "words": [
+    {
+     "w": "That",
+     "s": 25160,
+     "e": 26020
+    },
+    {
+     "w": "is",
+     "s": 26020,
+     "e": 26140
+    },
+    {
+     "w": "a",
+     "s": 26140,
+     "e": 26360
+    },
+    {
+     "w": "small",
+     "s": 26360,
+     "e": 26620
+    },
+    {
+     "w": "number",
+     "s": 26620,
+     "e": 26960
+    },
+    {
+     "w": "with",
+     "s": 26960,
+     "e": 27200
+    },
+    {
+     "w": "a",
+     "s": 27200,
+     "e": 27340
+    },
+    {
+     "w": "large",
+     "s": 27340,
+     "e": 27680
+    },
+    {
+     "w": "meaning.",
+     "s": 27680,
+     "e": 28040
+    }
+   ]
+  },
+  {
+   "text": "A tag does not travel by accident.",
+   "s": 28820,
+   "e": 30380,
+   "words": [
+    {
+     "w": "A",
+     "s": 28820,
+     "e": 28860
+    },
+    {
+     "w": "tag",
+     "s": 28860,
+     "e": 29120
+    },
+    {
+     "w": "does",
+     "s": 29120,
+     "e": 29340
+    },
+    {
+     "w": "not",
+     "s": 29340,
+     "e": 29580
+    },
+    {
+     "w": "travel",
+     "s": 29580,
+     "e": 29840
+    },
+    {
+     "w": "by",
+     "s": 29840,
+     "e": 30040
+    },
+    {
+     "w": "accident.",
+     "s": 30040,
+     "e": 30380
+    }
+   ]
+  },
+  {
+   "text": "It travels because somebody copied a page, or fetched it through a service that copied it, and passed the whole thing on without stripping the parts that were never meant to leave.",
+   "s": 30860,
+   "e": 38760,
+   "words": [
+    {
+     "w": "It",
+     "s": 30860,
+     "e": 30960
+    },
+    {
+     "w": "travels",
+     "s": 30960,
+     "e": 31300
+    },
+    {
+     "w": "because",
+     "s": 31300,
+     "e": 31660
+    },
+    {
+     "w": "somebody",
+     "s": 31660,
+     "e": 31980
+    },
+    {
+     "w": "copied",
+     "s": 31980,
+     "e": 32380
+    },
+    {
+     "w": "a",
+     "s": 32380,
+     "e": 32560
+    },
+    {
+     "w": "page,",
+     "s": 32560,
+     "e": 32780
+    },
+    {
+     "w": "or",
+     "s": 32780,
+     "e": 33100
+    },
+    {
+     "w": "fetched",
+     "s": 33100,
+     "e": 33440
+    },
+    {
+     "w": "it",
+     "s": 33440,
+     "e": 33560
+    },
+    {
+     "w": "through",
+     "s": 33560,
+     "e": 33680
+    },
+    {
+     "w": "a",
+     "s": 33680,
+     "e": 33820
+    },
+    {
+     "w": "service",
+     "s": 33820,
+     "e": 34100
+    },
+    {
+     "w": "that",
+     "s": 34100,
+     "e": 34340
+    },
+    {
+     "w": "copied",
+     "s": 34340,
+     "e": 34620
+    },
+    {
+     "w": "it,",
+     "s": 34620,
+     "e": 34840
+    },
+    {
+     "w": "and",
+     "s": 35040,
+     "e": 35380
+    },
+    {
+     "w": "passed",
+     "s": 35380,
+     "e": 35680
+    },
+    {
+     "w": "the",
+     "s": 35680,
+     "e": 35880
+    },
+    {
+     "w": "whole",
+     "s": 35880,
+     "e": 36100
+    },
+    {
+     "w": "thing",
+     "s": 36100,
+     "e": 36300
+    },
+    {
+     "w": "on",
+     "s": 36300,
+     "e": 36520
+    },
+    {
+     "w": "without",
+     "s": 36520,
+     "e": 36800
+    },
+    {
+     "w": "stripping",
+     "s": 36800,
+     "e": 37120
+    },
+    {
+     "w": "the",
+     "s": 37120,
+     "e": 37320
+    },
+    {
+     "w": "parts",
+     "s": 37320,
+     "e": 37520
+    },
+    {
+     "w": "that",
+     "s": 37520,
+     "e": 37740
+    },
+    {
+     "w": "were",
+     "s": 37740,
+     "e": 37860
+    },
+    {
+     "w": "never",
+     "s": 37860,
+     "e": 38160
+    },
+    {
+     "w": "meant",
+     "s": 38160,
+     "e": 38340
+    },
+    {
+     "w": "to",
+     "s": 38340,
+     "e": 38540
+    },
+    {
+     "w": "leave.",
+     "s": 38540,
+     "e": 38760
+    }
+   ]
+  },
+  {
+   "text": "For a publisher, the effect is a counting problem that cannot be solved by counting harder.",
+   "s": 39500,
+   "e": 43600,
+   "words": [
+    {
+     "w": "For",
+     "s": 39500,
+     "e": 39680
+    },
+    {
+     "w": "a",
+     "s": 39680,
+     "e": 39820
+    },
+    {
+     "w": "publisher,",
+     "s": 39820,
+     "e": 40180
+    },
+    {
+     "w": "the",
+     "s": 40420,
+     "e": 40560
+    },
+    {
+     "w": "effect",
+     "s": 40560,
+     "e": 40840
+    },
+    {
+     "w": "is",
+     "s": 40840,
+     "e": 41020
+    },
+    {
+     "w": "a",
+     "s": 41020,
+     "e": 41180
+    },
+    {
+     "w": "counting",
+     "s": 41180,
+     "e": 41480
+    },
+    {
+     "w": "problem",
+     "s": 41480,
+     "e": 41800
+    },
+    {
+     "w": "that",
+     "s": 41800,
+     "e": 42080
+    },
+    {
+     "w": "cannot",
+     "s": 42080,
+     "e": 42300
+    },
+    {
+     "w": "be",
+     "s": 42300,
+     "e": 42520
+    },
+    {
+     "w": "solved",
+     "s": 42520,
+     "e": 42740
+    },
+    {
+     "w": "by",
+     "s": 42740,
+     "e": 42940
+    },
+    {
+     "w": "counting",
+     "s": 42940,
+     "e": 43260
+    },
+    {
+     "w": "harder.",
+     "s": 43260,
+     "e": 43600
+    }
+   ]
+  },
+  {
+   "text": "Traffic that arrives with somebody else's tag looks like it came from that somebody, and the visits that should be credited to the assistant get filed under the search engine instead.",
+   "s": 44560,
+   "e": 52480,
+   "words": [
+    {
+     "w": "Traffic",
+     "s": 44560,
+     "e": 44640
+    },
+    {
+     "w": "that",
+     "s": 44640,
+     "e": 44860
+    },
+    {
+     "w": "arrives",
+     "s": 44860,
+     "e": 45140
+    },
+    {
+     "w": "with",
+     "s": 45140,
+     "e": 45380
+    },
+    {
+     "w": "somebody",
+     "s": 45380,
+     "e": 45720
+    },
+    {
+     "w": "else's",
+     "s": 45720,
+     "e": 46020
+    },
+    {
+     "w": "tag",
+     "s": 46020,
+     "e": 46300
+    },
+    {
+     "w": "looks",
+     "s": 46300,
+     "e": 46700
+    },
+    {
+     "w": "like",
+     "s": 46700,
+     "e": 46920
+    },
+    {
+     "w": "it",
+     "s": 46920,
+     "e": 47060
+    },
+    {
+     "w": "came",
+     "s": 47060,
+     "e": 47220
+    },
+    {
+     "w": "from",
+     "s": 47220,
+     "e": 47420
+    },
+    {
+     "w": "that",
+     "s": 47420,
+     "e": 47640
+    },
+    {
+     "w": "somebody,",
+     "s": 47640,
+     "e": 48040
+    },
+    {
+     "w": "and",
+     "s": 48380,
+     "e": 48660
+    },
+    {
+     "w": "the",
+     "s": 48660,
+     "e": 48780
+    },
+    {
+     "w": "visits",
+     "s": 48780,
+     "e": 49000
+    },
+    {
+     "w": "that",
+     "s": 49000,
+     "e": 49240
+    },
+    {
+     "w": "should",
+     "s": 49240,
+     "e": 49460
+    },
+    {
+     "w": "be",
+     "s": 49460,
+     "e": 49600
+    },
+    {
+     "w": "credited",
+     "s": 49600,
+     "e": 49900
+    },
+    {
+     "w": "to",
+     "s": 49900,
+     "e": 50080
+    },
+    {
+     "w": "the",
+     "s": 50080,
+     "e": 50200
+    },
+    {
+     "w": "assistant",
+     "s": 50200,
+     "e": 50540
+    },
+    {
+     "w": "get",
+     "s": 50540,
+     "e": 50800
+    },
+    {
+     "w": "filed",
+     "s": 50800,
+     "e": 51120
+    },
+    {
+     "w": "under",
+     "s": 51120,
+     "e": 51340
+    },
+    {
+     "w": "the",
+     "s": 51340,
+     "e": 51480
+    },
+    {
+     "w": "search",
+     "s": 51480,
+     "e": 51680
+    },
+    {
+     "w": "engine",
+     "s": 51680,
+     "e": 52020
+    },
+    {
+     "w": "instead.",
+     "s": 52020,
+     "e": 52480
+    }
+   ]
+  },
+  {
+   "text": "Two channels become one line in a report, and the line is wrong in a direction nobody can measure.",
+   "s": 52480,
+   "e": 57800,
+   "words": [
+    {
+     "w": "Two",
+     "s": 52480,
+     "e": 53340
+    },
+    {
+     "w": "channels",
+     "s": 53340,
+     "e": 53700
+    },
+    {
+     "w": "become",
+     "s": 53700,
+     "e": 54080
+    },
+    {
+     "w": "one",
+     "s": 54080,
+     "e": 54400
+    },
+    {
+     "w": "line",
+     "s": 54400,
+     "e": 54640
+    },
+    {
+     "w": "in",
+     "s": 54640,
+     "e": 54780
+    },
+    {
+     "w": "a",
+     "s": 54780,
+     "e": 54880
+    },
+    {
+     "w": "report,",
+     "s": 54880,
+     "e": 55180
+    },
+    {
+     "w": "and",
+     "s": 55660,
+     "e": 55820
+    },
+    {
+     "w": "the",
+     "s": 55820,
+     "e": 55940
+    },
+    {
+     "w": "line",
+     "s": 55940,
+     "e": 56120
+    },
+    {
+     "w": "is",
+     "s": 56120,
+     "e": 56260
+    },
+    {
+     "w": "wrong",
+     "s": 56260,
+     "e": 56480
+    },
+    {
+     "w": "in",
+     "s": 56480,
+     "e": 56580
+    },
+    {
+     "w": "a",
+     "s": 56580,
+     "e": 56700
+    },
+    {
+     "w": "direction",
+     "s": 56700,
+     "e": 57000
+    },
+    {
+     "w": "nobody",
+     "s": 57000,
+     "e": 57260
+    },
+    {
+     "w": "can",
+     "s": 57260,
+     "e": 57520
+    },
+    {
+     "w": "measure.",
+     "s": 57520,
+     "e": 57800
+    }
+   ]
+  },
+  {
+   "text": "The people who notice first are the ones whose revenue depends on telling the two apart.",
+   "s": 58380,
+   "e": 62240,
+   "words": [
+    {
+     "w": "The",
+     "s": 58380,
+     "e": 58500
+    },
+    {
+     "w": "people",
+     "s": 58500,
+     "e": 58760
+    },
+    {
+     "w": "who",
+     "s": 58760,
+     "e": 58940
+    },
+    {
+     "w": "notice",
+     "s": 58940,
+     "e": 59180
+    },
+    {
+     "w": "first",
+     "s": 59180,
+     "e": 59520
+    },
+    {
+     "w": "are",
+     "s": 59520,
+     "e": 59840
+    },
+    {
+     "w": "the",
+     "s": 59840,
+     "e": 59960
+    },
+    {
+     "w": "ones",
+     "s": 59960,
+     "e": 60140
+    },
+    {
+     "w": "whose",
+     "s": 60140,
+     "e": 60360
+    },
+    {
+     "w": "revenue",
+     "s": 60360,
+     "e": 60680
+    },
+    {
+     "w": "depends",
+     "s": 60680,
+     "e": 61100
+    },
+    {
+     "w": "on",
+     "s": 61100,
+     "e": 61340
+    },
+    {
+     "w": "telling",
+     "s": 61340,
+     "e": 61600
+    },
+    {
+     "w": "the",
+     "s": 61600,
+     "e": 61740
+    },
+    {
+     "w": "two",
+     "s": 61740,
+     "e": 61880
+    },
+    {
+     "w": "apart.",
+     "s": 61880,
+     "e": 62240
+    }
+   ]
+  },
+  {
+   "text": "The people who notice last are the ones who read a dashboard that has already merged them.",
+   "s": 62740,
+   "e": 67000,
+   "words": [
+    {
+     "w": "The",
+     "s": 62740,
+     "e": 62880
+    },
+    {
+     "w": "people",
+     "s": 62880,
+     "e": 63080
+    },
+    {
+     "w": "who",
+     "s": 63080,
+     "e": 63240
+    },
+    {
+     "w": "notice",
+     "s": 63240,
+     "e": 63460
+    },
+    {
+     "w": "last",
+     "s": 63460,
+     "e": 63800
+    },
+    {
+     "w": "are",
+     "s": 63800,
+     "e": 64160
+    },
+    {
+     "w": "the",
+     "s": 64160,
+     "e": 64300
+    },
+    {
+     "w": "ones",
+     "s": 64300,
+     "e": 64460
+    },
+    {
+     "w": "who",
+     "s": 64460,
+     "e": 64660
+    },
+    {
+     "w": "read",
+     "s": 64660,
+     "e": 64900
+    },
+    {
+     "w": "a",
+     "s": 64900,
+     "e": 65060
+    },
+    {
+     "w": "dashboard",
+     "s": 65060,
+     "e": 65440
+    },
+    {
+     "w": "that",
+     "s": 65440,
+     "e": 65840
+    },
+    {
+     "w": "has",
+     "s": 65840,
+     "e": 65960
+    },
+    {
+     "w": "already",
+     "s": 65960,
+     "e": 66360
+    },
+    {
+     "w": "merged",
+     "s": 66360,
+     "e": 66660
+    },
+    {
+     "w": "them.",
+     "s": 66660,
+     "e": 67000
+    }
+   ]
+  },
+  {
+   "text": "There is no scandal here, and it would be a mistake to describe one.",
+   "s": 67480,
+   "e": 70940,
+   "words": [
+    {
+     "w": "There",
+     "s": 67480,
+     "e": 67780
+    },
+    {
+     "w": "is",
+     "s": 67780,
+     "e": 67940
+    },
+    {
+     "w": "no",
+     "s": 67940,
+     "e": 68200
+    },
+    {
+     "w": "scandal",
+     "s": 68200,
+     "e": 68560
+    },
+    {
+     "w": "here,",
+     "s": 68560,
+     "e": 68980
+    },
+    {
+     "w": "and",
+     "s": 69300,
+     "e": 69480
+    },
+    {
+     "w": "it",
+     "s": 69480,
+     "e": 69580
+    },
+    {
+     "w": "would",
+     "s": 69580,
+     "e": 69680
+    },
+    {
+     "w": "be",
+     "s": 69680,
+     "e": 69820
+    },
+    {
+     "w": "a",
+     "s": 69820,
+     "e": 69900
+    },
+    {
+     "w": "mistake",
+     "s": 69900,
+     "e": 70180
+    },
+    {
+     "w": "to",
+     "s": 70180,
+     "e": 70380
+    },
+    {
+     "w": "describe",
+     "s": 70380,
+     "e": 70680
+    },
+    {
+     "w": "one.",
+     "s": 70680,
+     "e": 70940
+    }
+   ]
+  },
+  {
+   "text": "There is a reminder about how fragile a measurement becomes when the thing being measured is assembled out of other people's pages.",
+   "s": 71560,
+   "e": 77640,
+   "words": [
+    {
+     "w": "There",
+     "s": 71560,
+     "e": 71700
+    },
+    {
+     "w": "is",
+     "s": 71700,
+     "e": 71820
+    },
+    {
+     "w": "a",
+     "s": 71820,
+     "e": 71940
+    },
+    {
+     "w": "reminder",
+     "s": 71940,
+     "e": 72320
+    },
+    {
+     "w": "about",
+     "s": 72320,
+     "e": 72740
+    },
+    {
+     "w": "how",
+     "s": 72740,
+     "e": 73020
+    },
+    {
+     "w": "fragile",
+     "s": 73020,
+     "e": 73480
+    },
+    {
+     "w": "a",
+     "s": 73480,
+     "e": 73720
+    },
+    {
+     "w": "measurement",
+     "s": 73720,
+     "e": 74020
+    },
+    {
+     "w": "becomes",
+     "s": 74020,
+     "e": 74500
+    },
+    {
+     "w": "when",
+     "s": 74500,
+     "e": 75020
+    },
+    {
+     "w": "the",
+     "s": 75020,
+     "e": 75140
+    },
+    {
+     "w": "thing",
+     "s": 75140,
+     "e": 75300
+    },
+    {
+     "w": "being",
+     "s": 75300,
+     "e": 75500
+    },
+    {
+     "w": "measured",
+     "s": 75500,
+     "e": 75820
+    },
+    {
+     "w": "is",
+     "s": 75820,
+     "e": 76040
+    },
+    {
+     "w": "assembled",
+     "s": 76040,
+     "e": 76400
+    },
+    {
+     "w": "out",
+     "s": 76400,
+     "e": 76680
+    },
+    {
+     "w": "of",
+     "s": 76680,
+     "e": 76780
+    },
+    {
+     "w": "other",
+     "s": 76780,
+     "e": 77040
+    },
+    {
+     "w": "people's",
+     "s": 77040,
+     "e": 77400
+    },
+    {
+     "w": "pages.",
+     "s": 77400,
+     "e": 77640
+    }
+   ]
+  },
+  {
+   "text": "Every answer is built out of something.",
+   "s": 78500,
+   "e": 80060,
+   "words": [
+    {
+     "w": "Every",
+     "s": 78500,
+     "e": 78760
+    },
+    {
+     "w": "answer",
+     "s": 78760,
+     "e": 79020
+    },
+    {
+     "w": "is",
+     "s": 79020,
+     "e": 79300
+    },
+    {
+     "w": "built",
+     "s": 79300,
+     "e": 79460
+    },
+    {
+     "w": "out",
+     "s": 79460,
+     "e": 79620
+    },
+    {
+     "w": "of",
+     "s": 79620,
+     "e": 79760
+    },
+    {
+     "w": "something.",
+     "s": 79760,
+     "e": 80060
+    }
+   ]
+  },
+  {
+   "text": "The question a publisher should ask is not whether the assembly happened.",
+   "s": 80060,
+   "e": 83940,
+   "words": [
+    {
+     "w": "The",
+     "s": 80060,
+     "e": 80880
+    },
+    {
+     "w": "question",
+     "s": 80880,
+     "e": 81280
+    },
+    {
+     "w": "a",
+     "s": 81280,
+     "e": 81500
+    },
+    {
+     "w": "publisher",
+     "s": 81500,
+     "e": 81720
+    },
+    {
+     "w": "should",
+     "s": 81720,
+     "e": 82000
+    },
+    {
+     "w": "ask",
+     "s": 82000,
+     "e": 82300
+    },
+    {
+     "w": "is",
+     "s": 82300,
+     "e": 82560
+    },
+    {
+     "w": "not",
+     "s": 82560,
+     "e": 82760
+    },
+    {
+     "w": "whether",
+     "s": 82760,
+     "e": 82980
+    },
+    {
+     "w": "the",
+     "s": 82980,
+     "e": 83160
+    },
+    {
+     "w": "assembly",
+     "s": 83160,
+     "e": 83480
+    },
+    {
+     "w": "happened.",
+     "s": 83480,
+     "e": 83940
+    }
+   ]
+  },
+  {
+   "text": "It is whether the parts arrived with their labels intact, and what it costs to find out.",
+   "s": 84340,
+   "e": 88680,
+   "words": [
+    {
+     "w": "It",
+     "s": 84340,
+     "e": 84620
+    },
+    {
+     "w": "is",
+     "s": 84620,
+     "e": 84700
+    },
+    {
+     "w": "whether",
+     "s": 84700,
+     "e": 84900
+    },
+    {
+     "w": "the",
+     "s": 84900,
+     "e": 85120
+    },
+    {
+     "w": "parts",
+     "s": 85120,
+     "e": 85360
+    },
+    {
+     "w": "arrived",
+     "s": 85360,
+     "e": 85740
+    },
+    {
+     "w": "with",
+     "s": 85740,
+     "e": 86000
+    },
+    {
+     "w": "their",
+     "s": 86000,
+     "e": 86160
+    },
+    {
+     "w": "labels",
+     "s": 86160,
+     "e": 86440
+    },
+    {
+     "w": "intact,",
+     "s": 86440,
+     "e": 86940
+    },
+    {
+     "w": "and",
+     "s": 86940,
+     "e": 87520
+    },
+    {
+     "w": "what",
+     "s": 87520,
+     "e": 87660
+    },
+    {
+     "w": "it",
+     "s": 87660,
+     "e": 87760
+    },
+    {
+     "w": "costs",
+     "s": 87760,
+     "e": 87960
+    },
+    {
+     "w": "to",
+     "s": 87960,
+     "e": 88140
+    },
+    {
+     "w": "find",
+     "s": 88140,
+     "e": 88280
+    },
+    {
+     "w": "out.",
+     "s": 88280,
+     "e": 88680
+    }
+   ]
+  },
+  {
+   "text": "For now the honest answer is that nobody knows, and the number is small enough that nobody has to.",
+   "s": 89300,
+   "e": 94180,
+   "words": [
+    {
+     "w": "For",
+     "s": 89300,
+     "e": 89440
+    },
+    {
+     "w": "now",
+     "s": 89440,
+     "e": 89660
+    },
+    {
+     "w": "the",
+     "s": 89920,
+     "e": 89960
+    },
+    {
+     "w": "honest",
+     "s": 89960,
+     "e": 90260
+    },
+    {
+     "w": "answer",
+     "s": 90260,
+     "e": 90600
+    },
+    {
+     "w": "is",
+     "s": 90600,
+     "e": 90840
+    },
+    {
+     "w": "that",
+     "s": 90840,
+     "e": 90980
+    },
+    {
+     "w": "nobody",
+     "s": 90980,
+     "e": 91280
+    },
+    {
+     "w": "knows,",
+     "s": 91280,
+     "e": 91600
+    },
+    {
+     "w": "and",
+     "s": 91960,
+     "e": 92160
+    },
+    {
+     "w": "the",
+     "s": 92160,
+     "e": 92260
+    },
+    {
+     "w": "number",
+     "s": 92260,
+     "e": 92420
+    },
+    {
+     "w": "is",
+     "s": 92420,
+     "e": 92560
+    },
+    {
+     "w": "small",
+     "s": 92560,
+     "e": 92840
+    },
+    {
+     "w": "enough",
+     "s": 92840,
+     "e": 93040
+    },
+    {
+     "w": "that",
+     "s": 93040,
+     "e": 93380
+    },
+    {
+     "w": "nobody",
+     "s": 93380,
+     "e": 93620
+    },
+    {
+     "w": "has",
+     "s": 93620,
+     "e": 93940
+    },
+    {
+     "w": "to.",
+     "s": 93940,
+     "e": 94180
+    }
+   ]
+  },
+  {
+   "text": "That is exactly the state in which measurement problems grow.",
+   "s": 94840,
+   "e": 97680,
+   "words": [
+    {
+     "w": "That",
+     "s": 94840,
+     "e": 95060
+    },
+    {
+     "w": "is",
+     "s": 95060,
+     "e": 95200
+    },
+    {
+     "w": "exactly",
+     "s": 95200,
+     "e": 95680
+    },
+    {
+     "w": "the",
+     "s": 95680,
+     "e": 96020
+    },
+    {
+     "w": "state",
+     "s": 96020,
+     "e": 96220
+    },
+    {
+     "w": "in",
+     "s": 96220,
+     "e": 96420
+    },
+    {
+     "w": "which",
+     "s": 96420,
+     "e": 96580
+    },
+    {
+     "w": "measurement",
+     "s": 96580,
+     "e": 96960
+    },
+    {
+     "w": "problems",
+     "s": 96960,
+     "e": 97400
+    },
+    {
+     "w": "grow.",
+     "s": 97400,
+     "e": 97680
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "tag",
+   "en": "a small piece of code added to a link to follow it",
+   "ar": "وسم تتبّع",
+   "ex": "A tracking tag that belongs to one company"
+  },
+  {
+   "w": "rival",
+   "en": "a competitor",
+   "ar": "منافس",
+   "ex": "the answers that a rival assistant gave"
+  },
+  {
+   "w": "stripping",
+   "en": "removing something from what you pass on",
+   "ar": "ينزع/يشيل",
+   "ex": "without stripping the parts that were never meant to leave"
+  },
+  {
+   "w": "credited",
+   "en": "officially counted as belonging to someone",
+   "ar": "مُنسوب إلى",
+   "ex": "the visits that should be credited to the assistant"
+  },
+  {
+   "w": "channels",
+   "en": "separate routes by which visitors arrive",
+   "ar": "قنوات",
+   "ex": "Two channels become one line in a report"
+  },
+  {
+   "w": "dashboard",
+   "en": "a screen that shows the numbers",
+   "ar": "لوحة معلومات",
+   "ex": "a dashboard that has already merged them"
+  },
+  {
+   "w": "merged",
+   "en": "joined into one",
+   "ar": "مدموج",
+   "ex": "a dashboard that has already merged them"
+  },
+  {
+   "w": "fragile",
+   "en": "easily broken",
+   "ar": "هش",
+   "ex": "how fragile a measurement becomes"
+  },
+  {
+   "w": "assembly",
+   "en": "the act of putting something together from parts",
+   "ar": "تجميع",
+   "ex": "whether the assembly happened"
+  },
+  {
+   "w": "intact",
+   "en": "whole and undamaged",
+   "ar": "سليم",
+   "ex": "the parts arrived with their labels intact"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What turned up inside the answers?",
+   "options": [
+    "a) A tracking tag that belongs to a different company",
+    "b) A price list",
+    "c) A new advertisement"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "How does the piece say the tag travels?",
+   "options": [
+    "a) Deliberately, as part of a signed deal",
+    "b) Because somebody copied a page or fetched it through a service and passed it on",
+    "c) Because the assistant invented it"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does the piece call the effect a counting problem?",
+   "options": [
+    "a) Because the numbers are too large to store",
+    "b) Because publishers cannot read dashboards",
+    "c) Because visits that should be credited to the assistant get filed under the search engine"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.4,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 480,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 98.08,
+  "word_count": 330
+ }
+}
