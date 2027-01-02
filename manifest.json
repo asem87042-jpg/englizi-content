@@ -1791,6 +1791,20 @@
    "audio": "audio/c1-the-free-trial-that-teaches-the-wrong-lesson.mp3",
    "audioSha256": "50e53a417a9370f02cd6e60676f7a3e3a7d7a6ff9df8547db7e9a8c4e363b408",
    "image": "images/c1-the-free-trial-that-teaches-the-wrong-lesson.jpg"
+  },
+  {
+   "id": "c1-the-partner-who-becomes-the-competitor",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Partner Who Becomes the Competitor",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 326,
+   "durationS": 115.24,
+   "file": "articles/c1-the-partner-who-becomes-the-competitor.json",
+   "audio": "audio/c1-the-partner-who-becomes-the-competitor.mp3",
+   "audioSha256": "05cebf8253f7fc6ea0867319906a07b6178ae7ed7393ea99fb5586d0615266d2",
+   "image": "images/c1-the-partner-who-becomes-the-competitor.jpg"
   }
  ],
  "books": [
@@ -1958,5 +1972,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 129
+ "version": 130
 }
