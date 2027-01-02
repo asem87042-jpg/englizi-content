@@ -1,0 +1,1906 @@
+{
+ "id": "c1-the-partner-who-becomes-the-competitor",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Partner Who Becomes the Competitor",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-partner-who-becomes-the-competitor.mp3",
+ "duration_s": 115.24,
+ "sentences": [
+  {
+   "text": "The Partner Who Becomes the Competitor",
+   "s": 0,
+   "e": 2400,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 360
+    },
+    {
+     "w": "Partner",
+     "s": 360,
+     "e": 660
+    },
+    {
+     "w": "Who",
+     "s": 660,
+     "e": 960
+    },
+    {
+     "w": "Becomes",
+     "s": 960,
+     "e": 1380
+    },
+    {
+     "w": "the",
+     "s": 1380,
+     "e": 1880
+    },
+    {
+     "w": "Competitor",
+     "s": 1880,
+     "e": 2400
+    }
+   ]
+  },
+  {
+   "text": "Every company that depends on a platform has signed a contract it did not read, because the contract is not a document.",
+   "s": 3440,
+   "e": 9520,
+   "words": [
+    {
+     "w": "Every",
+     "s": 3440,
+     "e": 3460
+    },
+    {
+     "w": "company",
+     "s": 3460,
+     "e": 3760
+    },
+    {
+     "w": "that",
+     "s": 3760,
+     "e": 4040
+    },
+    {
+     "w": "depends",
+     "s": 4040,
+     "e": 4340
+    },
+    {
+     "w": "on",
+     "s": 4340,
+     "e": 4500
+    },
+    {
+     "w": "a",
+     "s": 4500,
+     "e": 4660
+    },
+    {
+     "w": "platform",
+     "s": 4660,
+     "e": 5040
+    },
+    {
+     "w": "has",
+     "s": 5040,
+     "e": 5320
+    },
+    {
+     "w": "signed",
+     "s": 5320,
+     "e": 5620
+    },
+    {
+     "w": "a",
+     "s": 5620,
+     "e": 5820
+    },
+    {
+     "w": "contract",
+     "s": 5820,
+     "e": 6300
+    },
+    {
+     "w": "it",
+     "s": 6300,
+     "e": 6640
+    },
+    {
+     "w": "did",
+     "s": 6640,
+     "e": 6780
+    },
+    {
+     "w": "not",
+     "s": 6780,
+     "e": 6980
+    },
+    {
+     "w": "read,",
+     "s": 6980,
+     "e": 7300
+    },
+    {
+     "w": "because",
+     "s": 7880,
+     "e": 8060
+    },
+    {
+     "w": "the",
+     "s": 8060,
+     "e": 8220
+    },
+    {
+     "w": "contract",
+     "s": 8220,
+     "e": 8600
+    },
+    {
+     "w": "is",
+     "s": 8600,
+     "e": 8780
+    },
+    {
+     "w": "not",
+     "s": 8780,
+     "e": 8960
+    },
+    {
+     "w": "a",
+     "s": 8960,
+     "e": 9100
+    },
+    {
+     "w": "document.",
+     "s": 9100,
+     "e": 9520
+    }
+   ]
+  },
+  {
+   "text": "It is an arrangement: the platform brings the customers, the company brings the product, and both pretend the arrangement is permanent.",
+   "s": 9960,
+   "e": 17580,
+   "words": [
+    {
+     "w": "It",
+     "s": 9960,
+     "e": 10100
+    },
+    {
+     "w": "is",
+     "s": 10100,
+     "e": 10260
+    },
+    {
+     "w": "an",
+     "s": 10260,
+     "e": 10420
+    },
+    {
+     "w": "arrangement:",
+     "s": 10420,
+     "e": 10900
+    },
+    {
+     "w": "the",
+     "s": 11640,
+     "e": 11780
+    },
+    {
+     "w": "platform",
+     "s": 11780,
+     "e": 12180
+    },
+    {
+     "w": "brings",
+     "s": 12180,
+     "e": 12480
+    },
+    {
+     "w": "the",
+     "s": 12480,
+     "e": 12720
+    },
+    {
+     "w": "customers,",
+     "s": 12720,
+     "e": 13120
+    },
+    {
+     "w": "the",
+     "s": 13700,
+     "e": 13800
+    },
+    {
+     "w": "company",
+     "s": 13800,
+     "e": 14060
+    },
+    {
+     "w": "brings",
+     "s": 14060,
+     "e": 14340
+    },
+    {
+     "w": "the",
+     "s": 14340,
+     "e": 14520
+    },
+    {
+     "w": "product,",
+     "s": 14520,
+     "e": 14860
+    },
+    {
+     "w": "and",
+     "s": 15420,
+     "e": 15620
+    },
+    {
+     "w": "both",
+     "s": 15620,
+     "e": 15840
+    },
+    {
+     "w": "pretend",
+     "s": 15840,
+     "e": 16280
+    },
+    {
+     "w": "the",
+     "s": 16280,
+     "e": 16460
+    },
+    {
+     "w": "arrangement",
+     "s": 16460,
+     "e": 16840
+    },
+    {
+     "w": "is",
+     "s": 16840,
+     "e": 17240
+    },
+    {
+     "w": "permanent.",
+     "s": 17240,
+     "e": 17580
+    }
+   ]
+  },
+  {
+   "text": "The arrangement is not permanent.",
+   "s": 18440,
+   "e": 19980,
+   "words": [
+    {
+     "w": "The",
+     "s": 18440,
+     "e": 18560
+    },
+    {
+     "w": "arrangement",
+     "s": 18560,
+     "e": 18840
+    },
+    {
+     "w": "is",
+     "s": 18840,
+     "e": 19300
+    },
+    {
+     "w": "not",
+     "s": 19300,
+     "e": 19560
+    },
+    {
+     "w": "permanent.",
+     "s": 19560,
+     "e": 19980
+    }
+   ]
+  },
+  {
+   "text": "Platforms move toward the parts of the business where the margin is, and the margin is usually in the part the company thought it owned.",
+   "s": 21020,
+   "e": 27420,
+   "words": [
+    {
+     "w": "Platforms",
+     "s": 21020,
+     "e": 21360
+    },
+    {
+     "w": "move",
+     "s": 21360,
+     "e": 21540
+    },
+    {
+     "w": "toward",
+     "s": 21540,
+     "e": 21760
+    },
+    {
+     "w": "the",
+     "s": 21760,
+     "e": 22140
+    },
+    {
+     "w": "parts",
+     "s": 22140,
+     "e": 22380
+    },
+    {
+     "w": "of",
+     "s": 22380,
+     "e": 22560
+    },
+    {
+     "w": "the",
+     "s": 22560,
+     "e": 22660
+    },
+    {
+     "w": "business",
+     "s": 22660,
+     "e": 22960
+    },
+    {
+     "w": "where",
+     "s": 22960,
+     "e": 23340
+    },
+    {
+     "w": "the",
+     "s": 23340,
+     "e": 23480
+    },
+    {
+     "w": "margin",
+     "s": 23480,
+     "e": 23760
+    },
+    {
+     "w": "is,",
+     "s": 23760,
+     "e": 24140
+    },
+    {
+     "w": "and",
+     "s": 24420,
+     "e": 24560
+    },
+    {
+     "w": "the",
+     "s": 24560,
+     "e": 24660
+    },
+    {
+     "w": "margin",
+     "s": 24660,
+     "e": 24960
+    },
+    {
+     "w": "is",
+     "s": 24960,
+     "e": 25220
+    },
+    {
+     "w": "usually",
+     "s": 25220,
+     "e": 25620
+    },
+    {
+     "w": "in",
+     "s": 25620,
+     "e": 25860
+    },
+    {
+     "w": "the",
+     "s": 25860,
+     "e": 25960
+    },
+    {
+     "w": "part",
+     "s": 25960,
+     "e": 26160
+    },
+    {
+     "w": "the",
+     "s": 26160,
+     "e": 26400
+    },
+    {
+     "w": "company",
+     "s": 26400,
+     "e": 26720
+    },
+    {
+     "w": "thought",
+     "s": 26720,
+     "e": 27020
+    },
+    {
+     "w": "it",
+     "s": 27020,
+     "e": 27180
+    },
+    {
+     "w": "owned.",
+     "s": 27180,
+     "e": 27420
+    }
+   ]
+  },
+  {
+   "text": "A marketplace starts by hosting sellers and ends by selling its own brand.",
+   "s": 27420,
+   "e": 32580,
+   "words": [
+    {
+     "w": "A",
+     "s": 27420,
+     "e": 28460
+    },
+    {
+     "w": "marketplace",
+     "s": 28460,
+     "e": 28880
+    },
+    {
+     "w": "starts",
+     "s": 28880,
+     "e": 29280
+    },
+    {
+     "w": "by",
+     "s": 29280,
+     "e": 29540
+    },
+    {
+     "w": "hosting",
+     "s": 29540,
+     "e": 29880
+    },
+    {
+     "w": "sellers",
+     "s": 29880,
+     "e": 30340
+    },
+    {
+     "w": "and",
+     "s": 30340,
+     "e": 30960
+    },
+    {
+     "w": "ends",
+     "s": 30960,
+     "e": 31260
+    },
+    {
+     "w": "by",
+     "s": 31260,
+     "e": 31440
+    },
+    {
+     "w": "selling",
+     "s": 31440,
+     "e": 31780
+    },
+    {
+     "w": "its",
+     "s": 31780,
+     "e": 31980
+    },
+    {
+     "w": "own",
+     "s": 31980,
+     "e": 32180
+    },
+    {
+     "w": "brand.",
+     "s": 32180,
+     "e": 32580
+    }
+   ]
+  },
+  {
+   "text": "An app store starts by distributing other people's work and ends by recommending its own.",
+   "s": 33340,
+   "e": 38200,
+   "words": [
+    {
+     "w": "An",
+     "s": 33340,
+     "e": 33460
+    },
+    {
+     "w": "app",
+     "s": 33460,
+     "e": 33620
+    },
+    {
+     "w": "store",
+     "s": 33620,
+     "e": 33860
+    },
+    {
+     "w": "starts",
+     "s": 33860,
+     "e": 34460
+    },
+    {
+     "w": "by",
+     "s": 34460,
+     "e": 34700
+    },
+    {
+     "w": "distributing",
+     "s": 34700,
+     "e": 35140
+    },
+    {
+     "w": "other",
+     "s": 35140,
+     "e": 35500
+    },
+    {
+     "w": "people's",
+     "s": 35500,
+     "e": 35900
+    },
+    {
+     "w": "work",
+     "s": 35900,
+     "e": 36120
+    },
+    {
+     "w": "and",
+     "s": 36120,
+     "e": 36640
+    },
+    {
+     "w": "ends",
+     "s": 36640,
+     "e": 36920
+    },
+    {
+     "w": "by",
+     "s": 36920,
+     "e": 37140
+    },
+    {
+     "w": "recommending",
+     "s": 37140,
+     "e": 37580
+    },
+    {
+     "w": "its",
+     "s": 37580,
+     "e": 37920
+    },
+    {
+     "w": "own.",
+     "s": 37920,
+     "e": 38200
+    }
+   ]
+  },
+  {
+   "text": "A search engine starts by sending visitors away and ends by answering the question itself.",
+   "s": 38960,
+   "e": 44180,
+   "words": [
+    {
+     "w": "A",
+     "s": 38960,
+     "e": 39080
+    },
+    {
+     "w": "search",
+     "s": 39080,
+     "e": 39260
+    },
+    {
+     "w": "engine",
+     "s": 39260,
+     "e": 39600
+    },
+    {
+     "w": "starts",
+     "s": 39600,
+     "e": 40140
+    },
+    {
+     "w": "by",
+     "s": 40140,
+     "e": 40420
+    },
+    {
+     "w": "sending",
+     "s": 40420,
+     "e": 40780
+    },
+    {
+     "w": "visitors",
+     "s": 40780,
+     "e": 41180
+    },
+    {
+     "w": "away",
+     "s": 41180,
+     "e": 41580
+    },
+    {
+     "w": "and",
+     "s": 41580,
+     "e": 42280
+    },
+    {
+     "w": "ends",
+     "s": 42280,
+     "e": 42560
+    },
+    {
+     "w": "by",
+     "s": 42560,
+     "e": 42760
+    },
+    {
+     "w": "answering",
+     "s": 42760,
+     "e": 43200
+    },
+    {
+     "w": "the",
+     "s": 43200,
+     "e": 43420
+    },
+    {
+     "w": "question",
+     "s": 43420,
+     "e": 43760
+    },
+    {
+     "w": "itself.",
+     "s": 43760,
+     "e": 44180
+    }
+   ]
+  },
+  {
+   "text": "None of these are betrayals.",
+   "s": 45040,
+   "e": 46080,
+   "words": [
+    {
+     "w": "None",
+     "s": 45040,
+     "e": 45140
+    },
+    {
+     "w": "of",
+     "s": 45140,
+     "e": 45280
+    },
+    {
+     "w": "these",
+     "s": 45280,
+     "e": 45420
+    },
+    {
+     "w": "are",
+     "s": 45420,
+     "e": 45560
+    },
+    {
+     "w": "betrayals.",
+     "s": 45560,
+     "e": 46080
+    }
+   ]
+  },
+  {
+   "text": "They are the ordinary behaviour of a business with better information than its partners, and the information is the point.",
+   "s": 46720,
+   "e": 52540,
+   "words": [
+    {
+     "w": "They",
+     "s": 46720,
+     "e": 46840
+    },
+    {
+     "w": "are",
+     "s": 46840,
+     "e": 46960
+    },
+    {
+     "w": "the",
+     "s": 46960,
+     "e": 47100
+    },
+    {
+     "w": "ordinary",
+     "s": 47100,
+     "e": 47580
+    },
+    {
+     "w": "behaviour",
+     "s": 47580,
+     "e": 47780
+    },
+    {
+     "w": "of",
+     "s": 47980,
+     "e": 48240
+    },
+    {
+     "w": "a",
+     "s": 48240,
+     "e": 48360
+    },
+    {
+     "w": "business",
+     "s": 48360,
+     "e": 48620
+    },
+    {
+     "w": "with",
+     "s": 48620,
+     "e": 48920
+    },
+    {
+     "w": "better",
+     "s": 48920,
+     "e": 49220
+    },
+    {
+     "w": "information",
+     "s": 49220,
+     "e": 49720
+    },
+    {
+     "w": "than",
+     "s": 49720,
+     "e": 49940
+    },
+    {
+     "w": "its",
+     "s": 49940,
+     "e": 50080
+    },
+    {
+     "w": "partners,",
+     "s": 50080,
+     "e": 50420
+    },
+    {
+     "w": "and",
+     "s": 50820,
+     "e": 51240
+    },
+    {
+     "w": "the",
+     "s": 51240,
+     "e": 51320
+    },
+    {
+     "w": "information",
+     "s": 51320,
+     "e": 51740
+    },
+    {
+     "w": "is",
+     "s": 51740,
+     "e": 52140
+    },
+    {
+     "w": "the",
+     "s": 52140,
+     "e": 52300
+    },
+    {
+     "w": "point.",
+     "s": 52300,
+     "e": 52540
+    }
+   ]
+  },
+  {
+   "text": "The platform sees the demand before the company does, because the platform sees the search.",
+   "s": 52540,
+   "e": 58580,
+   "words": [
+    {
+     "w": "The",
+     "s": 52540,
+     "e": 53460
+    },
+    {
+     "w": "platform",
+     "s": 53460,
+     "e": 53880
+    },
+    {
+     "w": "sees",
+     "s": 53880,
+     "e": 54260
+    },
+    {
+     "w": "the",
+     "s": 54260,
+     "e": 54500
+    },
+    {
+     "w": "demand",
+     "s": 54500,
+     "e": 54880
+    },
+    {
+     "w": "before",
+     "s": 54880,
+     "e": 55460
+    },
+    {
+     "w": "the",
+     "s": 55460,
+     "e": 55660
+    },
+    {
+     "w": "company",
+     "s": 55660,
+     "e": 55960
+    },
+    {
+     "w": "does,",
+     "s": 55960,
+     "e": 56280
+    },
+    {
+     "w": "because",
+     "s": 56620,
+     "e": 56940
+    },
+    {
+     "w": "the",
+     "s": 56940,
+     "e": 57100
+    },
+    {
+     "w": "platform",
+     "s": 57100,
+     "e": 57500
+    },
+    {
+     "w": "sees",
+     "s": 57500,
+     "e": 58080
+    },
+    {
+     "w": "the",
+     "s": 58080,
+     "e": 58320
+    },
+    {
+     "w": "search.",
+     "s": 58320,
+     "e": 58580
+    }
+   ]
+  },
+  {
+   "text": "It sees which products are asked for, which ones fail, and which price the customer accepts.",
+   "s": 59280,
+   "e": 64300,
+   "words": [
+    {
+     "w": "It",
+     "s": 59280,
+     "e": 59420
+    },
+    {
+     "w": "sees",
+     "s": 59420,
+     "e": 59640
+    },
+    {
+     "w": "which",
+     "s": 59640,
+     "e": 59860
+    },
+    {
+     "w": "products",
+     "s": 59860,
+     "e": 60220
+    },
+    {
+     "w": "are",
+     "s": 60220,
+     "e": 60400
+    },
+    {
+     "w": "asked",
+     "s": 60400,
+     "e": 60680
+    },
+    {
+     "w": "for,",
+     "s": 60680,
+     "e": 60960
+    },
+    {
+     "w": "which",
+     "s": 61420,
+     "e": 61540
+    },
+    {
+     "w": "ones",
+     "s": 61540,
+     "e": 61820
+    },
+    {
+     "w": "fail,",
+     "s": 61820,
+     "e": 62100
+    },
+    {
+     "w": "and",
+     "s": 62700,
+     "e": 62860
+    },
+    {
+     "w": "which",
+     "s": 62860,
+     "e": 63040
+    },
+    {
+     "w": "price",
+     "s": 63040,
+     "e": 63300
+    },
+    {
+     "w": "the",
+     "s": 63300,
+     "e": 63520
+    },
+    {
+     "w": "customer",
+     "s": 63520,
+     "e": 63900
+    },
+    {
+     "w": "accepts.",
+     "s": 63900,
+     "e": 64300
+    }
+   ]
+  },
+  {
+   "text": "That is enough to decide what to build next, and it is not available to anybody else.",
+   "s": 65060,
+   "e": 69540,
+   "words": [
+    {
+     "w": "That",
+     "s": 65060,
+     "e": 65340
+    },
+    {
+     "w": "is",
+     "s": 65340,
+     "e": 65460
+    },
+    {
+     "w": "enough",
+     "s": 65460,
+     "e": 65660
+    },
+    {
+     "w": "to",
+     "s": 65660,
+     "e": 65820
+    },
+    {
+     "w": "decide",
+     "s": 65820,
+     "e": 66140
+    },
+    {
+     "w": "what",
+     "s": 66140,
+     "e": 66320
+    },
+    {
+     "w": "to",
+     "s": 66320,
+     "e": 66500
+    },
+    {
+     "w": "build",
+     "s": 66500,
+     "e": 66680
+    },
+    {
+     "w": "next,",
+     "s": 66680,
+     "e": 67020
+    },
+    {
+     "w": "and",
+     "s": 67540,
+     "e": 67780
+    },
+    {
+     "w": "it",
+     "s": 67780,
+     "e": 67880
+    },
+    {
+     "w": "is",
+     "s": 67880,
+     "e": 68000
+    },
+    {
+     "w": "not",
+     "s": 68000,
+     "e": 68240
+    },
+    {
+     "w": "available",
+     "s": 68240,
+     "e": 68540
+    },
+    {
+     "w": "to",
+     "s": 68540,
+     "e": 68860
+    },
+    {
+     "w": "anybody",
+     "s": 68860,
+     "e": 69180
+    },
+    {
+     "w": "else.",
+     "s": 69180,
+     "e": 69540
+    }
+   ]
+  },
+  {
+   "text": "A company that wants to survive this does not need to leave the platform.",
+   "s": 70360,
+   "e": 74020,
+   "words": [
+    {
+     "w": "A",
+     "s": 70360,
+     "e": 70560
+    },
+    {
+     "w": "company",
+     "s": 70560,
+     "e": 70740
+    },
+    {
+     "w": "that",
+     "s": 70740,
+     "e": 71000
+    },
+    {
+     "w": "wants",
+     "s": 71000,
+     "e": 71220
+    },
+    {
+     "w": "to",
+     "s": 71220,
+     "e": 71460
+    },
+    {
+     "w": "survive",
+     "s": 71460,
+     "e": 71800
+    },
+    {
+     "w": "this",
+     "s": 71800,
+     "e": 72140
+    },
+    {
+     "w": "does",
+     "s": 72140,
+     "e": 72560
+    },
+    {
+     "w": "not",
+     "s": 72560,
+     "e": 72820
+    },
+    {
+     "w": "need",
+     "s": 72820,
+     "e": 73060
+    },
+    {
+     "w": "to",
+     "s": 73060,
+     "e": 73200
+    },
+    {
+     "w": "leave",
+     "s": 73200,
+     "e": 73420
+    },
+    {
+     "w": "the",
+     "s": 73420,
+     "e": 73600
+    },
+    {
+     "w": "platform.",
+     "s": 73600,
+     "e": 74020
+    }
+   ]
+  },
+  {
+   "text": "It needs to own something the platform cannot copy in a quarter.",
+   "s": 74540,
+   "e": 78000,
+   "words": [
+    {
+     "w": "It",
+     "s": 74540,
+     "e": 74760
+    },
+    {
+     "w": "needs",
+     "s": 74760,
+     "e": 74960
+    },
+    {
+     "w": "to",
+     "s": 74960,
+     "e": 75160
+    },
+    {
+     "w": "own",
+     "s": 75160,
+     "e": 75380
+    },
+    {
+     "w": "something",
+     "s": 75380,
+     "e": 75740
+    },
+    {
+     "w": "the",
+     "s": 75740,
+     "e": 75940
+    },
+    {
+     "w": "platform",
+     "s": 75940,
+     "e": 76420
+    },
+    {
+     "w": "cannot",
+     "s": 76420,
+     "e": 76780
+    },
+    {
+     "w": "copy",
+     "s": 76780,
+     "e": 77340
+    },
+    {
+     "w": "in",
+     "s": 77340,
+     "e": 77600
+    },
+    {
+     "w": "a",
+     "s": 77600,
+     "e": 77720
+    },
+    {
+     "w": "quarter.",
+     "s": 77720,
+     "e": 78000
+    }
+   ]
+  },
+  {
+   "text": "A brand people ask for by name is one such thing.",
+   "s": 78660,
+   "e": 81420,
+   "words": [
+    {
+     "w": "A",
+     "s": 78660,
+     "e": 78840
+    },
+    {
+     "w": "brand",
+     "s": 78840,
+     "e": 79080
+    },
+    {
+     "w": "people",
+     "s": 79080,
+     "e": 79360
+    },
+    {
+     "w": "ask",
+     "s": 79360,
+     "e": 79640
+    },
+    {
+     "w": "for",
+     "s": 79640,
+     "e": 79880
+    },
+    {
+     "w": "by",
+     "s": 79880,
+     "e": 80060
+    },
+    {
+     "w": "name",
+     "s": 80060,
+     "e": 80340
+    },
+    {
+     "w": "is",
+     "s": 80340,
+     "e": 80740
+    },
+    {
+     "w": "one",
+     "s": 80740,
+     "e": 80940
+    },
+    {
+     "w": "such",
+     "s": 80940,
+     "e": 81120
+    },
+    {
+     "w": "thing.",
+     "s": 81120,
+     "e": 81420
+    }
+   ]
+  },
+  {
+   "text": "A relationship that survives the platform's disappearance is another.",
+   "s": 81420,
+   "e": 85380,
+   "words": [
+    {
+     "w": "A",
+     "s": 81420,
+     "e": 82140
+    },
+    {
+     "w": "relationship",
+     "s": 82140,
+     "e": 82520
+    },
+    {
+     "w": "that",
+     "s": 82520,
+     "e": 83100
+    },
+    {
+     "w": "survives",
+     "s": 83100,
+     "e": 83520
+    },
+    {
+     "w": "the",
+     "s": 83520,
+     "e": 83780
+    },
+    {
+     "w": "platform's",
+     "s": 83780,
+     "e": 84280
+    },
+    {
+     "w": "disappearance",
+     "s": 84280,
+     "e": 84680
+    },
+    {
+     "w": "is",
+     "s": 84680,
+     "e": 85100
+    },
+    {
+     "w": "another.",
+     "s": 85100,
+     "e": 85380
+    }
+   ]
+  },
+  {
+   "text": "A cost structure nobody else can match is a third.",
+   "s": 86240,
+   "e": 88720,
+   "words": [
+    {
+     "w": "A",
+     "s": 86240,
+     "e": 86340
+    },
+    {
+     "w": "cost",
+     "s": 86340,
+     "e": 86560
+    },
+    {
+     "w": "structure",
+     "s": 86560,
+     "e": 86940
+    },
+    {
+     "w": "nobody",
+     "s": 86940,
+     "e": 87180
+    },
+    {
+     "w": "else",
+     "s": 87180,
+     "e": 87500
+    },
+    {
+     "w": "can",
+     "s": 87500,
+     "e": 87660
+    },
+    {
+     "w": "match",
+     "s": 87660,
+     "e": 87960
+    },
+    {
+     "w": "is",
+     "s": 87960,
+     "e": 88300
+    },
+    {
+     "w": "a",
+     "s": 88300,
+     "e": 88460
+    },
+    {
+     "w": "third.",
+     "s": 88460,
+     "e": 88720
+    }
+   ]
+  },
+  {
+   "text": "Everything else is a rental, and rentals end when the landlord wants the space.",
+   "s": 89480,
+   "e": 93960,
+   "words": [
+    {
+     "w": "Everything",
+     "s": 89480,
+     "e": 89840
+    },
+    {
+     "w": "else",
+     "s": 89840,
+     "e": 90140
+    },
+    {
+     "w": "is",
+     "s": 90140,
+     "e": 90560
+    },
+    {
+     "w": "a",
+     "s": 90560,
+     "e": 90700
+    },
+    {
+     "w": "rental,",
+     "s": 90700,
+     "e": 90920
+    },
+    {
+     "w": "and",
+     "s": 91420,
+     "e": 91660
+    },
+    {
+     "w": "rentals",
+     "s": 91660,
+     "e": 91900
+    },
+    {
+     "w": "end",
+     "s": 91900,
+     "e": 92300
+    },
+    {
+     "w": "when",
+     "s": 92300,
+     "e": 92620
+    },
+    {
+     "w": "the",
+     "s": 92620,
+     "e": 92760
+    },
+    {
+     "w": "landlord",
+     "s": 92760,
+     "e": 93140
+    },
+    {
+     "w": "wants",
+     "s": 93140,
+     "e": 93500
+    },
+    {
+     "w": "the",
+     "s": 93500,
+     "e": 93660
+    },
+    {
+     "w": "space.",
+     "s": 93660,
+     "e": 93960
+    }
+   ]
+  },
+  {
+   "text": "The uncomfortable part is that the warning usually arrives as a compliment.",
+   "s": 94900,
+   "e": 98520,
+   "words": [
+    {
+     "w": "The",
+     "s": 94900,
+     "e": 95040
+    },
+    {
+     "w": "uncomfortable",
+     "s": 95040,
+     "e": 95400
+    },
+    {
+     "w": "part",
+     "s": 95400,
+     "e": 95800
+    },
+    {
+     "w": "is",
+     "s": 95800,
+     "e": 96240
+    },
+    {
+     "w": "that",
+     "s": 96240,
+     "e": 96360
+    },
+    {
+     "w": "the",
+     "s": 96360,
+     "e": 96500
+    },
+    {
+     "w": "warning",
+     "s": 96500,
+     "e": 96800
+    },
+    {
+     "w": "usually",
+     "s": 96800,
+     "e": 97300
+    },
+    {
+     "w": "arrives",
+     "s": 97300,
+     "e": 97760
+    },
+    {
+     "w": "as",
+     "s": 97760,
+     "e": 98040
+    },
+    {
+     "w": "a",
+     "s": 98040,
+     "e": 98220
+    },
+    {
+     "w": "compliment.",
+     "s": 98220,
+     "e": 98520
+    }
+   ]
+  },
+  {
+   "text": "The platform invites the partner to a programme, or offers a badge, or shares a little more data, and the partner reads it as approval.",
+   "s": 99280,
+   "e": 106580,
+   "words": [
+    {
+     "w": "The",
+     "s": 99280,
+     "e": 99480
+    },
+    {
+     "w": "platform",
+     "s": 99480,
+     "e": 99840
+    },
+    {
+     "w": "invites",
+     "s": 99840,
+     "e": 100220
+    },
+    {
+     "w": "the",
+     "s": 100220,
+     "e": 100460
+    },
+    {
+     "w": "partner",
+     "s": 100460,
+     "e": 100680
+    },
+    {
+     "w": "to",
+     "s": 100680,
+     "e": 100900
+    },
+    {
+     "w": "a",
+     "s": 100900,
+     "e": 101020
+    },
+    {
+     "w": "programme,",
+     "s": 101020,
+     "e": 101430
+    },
+    {
+     "w": "or",
+     "s": 101840,
+     "e": 102020
+    },
+    {
+     "w": "offers",
+     "s": 102020,
+     "e": 102360
+    },
+    {
+     "w": "a",
+     "s": 102360,
+     "e": 102500
+    },
+    {
+     "w": "badge,",
+     "s": 102500,
+     "e": 102840
+    },
+    {
+     "w": "or",
+     "s": 103160,
+     "e": 103280
+    },
+    {
+     "w": "shares",
+     "s": 103280,
+     "e": 103700
+    },
+    {
+     "w": "a",
+     "s": 103700,
+     "e": 103900
+    },
+    {
+     "w": "little",
+     "s": 103900,
+     "e": 104000
+    },
+    {
+     "w": "more",
+     "s": 104000,
+     "e": 104220
+    },
+    {
+     "w": "data,",
+     "s": 104220,
+     "e": 104520
+    },
+    {
+     "w": "and",
+     "s": 105020,
+     "e": 105240
+    },
+    {
+     "w": "the",
+     "s": 105240,
+     "e": 105340
+    },
+    {
+     "w": "partner",
+     "s": 105340,
+     "e": 105620
+    },
+    {
+     "w": "reads",
+     "s": 105620,
+     "e": 105880
+    },
+    {
+     "w": "it",
+     "s": 105880,
+     "e": 106080
+    },
+    {
+     "w": "as",
+     "s": 106080,
+     "e": 106260
+    },
+    {
+     "w": "approval.",
+     "s": 106260,
+     "e": 106580
+    }
+   ]
+  },
+  {
+   "text": "It is approval.",
+   "s": 107240,
+   "e": 107860,
+   "words": [
+    {
+     "w": "It",
+     "s": 107240,
+     "e": 107400
+    },
+    {
+     "w": "is",
+     "s": 107400,
+     "e": 107520
+    },
+    {
+     "w": "approval.",
+     "s": 107520,
+     "e": 107860
+    }
+   ]
+  },
+  {
+   "text": "It is also the moment the platform learns enough to become the competitor, and the partner is too pleased to notice.",
+   "s": 107860,
+   "e": 114800,
+   "words": [
+    {
+     "w": "It",
+     "s": 107860,
+     "e": 108760
+    },
+    {
+     "w": "is",
+     "s": 108760,
+     "e": 108920
+    },
+    {
+     "w": "also",
+     "s": 108920,
+     "e": 109220
+    },
+    {
+     "w": "the",
+     "s": 109220,
+     "e": 109420
+    },
+    {
+     "w": "moment",
+     "s": 109420,
+     "e": 109600
+    },
+    {
+     "w": "the",
+     "s": 109600,
+     "e": 109860
+    },
+    {
+     "w": "platform",
+     "s": 109860,
+     "e": 110260
+    },
+    {
+     "w": "learns",
+     "s": 110260,
+     "e": 110620
+    },
+    {
+     "w": "enough",
+     "s": 110620,
+     "e": 110920
+    },
+    {
+     "w": "to",
+     "s": 110920,
+     "e": 111260
+    },
+    {
+     "w": "become",
+     "s": 111260,
+     "e": 111500
+    },
+    {
+     "w": "the",
+     "s": 111500,
+     "e": 111700
+    },
+    {
+     "w": "competitor,",
+     "s": 111700,
+     "e": 112120
+    },
+    {
+     "w": "and",
+     "s": 112600,
+     "e": 112920
+    },
+    {
+     "w": "the",
+     "s": 112920,
+     "e": 113000
+    },
+    {
+     "w": "partner",
+     "s": 113000,
+     "e": 113280
+    },
+    {
+     "w": "is",
+     "s": 113280,
+     "e": 113620
+    },
+    {
+     "w": "too",
+     "s": 113620,
+     "e": 113860
+    },
+    {
+     "w": "pleased",
+     "s": 113860,
+     "e": 114240
+    },
+    {
+     "w": "to",
+     "s": 114240,
+     "e": 114600
+    },
+    {
+     "w": "notice.",
+     "s": 114600,
+     "e": 114800
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "arrangement",
+   "en": "a working relationship without a formal contract",
+   "ar": "ترتيب/اتفاق",
+   "ex": "It is an arrangement"
+  },
+  {
+   "w": "margin",
+   "en": "the difference between cost and selling price",
+   "ar": "هامش ربح",
+   "ex": "the parts of the business where the margin is"
+  },
+  {
+   "w": "marketplace",
+   "en": "a platform where many sellers trade",
+   "ar": "سوق إلكتروني",
+   "ex": "A marketplace starts by hosting sellers"
+  },
+  {
+   "w": "distributing",
+   "en": "giving other people's work out to users",
+   "ar": "يوزّع",
+   "ex": "starts by distributing other people's work"
+  },
+  {
+   "w": "betrayals",
+   "en": "acts of breaking trust",
+   "ar": "خيانات",
+   "ex": "None of these are betrayals."
+  },
+  {
+   "w": "survive",
+   "en": "to keep going through something difficult",
+   "ar": "ينجو/يستمر",
+   "ex": "A company that wants to survive this"
+  },
+  {
+   "w": "rental",
+   "en": "something you pay to use but do not own",
+   "ar": "إيجار",
+   "ex": "Everything else is a rental"
+  },
+  {
+   "w": "landlord",
+   "en": "the owner who charges others to use the space",
+   "ar": "مالك العقار",
+   "ex": "rentals end when the landlord wants the space"
+  },
+  {
+   "w": "badge",
+   "en": "a small mark that shows approval or membership",
+   "ar": "شارة",
+   "ex": "or offers a badge"
+  },
+  {
+   "w": "compliment",
+   "en": "words that praise someone",
+   "ar": "كلمة إطراء",
+   "ex": "the warning usually arrives as a compliment"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why does the piece say the contract with a platform is not a document?",
+   "options": [
+    "a) Because it is an unwritten arrangement that both sides pretend is permanent",
+    "b) Because it is illegal",
+    "c) Because it is written in another language"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What advantage does the platform have over its partner?",
+   "options": [
+    "a) Better products",
+    "b) It sees the demand first, because it sees the search",
+    "c) Lower taxes"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "How does the warning usually arrive?",
+   "options": [
+    "a) As a lawsuit",
+    "b) As a price increase",
+    "c) As a compliment, a badge or a little more data"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.39,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 740,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 115.24,
+  "word_count": 326
+ }
+}
