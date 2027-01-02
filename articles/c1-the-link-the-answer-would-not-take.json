@@ -1,0 +1,2157 @@
+{
+ "id": "c1-the-link-the-answer-would-not-take",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Link the Answer Would Not Take",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-link-the-answer-would-not-take.mp3",
+ "duration_s": 126.16,
+ "sentences": [
+  {
+   "text": "The Link the Answer Would Not Take",
+   "s": 0,
+   "e": 2360,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 460
+    },
+    {
+     "w": "Link",
+     "s": 460,
+     "e": 720
+    },
+    {
+     "w": "the",
+     "s": 720,
+     "e": 960
+    },
+    {
+     "w": "Answer",
+     "s": 960,
+     "e": 1360
+    },
+    {
+     "w": "Would",
+     "s": 1360,
+     "e": 1680
+    },
+    {
+     "w": "Not",
+     "s": 1680,
+     "e": 1920
+    },
+    {
+     "w": "Take",
+     "s": 1920,
+     "e": 2360
+    }
+   ]
+  },
+  {
+   "text": "An advertising system that opened for business last year has just closed one of its doors.",
+   "s": 3300,
+   "e": 7660,
+   "words": [
+    {
+     "w": "An",
+     "s": 3300,
+     "e": 3400
+    },
+    {
+     "w": "advertising",
+     "s": 3400,
+     "e": 3920
+    },
+    {
+     "w": "system",
+     "s": 3920,
+     "e": 4420
+    },
+    {
+     "w": "that",
+     "s": 4420,
+     "e": 4660
+    },
+    {
+     "w": "opened",
+     "s": 4660,
+     "e": 4900
+    },
+    {
+     "w": "for",
+     "s": 4900,
+     "e": 5120
+    },
+    {
+     "w": "business",
+     "s": 5120,
+     "e": 5440
+    },
+    {
+     "w": "last",
+     "s": 5440,
+     "e": 5680
+    },
+    {
+     "w": "year",
+     "s": 5680,
+     "e": 5980
+    },
+    {
+     "w": "has",
+     "s": 5980,
+     "e": 6280
+    },
+    {
+     "w": "just",
+     "s": 6280,
+     "e": 6500
+    },
+    {
+     "w": "closed",
+     "s": 6500,
+     "e": 6920
+    },
+    {
+     "w": "one",
+     "s": 6920,
+     "e": 7160
+    },
+    {
+     "w": "of",
+     "s": 7160,
+     "e": 7280
+    },
+    {
+     "w": "its",
+     "s": 7280,
+     "e": 7400
+    },
+    {
+     "w": "doors.",
+     "s": 7400,
+     "e": 7660
+    }
+   ]
+  },
+  {
+   "text": "From this week, an ad served beside a machine written answer cannot send a click to a social profile, to a group chat, or to any address that redirects to one of those places.",
+   "s": 8700,
+   "e": 18940,
+   "words": [
+    {
+     "w": "From",
+     "s": 8700,
+     "e": 8820
+    },
+    {
+     "w": "this",
+     "s": 8820,
+     "e": 9040
+    },
+    {
+     "w": "week,",
+     "s": 9040,
+     "e": 9360
+    },
+    {
+     "w": "an",
+     "s": 9640,
+     "e": 9660
+    },
+    {
+     "w": "ad",
+     "s": 9660,
+     "e": 9860
+    },
+    {
+     "w": "served",
+     "s": 9860,
+     "e": 10300
+    },
+    {
+     "w": "beside",
+     "s": 10300,
+     "e": 10740
+    },
+    {
+     "w": "a",
+     "s": 10740,
+     "e": 10940
+    },
+    {
+     "w": "machine",
+     "s": 10940,
+     "e": 11240
+    },
+    {
+     "w": "written",
+     "s": 11240,
+     "e": 11330
+    },
+    {
+     "w": "answer",
+     "s": 11420,
+     "e": 11940
+    },
+    {
+     "w": "cannot",
+     "s": 11940,
+     "e": 12360
+    },
+    {
+     "w": "send",
+     "s": 12360,
+     "e": 12760
+    },
+    {
+     "w": "a",
+     "s": 12760,
+     "e": 12960
+    },
+    {
+     "w": "click",
+     "s": 12960,
+     "e": 13080
+    },
+    {
+     "w": "to",
+     "s": 13080,
+     "e": 13280
+    },
+    {
+     "w": "a",
+     "s": 13280,
+     "e": 13420
+    },
+    {
+     "w": "social",
+     "s": 13420,
+     "e": 13740
+    },
+    {
+     "w": "profile,",
+     "s": 13740,
+     "e": 14280
+    },
+    {
+     "w": "to",
+     "s": 14720,
+     "e": 14820
+    },
+    {
+     "w": "a",
+     "s": 14820,
+     "e": 14980
+    },
+    {
+     "w": "group",
+     "s": 14980,
+     "e": 15160
+    },
+    {
+     "w": "chat,",
+     "s": 15160,
+     "e": 15480
+    },
+    {
+     "w": "or",
+     "s": 15880,
+     "e": 16240
+    },
+    {
+     "w": "to",
+     "s": 16240,
+     "e": 16480
+    },
+    {
+     "w": "any",
+     "s": 16480,
+     "e": 16800
+    },
+    {
+     "w": "address",
+     "s": 16800,
+     "e": 17220
+    },
+    {
+     "w": "that",
+     "s": 17220,
+     "e": 17420
+    },
+    {
+     "w": "redirects",
+     "s": 17420,
+     "e": 18100
+    },
+    {
+     "w": "to",
+     "s": 18100,
+     "e": 18180
+    },
+    {
+     "w": "one",
+     "s": 18180,
+     "e": 18300
+    },
+    {
+     "w": "of",
+     "s": 18300,
+     "e": 18380
+    },
+    {
+     "w": "those",
+     "s": 18380,
+     "e": 18520
+    },
+    {
+     "w": "places.",
+     "s": 18520,
+     "e": 18940
+    }
+   ]
+  },
+  {
+   "text": "The ad can still point at a page the advertiser owns.",
+   "s": 19900,
+   "e": 22600,
+   "words": [
+    {
+     "w": "The",
+     "s": 19900,
+     "e": 20120
+    },
+    {
+     "w": "ad",
+     "s": 20120,
+     "e": 20300
+    },
+    {
+     "w": "can",
+     "s": 20300,
+     "e": 20480
+    },
+    {
+     "w": "still",
+     "s": 20480,
+     "e": 20720
+    },
+    {
+     "w": "point",
+     "s": 20720,
+     "e": 20940
+    },
+    {
+     "w": "at",
+     "s": 20940,
+     "e": 21140
+    },
+    {
+     "w": "a",
+     "s": 21140,
+     "e": 21280
+    },
+    {
+     "w": "page",
+     "s": 21280,
+     "e": 21480
+    },
+    {
+     "w": "the",
+     "s": 21480,
+     "e": 21700
+    },
+    {
+     "w": "advertiser",
+     "s": 21700,
+     "e": 22300
+    },
+    {
+     "w": "owns.",
+     "s": 22300,
+     "e": 22600
+    }
+   ]
+  },
+  {
+   "text": "It can still offer messaging as a way to get in touch.",
+   "s": 23160,
+   "e": 25620,
+   "words": [
+    {
+     "w": "It",
+     "s": 23160,
+     "e": 23360
+    },
+    {
+     "w": "can",
+     "s": 23360,
+     "e": 23520
+    },
+    {
+     "w": "still",
+     "s": 23520,
+     "e": 23700
+    },
+    {
+     "w": "offer",
+     "s": 23700,
+     "e": 24000
+    },
+    {
+     "w": "messaging",
+     "s": 24000,
+     "e": 24460
+    },
+    {
+     "w": "as",
+     "s": 24460,
+     "e": 24780
+    },
+    {
+     "w": "a",
+     "s": 24780,
+     "e": 24900
+    },
+    {
+     "w": "way",
+     "s": 24900,
+     "e": 25020
+    },
+    {
+     "w": "to",
+     "s": 25020,
+     "e": 25140
+    },
+    {
+     "w": "get",
+     "s": 25140,
+     "e": 25240
+    },
+    {
+     "w": "in",
+     "s": 25240,
+     "e": 25400
+    },
+    {
+     "w": "touch.",
+     "s": 25400,
+     "e": 25620
+    }
+   ]
+  },
+  {
+   "text": "What it cannot do is hand the last step to somebody else's platform.",
+   "s": 25620,
+   "e": 30420,
+   "words": [
+    {
+     "w": "What",
+     "s": 25620,
+     "e": 26620
+    },
+    {
+     "w": "it",
+     "s": 26620,
+     "e": 26780
+    },
+    {
+     "w": "cannot",
+     "s": 26780,
+     "e": 27160
+    },
+    {
+     "w": "do",
+     "s": 27160,
+     "e": 27540
+    },
+    {
+     "w": "is",
+     "s": 27540,
+     "e": 27960
+    },
+    {
+     "w": "hand",
+     "s": 27960,
+     "e": 28240
+    },
+    {
+     "w": "the",
+     "s": 28240,
+     "e": 28440
+    },
+    {
+     "w": "last",
+     "s": 28440,
+     "e": 28700
+    },
+    {
+     "w": "step",
+     "s": 28700,
+     "e": 29000
+    },
+    {
+     "w": "to",
+     "s": 29000,
+     "e": 29220
+    },
+    {
+     "w": "somebody",
+     "s": 29220,
+     "e": 29560
+    },
+    {
+     "w": "else's",
+     "s": 29560,
+     "e": 29980
+    },
+    {
+     "w": "platform.",
+     "s": 29980,
+     "e": 30420
+    }
+   ]
+  },
+  {
+   "text": "On the surface this is a small piece of housekeeping.",
+   "s": 31800,
+   "e": 34120,
+   "words": [
+    {
+     "w": "On",
+     "s": 31800,
+     "e": 31820
+    },
+    {
+     "w": "the",
+     "s": 31820,
+     "e": 31940
+    },
+    {
+     "w": "surface",
+     "s": 31940,
+     "e": 32260
+    },
+    {
+     "w": "this",
+     "s": 32440,
+     "e": 32580
+    },
+    {
+     "w": "is",
+     "s": 32580,
+     "e": 32700
+    },
+    {
+     "w": "a",
+     "s": 32700,
+     "e": 32860
+    },
+    {
+     "w": "small",
+     "s": 32860,
+     "e": 33160
+    },
+    {
+     "w": "piece",
+     "s": 33160,
+     "e": 33420
+    },
+    {
+     "w": "of",
+     "s": 33420,
+     "e": 33620
+    },
+    {
+     "w": "housekeeping.",
+     "s": 33620,
+     "e": 34120
+    }
+   ]
+  },
+  {
+   "text": "In practice it removes the most common ending from a whole class of campaigns.",
+   "s": 34940,
+   "e": 39240,
+   "words": [
+    {
+     "w": "In",
+     "s": 34940,
+     "e": 35080
+    },
+    {
+     "w": "practice",
+     "s": 35080,
+     "e": 35420
+    },
+    {
+     "w": "it",
+     "s": 35980,
+     "e": 36060
+    },
+    {
+     "w": "removes",
+     "s": 36060,
+     "e": 36360
+    },
+    {
+     "w": "the",
+     "s": 36360,
+     "e": 36600
+    },
+    {
+     "w": "most",
+     "s": 36600,
+     "e": 36780
+    },
+    {
+     "w": "common",
+     "s": 36780,
+     "e": 37200
+    },
+    {
+     "w": "ending",
+     "s": 37200,
+     "e": 37560
+    },
+    {
+     "w": "from",
+     "s": 37560,
+     "e": 37800
+    },
+    {
+     "w": "a",
+     "s": 37800,
+     "e": 37920
+    },
+    {
+     "w": "whole",
+     "s": 37920,
+     "e": 38160
+    },
+    {
+     "w": "class",
+     "s": 38160,
+     "e": 38540
+    },
+    {
+     "w": "of",
+     "s": 38540,
+     "e": 38760
+    },
+    {
+     "w": "campaigns.",
+     "s": 38760,
+     "e": 39240
+    }
+   ]
+  },
+  {
+   "text": "For years the cheapest way to finish an ad was to send the interested person into a direct message thread, where a reply costs nothing and the conversation is already open.",
+   "s": 40120,
+   "e": 49180,
+   "words": [
+    {
+     "w": "For",
+     "s": 40120,
+     "e": 40320
+    },
+    {
+     "w": "years",
+     "s": 40320,
+     "e": 40680
+    },
+    {
+     "w": "the",
+     "s": 40920,
+     "e": 41040
+    },
+    {
+     "w": "cheapest",
+     "s": 41040,
+     "e": 41240
+    },
+    {
+     "w": "way",
+     "s": 41240,
+     "e": 41460
+    },
+    {
+     "w": "to",
+     "s": 41460,
+     "e": 41600
+    },
+    {
+     "w": "finish",
+     "s": 41600,
+     "e": 41800
+    },
+    {
+     "w": "an",
+     "s": 41800,
+     "e": 42000
+    },
+    {
+     "w": "ad",
+     "s": 42000,
+     "e": 42160
+    },
+    {
+     "w": "was",
+     "s": 42160,
+     "e": 42400
+    },
+    {
+     "w": "to",
+     "s": 42400,
+     "e": 42620
+    },
+    {
+     "w": "send",
+     "s": 42620,
+     "e": 42840
+    },
+    {
+     "w": "the",
+     "s": 42840,
+     "e": 43020
+    },
+    {
+     "w": "interested",
+     "s": 43020,
+     "e": 43340
+    },
+    {
+     "w": "person",
+     "s": 43340,
+     "e": 43760
+    },
+    {
+     "w": "into",
+     "s": 43760,
+     "e": 44060
+    },
+    {
+     "w": "a",
+     "s": 44060,
+     "e": 44280
+    },
+    {
+     "w": "direct",
+     "s": 44280,
+     "e": 44540
+    },
+    {
+     "w": "message",
+     "s": 44540,
+     "e": 44900
+    },
+    {
+     "w": "thread,",
+     "s": 44900,
+     "e": 45300
+    },
+    {
+     "w": "where",
+     "s": 45820,
+     "e": 46060
+    },
+    {
+     "w": "a",
+     "s": 46060,
+     "e": 46200
+    },
+    {
+     "w": "reply",
+     "s": 46200,
+     "e": 46520
+    },
+    {
+     "w": "costs",
+     "s": 46520,
+     "e": 46800
+    },
+    {
+     "w": "nothing",
+     "s": 46800,
+     "e": 47200
+    },
+    {
+     "w": "and",
+     "s": 47200,
+     "e": 47740
+    },
+    {
+     "w": "the",
+     "s": 47740,
+     "e": 47860
+    },
+    {
+     "w": "conversation",
+     "s": 47860,
+     "e": 48220
+    },
+    {
+     "w": "is",
+     "s": 48220,
+     "e": 48540
+    },
+    {
+     "w": "already",
+     "s": 48540,
+     "e": 48780
+    },
+    {
+     "w": "open.",
+     "s": 48780,
+     "e": 49180
+    }
+   ]
+  },
+  {
+   "text": "That route now ends at a page the brand controls, which means the brand has to build the page, staff it, and measure what happens on it.",
+   "s": 50120,
+   "e": 57240,
+   "words": [
+    {
+     "w": "That",
+     "s": 50120,
+     "e": 50380
+    },
+    {
+     "w": "route",
+     "s": 50380,
+     "e": 50620
+    },
+    {
+     "w": "now",
+     "s": 50620,
+     "e": 50920
+    },
+    {
+     "w": "ends",
+     "s": 50920,
+     "e": 51240
+    },
+    {
+     "w": "at",
+     "s": 51240,
+     "e": 51380
+    },
+    {
+     "w": "a",
+     "s": 51380,
+     "e": 51540
+    },
+    {
+     "w": "page",
+     "s": 51540,
+     "e": 51680
+    },
+    {
+     "w": "the",
+     "s": 51680,
+     "e": 51920
+    },
+    {
+     "w": "brand",
+     "s": 51920,
+     "e": 52140
+    },
+    {
+     "w": "controls,",
+     "s": 52140,
+     "e": 52660
+    },
+    {
+     "w": "which",
+     "s": 53000,
+     "e": 53200
+    },
+    {
+     "w": "means",
+     "s": 53200,
+     "e": 53400
+    },
+    {
+     "w": "the",
+     "s": 53400,
+     "e": 53600
+    },
+    {
+     "w": "brand",
+     "s": 53600,
+     "e": 53800
+    },
+    {
+     "w": "has",
+     "s": 53800,
+     "e": 54000
+    },
+    {
+     "w": "to",
+     "s": 54000,
+     "e": 54180
+    },
+    {
+     "w": "build",
+     "s": 54180,
+     "e": 54380
+    },
+    {
+     "w": "the",
+     "s": 54380,
+     "e": 54520
+    },
+    {
+     "w": "page,",
+     "s": 54520,
+     "e": 54860
+    },
+    {
+     "w": "staff",
+     "s": 55340,
+     "e": 55500
+    },
+    {
+     "w": "it,",
+     "s": 55500,
+     "e": 55720
+    },
+    {
+     "w": "and",
+     "s": 56000,
+     "e": 56140
+    },
+    {
+     "w": "measure",
+     "s": 56140,
+     "e": 56380
+    },
+    {
+     "w": "what",
+     "s": 56380,
+     "e": 56520
+    },
+    {
+     "w": "happens",
+     "s": 56520,
+     "e": 56820
+    },
+    {
+     "w": "on",
+     "s": 56820,
+     "e": 57080
+    },
+    {
+     "w": "it.",
+     "s": 57080,
+     "e": 57240
+    }
+   ]
+  },
+  {
+   "text": "There are two honest readings of the rule.",
+   "s": 58260,
+   "e": 60380,
+   "words": [
+    {
+     "w": "There",
+     "s": 58260,
+     "e": 58440
+    },
+    {
+     "w": "are",
+     "s": 58440,
+     "e": 58600
+    },
+    {
+     "w": "two",
+     "s": 58600,
+     "e": 58940
+    },
+    {
+     "w": "honest",
+     "s": 58940,
+     "e": 59440
+    },
+    {
+     "w": "readings",
+     "s": 59440,
+     "e": 59820
+    },
+    {
+     "w": "of",
+     "s": 59820,
+     "e": 60060
+    },
+    {
+     "w": "the",
+     "s": 60060,
+     "e": 60180
+    },
+    {
+     "w": "rule.",
+     "s": 60180,
+     "e": 60380
+    }
+   ]
+  },
+  {
+   "text": "The first is that the system wants the visit to stay where it can see it, because a visit it can see is a visit it can charge for and report on.",
+   "s": 60940,
+   "e": 67880,
+   "words": [
+    {
+     "w": "The",
+     "s": 60940,
+     "e": 61160
+    },
+    {
+     "w": "first",
+     "s": 61160,
+     "e": 61380
+    },
+    {
+     "w": "is",
+     "s": 61380,
+     "e": 61640
+    },
+    {
+     "w": "that",
+     "s": 61640,
+     "e": 61800
+    },
+    {
+     "w": "the",
+     "s": 61800,
+     "e": 61960
+    },
+    {
+     "w": "system",
+     "s": 61960,
+     "e": 62220
+    },
+    {
+     "w": "wants",
+     "s": 62220,
+     "e": 62420
+    },
+    {
+     "w": "the",
+     "s": 62420,
+     "e": 62620
+    },
+    {
+     "w": "visit",
+     "s": 62620,
+     "e": 62760
+    },
+    {
+     "w": "to",
+     "s": 62760,
+     "e": 62980
+    },
+    {
+     "w": "stay",
+     "s": 62980,
+     "e": 63200
+    },
+    {
+     "w": "where",
+     "s": 63200,
+     "e": 63400
+    },
+    {
+     "w": "it",
+     "s": 63400,
+     "e": 63500
+    },
+    {
+     "w": "can",
+     "s": 63500,
+     "e": 63680
+    },
+    {
+     "w": "see",
+     "s": 63680,
+     "e": 63920
+    },
+    {
+     "w": "it,",
+     "s": 63920,
+     "e": 64120
+    },
+    {
+     "w": "because",
+     "s": 64380,
+     "e": 64680
+    },
+    {
+     "w": "a",
+     "s": 64680,
+     "e": 64820
+    },
+    {
+     "w": "visit",
+     "s": 64820,
+     "e": 65020
+    },
+    {
+     "w": "it",
+     "s": 65020,
+     "e": 65140
+    },
+    {
+     "w": "can",
+     "s": 65140,
+     "e": 65320
+    },
+    {
+     "w": "see",
+     "s": 65320,
+     "e": 65540
+    },
+    {
+     "w": "is",
+     "s": 65540,
+     "e": 65800
+    },
+    {
+     "w": "a",
+     "s": 65800,
+     "e": 65920
+    },
+    {
+     "w": "visit",
+     "s": 65920,
+     "e": 66100
+    },
+    {
+     "w": "it",
+     "s": 66100,
+     "e": 66260
+    },
+    {
+     "w": "can",
+     "s": 66260,
+     "e": 66360
+    },
+    {
+     "w": "charge",
+     "s": 66360,
+     "e": 66680
+    },
+    {
+     "w": "for",
+     "s": 66680,
+     "e": 67000
+    },
+    {
+     "w": "and",
+     "s": 67000,
+     "e": 67300
+    },
+    {
+     "w": "report",
+     "s": 67300,
+     "e": 67620
+    },
+    {
+     "w": "on.",
+     "s": 67620,
+     "e": 67880
+    }
+   ]
+  },
+  {
+   "text": "The second is that a link into a private conversation is a promise the advertising system cannot audit, and an unauditable promise is a liability once regulators start asking what the ads do.",
+   "s": 68480,
+   "e": 79560,
+   "words": [
+    {
+     "w": "The",
+     "s": 68480,
+     "e": 68720
+    },
+    {
+     "w": "second",
+     "s": 68720,
+     "e": 68980
+    },
+    {
+     "w": "is",
+     "s": 68980,
+     "e": 69320
+    },
+    {
+     "w": "that",
+     "s": 69320,
+     "e": 69460
+    },
+    {
+     "w": "a",
+     "s": 69460,
+     "e": 69620
+    },
+    {
+     "w": "link",
+     "s": 69620,
+     "e": 69760
+    },
+    {
+     "w": "into",
+     "s": 69760,
+     "e": 70000
+    },
+    {
+     "w": "a",
+     "s": 70000,
+     "e": 70200
+    },
+    {
+     "w": "private",
+     "s": 70200,
+     "e": 70500
+    },
+    {
+     "w": "conversation",
+     "s": 70500,
+     "e": 71040
+    },
+    {
+     "w": "is",
+     "s": 71040,
+     "e": 71760
+    },
+    {
+     "w": "a",
+     "s": 71760,
+     "e": 71940
+    },
+    {
+     "w": "promise",
+     "s": 71940,
+     "e": 72140
+    },
+    {
+     "w": "the",
+     "s": 72140,
+     "e": 72360
+    },
+    {
+     "w": "advertising",
+     "s": 72360,
+     "e": 72800
+    },
+    {
+     "w": "system",
+     "s": 72800,
+     "e": 73260
+    },
+    {
+     "w": "cannot",
+     "s": 73260,
+     "e": 73660
+    },
+    {
+     "w": "audit,",
+     "s": 73660,
+     "e": 74040
+    },
+    {
+     "w": "and",
+     "s": 74660,
+     "e": 74820
+    },
+    {
+     "w": "an",
+     "s": 74820,
+     "e": 74960
+    },
+    {
+     "w": "unauditable",
+     "s": 74960,
+     "e": 75600
+    },
+    {
+     "w": "promise",
+     "s": 75600,
+     "e": 76060
+    },
+    {
+     "w": "is",
+     "s": 76060,
+     "e": 76340
+    },
+    {
+     "w": "a",
+     "s": 76340,
+     "e": 76480
+    },
+    {
+     "w": "liability",
+     "s": 76480,
+     "e": 76860
+    },
+    {
+     "w": "once",
+     "s": 76860,
+     "e": 77300
+    },
+    {
+     "w": "regulators",
+     "s": 77300,
+     "e": 77800
+    },
+    {
+     "w": "start",
+     "s": 77800,
+     "e": 78180
+    },
+    {
+     "w": "asking",
+     "s": 78180,
+     "e": 78620
+    },
+    {
+     "w": "what",
+     "s": 78620,
+     "e": 78880
+    },
+    {
+     "w": "the",
+     "s": 78880,
+     "e": 79020
+    },
+    {
+     "w": "ads",
+     "s": 79020,
+     "e": 79220
+    },
+    {
+     "w": "do.",
+     "s": 79220,
+     "e": 79560
+    }
+   ]
+  },
+  {
+   "text": "Both readings can be true at the same time, and neither one is an accusation.",
+   "s": 80780,
+   "e": 84540,
+   "words": [
+    {
+     "w": "Both",
+     "s": 80780,
+     "e": 80900
+    },
+    {
+     "w": "readings",
+     "s": 80900,
+     "e": 81220
+    },
+    {
+     "w": "can",
+     "s": 81220,
+     "e": 81440
+    },
+    {
+     "w": "be",
+     "s": 81440,
+     "e": 81580
+    },
+    {
+     "w": "true",
+     "s": 81580,
+     "e": 81800
+    },
+    {
+     "w": "at",
+     "s": 81800,
+     "e": 81940
+    },
+    {
+     "w": "the",
+     "s": 81940,
+     "e": 82060
+    },
+    {
+     "w": "same",
+     "s": 82060,
+     "e": 82280
+    },
+    {
+     "w": "time,",
+     "s": 82280,
+     "e": 82680
+    },
+    {
+     "w": "and",
+     "s": 82940,
+     "e": 83140
+    },
+    {
+     "w": "neither",
+     "s": 83140,
+     "e": 83400
+    },
+    {
+     "w": "one",
+     "s": 83400,
+     "e": 83740
+    },
+    {
+     "w": "is",
+     "s": 83740,
+     "e": 83920
+    },
+    {
+     "w": "an",
+     "s": 83920,
+     "e": 84040
+    },
+    {
+     "w": "accusation.",
+     "s": 84040,
+     "e": 84540
+    }
+   ]
+  },
+  {
+   "text": "The practical consequence is the interesting part.",
+   "s": 85660,
+   "e": 88180,
+   "words": [
+    {
+     "w": "The",
+     "s": 85660,
+     "e": 85780
+    },
+    {
+     "w": "practical",
+     "s": 85780,
+     "e": 86280
+    },
+    {
+     "w": "consequence",
+     "s": 86280,
+     "e": 86860
+    },
+    {
+     "w": "is",
+     "s": 86860,
+     "e": 87200
+    },
+    {
+     "w": "the",
+     "s": 87200,
+     "e": 87360
+    },
+    {
+     "w": "interesting",
+     "s": 87360,
+     "e": 87820
+    },
+    {
+     "w": "part.",
+     "s": 87820,
+     "e": 88180
+    }
+   ]
+  },
+  {
+   "text": "Brands that built their funnel on the direct message now own a broken final step, and the repair is not a copy change.",
+   "s": 89240,
+   "e": 95420,
+   "words": [
+    {
+     "w": "Brands",
+     "s": 89240,
+     "e": 89320
+    },
+    {
+     "w": "that",
+     "s": 89320,
+     "e": 89440
+    },
+    {
+     "w": "built",
+     "s": 89440,
+     "e": 89600
+    },
+    {
+     "w": "their",
+     "s": 89600,
+     "e": 89820
+    },
+    {
+     "w": "funnel",
+     "s": 89820,
+     "e": 90040
+    },
+    {
+     "w": "on",
+     "s": 90040,
+     "e": 90260
+    },
+    {
+     "w": "the",
+     "s": 90260,
+     "e": 90400
+    },
+    {
+     "w": "direct",
+     "s": 90400,
+     "e": 90600
+    },
+    {
+     "w": "message",
+     "s": 90600,
+     "e": 91040
+    },
+    {
+     "w": "now",
+     "s": 91040,
+     "e": 91400
+    },
+    {
+     "w": "own",
+     "s": 91400,
+     "e": 91660
+    },
+    {
+     "w": "a",
+     "s": 91660,
+     "e": 91900
+    },
+    {
+     "w": "broken",
+     "s": 91900,
+     "e": 92240
+    },
+    {
+     "w": "final",
+     "s": 92240,
+     "e": 92620
+    },
+    {
+     "w": "step,",
+     "s": 92620,
+     "e": 92980
+    },
+    {
+     "w": "and",
+     "s": 93380,
+     "e": 93580
+    },
+    {
+     "w": "the",
+     "s": 93580,
+     "e": 93660
+    },
+    {
+     "w": "repair",
+     "s": 93660,
+     "e": 94000
+    },
+    {
+     "w": "is",
+     "s": 94000,
+     "e": 94360
+    },
+    {
+     "w": "not",
+     "s": 94360,
+     "e": 94640
+    },
+    {
+     "w": "a",
+     "s": 94640,
+     "e": 94840
+    },
+    {
+     "w": "copy",
+     "s": 94840,
+     "e": 95060
+    },
+    {
+     "w": "change.",
+     "s": 95060,
+     "e": 95420
+    }
+   ]
+  },
+  {
+   "text": "Somebody has to decide where the click should land, build that place properly, and accept that the conversation now starts one screen later than it used to.",
+   "s": 96240,
+   "e": 104320,
+   "words": [
+    {
+     "w": "Somebody",
+     "s": 96240,
+     "e": 96580
+    },
+    {
+     "w": "has",
+     "s": 96580,
+     "e": 96840
+    },
+    {
+     "w": "to",
+     "s": 96840,
+     "e": 97000
+    },
+    {
+     "w": "decide",
+     "s": 97000,
+     "e": 97360
+    },
+    {
+     "w": "where",
+     "s": 97360,
+     "e": 97680
+    },
+    {
+     "w": "the",
+     "s": 97680,
+     "e": 97900
+    },
+    {
+     "w": "click",
+     "s": 97900,
+     "e": 98060
+    },
+    {
+     "w": "should",
+     "s": 98060,
+     "e": 98240
+    },
+    {
+     "w": "land,",
+     "s": 98240,
+     "e": 98600
+    },
+    {
+     "w": "build",
+     "s": 99060,
+     "e": 99180
+    },
+    {
+     "w": "that",
+     "s": 99180,
+     "e": 99420
+    },
+    {
+     "w": "place",
+     "s": 99420,
+     "e": 99620
+    },
+    {
+     "w": "properly,",
+     "s": 99620,
+     "e": 100100
+    },
+    {
+     "w": "and",
+     "s": 100560,
+     "e": 100740
+    },
+    {
+     "w": "accept",
+     "s": 100740,
+     "e": 101080
+    },
+    {
+     "w": "that",
+     "s": 101080,
+     "e": 101280
+    },
+    {
+     "w": "the",
+     "s": 101280,
+     "e": 101400
+    },
+    {
+     "w": "conversation",
+     "s": 101400,
+     "e": 101900
+    },
+    {
+     "w": "now",
+     "s": 101900,
+     "e": 102280
+    },
+    {
+     "w": "starts",
+     "s": 102280,
+     "e": 102600
+    },
+    {
+     "w": "one",
+     "s": 102600,
+     "e": 102920
+    },
+    {
+     "w": "screen",
+     "s": 102920,
+     "e": 103240
+    },
+    {
+     "w": "later",
+     "s": 103240,
+     "e": 103600
+    },
+    {
+     "w": "than",
+     "s": 103600,
+     "e": 103800
+    },
+    {
+     "w": "it",
+     "s": 103800,
+     "e": 103920
+    },
+    {
+     "w": "used",
+     "s": 103920,
+     "e": 104120
+    },
+    {
+     "w": "to.",
+     "s": 104120,
+     "e": 104320
+    }
+   ]
+  },
+  {
+   "text": "The brands that suffer least are the ones that already had a page worth landing on.",
+   "s": 104980,
+   "e": 109120,
+   "words": [
+    {
+     "w": "The",
+     "s": 104980,
+     "e": 105340
+    },
+    {
+     "w": "brands",
+     "s": 105340,
+     "e": 105600
+    },
+    {
+     "w": "that",
+     "s": 105600,
+     "e": 105740
+    },
+    {
+     "w": "suffer",
+     "s": 105740,
+     "e": 106040
+    },
+    {
+     "w": "least",
+     "s": 106040,
+     "e": 106360
+    },
+    {
+     "w": "are",
+     "s": 106360,
+     "e": 106900
+    },
+    {
+     "w": "the",
+     "s": 106900,
+     "e": 107000
+    },
+    {
+     "w": "ones",
+     "s": 107000,
+     "e": 107160
+    },
+    {
+     "w": "that",
+     "s": 107160,
+     "e": 107320
+    },
+    {
+     "w": "already",
+     "s": 107320,
+     "e": 107640
+    },
+    {
+     "w": "had",
+     "s": 107640,
+     "e": 107900
+    },
+    {
+     "w": "a",
+     "s": 107900,
+     "e": 108000
+    },
+    {
+     "w": "page",
+     "s": 108000,
+     "e": 108220
+    },
+    {
+     "w": "worth",
+     "s": 108220,
+     "e": 108480
+    },
+    {
+     "w": "landing",
+     "s": 108480,
+     "e": 108840
+    },
+    {
+     "w": "on.",
+     "s": 108840,
+     "e": 109120
+    }
+   ]
+  },
+  {
+   "text": "The ones that suffer most spent two years treating somebody else's inbox as their storefront.",
+   "s": 109680,
+   "e": 114580,
+   "words": [
+    {
+     "w": "The",
+     "s": 109680,
+     "e": 109820
+    },
+    {
+     "w": "ones",
+     "s": 109820,
+     "e": 109980
+    },
+    {
+     "w": "that",
+     "s": 109980,
+     "e": 110140
+    },
+    {
+     "w": "suffer",
+     "s": 110140,
+     "e": 110400
+    },
+    {
+     "w": "most",
+     "s": 110400,
+     "e": 110800
+    },
+    {
+     "w": "spent",
+     "s": 110800,
+     "e": 111220
+    },
+    {
+     "w": "two",
+     "s": 111220,
+     "e": 111560
+    },
+    {
+     "w": "years",
+     "s": 111560,
+     "e": 111880
+    },
+    {
+     "w": "treating",
+     "s": 111880,
+     "e": 112220
+    },
+    {
+     "w": "somebody",
+     "s": 112220,
+     "e": 112680
+    },
+    {
+     "w": "else's",
+     "s": 112680,
+     "e": 113060
+    },
+    {
+     "w": "inbox",
+     "s": 113060,
+     "e": 113440
+    },
+    {
+     "w": "as",
+     "s": 113440,
+     "e": 113960
+    },
+    {
+     "w": "their",
+     "s": 113960,
+     "e": 114140
+    },
+    {
+     "w": "storefront.",
+     "s": 114140,
+     "e": 114580
+    }
+   ]
+  },
+  {
+   "text": "A platform is entitled to decide which doors its ads may open.",
+   "s": 115520,
+   "e": 119380,
+   "words": [
+    {
+     "w": "A",
+     "s": 115520,
+     "e": 115780
+    },
+    {
+     "w": "platform",
+     "s": 115780,
+     "e": 116060
+    },
+    {
+     "w": "is",
+     "s": 116060,
+     "e": 116420
+    },
+    {
+     "w": "entitled",
+     "s": 116420,
+     "e": 116840
+    },
+    {
+     "w": "to",
+     "s": 116840,
+     "e": 117040
+    },
+    {
+     "w": "decide",
+     "s": 117040,
+     "e": 117400
+    },
+    {
+     "w": "which",
+     "s": 117400,
+     "e": 117760
+    },
+    {
+     "w": "doors",
+     "s": 117760,
+     "e": 118180
+    },
+    {
+     "w": "its",
+     "s": 118180,
+     "e": 118480
+    },
+    {
+     "w": "ads",
+     "s": 118480,
+     "e": 118780
+    },
+    {
+     "w": "may",
+     "s": 118780,
+     "e": 119020
+    },
+    {
+     "w": "open.",
+     "s": 119020,
+     "e": 119380
+    }
+   ]
+  },
+  {
+   "text": "An advertiser is entitled to notice that the door it was using was never its own.",
+   "s": 120100,
+   "e": 125800,
+   "words": [
+    {
+     "w": "An",
+     "s": 120100,
+     "e": 120200
+    },
+    {
+     "w": "advertiser",
+     "s": 120200,
+     "e": 121040
+    },
+    {
+     "w": "is",
+     "s": 121040,
+     "e": 121320
+    },
+    {
+     "w": "entitled",
+     "s": 121320,
+     "e": 121840
+    },
+    {
+     "w": "to",
+     "s": 121840,
+     "e": 122180
+    },
+    {
+     "w": "notice",
+     "s": 122180,
+     "e": 122620
+    },
+    {
+     "w": "that",
+     "s": 122620,
+     "e": 123160
+    },
+    {
+     "w": "the",
+     "s": 123160,
+     "e": 123380
+    },
+    {
+     "w": "door",
+     "s": 123380,
+     "e": 123620
+    },
+    {
+     "w": "it",
+     "s": 123620,
+     "e": 123840
+    },
+    {
+     "w": "was",
+     "s": 123840,
+     "e": 124000
+    },
+    {
+     "w": "using",
+     "s": 124000,
+     "e": 124520
+    },
+    {
+     "w": "was",
+     "s": 124520,
+     "e": 124900
+    },
+    {
+     "w": "never",
+     "s": 124900,
+     "e": 125240
+    },
+    {
+     "w": "its",
+     "s": 125240,
+     "e": 125520
+    },
+    {
+     "w": "own.",
+     "s": 125520,
+     "e": 125800
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "housekeeping",
+   "en": "small routine work that keeps something in order",
+   "ar": "ترتيبات روتينية",
+   "ex": "a small piece of housekeeping"
+  },
+  {
+   "w": "audit",
+   "en": "to check something officially and thoroughly",
+   "ar": "يدقق",
+   "ex": "a promise the advertising system cannot audit"
+  },
+  {
+   "w": "unauditable",
+   "en": "impossible to check",
+   "ar": "لا يمكن التحقق منه",
+   "ex": "an unauditable promise is a liability"
+  },
+  {
+   "w": "liability",
+   "en": "something that can cost you",
+   "ar": "مسؤولية/عبء",
+   "ex": "an unauditable promise is a liability"
+  },
+  {
+   "w": "funnel",
+   "en": "the path a customer takes from first interest to purchase",
+   "ar": "مسار تحويل العميل",
+   "ex": "Brands that built their funnel on the direct message"
+  },
+  {
+   "w": "storefront",
+   "en": "the place where a business presents what it sells",
+   "ar": "واجهة المتجر",
+   "ex": "treating somebody else's inbox as their storefront"
+  },
+  {
+   "w": "redirects",
+   "en": "sends a click on to another address",
+   "ar": "يحوّل الرابط",
+   "ex": "any address that redirects to one of those places"
+  },
+  {
+   "w": "entitled",
+   "en": "having the right to do something",
+   "ar": "من حقه",
+   "ex": "A platform is entitled to decide which doors its ads may open."
+  },
+  {
+   "w": "consequence",
+   "en": "a result that follows from something",
+   "ar": "نتيجة/تبعة",
+   "ex": "The practical consequence is the interesting part."
+  },
+  {
+   "w": "staff",
+   "en": "to provide people to work somewhere",
+   "ar": "يوظّف/يشغّل",
+   "ex": "build the page, staff it, and measure what happens on it"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What can an ad beside a machine written answer no longer link to?",
+   "options": [
+    "a) A social profile, a group chat, or an address that redirects to one",
+    "b) A page the advertiser owns",
+    "c) A messaging option"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is one honest reading of the rule that the piece gives?",
+   "options": [
+    "a) The system is closing because it failed",
+    "b) The system wants the visit to stay where it can see it and charge for it",
+    "c) Advertisers asked for the change"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Which brands suffer least?",
+   "options": [
+    "a) Those with the biggest budgets",
+    "b) Those that advertised most on social",
+    "c) Those that already had a page worth landing on"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.74,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 620,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 126.16,
+  "word_count": 379
+ }
+}
