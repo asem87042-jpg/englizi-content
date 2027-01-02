@@ -1749,6 +1749,20 @@
    "audio": "audio/c1-the-link-the-answer-would-not-take.mp3",
    "audioSha256": "0908c7900a71a2e09656fdbad3b965759c5ca22cfe48a377d2eba0b83540453a",
    "image": "images/c1-the-link-the-answer-would-not-take.jpg"
+  },
+  {
+   "id": "c1-the-parameters-that-came-along",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Parameters That Came Along",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 330,
+   "durationS": 98.08,
+   "file": "articles/c1-the-parameters-that-came-along.json",
+   "audio": "audio/c1-the-parameters-that-came-along.mp3",
+   "audioSha256": "50f42034edb6784a79641822e9799fd95e0c76c34714ed03390571d454196cfe",
+   "image": "images/c1-the-parameters-that-came-along.jpg"
   }
  ],
  "books": [
@@ -1916,5 +1930,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 126
+ "version": 127
 }
