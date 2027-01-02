@@ -1,0 +1,2039 @@
+{
+ "id": "c1-the-free-trial-that-teaches-the-wrong-lesson",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Free Trial That Teaches the Wrong Lesson",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-free-trial-that-teaches-the-wrong-lesson.mp3",
+ "duration_s": 124.28,
+ "sentences": [
+  {
+   "text": "The Free Trial That Teaches the Wrong Lesson",
+   "s": 0,
+   "e": 2960,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 320
+    },
+    {
+     "w": "Free",
+     "s": 320,
+     "e": 660
+    },
+    {
+     "w": "Trial",
+     "s": 660,
+     "e": 1100
+    },
+    {
+     "w": "That",
+     "s": 1100,
+     "e": 1460
+    },
+    {
+     "w": "Teaches",
+     "s": 1460,
+     "e": 1900
+    },
+    {
+     "w": "the",
+     "s": 1900,
+     "e": 2140
+    },
+    {
+     "w": "Wrong",
+     "s": 2140,
+     "e": 2400
+    },
+    {
+     "w": "Lesson",
+     "s": 2400,
+     "e": 2960
+    }
+   ]
+  },
+  {
+   "text": "A free trial is a promise with an expiry date, and the customer learns something from it whether or not the company meant to teach.",
+   "s": 3540,
+   "e": 11240,
+   "words": [
+    {
+     "w": "A",
+     "s": 3540,
+     "e": 3860
+    },
+    {
+     "w": "free",
+     "s": 3860,
+     "e": 4080
+    },
+    {
+     "w": "trial",
+     "s": 4080,
+     "e": 4440
+    },
+    {
+     "w": "is",
+     "s": 4440,
+     "e": 4720
+    },
+    {
+     "w": "a",
+     "s": 4720,
+     "e": 4900
+    },
+    {
+     "w": "promise",
+     "s": 4900,
+     "e": 5240
+    },
+    {
+     "w": "with",
+     "s": 5240,
+     "e": 5620
+    },
+    {
+     "w": "an",
+     "s": 5620,
+     "e": 5740
+    },
+    {
+     "w": "expiry",
+     "s": 5740,
+     "e": 6220
+    },
+    {
+     "w": "date,",
+     "s": 6220,
+     "e": 6560
+    },
+    {
+     "w": "and",
+     "s": 7000,
+     "e": 7200
+    },
+    {
+     "w": "the",
+     "s": 7200,
+     "e": 7300
+    },
+    {
+     "w": "customer",
+     "s": 7300,
+     "e": 7700
+    },
+    {
+     "w": "learns",
+     "s": 7700,
+     "e": 8040
+    },
+    {
+     "w": "something",
+     "s": 8040,
+     "e": 8440
+    },
+    {
+     "w": "from",
+     "s": 8440,
+     "e": 8720
+    },
+    {
+     "w": "it",
+     "s": 8720,
+     "e": 8980
+    },
+    {
+     "w": "whether",
+     "s": 8980,
+     "e": 9440
+    },
+    {
+     "w": "or",
+     "s": 9440,
+     "e": 9720
+    },
+    {
+     "w": "not",
+     "s": 9720,
+     "e": 9960
+    },
+    {
+     "w": "the",
+     "s": 9960,
+     "e": 10180
+    },
+    {
+     "w": "company",
+     "s": 10180,
+     "e": 10460
+    },
+    {
+     "w": "meant",
+     "s": 10460,
+     "e": 10780
+    },
+    {
+     "w": "to",
+     "s": 10780,
+     "e": 10980
+    },
+    {
+     "w": "teach.",
+     "s": 10980,
+     "e": 11240
+    }
+   ]
+  },
+  {
+   "text": "What they learn depends on what happens at the end.",
+   "s": 11960,
+   "e": 14640,
+   "words": [
+    {
+     "w": "What",
+     "s": 11960,
+     "e": 12220
+    },
+    {
+     "w": "they",
+     "s": 12220,
+     "e": 12420
+    },
+    {
+     "w": "learn",
+     "s": 12420,
+     "e": 12740
+    },
+    {
+     "w": "depends",
+     "s": 12740,
+     "e": 13260
+    },
+    {
+     "w": "on",
+     "s": 13260,
+     "e": 13500
+    },
+    {
+     "w": "what",
+     "s": 13500,
+     "e": 13700
+    },
+    {
+     "w": "happens",
+     "s": 13700,
+     "e": 14040
+    },
+    {
+     "w": "at",
+     "s": 14040,
+     "e": 14280
+    },
+    {
+     "w": "the",
+     "s": 14280,
+     "e": 14400
+    },
+    {
+     "w": "end.",
+     "s": 14400,
+     "e": 14640
+    }
+   ]
+  },
+  {
+   "text": "If the trial ends and the price appears without warning, the lesson is that the company was hiding the price.",
+   "s": 15420,
+   "e": 21320,
+   "words": [
+    {
+     "w": "If",
+     "s": 15420,
+     "e": 15580
+    },
+    {
+     "w": "the",
+     "s": 15580,
+     "e": 15740
+    },
+    {
+     "w": "trial",
+     "s": 15740,
+     "e": 16060
+    },
+    {
+     "w": "ends",
+     "s": 16060,
+     "e": 16380
+    },
+    {
+     "w": "and",
+     "s": 16380,
+     "e": 16720
+    },
+    {
+     "w": "the",
+     "s": 16720,
+     "e": 16840
+    },
+    {
+     "w": "price",
+     "s": 16840,
+     "e": 17080
+    },
+    {
+     "w": "appears",
+     "s": 17080,
+     "e": 17520
+    },
+    {
+     "w": "without",
+     "s": 17520,
+     "e": 17920
+    },
+    {
+     "w": "warning,",
+     "s": 17920,
+     "e": 18300
+    },
+    {
+     "w": "the",
+     "s": 18720,
+     "e": 18940
+    },
+    {
+     "w": "lesson",
+     "s": 18940,
+     "e": 19280
+    },
+    {
+     "w": "is",
+     "s": 19280,
+     "e": 19600
+    },
+    {
+     "w": "that",
+     "s": 19600,
+     "e": 19740
+    },
+    {
+     "w": "the",
+     "s": 19740,
+     "e": 19900
+    },
+    {
+     "w": "company",
+     "s": 19900,
+     "e": 20180
+    },
+    {
+     "w": "was",
+     "s": 20180,
+     "e": 20460
+    },
+    {
+     "w": "hiding",
+     "s": 20460,
+     "e": 20800
+    },
+    {
+     "w": "the",
+     "s": 20800,
+     "e": 21080
+    },
+    {
+     "w": "price.",
+     "s": 21080,
+     "e": 21320
+    }
+   ]
+  },
+  {
+   "text": "If the trial ends and the product quietly keeps working because nobody cancelled, the lesson is that the company is counting on inattention.",
+   "s": 22040,
+   "e": 30340,
+   "words": [
+    {
+     "w": "If",
+     "s": 22040,
+     "e": 22320
+    },
+    {
+     "w": "the",
+     "s": 22320,
+     "e": 22480
+    },
+    {
+     "w": "trial",
+     "s": 22480,
+     "e": 22760
+    },
+    {
+     "w": "ends",
+     "s": 22760,
+     "e": 23120
+    },
+    {
+     "w": "and",
+     "s": 23120,
+     "e": 23380
+    },
+    {
+     "w": "the",
+     "s": 23380,
+     "e": 23520
+    },
+    {
+     "w": "product",
+     "s": 23520,
+     "e": 23860
+    },
+    {
+     "w": "quietly",
+     "s": 23860,
+     "e": 24320
+    },
+    {
+     "w": "keeps",
+     "s": 24320,
+     "e": 24700
+    },
+    {
+     "w": "working",
+     "s": 24700,
+     "e": 25160
+    },
+    {
+     "w": "because",
+     "s": 25160,
+     "e": 25720
+    },
+    {
+     "w": "nobody",
+     "s": 25720,
+     "e": 26100
+    },
+    {
+     "w": "cancelled,",
+     "s": 26100,
+     "e": 26750
+    },
+    {
+     "w": "the",
+     "s": 27400,
+     "e": 27480
+    },
+    {
+     "w": "lesson",
+     "s": 27480,
+     "e": 27720
+    },
+    {
+     "w": "is",
+     "s": 27720,
+     "e": 28020
+    },
+    {
+     "w": "that",
+     "s": 28020,
+     "e": 28180
+    },
+    {
+     "w": "the",
+     "s": 28180,
+     "e": 28340
+    },
+    {
+     "w": "company",
+     "s": 28340,
+     "e": 28620
+    },
+    {
+     "w": "is",
+     "s": 28620,
+     "e": 28880
+    },
+    {
+     "w": "counting",
+     "s": 28880,
+     "e": 29240
+    },
+    {
+     "w": "on",
+     "s": 29240,
+     "e": 29600
+    },
+    {
+     "w": "inattention.",
+     "s": 29600,
+     "e": 30340
+    }
+   ]
+  },
+  {
+   "text": "If the trial ends with a conversation about what the customer actually needs, the lesson is that the price is worth discussing.",
+   "s": 31240,
+   "e": 38380,
+   "words": [
+    {
+     "w": "If",
+     "s": 31240,
+     "e": 31380
+    },
+    {
+     "w": "the",
+     "s": 31380,
+     "e": 31520
+    },
+    {
+     "w": "trial",
+     "s": 31520,
+     "e": 31800
+    },
+    {
+     "w": "ends",
+     "s": 31800,
+     "e": 32160
+    },
+    {
+     "w": "with",
+     "s": 32160,
+     "e": 32540
+    },
+    {
+     "w": "a",
+     "s": 32540,
+     "e": 32680
+    },
+    {
+     "w": "conversation",
+     "s": 32680,
+     "e": 33160
+    },
+    {
+     "w": "about",
+     "s": 33160,
+     "e": 33660
+    },
+    {
+     "w": "what",
+     "s": 33660,
+     "e": 33900
+    },
+    {
+     "w": "the",
+     "s": 33900,
+     "e": 34080
+    },
+    {
+     "w": "customer",
+     "s": 34080,
+     "e": 34500
+    },
+    {
+     "w": "actually",
+     "s": 34500,
+     "e": 34940
+    },
+    {
+     "w": "needs,",
+     "s": 34940,
+     "e": 35440
+    },
+    {
+     "w": "the",
+     "s": 35920,
+     "e": 36120
+    },
+    {
+     "w": "lesson",
+     "s": 36120,
+     "e": 36460
+    },
+    {
+     "w": "is",
+     "s": 36460,
+     "e": 36720
+    },
+    {
+     "w": "that",
+     "s": 36720,
+     "e": 36860
+    },
+    {
+     "w": "the",
+     "s": 36860,
+     "e": 37000
+    },
+    {
+     "w": "price",
+     "s": 37000,
+     "e": 37280
+    },
+    {
+     "w": "is",
+     "s": 37280,
+     "e": 37520
+    },
+    {
+     "w": "worth",
+     "s": 37520,
+     "e": 37780
+    },
+    {
+     "w": "discussing.",
+     "s": 37780,
+     "e": 38380
+    }
+   ]
+  },
+  {
+   "text": "Only one of those three lessons produces a customer who stays for a reason.",
+   "s": 39340,
+   "e": 43700,
+   "words": [
+    {
+     "w": "Only",
+     "s": 39340,
+     "e": 39600
+    },
+    {
+     "w": "one",
+     "s": 39600,
+     "e": 39900
+    },
+    {
+     "w": "of",
+     "s": 39900,
+     "e": 40060
+    },
+    {
+     "w": "those",
+     "s": 40060,
+     "e": 40240
+    },
+    {
+     "w": "three",
+     "s": 40240,
+     "e": 40560
+    },
+    {
+     "w": "lessons",
+     "s": 40560,
+     "e": 40940
+    },
+    {
+     "w": "produces",
+     "s": 40940,
+     "e": 41440
+    },
+    {
+     "w": "a",
+     "s": 41440,
+     "e": 41780
+    },
+    {
+     "w": "customer",
+     "s": 41780,
+     "e": 42200
+    },
+    {
+     "w": "who",
+     "s": 42200,
+     "e": 42500
+    },
+    {
+     "w": "stays",
+     "s": 42500,
+     "e": 42800
+    },
+    {
+     "w": "for",
+     "s": 42800,
+     "e": 43120
+    },
+    {
+     "w": "a",
+     "s": 43120,
+     "e": 43340
+    },
+    {
+     "w": "reason.",
+     "s": 43340,
+     "e": 43700
+    }
+   ]
+  },
+  {
+   "text": "The others produce customers who stay until something better appears, or who leave angry and tell people why.",
+   "s": 44400,
+   "e": 50500,
+   "words": [
+    {
+     "w": "The",
+     "s": 44400,
+     "e": 44520
+    },
+    {
+     "w": "others",
+     "s": 44520,
+     "e": 44800
+    },
+    {
+     "w": "produce",
+     "s": 44800,
+     "e": 45300
+    },
+    {
+     "w": "customers",
+     "s": 45300,
+     "e": 45800
+    },
+    {
+     "w": "who",
+     "s": 45800,
+     "e": 46060
+    },
+    {
+     "w": "stay",
+     "s": 46060,
+     "e": 46320
+    },
+    {
+     "w": "until",
+     "s": 46320,
+     "e": 46620
+    },
+    {
+     "w": "something",
+     "s": 46620,
+     "e": 47000
+    },
+    {
+     "w": "better",
+     "s": 47000,
+     "e": 47300
+    },
+    {
+     "w": "appears,",
+     "s": 47300,
+     "e": 47680
+    },
+    {
+     "w": "or",
+     "s": 48100,
+     "e": 48480
+    },
+    {
+     "w": "who",
+     "s": 48480,
+     "e": 48720
+    },
+    {
+     "w": "leave",
+     "s": 48720,
+     "e": 49000
+    },
+    {
+     "w": "angry",
+     "s": 49000,
+     "e": 49400
+    },
+    {
+     "w": "and",
+     "s": 49400,
+     "e": 49760
+    },
+    {
+     "w": "tell",
+     "s": 49760,
+     "e": 49920
+    },
+    {
+     "w": "people",
+     "s": 49920,
+     "e": 50180
+    },
+    {
+     "w": "why.",
+     "s": 50180,
+     "e": 50500
+    }
+   ]
+  },
+  {
+   "text": "The arithmetic of the free trial is usually presented as a conversion rate.",
+   "s": 51520,
+   "e": 55780,
+   "words": [
+    {
+     "w": "The",
+     "s": 51520,
+     "e": 51760
+    },
+    {
+     "w": "arithmetic",
+     "s": 51760,
+     "e": 52080
+    },
+    {
+     "w": "of",
+     "s": 52080,
+     "e": 52520
+    },
+    {
+     "w": "the",
+     "s": 52520,
+     "e": 52660
+    },
+    {
+     "w": "free",
+     "s": 52660,
+     "e": 52880
+    },
+    {
+     "w": "trial",
+     "s": 52880,
+     "e": 53240
+    },
+    {
+     "w": "is",
+     "s": 53240,
+     "e": 53680
+    },
+    {
+     "w": "usually",
+     "s": 53680,
+     "e": 54040
+    },
+    {
+     "w": "presented",
+     "s": 54040,
+     "e": 54420
+    },
+    {
+     "w": "as",
+     "s": 54420,
+     "e": 54840
+    },
+    {
+     "w": "a",
+     "s": 54840,
+     "e": 54980
+    },
+    {
+     "w": "conversion",
+     "s": 54980,
+     "e": 55380
+    },
+    {
+     "w": "rate.",
+     "s": 55380,
+     "e": 55780
+    }
+   ]
+  },
+  {
+   "text": "That number hides the more important one, which is how many of the converted customers are still there a year later.",
+   "s": 55780,
+   "e": 62800,
+   "words": [
+    {
+     "w": "That",
+     "s": 55780,
+     "e": 56660
+    },
+    {
+     "w": "number",
+     "s": 56660,
+     "e": 57000
+    },
+    {
+     "w": "hides",
+     "s": 57000,
+     "e": 57400
+    },
+    {
+     "w": "the",
+     "s": 57400,
+     "e": 57640
+    },
+    {
+     "w": "more",
+     "s": 57640,
+     "e": 57860
+    },
+    {
+     "w": "important",
+     "s": 57860,
+     "e": 58340
+    },
+    {
+     "w": "one,",
+     "s": 58340,
+     "e": 58720
+    },
+    {
+     "w": "which",
+     "s": 59000,
+     "e": 59180
+    },
+    {
+     "w": "is",
+     "s": 59180,
+     "e": 59300
+    },
+    {
+     "w": "how",
+     "s": 59300,
+     "e": 59500
+    },
+    {
+     "w": "many",
+     "s": 59500,
+     "e": 59740
+    },
+    {
+     "w": "of",
+     "s": 59740,
+     "e": 59920
+    },
+    {
+     "w": "the",
+     "s": 59920,
+     "e": 60060
+    },
+    {
+     "w": "converted",
+     "s": 60060,
+     "e": 60420
+    },
+    {
+     "w": "customers",
+     "s": 60420,
+     "e": 60960
+    },
+    {
+     "w": "are",
+     "s": 60960,
+     "e": 61420
+    },
+    {
+     "w": "still",
+     "s": 61420,
+     "e": 61680
+    },
+    {
+     "w": "there",
+     "s": 61680,
+     "e": 61960
+    },
+    {
+     "w": "a",
+     "s": 61960,
+     "e": 62200
+    },
+    {
+     "w": "year",
+     "s": 62200,
+     "e": 62420
+    },
+    {
+     "w": "later.",
+     "s": 62420,
+     "e": 62800
+    }
+   ]
+  },
+  {
+   "text": "A trial that converts a third of its users and keeps a tenth of them is worse than a trial that converts a fifth and keeps half.",
+   "s": 63440,
+   "e": 70580,
+   "words": [
+    {
+     "w": "A",
+     "s": 63440,
+     "e": 63680
+    },
+    {
+     "w": "trial",
+     "s": 63680,
+     "e": 63960
+    },
+    {
+     "w": "that",
+     "s": 63960,
+     "e": 64180
+    },
+    {
+     "w": "converts",
+     "s": 64180,
+     "e": 64500
+    },
+    {
+     "w": "a",
+     "s": 64500,
+     "e": 64820
+    },
+    {
+     "w": "third",
+     "s": 64820,
+     "e": 65000
+    },
+    {
+     "w": "of",
+     "s": 65000,
+     "e": 65160
+    },
+    {
+     "w": "its",
+     "s": 65160,
+     "e": 65300
+    },
+    {
+     "w": "users",
+     "s": 65300,
+     "e": 65620
+    },
+    {
+     "w": "and",
+     "s": 65620,
+     "e": 66080
+    },
+    {
+     "w": "keeps",
+     "s": 66080,
+     "e": 66300
+    },
+    {
+     "w": "a",
+     "s": 66300,
+     "e": 66520
+    },
+    {
+     "w": "tenth",
+     "s": 66520,
+     "e": 66700
+    },
+    {
+     "w": "of",
+     "s": 66700,
+     "e": 66880
+    },
+    {
+     "w": "them",
+     "s": 66880,
+     "e": 67060
+    },
+    {
+     "w": "is",
+     "s": 67060,
+     "e": 67500
+    },
+    {
+     "w": "worse",
+     "s": 67500,
+     "e": 67780
+    },
+    {
+     "w": "than",
+     "s": 67780,
+     "e": 68000
+    },
+    {
+     "w": "a",
+     "s": 68000,
+     "e": 68120
+    },
+    {
+     "w": "trial",
+     "s": 68120,
+     "e": 68380
+    },
+    {
+     "w": "that",
+     "s": 68380,
+     "e": 68580
+    },
+    {
+     "w": "converts",
+     "s": 68580,
+     "e": 68900
+    },
+    {
+     "w": "a",
+     "s": 68900,
+     "e": 69240
+    },
+    {
+     "w": "fifth",
+     "s": 69240,
+     "e": 69540
+    },
+    {
+     "w": "and",
+     "s": 69540,
+     "e": 69980
+    },
+    {
+     "w": "keeps",
+     "s": 69980,
+     "e": 70240
+    },
+    {
+     "w": "half.",
+     "s": 70240,
+     "e": 70580
+    }
+   ]
+  },
+  {
+   "text": "The first looks like a marketing success in the quarter it happens.",
+   "s": 71320,
+   "e": 74540,
+   "words": [
+    {
+     "w": "The",
+     "s": 71320,
+     "e": 71540
+    },
+    {
+     "w": "first",
+     "s": 71540,
+     "e": 71760
+    },
+    {
+     "w": "looks",
+     "s": 71760,
+     "e": 72160
+    },
+    {
+     "w": "like",
+     "s": 72160,
+     "e": 72380
+    },
+    {
+     "w": "a",
+     "s": 72380,
+     "e": 72520
+    },
+    {
+     "w": "marketing",
+     "s": 72520,
+     "e": 72820
+    },
+    {
+     "w": "success",
+     "s": 72820,
+     "e": 73340
+    },
+    {
+     "w": "in",
+     "s": 73340,
+     "e": 73640
+    },
+    {
+     "w": "the",
+     "s": 73640,
+     "e": 73760
+    },
+    {
+     "w": "quarter",
+     "s": 73760,
+     "e": 74000
+    },
+    {
+     "w": "it",
+     "s": 74000,
+     "e": 74180
+    },
+    {
+     "w": "happens.",
+     "s": 74180,
+     "e": 74540
+    }
+   ]
+  },
+  {
+   "text": "The second looks like a smaller success and behaves like a business.",
+   "s": 75100,
+   "e": 78860,
+   "words": [
+    {
+     "w": "The",
+     "s": 75100,
+     "e": 75320
+    },
+    {
+     "w": "second",
+     "s": 75320,
+     "e": 75640
+    },
+    {
+     "w": "looks",
+     "s": 75640,
+     "e": 76040
+    },
+    {
+     "w": "like",
+     "s": 76040,
+     "e": 76260
+    },
+    {
+     "w": "a",
+     "s": 76260,
+     "e": 76380
+    },
+    {
+     "w": "smaller",
+     "s": 76380,
+     "e": 76700
+    },
+    {
+     "w": "success",
+     "s": 76700,
+     "e": 77160
+    },
+    {
+     "w": "and",
+     "s": 77160,
+     "e": 77640
+    },
+    {
+     "w": "behaves",
+     "s": 77640,
+     "e": 77980
+    },
+    {
+     "w": "like",
+     "s": 77980,
+     "e": 78400
+    },
+    {
+     "w": "a",
+     "s": 78400,
+     "e": 78560
+    },
+    {
+     "w": "business.",
+     "s": 78560,
+     "e": 78860
+    }
+   ]
+  },
+  {
+   "text": "There is also a version of the free trial that costs the company more than it charges the customer.",
+   "s": 79900,
+   "e": 85040,
+   "words": [
+    {
+     "w": "There",
+     "s": 79900,
+     "e": 80240
+    },
+    {
+     "w": "is",
+     "s": 80240,
+     "e": 80360
+    },
+    {
+     "w": "also",
+     "s": 80360,
+     "e": 80620
+    },
+    {
+     "w": "a",
+     "s": 80620,
+     "e": 80860
+    },
+    {
+     "w": "version",
+     "s": 80860,
+     "e": 81080
+    },
+    {
+     "w": "of",
+     "s": 81080,
+     "e": 81340
+    },
+    {
+     "w": "the",
+     "s": 81340,
+     "e": 81480
+    },
+    {
+     "w": "free",
+     "s": 81480,
+     "e": 81640
+    },
+    {
+     "w": "trial",
+     "s": 81640,
+     "e": 81960
+    },
+    {
+     "w": "that",
+     "s": 81960,
+     "e": 82420
+    },
+    {
+     "w": "costs",
+     "s": 82420,
+     "e": 82740
+    },
+    {
+     "w": "the",
+     "s": 82740,
+     "e": 83000
+    },
+    {
+     "w": "company",
+     "s": 83000,
+     "e": 83300
+    },
+    {
+     "w": "more",
+     "s": 83300,
+     "e": 83660
+    },
+    {
+     "w": "than",
+     "s": 83660,
+     "e": 83960
+    },
+    {
+     "w": "it",
+     "s": 83960,
+     "e": 84100
+    },
+    {
+     "w": "charges",
+     "s": 84100,
+     "e": 84400
+    },
+    {
+     "w": "the",
+     "s": 84400,
+     "e": 84640
+    },
+    {
+     "w": "customer.",
+     "s": 84640,
+     "e": 85040
+    }
+   ]
+  },
+  {
+   "text": "When the product is expensive to run and the trial is generous, every curious visitor is a bill.",
+   "s": 85040,
+   "e": 91200,
+   "words": [
+    {
+     "w": "When",
+     "s": 85040,
+     "e": 85860
+    },
+    {
+     "w": "the",
+     "s": 85860,
+     "e": 86000
+    },
+    {
+     "w": "product",
+     "s": 86000,
+     "e": 86240
+    },
+    {
+     "w": "is",
+     "s": 86240,
+     "e": 86500
+    },
+    {
+     "w": "expensive",
+     "s": 86500,
+     "e": 86920
+    },
+    {
+     "w": "to",
+     "s": 86920,
+     "e": 87220
+    },
+    {
+     "w": "run",
+     "s": 87220,
+     "e": 87460
+    },
+    {
+     "w": "and",
+     "s": 87460,
+     "e": 87900
+    },
+    {
+     "w": "the",
+     "s": 87900,
+     "e": 88020
+    },
+    {
+     "w": "trial",
+     "s": 88020,
+     "e": 88340
+    },
+    {
+     "w": "is",
+     "s": 88340,
+     "e": 88580
+    },
+    {
+     "w": "generous,",
+     "s": 88580,
+     "e": 89000
+    },
+    {
+     "w": "every",
+     "s": 89500,
+     "e": 89740
+    },
+    {
+     "w": "curious",
+     "s": 89740,
+     "e": 90200
+    },
+    {
+     "w": "visitor",
+     "s": 90200,
+     "e": 90560
+    },
+    {
+     "w": "is",
+     "s": 90560,
+     "e": 90860
+    },
+    {
+     "w": "a",
+     "s": 90860,
+     "e": 90980
+    },
+    {
+     "w": "bill.",
+     "s": 90980,
+     "e": 91200
+    }
+   ]
+  },
+  {
+   "text": "That is not an argument against trials.",
+   "s": 91980,
+   "e": 93780,
+   "words": [
+    {
+     "w": "That",
+     "s": 91980,
+     "e": 92120
+    },
+    {
+     "w": "is",
+     "s": 92120,
+     "e": 92240
+    },
+    {
+     "w": "not",
+     "s": 92240,
+     "e": 92400
+    },
+    {
+     "w": "an",
+     "s": 92400,
+     "e": 92560
+    },
+    {
+     "w": "argument",
+     "s": 92560,
+     "e": 92900
+    },
+    {
+     "w": "against",
+     "s": 92900,
+     "e": 93340
+    },
+    {
+     "w": "trials.",
+     "s": 93340,
+     "e": 93780
+    }
+   ]
+  },
+  {
+   "text": "It is an argument for knowing which kind of curiosity is worth paying for.",
+   "s": 94340,
+   "e": 98180,
+   "words": [
+    {
+     "w": "It",
+     "s": 94340,
+     "e": 94480
+    },
+    {
+     "w": "is",
+     "s": 94480,
+     "e": 94580
+    },
+    {
+     "w": "an",
+     "s": 94580,
+     "e": 94680
+    },
+    {
+     "w": "argument",
+     "s": 94680,
+     "e": 95000
+    },
+    {
+     "w": "for",
+     "s": 95000,
+     "e": 95280
+    },
+    {
+     "w": "knowing",
+     "s": 95280,
+     "e": 95480
+    },
+    {
+     "w": "which",
+     "s": 95480,
+     "e": 95800
+    },
+    {
+     "w": "kind",
+     "s": 95800,
+     "e": 96160
+    },
+    {
+     "w": "of",
+     "s": 96160,
+     "e": 96340
+    },
+    {
+     "w": "curiosity",
+     "s": 96340,
+     "e": 96840
+    },
+    {
+     "w": "is",
+     "s": 96840,
+     "e": 97240
+    },
+    {
+     "w": "worth",
+     "s": 97240,
+     "e": 97540
+    },
+    {
+     "w": "paying",
+     "s": 97540,
+     "e": 97860
+    },
+    {
+     "w": "for.",
+     "s": 97860,
+     "e": 98180
+    }
+   ]
+  },
+  {
+   "text": "The companies that get this right tend to do one unfashionable thing: they decide before the trial starts what a good trial looks like, and they measure that instead of the conversion rate.",
+   "s": 98800,
+   "e": 109600,
+   "words": [
+    {
+     "w": "The",
+     "s": 98800,
+     "e": 99060
+    },
+    {
+     "w": "companies",
+     "s": 99060,
+     "e": 99360
+    },
+    {
+     "w": "that",
+     "s": 99360,
+     "e": 99620
+    },
+    {
+     "w": "get",
+     "s": 99620,
+     "e": 99780
+    },
+    {
+     "w": "this",
+     "s": 99780,
+     "e": 100000
+    },
+    {
+     "w": "right",
+     "s": 100000,
+     "e": 100260
+    },
+    {
+     "w": "tend",
+     "s": 100260,
+     "e": 100720
+    },
+    {
+     "w": "to",
+     "s": 100720,
+     "e": 100900
+    },
+    {
+     "w": "do",
+     "s": 100900,
+     "e": 101080
+    },
+    {
+     "w": "one",
+     "s": 101080,
+     "e": 101380
+    },
+    {
+     "w": "unfashionable",
+     "s": 101380,
+     "e": 102360
+    },
+    {
+     "w": "thing:",
+     "s": 102360,
+     "e": 102640
+    },
+    {
+     "w": "they",
+     "s": 103260,
+     "e": 103480
+    },
+    {
+     "w": "decide",
+     "s": 103480,
+     "e": 103820
+    },
+    {
+     "w": "before",
+     "s": 103820,
+     "e": 104260
+    },
+    {
+     "w": "the",
+     "s": 104260,
+     "e": 104460
+    },
+    {
+     "w": "trial",
+     "s": 104460,
+     "e": 104720
+    },
+    {
+     "w": "starts",
+     "s": 104720,
+     "e": 105100
+    },
+    {
+     "w": "what",
+     "s": 105100,
+     "e": 105580
+    },
+    {
+     "w": "a",
+     "s": 105580,
+     "e": 105680
+    },
+    {
+     "w": "good",
+     "s": 105680,
+     "e": 105960
+    },
+    {
+     "w": "trial",
+     "s": 105960,
+     "e": 106360
+    },
+    {
+     "w": "looks",
+     "s": 106360,
+     "e": 106600
+    },
+    {
+     "w": "like,",
+     "s": 106600,
+     "e": 106920
+    },
+    {
+     "w": "and",
+     "s": 107280,
+     "e": 107460
+    },
+    {
+     "w": "they",
+     "s": 107460,
+     "e": 107580
+    },
+    {
+     "w": "measure",
+     "s": 107580,
+     "e": 107820
+    },
+    {
+     "w": "that",
+     "s": 107820,
+     "e": 108200
+    },
+    {
+     "w": "instead",
+     "s": 108200,
+     "e": 108660
+    },
+    {
+     "w": "of",
+     "s": 108660,
+     "e": 108820
+    },
+    {
+     "w": "the",
+     "s": 108820,
+     "e": 108920
+    },
+    {
+     "w": "conversion",
+     "s": 108920,
+     "e": 109260
+    },
+    {
+     "w": "rate.",
+     "s": 109260,
+     "e": 109600
+    }
+   ]
+  },
+  {
+   "text": "A customer who understood the price and chose it is worth more than three who never saw it.",
+   "s": 109600,
+   "e": 115640,
+   "words": [
+    {
+     "w": "A",
+     "s": 109600,
+     "e": 110520
+    },
+    {
+     "w": "customer",
+     "s": 110520,
+     "e": 110820
+    },
+    {
+     "w": "who",
+     "s": 110820,
+     "e": 111060
+    },
+    {
+     "w": "understood",
+     "s": 111060,
+     "e": 111520
+    },
+    {
+     "w": "the",
+     "s": 111520,
+     "e": 111700
+    },
+    {
+     "w": "price",
+     "s": 111700,
+     "e": 111960
+    },
+    {
+     "w": "and",
+     "s": 111960,
+     "e": 112220
+    },
+    {
+     "w": "chose",
+     "s": 112220,
+     "e": 112480
+    },
+    {
+     "w": "it",
+     "s": 112480,
+     "e": 112760
+    },
+    {
+     "w": "is",
+     "s": 112760,
+     "e": 113160
+    },
+    {
+     "w": "worth",
+     "s": 113160,
+     "e": 113380
+    },
+    {
+     "w": "more",
+     "s": 113380,
+     "e": 113720
+    },
+    {
+     "w": "than",
+     "s": 113720,
+     "e": 114080
+    },
+    {
+     "w": "three",
+     "s": 114080,
+     "e": 114420
+    },
+    {
+     "w": "who",
+     "s": 114420,
+     "e": 114800
+    },
+    {
+     "w": "never",
+     "s": 114800,
+     "e": 115040
+    },
+    {
+     "w": "saw",
+     "s": 115040,
+     "e": 115300
+    },
+    {
+     "w": "it.",
+     "s": 115300,
+     "e": 115640
+    }
+   ]
+  },
+  {
+   "text": "And a customer who leaves after a clear conversation often comes back.",
+   "s": 116100,
+   "e": 120020,
+   "words": [
+    {
+     "w": "And",
+     "s": 116100,
+     "e": 116280
+    },
+    {
+     "w": "a",
+     "s": 116280,
+     "e": 116380
+    },
+    {
+     "w": "customer",
+     "s": 116380,
+     "e": 116640
+    },
+    {
+     "w": "who",
+     "s": 116640,
+     "e": 116900
+    },
+    {
+     "w": "leaves",
+     "s": 116900,
+     "e": 117160
+    },
+    {
+     "w": "after",
+     "s": 117160,
+     "e": 117460
+    },
+    {
+     "w": "a",
+     "s": 117460,
+     "e": 117640
+    },
+    {
+     "w": "clear",
+     "s": 117640,
+     "e": 117880
+    },
+    {
+     "w": "conversation",
+     "s": 117880,
+     "e": 118540
+    },
+    {
+     "w": "often",
+     "s": 118540,
+     "e": 119280
+    },
+    {
+     "w": "comes",
+     "s": 119280,
+     "e": 119620
+    },
+    {
+     "w": "back.",
+     "s": 119620,
+     "e": 120020
+    }
+   ]
+  },
+  {
+   "text": "The trial is free.",
+   "s": 120900,
+   "e": 122040,
+   "words": [
+    {
+     "w": "The",
+     "s": 120900,
+     "e": 121180
+    },
+    {
+     "w": "trial",
+     "s": 121180,
+     "e": 121480
+    },
+    {
+     "w": "is",
+     "s": 121480,
+     "e": 121740
+    },
+    {
+     "w": "free.",
+     "s": 121740,
+     "e": 122040
+    }
+   ]
+  },
+  {
+   "text": "The lesson is not.",
+   "s": 122680,
+   "e": 123820,
+   "words": [
+    {
+     "w": "The",
+     "s": 122680,
+     "e": 122800
+    },
+    {
+     "w": "lesson",
+     "s": 122800,
+     "e": 123120
+    },
+    {
+     "w": "is",
+     "s": 123120,
+     "e": 123580
+    },
+    {
+     "w": "not.",
+     "s": 123580,
+     "e": 123820
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "trial",
+   "en": "a short period when something is used before paying",
+   "ar": "فترة تجريبية",
+   "ex": "A free trial is a promise with an expiry date"
+  },
+  {
+   "w": "expiry",
+   "en": "the moment something stops being valid",
+   "ar": "انتهاء الصلاحية",
+   "ex": "a promise with an expiry date"
+  },
+  {
+   "w": "inattention",
+   "en": "not paying attention",
+   "ar": "عدم الانتباه",
+   "ex": "the company is counting on inattention"
+  },
+  {
+   "w": "converts",
+   "en": "turns a user into a paying customer",
+   "ar": "يحوّل إلى مشترك",
+   "ex": "A trial that converts a third of its users"
+  },
+  {
+   "w": "arithmetic",
+   "en": "the way the numbers add up",
+   "ar": "حسابات",
+   "ex": "The arithmetic of the free trial"
+  },
+  {
+   "w": "generous",
+   "en": "giving more than is strictly necessary",
+   "ar": "سخي/كريم",
+   "ex": "the trial is generous"
+  },
+  {
+   "w": "curiosity",
+   "en": "the wish to know or try",
+   "ar": "فضول",
+   "ex": "knowing which kind of curiosity is worth paying for"
+  },
+  {
+   "w": "unfashionable",
+   "en": "not what most people are doing now",
+   "ar": "غير عصري",
+   "ex": "one unfashionable thing"
+  },
+  {
+   "w": "conversation",
+   "en": "a talk between people",
+   "ar": "محادثة",
+   "ex": "a conversation about what the customer actually needs"
+  },
+  {
+   "w": "conversion",
+   "en": "the moment a user becomes a paying customer",
+   "ar": "تحويل إلى مشترك",
+   "ex": "presented as a conversion rate"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the customer learn if the trial ends and the product quietly keeps working?",
+   "options": [
+    "a) That the company is counting on inattention",
+    "b) That the price is fair",
+    "c) That the product is cheap to run"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Which trial is better, by the piece's arithmetic?",
+   "options": [
+    "a) One that converts a third and keeps a tenth",
+    "b) One that converts a fifth and keeps half",
+    "c) One that never ends"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What do the companies that get trials right do?",
+   "options": [
+    "a) They make the trial longer",
+    "b) They hide the price until the end",
+    "c) They decide before the trial starts what a good trial looks like and measure that"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.72,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 650,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 124.28,
+  "word_count": 354
+ }
+}
