@@ -1833,6 +1833,20 @@
    "audio": "audio/a1-ein-brief-fuer-oma.mp3",
    "audioSha256": "3814eb54d7d691de425c685b4f3b840f92b873403136b99a6a42796b981bfd01",
    "image": "images/a1-ein-brief-fuer-oma.jpg"
+  },
+  {
+   "id": "c1-marketing-capsule-ep17",
+   "ver": 1,
+   "level": "C1",
+   "title": "Marketing Capsule — Ep. 17: Cheap Clicks, Expensive Mistakes",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 1549,
+   "durationS": 663.2,
+   "file": "articles/c1-marketing-capsule-ep17.json",
+   "audio": "audio/c1-marketing-capsule-ep17.mp3",
+   "audioSha256": "144dd5ef8f3c545edded2f51e31518260e90461f51b68a1583bd7de05d277de9",
+   "image": "images/c1-marketing-capsule-ep17.jpg"
   }
  ],
  "books": [
@@ -2000,5 +2014,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 132
+ "version": 133
 }
