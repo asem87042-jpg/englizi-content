@@ -1735,6 +1735,20 @@
    "audio": "audio/c1-marketing-capsule-ep16.mp3",
    "audioSha256": "732a89475e62495ea40dd3ab5a7b61184c111c817aead9f080015b7af1f9a64c",
    "image": "images/c1-marketing-capsule-ep16.jpg"
+  },
+  {
+   "id": "c1-the-link-the-answer-would-not-take",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Link the Answer Would Not Take",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 379,
+   "durationS": 126.16,
+   "file": "articles/c1-the-link-the-answer-would-not-take.json",
+   "audio": "audio/c1-the-link-the-answer-would-not-take.mp3",
+   "audioSha256": "0908c7900a71a2e09656fdbad3b965759c5ca22cfe48a377d2eba0b83540453a",
+   "image": "images/c1-the-link-the-answer-would-not-take.jpg"
   }
  ],
  "books": [
@@ -1901,6 +1915,6 @@
    "title": "German Practice"
   }
  ],
- "updatedAt": "2027-01-01",
- "version": 125
+ "updatedAt": "2027-01-02",
+ "version": 126
 }
