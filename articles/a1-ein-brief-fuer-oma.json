@@ -1,0 +1,737 @@
+{
+ "id": "a1-ein-brief-fuer-oma",
+ "level": "A1",
+ "category": "Daily Life",
+ "title": "Ein Brief für Oma",
+ "voice": "male (DE)",
+ "audio": "audio/a1-ein-brief-fuer-oma.mp3",
+ "duration_s": 49.84,
+ "sentences": [
+  {
+   "text": "Ein Brief für Oma",
+   "s": 0,
+   "e": 1940,
+   "words": [
+    {
+     "w": "Ein",
+     "s": 0,
+     "e": 520
+    },
+    {
+     "w": "Brief",
+     "s": 520,
+     "e": 940
+    },
+    {
+     "w": "für",
+     "s": 940,
+     "e": 1360
+    },
+    {
+     "w": "Oma",
+     "s": 1360,
+     "e": 1940
+    }
+   ]
+  },
+  {
+   "text": "Am Montag schreibe ich einen Brief.",
+   "s": 1940,
+   "e": 5600,
+   "words": [
+    {
+     "w": "Am",
+     "s": 1940,
+     "e": 3240
+    },
+    {
+     "w": "Montag",
+     "s": 3240,
+     "e": 4020
+    },
+    {
+     "w": "schreibe",
+     "s": 4020,
+     "e": 4620
+    },
+    {
+     "w": "ich",
+     "s": 4620,
+     "e": 4860
+    },
+    {
+     "w": "einen",
+     "s": 4860,
+     "e": 5180
+    },
+    {
+     "w": "Brief.",
+     "s": 5180,
+     "e": 5600
+    }
+   ]
+  },
+  {
+   "text": "Der Brief ist für meine Oma.",
+   "s": 6620,
+   "e": 8400,
+   "words": [
+    {
+     "w": "Der",
+     "s": 6620,
+     "e": 6740
+    },
+    {
+     "w": "Brief",
+     "s": 6740,
+     "e": 7100
+    },
+    {
+     "w": "ist",
+     "s": 7100,
+     "e": 7500
+    },
+    {
+     "w": "für",
+     "s": 7500,
+     "e": 7720
+    },
+    {
+     "w": "meine",
+     "s": 7720,
+     "e": 7900
+    },
+    {
+     "w": "Oma.",
+     "s": 7900,
+     "e": 8400
+    }
+   ]
+  },
+  {
+   "text": "Ich schreibe mit einem blauen Stift.",
+   "s": 9200,
+   "e": 11420,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 9200,
+     "e": 9500
+    },
+    {
+     "w": "schreibe",
+     "s": 9500,
+     "e": 9980
+    },
+    {
+     "w": "mit",
+     "s": 9980,
+     "e": 10120
+    },
+    {
+     "w": "einem",
+     "s": 10120,
+     "e": 10420
+    },
+    {
+     "w": "blauen",
+     "s": 10420,
+     "e": 10920
+    },
+    {
+     "w": "Stift.",
+     "s": 10920,
+     "e": 11420
+    }
+   ]
+  },
+  {
+   "text": "Ich erzähle von meiner Arbeit und von meinem Hund.",
+   "s": 12440,
+   "e": 15580,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 12440,
+     "e": 12580
+    },
+    {
+     "w": "erzähle",
+     "s": 12580,
+     "e": 13140
+    },
+    {
+     "w": "von",
+     "s": 13140,
+     "e": 13340
+    },
+    {
+     "w": "meiner",
+     "s": 13340,
+     "e": 13580
+    },
+    {
+     "w": "Arbeit",
+     "s": 13580,
+     "e": 14100
+    },
+    {
+     "w": "und",
+     "s": 14100,
+     "e": 14700
+    },
+    {
+     "w": "von",
+     "s": 14700,
+     "e": 14940
+    },
+    {
+     "w": "meinem",
+     "s": 14940,
+     "e": 15220
+    },
+    {
+     "w": "Hund.",
+     "s": 15220,
+     "e": 15580
+    }
+   ]
+  },
+  {
+   "text": "Der Brief ist drei Seiten lang.",
+   "s": 16520,
+   "e": 18680,
+   "words": [
+    {
+     "w": "Der",
+     "s": 16520,
+     "e": 16820
+    },
+    {
+     "w": "Brief",
+     "s": 16820,
+     "e": 17100
+    },
+    {
+     "w": "ist",
+     "s": 17100,
+     "e": 17520
+    },
+    {
+     "w": "drei",
+     "s": 17520,
+     "e": 17940
+    },
+    {
+     "w": "Seiten",
+     "s": 17940,
+     "e": 18340
+    },
+    {
+     "w": "lang.",
+     "s": 18340,
+     "e": 18680
+    }
+   ]
+  },
+  {
+   "text": "Dann brauche ich eine Marke.",
+   "s": 19860,
+   "e": 21620,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 19860,
+     "e": 20160
+    },
+    {
+     "w": "brauche",
+     "s": 20160,
+     "e": 20700
+    },
+    {
+     "w": "ich",
+     "s": 20700,
+     "e": 20900
+    },
+    {
+     "w": "eine",
+     "s": 20900,
+     "e": 21160
+    },
+    {
+     "w": "Marke.",
+     "s": 21160,
+     "e": 21620
+    }
+   ]
+  },
+  {
+   "text": "Ich gehe zur Post und kaufe zwei Marken.",
+   "s": 22480,
+   "e": 25360,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 22480,
+     "e": 22720
+    },
+    {
+     "w": "gehe",
+     "s": 22720,
+     "e": 22980
+    },
+    {
+     "w": "zur",
+     "s": 22980,
+     "e": 23260
+    },
+    {
+     "w": "Post",
+     "s": 23260,
+     "e": 23620
+    },
+    {
+     "w": "und",
+     "s": 23620,
+     "e": 24020
+    },
+    {
+     "w": "kaufe",
+     "s": 24020,
+     "e": 24440
+    },
+    {
+     "w": "zwei",
+     "s": 24440,
+     "e": 24820
+    },
+    {
+     "w": "Marken.",
+     "s": 24820,
+     "e": 25360
+    }
+   ]
+  },
+  {
+   "text": "Die Frau bei der Post sagt: „Der Brief ist schwer.“",
+   "s": 25360,
+   "e": 29580,
+   "words": [
+    {
+     "w": "Die",
+     "s": 25360,
+     "e": 26520
+    },
+    {
+     "w": "Frau",
+     "s": 26520,
+     "e": 26820
+    },
+    {
+     "w": "bei",
+     "s": 26820,
+     "e": 27000
+    },
+    {
+     "w": "der",
+     "s": 27000,
+     "e": 27120
+    },
+    {
+     "w": "Post",
+     "s": 27120,
+     "e": 27440
+    },
+    {
+     "w": "sagt:",
+     "s": 27440,
+     "e": 27760
+    },
+    {
+     "w": "„Der",
+     "s": 28440,
+     "e": 28580
+    },
+    {
+     "w": "Brief",
+     "s": 28580,
+     "e": 28880
+    },
+    {
+     "w": "ist",
+     "s": 28880,
+     "e": 29200
+    },
+    {
+     "w": "schwer.“",
+     "s": 29200,
+     "e": 29580
+    }
+   ]
+  },
+  {
+   "text": "Ich bezahle und gebe den Brief ab.",
+   "s": 30660,
+   "e": 33080,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 30660,
+     "e": 30820
+    },
+    {
+     "w": "bezahle",
+     "s": 30820,
+     "e": 31400
+    },
+    {
+     "w": "und",
+     "s": 31400,
+     "e": 31820
+    },
+    {
+     "w": "gebe",
+     "s": 31820,
+     "e": 32260
+    },
+    {
+     "w": "den",
+     "s": 32260,
+     "e": 32440
+    },
+    {
+     "w": "Brief",
+     "s": 32440,
+     "e": 32720
+    },
+    {
+     "w": "ab.",
+     "s": 32720,
+     "e": 33080
+    }
+   ]
+  },
+  {
+   "text": "Zu Hause warte ich jeden Tag.",
+   "s": 34220,
+   "e": 36240,
+   "words": [
+    {
+     "w": "Zu",
+     "s": 34220,
+     "e": 34500
+    },
+    {
+     "w": "Hause",
+     "s": 34500,
+     "e": 34820
+    },
+    {
+     "w": "warte",
+     "s": 34820,
+     "e": 35280
+    },
+    {
+     "w": "ich",
+     "s": 35280,
+     "e": 35520
+    },
+    {
+     "w": "jeden",
+     "s": 35520,
+     "e": 35800
+    },
+    {
+     "w": "Tag.",
+     "s": 35800,
+     "e": 36240
+    }
+   ]
+  },
+  {
+   "text": "Am Freitag kommt ein Brief.",
+   "s": 37400,
+   "e": 38820,
+   "words": [
+    {
+     "w": "Am",
+     "s": 37400,
+     "e": 37520
+    },
+    {
+     "w": "Freitag",
+     "s": 37520,
+     "e": 38120
+    },
+    {
+     "w": "kommt",
+     "s": 38120,
+     "e": 38400
+    },
+    {
+     "w": "ein",
+     "s": 38400,
+     "e": 38580
+    },
+    {
+     "w": "Brief.",
+     "s": 38580,
+     "e": 38820
+    }
+   ]
+  },
+  {
+   "text": "Er ist von meiner Oma.",
+   "s": 39800,
+   "e": 40900,
+   "words": [
+    {
+     "w": "Er",
+     "s": 39800,
+     "e": 39940
+    },
+    {
+     "w": "ist",
+     "s": 39940,
+     "e": 40100
+    },
+    {
+     "w": "von",
+     "s": 40100,
+     "e": 40260
+    },
+    {
+     "w": "meiner",
+     "s": 40260,
+     "e": 40500
+    },
+    {
+     "w": "Oma.",
+     "s": 40500,
+     "e": 40900
+    }
+   ]
+  },
+  {
+   "text": "Sie schreibt: „Danke, mein Kind! Ich komme bald zu Besuch.“",
+   "s": 41820,
+   "e": 45680,
+   "words": [
+    {
+     "w": "Sie",
+     "s": 41820,
+     "e": 42020
+    },
+    {
+     "w": "schreibt:",
+     "s": 42020,
+     "e": 42400
+    },
+    {
+     "w": "„Danke,",
+     "s": 43020,
+     "e": 43300
+    },
+    {
+     "w": "mein",
+     "s": 43600,
+     "e": 43680
+    },
+    {
+     "w": "Kind!",
+     "s": 43680,
+     "e": 43820
+    },
+    {
+     "w": "Ich",
+     "s": 44440,
+     "e": 44560
+    },
+    {
+     "w": "komme",
+     "s": 44560,
+     "e": 44780
+    },
+    {
+     "w": "bald",
+     "s": 44780,
+     "e": 45100
+    },
+    {
+     "w": "zu",
+     "s": 45100,
+     "e": 45280
+    },
+    {
+     "w": "Besuch.“",
+     "s": 45280,
+     "e": 45680
+    }
+   ]
+  },
+  {
+   "text": "Ich bin sehr froh.",
+   "s": 46380,
+   "e": 47660,
+   "words": [
+    {
+     "w": "Ich",
+     "s": 46380,
+     "e": 46820
+    },
+    {
+     "w": "bin",
+     "s": 46820,
+     "e": 46960
+    },
+    {
+     "w": "sehr",
+     "s": 46960,
+     "e": 47240
+    },
+    {
+     "w": "froh.",
+     "s": 47240,
+     "e": 47660
+    }
+   ]
+  },
+  {
+   "text": "Dann rufe ich sie an.",
+   "s": 48320,
+   "e": 49480,
+   "words": [
+    {
+     "w": "Dann",
+     "s": 48320,
+     "e": 48540
+    },
+    {
+     "w": "rufe",
+     "s": 48540,
+     "e": 48940
+    },
+    {
+     "w": "ich",
+     "s": 48940,
+     "e": 49080
+    },
+    {
+     "w": "sie",
+     "s": 49080,
+     "e": 49240
+    },
+    {
+     "w": "an.",
+     "s": 49240,
+     "e": 49480
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "Brief",
+   "en": "letter",
+   "ar": "خطاب/جواب",
+   "ex": "Am Montag schreibe ich einen Brief."
+  },
+  {
+   "w": "Stift",
+   "en": "pen",
+   "ar": "قلم",
+   "ex": "Ich schreibe mit einem blauen Stift."
+  },
+  {
+   "w": "erzähle",
+   "en": "tell",
+   "ar": "أحكي",
+   "ex": "Ich erzähle von meiner Arbeit"
+  },
+  {
+   "w": "Marke",
+   "en": "stamp",
+   "ar": "طابع بريد",
+   "ex": "Dann brauche ich eine Marke."
+  },
+  {
+   "w": "Post",
+   "en": "post office",
+   "ar": "مكتب البريد",
+   "ex": "Ich gehe zur Post"
+  },
+  {
+   "w": "schwer",
+   "en": "heavy",
+   "ar": "تقيل",
+   "ex": "Der Brief ist schwer."
+  },
+  {
+   "w": "bezahle",
+   "en": "pay",
+   "ar": "أدفع",
+   "ex": "Ich bezahle und gebe den Brief ab."
+  },
+  {
+   "w": "warte",
+   "en": "wait",
+   "ar": "أستنى",
+   "ex": "Zu Hause warte ich jeden Tag."
+  },
+  {
+   "w": "Besuch",
+   "en": "visit",
+   "ar": "زيارة",
+   "ex": "Ich komme bald zu Besuch."
+  },
+  {
+   "w": "froh",
+   "en": "glad",
+   "ar": "مبسوط",
+   "ex": "Ich bin sehr froh."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Für wen ist der Brief?",
+   "options": [
+    "a) Für die Oma",
+    "b) Für den Bruder",
+    "c) Für die Chefin"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Was kauft die Person bei der Post?",
+   "options": [
+    "a) Ein Eis",
+    "b) Zwei Marken",
+    "c) Ein Buch"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Wann kommt der Brief von der Oma?",
+   "options": [
+    "a) Am Montag",
+    "b) Am Mittwoch",
+    "c) Am Freitag"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 100.0,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 680,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 49.84,
+  "word_count": 102
+ }
+}
