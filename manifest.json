@@ -1777,6 +1777,20 @@
    "audio": "audio/c1-the-budget-that-moves-before-the-proof.mp3",
    "audioSha256": "269ae323ca01737a978661d003bfbdc84c459e4c711d4f66d82a3c620ef06477",
    "image": "images/c1-the-budget-that-moves-before-the-proof.jpg"
+  },
+  {
+   "id": "c1-the-free-trial-that-teaches-the-wrong-lesson",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Free Trial That Teaches the Wrong Lesson",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 354,
+   "durationS": 124.28,
+   "file": "articles/c1-the-free-trial-that-teaches-the-wrong-lesson.json",
+   "audio": "audio/c1-the-free-trial-that-teaches-the-wrong-lesson.mp3",
+   "audioSha256": "50e53a417a9370f02cd6e60676f7a3e3a7d7a6ff9df8547db7e9a8c4e363b408",
+   "image": "images/c1-the-free-trial-that-teaches-the-wrong-lesson.jpg"
   }
  ],
  "books": [
@@ -1944,5 +1958,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 128
+ "version": 129
 }
