@@ -1819,6 +1819,20 @@
    "audio": "audio/a1-im-zoo.mp3",
    "audioSha256": "e8ae400f71c2f89e85164268d8e1ac9a9cae4db7bf209ea9251cd82a16e57fbf",
    "image": "images/a1-im-zoo.jpg"
+  },
+  {
+   "id": "a1-ein-brief-fuer-oma",
+   "ver": 1,
+   "level": "A1",
+   "title": "Ein Brief für Oma",
+   "category": "Daily Life",
+   "date": "2027-01-02",
+   "words": 102,
+   "durationS": 49.84,
+   "file": "articles/a1-ein-brief-fuer-oma.json",
+   "audio": "audio/a1-ein-brief-fuer-oma.mp3",
+   "audioSha256": "3814eb54d7d691de425c685b4f3b840f92b873403136b99a6a42796b981bfd01",
+   "image": "images/a1-ein-brief-fuer-oma.jpg"
   }
  ],
  "books": [
@@ -1986,5 +2000,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 131
+ "version": 132
 }
