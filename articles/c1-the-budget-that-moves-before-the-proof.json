@@ -1,0 +1,1641 @@
+{
+ "id": "c1-the-budget-that-moves-before-the-proof",
+ "level": "C1",
+ "category": "Deep Dive",
+ "title": "The Budget That Moves Before the Proof",
+ "voice": "male (US)",
+ "audio": "audio/c1-the-budget-that-moves-before-the-proof.mp3",
+ "duration_s": 90.08,
+ "sentences": [
+  {
+   "text": "The Budget That Moves Before the Proof",
+   "s": 0,
+   "e": 2520,
+   "words": [
+    {
+     "w": "The",
+     "s": 0,
+     "e": 400
+    },
+    {
+     "w": "Budget",
+     "s": 400,
+     "e": 720
+    },
+    {
+     "w": "That",
+     "s": 720,
+     "e": 980
+    },
+    {
+     "w": "Moves",
+     "s": 980,
+     "e": 1380
+    },
+    {
+     "w": "Before",
+     "s": 1380,
+     "e": 1960
+    },
+    {
+     "w": "the",
+     "s": 1960,
+     "e": 2200
+    },
+    {
+     "w": "Proof",
+     "s": 2200,
+     "e": 2520
+    }
+   ]
+  },
+  {
+   "text": "Money has a habit of arriving before the evidence that it was spent well.",
+   "s": 3500,
+   "e": 6800,
+   "words": [
+    {
+     "w": "Money",
+     "s": 3500,
+     "e": 3580
+    },
+    {
+     "w": "has",
+     "s": 3580,
+     "e": 3820
+    },
+    {
+     "w": "a",
+     "s": 3820,
+     "e": 4020
+    },
+    {
+     "w": "habit",
+     "s": 4020,
+     "e": 4280
+    },
+    {
+     "w": "of",
+     "s": 4280,
+     "e": 4420
+    },
+    {
+     "w": "arriving",
+     "s": 4420,
+     "e": 4880
+    },
+    {
+     "w": "before",
+     "s": 4880,
+     "e": 5260
+    },
+    {
+     "w": "the",
+     "s": 5260,
+     "e": 5440
+    },
+    {
+     "w": "evidence",
+     "s": 5440,
+     "e": 5800
+    },
+    {
+     "w": "that",
+     "s": 5800,
+     "e": 5980
+    },
+    {
+     "w": "it",
+     "s": 5980,
+     "e": 6080
+    },
+    {
+     "w": "was",
+     "s": 6080,
+     "e": 6200
+    },
+    {
+     "w": "spent",
+     "s": 6200,
+     "e": 6440
+    },
+    {
+     "w": "well.",
+     "s": 6440,
+     "e": 6800
+    }
+   ]
+  },
+  {
+   "text": "This year the money is moving toward artificial intelligence in advertising at a speed the measurement has not matched.",
+   "s": 7520,
+   "e": 14080,
+   "words": [
+    {
+     "w": "This",
+     "s": 7520,
+     "e": 7680
+    },
+    {
+     "w": "year",
+     "s": 7680,
+     "e": 7960
+    },
+    {
+     "w": "the",
+     "s": 8340,
+     "e": 8380
+    },
+    {
+     "w": "money",
+     "s": 8380,
+     "e": 8580
+    },
+    {
+     "w": "is",
+     "s": 8580,
+     "e": 8800
+    },
+    {
+     "w": "moving",
+     "s": 8800,
+     "e": 9080
+    },
+    {
+     "w": "toward",
+     "s": 9080,
+     "e": 9440
+    },
+    {
+     "w": "artificial",
+     "s": 9440,
+     "e": 9960
+    },
+    {
+     "w": "intelligence",
+     "s": 9960,
+     "e": 10760
+    },
+    {
+     "w": "in",
+     "s": 10760,
+     "e": 11000
+    },
+    {
+     "w": "advertising",
+     "s": 11000,
+     "e": 11560
+    },
+    {
+     "w": "at",
+     "s": 11560,
+     "e": 11960
+    },
+    {
+     "w": "a",
+     "s": 11960,
+     "e": 12080
+    },
+    {
+     "w": "speed",
+     "s": 12080,
+     "e": 12360
+    },
+    {
+     "w": "the",
+     "s": 12360,
+     "e": 12580
+    },
+    {
+     "w": "measurement",
+     "s": 12580,
+     "e": 12980
+    },
+    {
+     "w": "has",
+     "s": 12980,
+     "e": 13340
+    },
+    {
+     "w": "not",
+     "s": 13340,
+     "e": 13620
+    },
+    {
+     "w": "matched.",
+     "s": 13620,
+     "e": 14080
+    }
+   ]
+  },
+  {
+   "text": "Surveys of marketing professionals keep finding the same gap: most of them are spending on the new tools, and a small fraction of them can say with numbers what those tools returned.",
+   "s": 14940,
+   "e": 23940,
+   "words": [
+    {
+     "w": "Surveys",
+     "s": 14940,
+     "e": 15220
+    },
+    {
+     "w": "of",
+     "s": 15220,
+     "e": 15340
+    },
+    {
+     "w": "marketing",
+     "s": 15340,
+     "e": 15700
+    },
+    {
+     "w": "professionals",
+     "s": 15700,
+     "e": 16200
+    },
+    {
+     "w": "keep",
+     "s": 16200,
+     "e": 16500
+    },
+    {
+     "w": "finding",
+     "s": 16500,
+     "e": 16800
+    },
+    {
+     "w": "the",
+     "s": 16800,
+     "e": 16980
+    },
+    {
+     "w": "same",
+     "s": 16980,
+     "e": 17320
+    },
+    {
+     "w": "gap:",
+     "s": 17320,
+     "e": 17660
+    },
+    {
+     "w": "most",
+     "s": 18300,
+     "e": 18400
+    },
+    {
+     "w": "of",
+     "s": 18400,
+     "e": 18600
+    },
+    {
+     "w": "them",
+     "s": 18600,
+     "e": 18700
+    },
+    {
+     "w": "are",
+     "s": 18700,
+     "e": 18860
+    },
+    {
+     "w": "spending",
+     "s": 18860,
+     "e": 19220
+    },
+    {
+     "w": "on",
+     "s": 19220,
+     "e": 19440
+    },
+    {
+     "w": "the",
+     "s": 19440,
+     "e": 19540
+    },
+    {
+     "w": "new",
+     "s": 19540,
+     "e": 19680
+    },
+    {
+     "w": "tools,",
+     "s": 19680,
+     "e": 20060
+    },
+    {
+     "w": "and",
+     "s": 20400,
+     "e": 20540
+    },
+    {
+     "w": "a",
+     "s": 20540,
+     "e": 20640
+    },
+    {
+     "w": "small",
+     "s": 20640,
+     "e": 20880
+    },
+    {
+     "w": "fraction",
+     "s": 20880,
+     "e": 21200
+    },
+    {
+     "w": "of",
+     "s": 21200,
+     "e": 21420
+    },
+    {
+     "w": "them",
+     "s": 21420,
+     "e": 21580
+    },
+    {
+     "w": "can",
+     "s": 21580,
+     "e": 21800
+    },
+    {
+     "w": "say",
+     "s": 21800,
+     "e": 22080
+    },
+    {
+     "w": "with",
+     "s": 22080,
+     "e": 22260
+    },
+    {
+     "w": "numbers",
+     "s": 22260,
+     "e": 22660
+    },
+    {
+     "w": "what",
+     "s": 22660,
+     "e": 23020
+    },
+    {
+     "w": "those",
+     "s": 23020,
+     "e": 23280
+    },
+    {
+     "w": "tools",
+     "s": 23280,
+     "e": 23540
+    },
+    {
+     "w": "returned.",
+     "s": 23540,
+     "e": 23940
+    }
+   ]
+  },
+  {
+   "text": "The gap is not stupidity.",
+   "s": 24660,
+   "e": 25940,
+   "words": [
+    {
+     "w": "The",
+     "s": 24660,
+     "e": 24820
+    },
+    {
+     "w": "gap",
+     "s": 24820,
+     "e": 25000
+    },
+    {
+     "w": "is",
+     "s": 25000,
+     "e": 25220
+    },
+    {
+     "w": "not",
+     "s": 25220,
+     "e": 25460
+    },
+    {
+     "w": "stupidity.",
+     "s": 25460,
+     "e": 25940
+    }
+   ]
+  },
+  {
+   "text": "It is the ordinary order of events.",
+   "s": 26460,
+   "e": 28420,
+   "words": [
+    {
+     "w": "It",
+     "s": 26460,
+     "e": 26700
+    },
+    {
+     "w": "is",
+     "s": 26700,
+     "e": 26800
+    },
+    {
+     "w": "the",
+     "s": 26800,
+     "e": 26960
+    },
+    {
+     "w": "ordinary",
+     "s": 26960,
+     "e": 27440
+    },
+    {
+     "w": "order",
+     "s": 27440,
+     "e": 27820
+    },
+    {
+     "w": "of",
+     "s": 27820,
+     "e": 28060
+    },
+    {
+     "w": "events.",
+     "s": 28060,
+     "e": 28420
+    }
+   ]
+  },
+  {
+   "text": "Budgets are set by people who are judged on growth, the tools promise growth, and the proof takes a year to arrive.",
+   "s": 29000,
+   "e": 35400,
+   "words": [
+    {
+     "w": "Budgets",
+     "s": 29000,
+     "e": 29520
+    },
+    {
+     "w": "are",
+     "s": 29520,
+     "e": 29620
+    },
+    {
+     "w": "set",
+     "s": 29620,
+     "e": 29860
+    },
+    {
+     "w": "by",
+     "s": 29860,
+     "e": 30060
+    },
+    {
+     "w": "people",
+     "s": 30060,
+     "e": 30340
+    },
+    {
+     "w": "who",
+     "s": 30340,
+     "e": 30500
+    },
+    {
+     "w": "are",
+     "s": 30500,
+     "e": 30620
+    },
+    {
+     "w": "judged",
+     "s": 30620,
+     "e": 30940
+    },
+    {
+     "w": "on",
+     "s": 30940,
+     "e": 31220
+    },
+    {
+     "w": "growth,",
+     "s": 31220,
+     "e": 31580
+    },
+    {
+     "w": "the",
+     "s": 32060,
+     "e": 32160
+    },
+    {
+     "w": "tools",
+     "s": 32160,
+     "e": 32360
+    },
+    {
+     "w": "promise",
+     "s": 32360,
+     "e": 32800
+    },
+    {
+     "w": "growth,",
+     "s": 32800,
+     "e": 33220
+    },
+    {
+     "w": "and",
+     "s": 33540,
+     "e": 33640
+    },
+    {
+     "w": "the",
+     "s": 33640,
+     "e": 33800
+    },
+    {
+     "w": "proof",
+     "s": 33800,
+     "e": 34080
+    },
+    {
+     "w": "takes",
+     "s": 34080,
+     "e": 34340
+    },
+    {
+     "w": "a",
+     "s": 34340,
+     "e": 34560
+    },
+    {
+     "w": "year",
+     "s": 34560,
+     "e": 34740
+    },
+    {
+     "w": "to",
+     "s": 34740,
+     "e": 34940
+    },
+    {
+     "w": "arrive.",
+     "s": 34940,
+     "e": 35400
+    }
+   ]
+  },
+  {
+   "text": "By the time the proof arrives, the person who approved the budget has usually moved to another job.",
+   "s": 36160,
+   "e": 40920,
+   "words": [
+    {
+     "w": "By",
+     "s": 36160,
+     "e": 36240
+    },
+    {
+     "w": "the",
+     "s": 36240,
+     "e": 36360
+    },
+    {
+     "w": "time",
+     "s": 36360,
+     "e": 36500
+    },
+    {
+     "w": "the",
+     "s": 36500,
+     "e": 36680
+    },
+    {
+     "w": "proof",
+     "s": 36680,
+     "e": 36860
+    },
+    {
+     "w": "arrives,",
+     "s": 36860,
+     "e": 37360
+    },
+    {
+     "w": "the",
+     "s": 37800,
+     "e": 37860
+    },
+    {
+     "w": "person",
+     "s": 37860,
+     "e": 38040
+    },
+    {
+     "w": "who",
+     "s": 38040,
+     "e": 38280
+    },
+    {
+     "w": "approved",
+     "s": 38280,
+     "e": 38640
+    },
+    {
+     "w": "the",
+     "s": 38640,
+     "e": 38820
+    },
+    {
+     "w": "budget",
+     "s": 38820,
+     "e": 39120
+    },
+    {
+     "w": "has",
+     "s": 39120,
+     "e": 39380
+    },
+    {
+     "w": "usually",
+     "s": 39380,
+     "e": 39820
+    },
+    {
+     "w": "moved",
+     "s": 39820,
+     "e": 40080
+    },
+    {
+     "w": "to",
+     "s": 40080,
+     "e": 40300
+    },
+    {
+     "w": "another",
+     "s": 40300,
+     "e": 40540
+    },
+    {
+     "w": "job.",
+     "s": 40540,
+     "e": 40920
+    }
+   ]
+  },
+  {
+   "text": "So the incentive to wait is weak and the incentive to be early is strong.",
+   "s": 41560,
+   "e": 45500,
+   "words": [
+    {
+     "w": "So",
+     "s": 41560,
+     "e": 41720
+    },
+    {
+     "w": "the",
+     "s": 41720,
+     "e": 41840
+    },
+    {
+     "w": "incentive",
+     "s": 41840,
+     "e": 42160
+    },
+    {
+     "w": "to",
+     "s": 42160,
+     "e": 42440
+    },
+    {
+     "w": "wait",
+     "s": 42440,
+     "e": 42720
+    },
+    {
+     "w": "is",
+     "s": 42720,
+     "e": 43000
+    },
+    {
+     "w": "weak",
+     "s": 43000,
+     "e": 43300
+    },
+    {
+     "w": "and",
+     "s": 43580,
+     "e": 43680
+    },
+    {
+     "w": "the",
+     "s": 43680,
+     "e": 43780
+    },
+    {
+     "w": "incentive",
+     "s": 43780,
+     "e": 44100
+    },
+    {
+     "w": "to",
+     "s": 44100,
+     "e": 44320
+    },
+    {
+     "w": "be",
+     "s": 44320,
+     "e": 44460
+    },
+    {
+     "w": "early",
+     "s": 44460,
+     "e": 44800
+    },
+    {
+     "w": "is",
+     "s": 44800,
+     "e": 45100
+    },
+    {
+     "w": "strong.",
+     "s": 45100,
+     "e": 45500
+    }
+   ]
+  },
+  {
+   "text": "There is a version of this that ends well.",
+   "s": 46280,
+   "e": 48100,
+   "words": [
+    {
+     "w": "There",
+     "s": 46280,
+     "e": 46420
+    },
+    {
+     "w": "is",
+     "s": 46420,
+     "e": 46540
+    },
+    {
+     "w": "a",
+     "s": 46540,
+     "e": 46680
+    },
+    {
+     "w": "version",
+     "s": 46680,
+     "e": 46880
+    },
+    {
+     "w": "of",
+     "s": 46880,
+     "e": 47120
+    },
+    {
+     "w": "this",
+     "s": 47120,
+     "e": 47280
+    },
+    {
+     "w": "that",
+     "s": 47280,
+     "e": 47460
+    },
+    {
+     "w": "ends",
+     "s": 47460,
+     "e": 47760
+    },
+    {
+     "w": "well.",
+     "s": 47760,
+     "e": 48100
+    }
+   ]
+  },
+  {
+   "text": "The company that spends early, and also builds the measurement at the same time, learns something its competitors do not.",
+   "s": 48680,
+   "e": 55100,
+   "words": [
+    {
+     "w": "The",
+     "s": 48680,
+     "e": 48820
+    },
+    {
+     "w": "company",
+     "s": 48820,
+     "e": 49040
+    },
+    {
+     "w": "that",
+     "s": 49040,
+     "e": 49280
+    },
+    {
+     "w": "spends",
+     "s": 49280,
+     "e": 49620
+    },
+    {
+     "w": "early,",
+     "s": 49620,
+     "e": 50040
+    },
+    {
+     "w": "and",
+     "s": 50040,
+     "e": 50400
+    },
+    {
+     "w": "also",
+     "s": 50400,
+     "e": 50740
+    },
+    {
+     "w": "builds",
+     "s": 50740,
+     "e": 51100
+    },
+    {
+     "w": "the",
+     "s": 51100,
+     "e": 51320
+    },
+    {
+     "w": "measurement",
+     "s": 51320,
+     "e": 51720
+    },
+    {
+     "w": "at",
+     "s": 51720,
+     "e": 51940
+    },
+    {
+     "w": "the",
+     "s": 51940,
+     "e": 52080
+    },
+    {
+     "w": "same",
+     "s": 52080,
+     "e": 52280
+    },
+    {
+     "w": "time,",
+     "s": 52280,
+     "e": 52780
+    },
+    {
+     "w": "learns",
+     "s": 52780,
+     "e": 53300
+    },
+    {
+     "w": "something",
+     "s": 53300,
+     "e": 53720
+    },
+    {
+     "w": "its",
+     "s": 53720,
+     "e": 53980
+    },
+    {
+     "w": "competitors",
+     "s": 53980,
+     "e": 54380
+    },
+    {
+     "w": "do",
+     "s": 54380,
+     "e": 54780
+    },
+    {
+     "w": "not.",
+     "s": 54780,
+     "e": 55100
+    }
+   ]
+  },
+  {
+   "text": "The company that spends early and measures late learns only that it spent.",
+   "s": 55100,
+   "e": 59360,
+   "words": [
+    {
+     "w": "The",
+     "s": 55100,
+     "e": 55880
+    },
+    {
+     "w": "company",
+     "s": 55880,
+     "e": 56060
+    },
+    {
+     "w": "that",
+     "s": 56060,
+     "e": 56300
+    },
+    {
+     "w": "spends",
+     "s": 56300,
+     "e": 56560
+    },
+    {
+     "w": "early",
+     "s": 56560,
+     "e": 56940
+    },
+    {
+     "w": "and",
+     "s": 56940,
+     "e": 57120
+    },
+    {
+     "w": "measures",
+     "s": 57120,
+     "e": 57380
+    },
+    {
+     "w": "late",
+     "s": 57380,
+     "e": 57800
+    },
+    {
+     "w": "learns",
+     "s": 57800,
+     "e": 58340
+    },
+    {
+     "w": "only",
+     "s": 58340,
+     "e": 58700
+    },
+    {
+     "w": "that",
+     "s": 58700,
+     "e": 58920
+    },
+    {
+     "w": "it",
+     "s": 58920,
+     "e": 59030
+    },
+    {
+     "w": "spent.",
+     "s": 59140,
+     "e": 59360
+    }
+   ]
+  },
+  {
+   "text": "The difference between them is not the size of the budget.",
+   "s": 60200,
+   "e": 62520,
+   "words": [
+    {
+     "w": "The",
+     "s": 60200,
+     "e": 60280
+    },
+    {
+     "w": "difference",
+     "s": 60280,
+     "e": 60420
+    },
+    {
+     "w": "between",
+     "s": 60420,
+     "e": 60760
+    },
+    {
+     "w": "them",
+     "s": 60760,
+     "e": 60960
+    },
+    {
+     "w": "is",
+     "s": 60960,
+     "e": 61140
+    },
+    {
+     "w": "not",
+     "s": 61140,
+     "e": 61340
+    },
+    {
+     "w": "the",
+     "s": 61340,
+     "e": 61560
+    },
+    {
+     "w": "size",
+     "s": 61560,
+     "e": 61900
+    },
+    {
+     "w": "of",
+     "s": 61900,
+     "e": 62120
+    },
+    {
+     "w": "the",
+     "s": 62120,
+     "e": 62240
+    },
+    {
+     "w": "budget.",
+     "s": 62240,
+     "e": 62520
+    }
+   ]
+  },
+  {
+   "text": "It is whether anybody wrote down, before the campaign ran, what result would count as a failure.",
+   "s": 63140,
+   "e": 68440,
+   "words": [
+    {
+     "w": "It",
+     "s": 63140,
+     "e": 63240
+    },
+    {
+     "w": "is",
+     "s": 63240,
+     "e": 63380
+    },
+    {
+     "w": "whether",
+     "s": 63380,
+     "e": 63580
+    },
+    {
+     "w": "anybody",
+     "s": 63580,
+     "e": 64000
+    },
+    {
+     "w": "wrote",
+     "s": 64000,
+     "e": 64320
+    },
+    {
+     "w": "down,",
+     "s": 64320,
+     "e": 64700
+    },
+    {
+     "w": "before",
+     "s": 64960,
+     "e": 65220
+    },
+    {
+     "w": "the",
+     "s": 65220,
+     "e": 65400
+    },
+    {
+     "w": "campaign",
+     "s": 65400,
+     "e": 65760
+    },
+    {
+     "w": "ran,",
+     "s": 65760,
+     "e": 66140
+    },
+    {
+     "w": "what",
+     "s": 66660,
+     "e": 66780
+    },
+    {
+     "w": "result",
+     "s": 66780,
+     "e": 67200
+    },
+    {
+     "w": "would",
+     "s": 67200,
+     "e": 67460
+    },
+    {
+     "w": "count",
+     "s": 67460,
+     "e": 67720
+    },
+    {
+     "w": "as",
+     "s": 67720,
+     "e": 67960
+    },
+    {
+     "w": "a",
+     "s": 67960,
+     "e": 68160
+    },
+    {
+     "w": "failure.",
+     "s": 68160,
+     "e": 68440
+    }
+   ]
+  },
+  {
+   "text": "That sentence is cheap to write and rare to find.",
+   "s": 69120,
+   "e": 71780,
+   "words": [
+    {
+     "w": "That",
+     "s": 69120,
+     "e": 69360
+    },
+    {
+     "w": "sentence",
+     "s": 69360,
+     "e": 69680
+    },
+    {
+     "w": "is",
+     "s": 69680,
+     "e": 69980
+    },
+    {
+     "w": "cheap",
+     "s": 69980,
+     "e": 70200
+    },
+    {
+     "w": "to",
+     "s": 70200,
+     "e": 70380
+    },
+    {
+     "w": "write",
+     "s": 70380,
+     "e": 70620
+    },
+    {
+     "w": "and",
+     "s": 70620,
+     "e": 70980
+    },
+    {
+     "w": "rare",
+     "s": 70980,
+     "e": 71260
+    },
+    {
+     "w": "to",
+     "s": 71260,
+     "e": 71480
+    },
+    {
+     "w": "find.",
+     "s": 71480,
+     "e": 71780
+    }
+   ]
+  },
+  {
+   "text": "It is also the only thing that turns an experiment into knowledge rather than experience.",
+   "s": 72380,
+   "e": 76980,
+   "words": [
+    {
+     "w": "It",
+     "s": 72380,
+     "e": 72500
+    },
+    {
+     "w": "is",
+     "s": 72500,
+     "e": 72620
+    },
+    {
+     "w": "also",
+     "s": 72620,
+     "e": 72880
+    },
+    {
+     "w": "the",
+     "s": 72880,
+     "e": 73040
+    },
+    {
+     "w": "only",
+     "s": 73040,
+     "e": 73320
+    },
+    {
+     "w": "thing",
+     "s": 73320,
+     "e": 73560
+    },
+    {
+     "w": "that",
+     "s": 73560,
+     "e": 73700
+    },
+    {
+     "w": "turns",
+     "s": 73700,
+     "e": 73920
+    },
+    {
+     "w": "an",
+     "s": 73920,
+     "e": 74080
+    },
+    {
+     "w": "experiment",
+     "s": 74080,
+     "e": 74600
+    },
+    {
+     "w": "into",
+     "s": 74600,
+     "e": 75120
+    },
+    {
+     "w": "knowledge",
+     "s": 75120,
+     "e": 75680
+    },
+    {
+     "w": "rather",
+     "s": 75680,
+     "e": 76100
+    },
+    {
+     "w": "than",
+     "s": 76100,
+     "e": 76440
+    },
+    {
+     "w": "experience.",
+     "s": 76440,
+     "e": 76980
+    }
+   ]
+  },
+  {
+   "text": "A year from now the tools will be better and the budgets will be larger, and the same question will be asked in the same meeting.",
+   "s": 77820,
+   "e": 84160,
+   "words": [
+    {
+     "w": "A",
+     "s": 77820,
+     "e": 78000
+    },
+    {
+     "w": "year",
+     "s": 78000,
+     "e": 78180
+    },
+    {
+     "w": "from",
+     "s": 78180,
+     "e": 78380
+    },
+    {
+     "w": "now",
+     "s": 78380,
+     "e": 78660
+    },
+    {
+     "w": "the",
+     "s": 78780,
+     "e": 78860
+    },
+    {
+     "w": "tools",
+     "s": 78860,
+     "e": 79140
+    },
+    {
+     "w": "will",
+     "s": 79140,
+     "e": 79300
+    },
+    {
+     "w": "be",
+     "s": 79300,
+     "e": 79440
+    },
+    {
+     "w": "better",
+     "s": 79440,
+     "e": 79700
+    },
+    {
+     "w": "and",
+     "s": 80060,
+     "e": 80200
+    },
+    {
+     "w": "the",
+     "s": 80200,
+     "e": 80320
+    },
+    {
+     "w": "budgets",
+     "s": 80320,
+     "e": 80560
+    },
+    {
+     "w": "will",
+     "s": 80560,
+     "e": 80740
+    },
+    {
+     "w": "be",
+     "s": 80740,
+     "e": 80880
+    },
+    {
+     "w": "larger,",
+     "s": 80880,
+     "e": 81220
+    },
+    {
+     "w": "and",
+     "s": 81600,
+     "e": 81880
+    },
+    {
+     "w": "the",
+     "s": 81880,
+     "e": 82000
+    },
+    {
+     "w": "same",
+     "s": 82000,
+     "e": 82180
+    },
+    {
+     "w": "question",
+     "s": 82180,
+     "e": 82620
+    },
+    {
+     "w": "will",
+     "s": 82620,
+     "e": 82840
+    },
+    {
+     "w": "be",
+     "s": 82840,
+     "e": 82940
+    },
+    {
+     "w": "asked",
+     "s": 82940,
+     "e": 83260
+    },
+    {
+     "w": "in",
+     "s": 83260,
+     "e": 83460
+    },
+    {
+     "w": "the",
+     "s": 83460,
+     "e": 83580
+    },
+    {
+     "w": "same",
+     "s": 83580,
+     "e": 83840
+    },
+    {
+     "w": "meeting.",
+     "s": 83840,
+     "e": 84160
+    }
+   ]
+  },
+  {
+   "text": "The companies that can answer it will be the ones that decided in advance what an answer would look like.",
+   "s": 84160,
+   "e": 89660,
+   "words": [
+    {
+     "w": "The",
+     "s": 84160,
+     "e": 84920
+    },
+    {
+     "w": "companies",
+     "s": 84920,
+     "e": 85240
+    },
+    {
+     "w": "that",
+     "s": 85240,
+     "e": 85440
+    },
+    {
+     "w": "can",
+     "s": 85440,
+     "e": 85580
+    },
+    {
+     "w": "answer",
+     "s": 85580,
+     "e": 85920
+    },
+    {
+     "w": "it",
+     "s": 85920,
+     "e": 86100
+    },
+    {
+     "w": "will",
+     "s": 86100,
+     "e": 86520
+    },
+    {
+     "w": "be",
+     "s": 86520,
+     "e": 86640
+    },
+    {
+     "w": "the",
+     "s": 86640,
+     "e": 86780
+    },
+    {
+     "w": "ones",
+     "s": 86780,
+     "e": 86960
+    },
+    {
+     "w": "that",
+     "s": 86960,
+     "e": 87160
+    },
+    {
+     "w": "decided",
+     "s": 87160,
+     "e": 87560
+    },
+    {
+     "w": "in",
+     "s": 87560,
+     "e": 87800
+    },
+    {
+     "w": "advance",
+     "s": 87800,
+     "e": 88260
+    },
+    {
+     "w": "what",
+     "s": 88260,
+     "e": 88580
+    },
+    {
+     "w": "an",
+     "s": 88580,
+     "e": 88720
+    },
+    {
+     "w": "answer",
+     "s": 88720,
+     "e": 89000
+    },
+    {
+     "w": "would",
+     "s": 89000,
+     "e": 89200
+    },
+    {
+     "w": "look",
+     "s": 89200,
+     "e": 89400
+    },
+    {
+     "w": "like.",
+     "s": 89400,
+     "e": 89660
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "w": "evidence",
+   "en": "facts that show whether something is true",
+   "ar": "دليل",
+   "ex": "arriving before the evidence that it was spent well"
+  },
+  {
+   "w": "gap",
+   "en": "the difference between two things that should match",
+   "ar": "فجوة",
+   "ex": "keep finding the same gap"
+  },
+  {
+   "w": "fraction",
+   "en": "a small part of a whole",
+   "ar": "نسبة صغيرة",
+   "ex": "a small fraction of them can say with numbers"
+  },
+  {
+   "w": "ordinary",
+   "en": "normal, nothing special",
+   "ar": "عادي",
+   "ex": "It is the ordinary order of events."
+  },
+  {
+   "w": "approved",
+   "en": "gave official agreement to",
+   "ar": "وافق على",
+   "ex": "the person who approved the budget"
+  },
+  {
+   "w": "incentive",
+   "en": "a reason to act in a certain way",
+   "ar": "حافز",
+   "ex": "the incentive to wait is weak"
+  },
+  {
+   "w": "competitors",
+   "en": "other companies selling the same thing",
+   "ar": "منافسون",
+   "ex": "learns something its competitors do not"
+  },
+  {
+   "w": "measurement",
+   "en": "the work of counting and judging results",
+   "ar": "قياس",
+   "ex": "builds the measurement at the same time"
+  },
+  {
+   "w": "experiment",
+   "en": "a test done to learn something",
+   "ar": "تجربة",
+   "ex": "turns an experiment into knowledge"
+  },
+  {
+   "w": "advance",
+   "en": "before the time something happens",
+   "ar": "مسبقًا",
+   "ex": "decided in advance what an answer would look like"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What gap do surveys of marketing professionals keep finding?",
+   "options": [
+    "a) Most spend on the new tools and few can say with numbers what they returned",
+    "b) Most do not spend at all",
+    "c) Most spend too little"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Why is the incentive to wait weak?",
+   "options": [
+    "a) Because the tools are cheap",
+    "b) Because the person who approved the budget has usually moved on by the time the proof arrives",
+    "c) Because measurement is not allowed"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What separates the company that learns from the one that only spends?",
+   "options": [
+    "a) The size of the budget",
+    "b) The number of tools it buys",
+    "c) Whether anybody wrote down in advance what result would count as a failure"
+   ],
+   "answer": 2
+  }
+ ],
+ "validation": {
+  "match_rate_pct": 99.64,
+  "monotonic": true,
+  "max_intra_sentence_gap_ms": 640,
+  "max_overlap_ms": 0,
+  "gate_match_ok": true,
+  "gate_mono_ok": true,
+  "gate_overlap_ok": true,
+  "gate_gap_ok": true,
+  "gate_duration_ok": true,
+  "duration_s": 90.08,
+  "word_count": 280
+ }
+}
