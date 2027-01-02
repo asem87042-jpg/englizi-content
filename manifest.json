@@ -1763,6 +1763,20 @@
    "audio": "audio/c1-the-parameters-that-came-along.mp3",
    "audioSha256": "50f42034edb6784a79641822e9799fd95e0c76c34714ed03390571d454196cfe",
    "image": "images/c1-the-parameters-that-came-along.jpg"
+  },
+  {
+   "id": "c1-the-budget-that-moves-before-the-proof",
+   "ver": 1,
+   "level": "C1",
+   "title": "The Budget That Moves Before the Proof",
+   "category": "Deep Dive",
+   "date": "2027-01-02",
+   "words": 280,
+   "durationS": 90.08,
+   "file": "articles/c1-the-budget-that-moves-before-the-proof.json",
+   "audio": "audio/c1-the-budget-that-moves-before-the-proof.mp3",
+   "audioSha256": "269ae323ca01737a978661d003bfbdc84c459e4c711d4f66d82a3c620ef06477",
+   "image": "images/c1-the-budget-that-moves-before-the-proof.jpg"
   }
  ],
  "books": [
@@ -1930,5 +1944,5 @@
   }
  ],
  "updatedAt": "2027-01-02",
- "version": 127
+ "version": 128
 }
